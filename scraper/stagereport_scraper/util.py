@@ -7,12 +7,20 @@ import unicodedata
 
 _UMLAUTS = str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "Ä": "ae", "Ö": "oe", "Ü": "ue", "ß": "ss"})
 
-# German country names that show up in German federations' venue texts.
+# Country names (German and English) that show up in venue texts and show names.
 COUNTRIES_DE = {
-    "deutschland": "Germany", "österreich": "Austria", "schweiz": "Switzerland", "frankreich": "France",
-    "italien": "Italy", "spanien": "Spain", "niederlande": "Netherlands", "polen": "Poland",
-    "belgien": "Belgium", "tschechien": "Czechia", "ungarn": "Hungary", "kroatien": "Croatia",
-    "dänemark": "Denmark", "luxemburg": "Luxembourg", "portugal": "Portugal", "griechenland": "Greece",
+    "deutschland": "Germany", "germany": "Germany", "german": "Germany",
+    "österreich": "Austria", "austria": "Austria", "schweiz": "Switzerland", "switzerland": "Switzerland",
+    "frankreich": "France", "france": "France", "italien": "Italy", "italy": "Italy", "italian": "Italy",
+    "spanien": "Spain", "spain": "Spain", "niederlande": "Netherlands", "netherlands": "Netherlands",
+    "holland": "Netherlands", "dutch": "Netherlands", "polen": "Poland", "poland": "Poland",
+    "belgien": "Belgium", "belgium": "Belgium", "tschechien": "Czechia", "czechia": "Czechia",
+    "ungarn": "Hungary", "hungary": "Hungary", "kroatien": "Croatia", "croatia": "Croatia",
+    "dänemark": "Denmark", "denmark": "Denmark", "luxemburg": "Luxembourg", "luxembourg": "Luxembourg",
+    "portugal": "Portugal", "griechenland": "Greece", "greece": "Greece", "türkei": "Turkey", "turkey": "Turkey",
+    "slowakei": "Slovakia", "slovakia": "Slovakia", "rumänien": "Romania", "romania": "Romania",
+    "aserbaidschan": "Azerbaijan", "azerbaijan": "Azerbaijan", "japan": "Japan", "mexiko": "Mexico",
+    "mexico": "Mexico", "usa": "USA", "großbritannien": "UK", "england": "UK", "carrara": "Italy",
 }
 
 
@@ -95,6 +103,10 @@ def city_country(location: str | None, default_country: str = "Germany") -> tupl
     loc = clean(re.sub(r"^Ort:\s*", "", location))
     country = default_country
     for de, en in COUNTRIES_DE.items():
+        if de in ("carrara", "german", "dutch"):
+            if re.search(rf"\b{de}\b", loc, re.I):
+                country = en  # a hint, but keep the word: it is part of the venue/city
+            continue
         if re.search(rf"\b{de}\b", loc, re.I):
             country = en
             loc = clean(re.sub(rf"[/,(]?\s*\b{de}\b\)?", "", loc, flags=re.I))
@@ -103,3 +115,11 @@ def city_country(location: str | None, default_country: str = "Germany") -> tupl
         return clean(m.group(1)), country
     parts = [p.strip() for p in re.split(r"[,/]", loc) if p.strip()]
     return (parts[-1] if parts else None), country
+
+
+def country_in(text: str | None) -> str | None:
+    """Country named in a show name, e.g. 'Natural Romania 2027' -> 'Romania', 'Dutch Championships' -> 'Netherlands'."""
+    for word, en in COUNTRIES_DE.items():
+        if text and re.search(rf"\b{word}\b", text, re.I):
+            return en
+    return None

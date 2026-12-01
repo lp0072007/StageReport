@@ -15,18 +15,21 @@ from pathlib import Path
 
 from .http import Blocked, PoliteClient
 from .models import ContestResult, contest_from_dict, to_dict
-from .sources import dbfv, ifbbpro_schedule, nac, npcnews_results
+from .sources import dbfv, gnbf, ifbbpro_schedule, nac, npcnews_results, wnbf_de
 from .state import SeenStore
 
 DATA = Path(__file__).resolve().parents[2] / "data"
 log = logging.getLogger("stagereport")
 
+# name -> (fetch(client, data_dir), id prefix of its events)
 UPCOMING_SOURCES = {
-    "ifbbpro": ifbbpro_schedule.fetch_upcoming,
-    "dbfv": dbfv.fetch_upcoming,
-    "nac": nac.fetch_upcoming,
+    "ifbbpro": (lambda c, d: ifbbpro_schedule.fetch_upcoming(c), ifbbpro_schedule.SOURCE),
+    "dbfv": (lambda c, d: dbfv.fetch_upcoming(c), dbfv.SOURCE),
+    "nac": (lambda c, d: nac.fetch_upcoming(c), nac.SOURCE),
+    "gnbf": (gnbf.fetch_upcoming, gnbf.SOURCE),
+    "wnbf_de": (lambda c, d: wnbf_de.fetch_upcoming(c), wnbf_de.SOURCE),
 }
-RESULT_SOURCES = ["npcnews", "dbfv", "nac"]
+RESULT_SOURCES = ["npcnews", "dbfv", "nac", "gnbf"]
 
 
 def write_json(path: Path, obj) -> None:
@@ -40,23 +43,25 @@ def cmd_upcoming(args, client: PoliteClient) -> int:
     out = args.data / "upcoming.json"
     previous = json.loads(out.read_text(encoding="utf-8"))["events"] if out.exists() else []
     events = []
-    for name, fetch in UPCOMING_SOURCES.items():
+    today = dt.date.today().isoformat()
+    for name, (fetch, prefix) in UPCOMING_SOURCES.items():
+        if args.only and name not in args.only:
+            got_dicts = [p for p in previous if p["id"].startswith(prefix + ":")]
+            events.extend(got_dicts)
+            continue
         try:
-            got = fetch(client)
+            got = fetch(client, args.data)
             log.info("upcoming %s: %d events", name, len(got))
             events.extend(to_dict(e) for e in got)
         except Exception as e:  # keep last run's events for a source that is down
-            kept = [p for p in previous if p["id"].startswith(_source_prefix(name))]
+            kept = [p for p in previous if p["id"].startswith(prefix + ":")]
             log.warning("upcoming %s failed (%s); keeping %d old events", name, e, len(kept))
             events.extend(kept)
+    events = [e for e in events if (e.get("end_date") or e["start_date"]) >= today]
     events.sort(key=lambda e: (e["start_date"], e["name"]))
-    write_json(out, {"updated": dt.date.today().isoformat(), "events": events})
+    write_json(out, {"updated": today, "events": events})
     log.info("upcoming: %d events total", len(events))
     return 0
-
-
-def _source_prefix(name: str) -> str:
-    return {"ifbbpro": ifbbpro_schedule.SOURCE, "dbfv": dbfv.SOURCE, "nac": nac.SOURCE}[name] + ":"
 
 
 # ---------------------------------------------------------------- results
@@ -173,9 +178,21 @@ def results_nac(args, client: PoliteClient, budget: Budget) -> None:
         seen.save()
 
 
+def results_gnbf(args, client: PoliteClient, budget: Budget) -> None:
+    """GNBF posts results as images: save each results post as an 'external' entry that links there."""
+    for posts in gnbf.fetch_results_pages(client):
+        new = [p for p in posts if args.refresh or not (args.data / "results" / f"{p.id}.json").exists()]
+        for contest in new:
+            save_contest(args.data, contest)
+        if not new:  # everything on this page is already saved, so older pages are too
+            return
+        if not budget.take():
+            return
+
+
 def cmd_results(args, client: PoliteClient) -> int:
     budget = Budget(args.limit)
-    runners = {"npcnews": results_npcnews, "dbfv": results_dbfv, "nac": results_nac}
+    runners = {"npcnews": results_npcnews, "dbfv": results_dbfv, "nac": results_nac, "gnbf": results_gnbf}
     for source in args.source or RESULT_SOURCES:
         try:
             runners[source](args, client, budget)
@@ -190,7 +207,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--data", type=Path, default=DATA, help="output folder (default: repo data/)")
     p.add_argument("--delay", type=float, default=10.0, help="min seconds between requests per site")
     sub = p.add_subparsers(dest="cmd", required=True)
-    sub.add_parser("upcoming", help="upcoming shows")
+    u = sub.add_parser("upcoming", help="upcoming shows")
+    u.add_argument("--only", action="append", choices=list(UPCOMING_SOURCES), help="refresh only these sources")
     r = sub.add_parser("results", help="past contest results")
     r.add_argument("--source", action="append", choices=RESULT_SOURCES)
     r.add_argument("--year", type=int)

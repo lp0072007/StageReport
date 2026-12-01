@@ -67,6 +67,7 @@ class ContestResult:
     divisions: list[Division] = field(default_factory=list)
     location: str | None = None   # city or venue
     country: str | None = None
+    external: bool = False        # results only viewable on the source site (e.g. posted as images)
 
     def summary(self) -> dict:
         return {
@@ -77,6 +78,7 @@ class ContestResult:
             "federation": self.federation,
             "location": self.location,
             "country": self.country,
+            "external": self.external,
             "url": self.url,
             "athletes": sum(len(c.placings) for d in self.divisions for c in d.classes),
             "winners": self.winners(),

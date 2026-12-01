@@ -19,11 +19,15 @@ Bodybuilding competition calendar and results: upcoming shows, past shows, winne
 | contests.npcnewsonline.com | Full placings, 2011 to today | IFBB Pro League, NPC, NPC Worldwide, CPA |
 | dbfv.de | Upcoming shows + results PDFs (parsed with pypdf) | DBFV (Germany, IFBB) |
 | nac-germany.de | Upcoming shows + results pages | NAC Germany |
+| gnbf.net | Upcoming shows (event JSON-LD) + links to results posts | GNBF, plus the INBA/PNBA natural shows it lists |
+| wnbf-germany.de | Upcoming shows | WNBF Germany |
 
-Known gaps: some DBFV PDFs are scanned images or start lists (no placings to read); NAC posts only photos for many shows.
+Known gaps: some DBFV PDFs are scanned images or start lists (no placings to read); NAC posts only photos for many
+shows; GNBF publishes results as images, so the site links to them instead of showing placings; WNBF Germany has no
+results online.
 `data/state/<source>.json` remembers which PDFs/pages were already checked so they aren't fetched again.
 
-Planned: GNBF and WNBF Germany (schedule only), IFBB Elite Pro (ifbb.com blocks bots; needs permission or manual entry).
+Planned: IFBB Elite Pro (ifbb.com blocks bots; needs permission or manual entry).
 
 The scraper is polite on purpose: it follows each site's `robots.txt`, waits at least 10 s between requests to the same site, and only fetches contests it hasn't saved yet.
 

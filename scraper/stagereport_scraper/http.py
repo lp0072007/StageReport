@@ -62,6 +62,14 @@ class PoliteClient:
                     time.sleep(30 * attempt)
                     continue
                 r.raise_for_status()
+                if "charset" not in r.headers.get("Content-Type", "").lower():
+                    # requests falls back to ISO-8859-1 for text/html without a charset, which garbles
+                    # umlauts ("Gro�er Preis"); these sites are UTF-8.
+                    try:
+                        r.content.decode("utf-8")
+                        r.encoding = "utf-8"
+                    except UnicodeDecodeError:
+                        r.encoding = r.apparent_encoding
                 return r
             except requests.RequestException:
                 if attempt == retries:

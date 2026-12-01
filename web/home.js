@@ -95,17 +95,27 @@ function renderResults() {
     matchesFilter(r, state.resFilter) &&
     (!q || norm(`${r.name} ${r.location} ${r.country} ${r.winners.map((w) => w.athlete).join(" ")}`).includes(q)));
   const shown = list.slice(0, state.resShown);
-  $("res-grid").innerHTML = shown.length ? shown.map((r) => `
+  $("res-grid").innerHTML = shown.length ? shown.map((r) => {
+    const meta = [fmtDate(r.date), r.location, r.federation, r.athletes ? `${r.athletes} athletes` : null].filter(Boolean).map(esc).join(" · ");
+    if (r.external) {
+      // results only exist on the federation's site (e.g. posted as images)
+      const host = new URL(safeUrl(r.url)).hostname.replace(/^www\./, "");
+      return `
+    <a class="card" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">
+      <div><div class="muted" style="font-size:14px">${meta}</div><h3>${esc(r.name)}</h3></div>
+      <p class="muted" style="margin:0;font-size:15px">Results are published as images on the federation's website.</p>
+      <span class="go">Results on ${esc(host)} ↗</span>
+    </a>`;
+    }
+    return `
     <a class="card" href="${contestUrl(r.id)}">
-      <div>
-        <div class="muted" style="font-size:14px">${[fmtDate(r.date), r.location, r.federation, `${r.athletes} athletes`].filter(Boolean).map(esc).join(" · ")}</div>
-        <h3>${esc(r.name)}</h3>
-      </div>
+      <div><div class="muted" style="font-size:14px">${meta}</div><h3>${esc(r.name)}</h3></div>
       <ul class="winners">
         ${r.winners.slice(0, 4).map((w) => `<li>${trophy}<span class="div">${esc(w.division)}</span><span class="who">${esc(w.athlete)}</span></li>`).join("")}
       </ul>
       <span class="go">Full placings →</span>
-    </a>`).join("") : `<div class="empty">No results match.</div>`;
+    </a>`;
+  }).join("") : `<div class="empty">No results match.</div>`;
   $("res-more").hidden = list.length <= state.resShown;
 }
 
