@@ -1,0 +1,732 @@
+{
+  "id": "2026/npc_worldwide_wa_natural_championships",
+  "name": "NPC Worldwide WA Natural Championships",
+  "date": "2026-06-27",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carl Wolstenholme",
+              "athlete_id": "252935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqaj/carl_wolstenholme"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emmet Hannon",
+              "athlete_id": "286309",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqad/emmet_hannon"
+            },
+            {
+              "place": 2,
+              "athlete": "Riley Smolic",
+              "athlete_id": "286305",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa1/riley_smolic"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carl Wolstenholme",
+              "athlete_id": "252935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqaj/carl_wolstenholme"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Riley Smolic",
+              "athlete_id": "286305",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa1/riley_smolic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isobelle Nicholls",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Yuan-Tung Chuang",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Karina Shah",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Megan Kelly",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 5,
+              "athlete": "Ebony Petterson",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 6,
+              "athlete": "Keliesha O'breza",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 7,
+              "athlete": "Piper Bruce",
+              "athlete_id": "286318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqbc/piper_bruce"
+            },
+            {
+              "place": 8,
+              "athlete": "Ally Jones",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 9,
+              "athlete": "Elyssa Smith",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 10,
+              "athlete": "Larissa Dragan",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 11,
+              "athlete": "Michelle Pang",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 12,
+              "athlete": "Erin Moore",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 13,
+              "athlete": "Kheiharna Scott-Peters",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karina Shah",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Ebony Petterson",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Ally Jones",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Elyssa Smith",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 5,
+              "athlete": "Michelle Pang",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 6,
+              "athlete": "Erin Moore",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 7,
+              "athlete": "Kheiharna Scott-Peters",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yuan-Tung Chuang",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Kelly",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Ebony Petterson",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Piper Bruce",
+              "athlete_id": "286318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqbc/piper_bruce"
+            },
+            {
+              "place": 5,
+              "athlete": "Ally Jones",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 6,
+              "athlete": "Elyssa Smith",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 7,
+              "athlete": "Larissa Dragan",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 8,
+              "athlete": "Erin Moore",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 9,
+              "athlete": "Kheiharna Scott-Peters",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Megan Kelly",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Larissa Dragan",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Michelle Pang",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isobelle Nicholls",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Piper Bruce",
+              "athlete_id": "286318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqbc/piper_bruce"
+            },
+            {
+              "place": 3,
+              "athlete": "Elyssa Smith",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aji Sofyan",
+              "athlete_id": "286300",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oq9q/aji_sofyan"
+            },
+            {
+              "place": 2,
+              "athlete": "Marko Scekic",
+              "athlete_id": "286303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oq9x/marko_scekic"
+            },
+            {
+              "place": 3,
+              "athlete": "Anesu Dumba",
+              "athlete_id": "196843",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oq9t/anesu_dumba"
+            },
+            {
+              "place": 4,
+              "athlete": "Joshua Hankin",
+              "athlete_id": "286301",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oq9r/joshua_hankin"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anesu Dumba",
+              "athlete_id": "196843",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oq9t/anesu_dumba"
+            },
+            {
+              "place": 2,
+              "athlete": "Joshua Hankin",
+              "athlete_id": "286301",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oq9r/joshua_hankin"
+            },
+            {
+              "place": 3,
+              "athlete": "Hohepa Lewer",
+              "athlete_id": "286302",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oq9s/hohepa_lewer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aji Sofyan",
+              "athlete_id": "286300",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oq9q/aji_sofyan"
+            },
+            {
+              "place": 2,
+              "athlete": "Joshua Hankin",
+              "athlete_id": "286301",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oq9r/joshua_hankin"
+            },
+            {
+              "place": 3,
+              "athlete": "Hohepa Lewer",
+              "athlete_id": "286302",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oq9s/hohepa_lewer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tom Glasfurd",
+              "athlete_id": "286308",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqab/tom_glasfurd"
+            },
+            {
+              "place": 2,
+              "athlete": "John Pham",
+              "athlete_id": "286306",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa3/john_pham"
+            },
+            {
+              "place": 3,
+              "athlete": "Emmet Hannon",
+              "athlete_id": "286309",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqad/emmet_hannon"
+            },
+            {
+              "place": 4,
+              "athlete": "Lewis Mayes",
+              "athlete_id": "286304",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa0/lewis_mayes"
+            },
+            {
+              "place": 5,
+              "athlete": "Joseph Camilleri",
+              "athlete_id": "286307",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa5/joseph_camilleri"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Pham",
+              "athlete_id": "286306",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa3/john_pham"
+            },
+            {
+              "place": 2,
+              "athlete": "Lewis Mayes",
+              "athlete_id": "286304",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa0/lewis_mayes"
+            },
+            {
+              "place": 3,
+              "athlete": "Joseph Camilleri",
+              "athlete_id": "286307",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa5/joseph_camilleri"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Pham",
+              "athlete_id": "286306",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa3/john_pham"
+            },
+            {
+              "place": 2,
+              "athlete": "Lewis Mayes",
+              "athlete_id": "286304",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa0/lewis_mayes"
+            },
+            {
+              "place": 3,
+              "athlete": "Joseph Camilleri",
+              "athlete_id": "286307",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa5/joseph_camilleri"
+            },
+            {
+              "place": 4,
+              "athlete": "Riley Smolic",
+              "athlete_id": "286305",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa1/riley_smolic"
+            },
+            {
+              "place": 5,
+              "athlete": "Bailey Cook",
+              "athlete_id": "103318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa2/bailey_cook"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lewis Mayes",
+              "athlete_id": "286304",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa0/lewis_mayes"
+            },
+            {
+              "place": 2,
+              "athlete": "Riley Smolic",
+              "athlete_id": "286305",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa1/riley_smolic"
+            },
+            {
+              "place": 3,
+              "athlete": "Bailey Cook",
+              "athlete_id": "103318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqa2/bailey_cook"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jade Tanga-Baker",
+              "athlete_id": "286313",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqaw/jade_tangabaker"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashleigh Self",
+              "athlete_id": "286314",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqax/ashleigh_self"
+            },
+            {
+              "place": 3,
+              "athlete": "Jamie Fort",
+              "athlete_id": "286315",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqay/jamie_fort"
+            },
+            {
+              "place": 4,
+              "athlete": "Mikayla Fleming",
+              "athlete_id": "286316",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqaz/mikayla_fleming"
+            },
+            {
+              "place": 5,
+              "athlete": "Tessa Potter",
+              "athlete_id": "286317",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqb0/tessa_potter"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jade Tanga-Baker",
+              "athlete_id": "286313",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqaw/jade_tangabaker"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashleigh Self",
+              "athlete_id": "286314",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqax/ashleigh_self"
+            },
+            {
+              "place": 3,
+              "athlete": "Jamie Fort",
+              "athlete_id": "286315",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqay/jamie_fort"
+            },
+            {
+              "place": 4,
+              "athlete": "Mikayla Fleming",
+              "athlete_id": "286316",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqaz/mikayla_fleming"
+            },
+            {
+              "place": 5,
+              "athlete": "Tessa Potter",
+              "athlete_id": "286317",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqb0/tessa_potter"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jade Tanga-Baker",
+              "athlete_id": "286313",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqaw/jade_tangabaker"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashleigh Self",
+              "athlete_id": "286314",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqax/ashleigh_self"
+            },
+            {
+              "place": 3,
+              "athlete": "Jamie Fort",
+              "athlete_id": "286315",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqay/jamie_fort"
+            },
+            {
+              "place": 4,
+              "athlete": "Mikayla Fleming",
+              "athlete_id": "286316",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqaz/mikayla_fleming"
+            },
+            {
+              "place": 5,
+              "athlete": "Tessa Potter",
+              "athlete_id": "286317",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqb0/tessa_potter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Clunie",
+              "athlete_id": "278282",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqas/hannah_clunie"
+            },
+            {
+              "place": 2,
+              "athlete": "Kimberley Gardiner",
+              "athlete_id": "286312",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqap/kimberley_gardiner"
+            },
+            {
+              "place": 3,
+              "athlete": "Eunice Tong",
+              "athlete_id": "286310",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqal/eunice_tong"
+            },
+            {
+              "place": 4,
+              "athlete": "Zoe Luu",
+              "athlete_id": "286311",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqam/zoe_luu"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kimberley Gardiner",
+              "athlete_id": "286312",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqap/kimberley_gardiner"
+            },
+            {
+              "place": 2,
+              "athlete": "Eunice Tong",
+              "athlete_id": "286310",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqal/eunice_tong"
+            },
+            {
+              "place": 3,
+              "athlete": "Zoe Luu",
+              "athlete_id": "286311",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqam/zoe_luu"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eunice Tong",
+              "athlete_id": "286310",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqal/eunice_tong"
+            },
+            {
+              "place": 2,
+              "athlete": "Zoe Luu",
+              "athlete_id": "286311",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqam/zoe_luu"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eunice Tong",
+              "athlete_id": "286310",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqal/eunice_tong"
+            },
+            {
+              "place": 2,
+              "athlete": "Zoe Luu",
+              "athlete_id": "286311",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wa_natural_championships/oqam/zoe_luu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

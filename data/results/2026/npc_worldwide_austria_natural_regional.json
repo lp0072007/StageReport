@@ -1,0 +1,510 @@
+{
+  "id": "2026/npc_worldwide_austria_natural_regional",
+  "name": "NPC Worldwide Austria Natural Regional",
+  "date": "2026-04-25",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lukas Weissmann",
+              "athlete_id": "184690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpn/lukas_weissmann"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shanti Raff",
+              "athlete_id": "277870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq1/shanti_raff"
+            },
+            {
+              "place": 2,
+              "athlete": "Kira Mailin Ochs",
+              "athlete_id": "280285",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpz/kira_mailin_ochs"
+            },
+            {
+              "place": 3,
+              "athlete": "Elise Razzano",
+              "athlete_id": "280286",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq0/elise_razzano"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elise Razzano",
+              "athlete_id": "280286",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq0/elise_razzano"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kira Mailin Ochs",
+              "athlete_id": "280285",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpz/kira_mailin_ochs"
+            },
+            {
+              "place": 2,
+              "athlete": "Elise Razzano",
+              "athlete_id": "280286",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq0/elise_razzano"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shanti Raff",
+              "athlete_id": "277870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq1/shanti_raff"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Anna Froschauer",
+              "athlete_id": "277860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq6/anna_froschauer"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Froschauer",
+              "athlete_id": "277860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq6/anna_froschauer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Humenberger",
+              "athlete_id": "280289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxqb/hannah_humenberger"
+            },
+            {
+              "place": 2,
+              "athlete": "Loredana Schodt",
+              "athlete_id": "280290",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxqc/loredana_schodt"
+            },
+            {
+              "place": 3,
+              "athlete": "Tabea Mille",
+              "athlete_id": "280288",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq9/tabea_mille"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Petra Muller",
+              "athlete_id": "184704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxqj/petra_muller"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Froschauer",
+              "athlete_id": "277860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq6/anna_froschauer"
+            },
+            {
+              "place": 2,
+              "athlete": "Carmen Tudoricescu",
+              "athlete_id": "254326",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxqi/carmen_tudoricescu"
+            },
+            {
+              "place": 3,
+              "athlete": "Petra Muller",
+              "athlete_id": "184704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxqj/petra_muller"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Claudia Haslgruebler-Huemer",
+              "athlete_id": "280287",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq8/claudia_haslgrueblerhuemer"
+            },
+            {
+              "place": 2,
+              "athlete": "Tabea Mille",
+              "athlete_id": "280288",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq9/tabea_mille"
+            },
+            {
+              "place": 3,
+              "athlete": "Shanti Raff",
+              "athlete_id": "277870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq1/shanti_raff"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Humenberger",
+              "athlete_id": "280289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxqb/hannah_humenberger"
+            },
+            {
+              "place": 2,
+              "athlete": "Loredana Schodt",
+              "athlete_id": "280290",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxqc/loredana_schodt"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Froschauer",
+              "athlete_id": "277860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq6/anna_froschauer"
+            },
+            {
+              "place": 2,
+              "athlete": "Shanti Raff",
+              "athlete_id": "277870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxq1/shanti_raff"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lukas Weissmann",
+              "athlete_id": "184690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpn/lukas_weissmann"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominik Hoertnagel",
+              "athlete_id": "280281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpp/dominik_hoertnagel"
+            },
+            {
+              "place": 2,
+              "athlete": "David Pree",
+              "athlete_id": "280283",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxps/david_pree"
+            },
+            {
+              "place": 3,
+              "athlete": "Etienne Roland Sauer",
+              "athlete_id": "280282",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpq/etienne_roland_sauer"
+            },
+            {
+              "place": 4,
+              "athlete": "Dominik Adler",
+              "athlete_id": "280284",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpu/dominik_adler"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominik Adler",
+              "athlete_id": "280284",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpu/dominik_adler"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lukas Weissmann",
+              "athlete_id": "184690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpn/lukas_weissmann"
+            },
+            {
+              "place": 2,
+              "athlete": "Dominik Hoertnagel",
+              "athlete_id": "280281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpp/dominik_hoertnagel"
+            },
+            {
+              "place": 3,
+              "athlete": "Etienne Roland Sauer",
+              "athlete_id": "280282",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpq/etienne_roland_sauer"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Pree",
+              "athlete_id": "280283",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxps/david_pree"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Etienne Roland Sauer",
+              "athlete_id": "280282",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpq/etienne_roland_sauer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lukas Weissmann",
+              "athlete_id": "184690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpn/lukas_weissmann"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Frederik Auer",
+              "athlete_id": "280277",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpc/frederik_auer"
+            },
+            {
+              "place": 2,
+              "athlete": "Maximilian Braunhuber",
+              "athlete_id": "280278",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpd/maximilian_braunhuber"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Shevlin",
+              "athlete_id": "280276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpb/john_shevlin"
+            },
+            {
+              "place": 2,
+              "athlete": "Frederik Auer",
+              "athlete_id": "280277",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpc/frederik_auer"
+            },
+            {
+              "place": 3,
+              "athlete": "Maximilian Braunhuber",
+              "athlete_id": "280278",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpd/maximilian_braunhuber"
+            },
+            {
+              "place": 4,
+              "athlete": "Joerg Sadura",
+              "athlete_id": "280279",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpe/joerg_sadura"
+            },
+            {
+              "place": 5,
+              "athlete": "Tobias Kamper",
+              "athlete_id": "280280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpf/tobias_kamper"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lukas Weissmann",
+              "athlete_id": "184690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpn/lukas_weissmann"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Shevlin",
+              "athlete_id": "280276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpb/john_shevlin"
+            },
+            {
+              "place": 2,
+              "athlete": "Frederik Auer",
+              "athlete_id": "280277",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpc/frederik_auer"
+            },
+            {
+              "place": 3,
+              "athlete": "Joerg Sadura",
+              "athlete_id": "280279",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpe/joerg_sadura"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maximilian Braunhuber",
+              "athlete_id": "280278",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpd/maximilian_braunhuber"
+            },
+            {
+              "place": 2,
+              "athlete": "Tobias Kamper",
+              "athlete_id": "280280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxpf/tobias_kamper"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katharina Adler",
+              "athlete_id": "280291",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxql/katharina_adler"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katharina Adler",
+              "athlete_id": "280291",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_austria_natural_regional/nxql/katharina_adler"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1690 @@
+{
+  "id": "2026/npc_duel_of_champions",
+  "name": "NPC Duel of Champions",
+  "date": "2026-06-06",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jordan Daake",
+              "athlete_id": "27815",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh4/jordan_daake"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Daake",
+              "athlete_id": "27815",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh4/jordan_daake"
+            },
+            {
+              "place": 2,
+              "athlete": "Chris Hansen",
+              "athlete_id": "188456",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh5/chris_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caleb Blankenship",
+              "athlete_id": "102114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegr/caleb_blankenship"
+            },
+            {
+              "place": 2,
+              "athlete": "Sean Patterson",
+              "athlete_id": "3575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegl/sean_patterson"
+            },
+            {
+              "place": 3,
+              "athlete": "Caleb Scott",
+              "athlete_id": "284162",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegj/caleb_scott"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nick Ferguson",
+              "athlete_id": "8737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegu/nick_ferguson"
+            },
+            {
+              "place": 2,
+              "athlete": "Nate Yosten",
+              "athlete_id": "232677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oego/nate_yosten"
+            },
+            {
+              "place": 3,
+              "athlete": "Ozkar Solis-Ponce",
+              "athlete_id": "255720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegq/ozkar_solisponce"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cristopher Bueno",
+              "athlete_id": "284163",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh0/cristopher_bueno"
+            },
+            {
+              "place": 2,
+              "athlete": "Brian Malchose",
+              "athlete_id": "67483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh1/brian_malchose"
+            },
+            {
+              "place": 3,
+              "athlete": "Roberto Ortega",
+              "athlete_id": "257118",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh2/roberto_ortega"
+            },
+            {
+              "place": 4,
+              "athlete": "Tyler Ely",
+              "athlete_id": "281928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh3/tyler_ely"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sean Patterson",
+              "athlete_id": "3575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegl/sean_patterson"
+            },
+            {
+              "place": 2,
+              "athlete": "Caleb Scott",
+              "athlete_id": "284162",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegj/caleb_scott"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-heavyweight",
+          "name": "true novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caleb Scott",
+              "athlete_id": "284162",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegj/caleb_scott"
+            }
+          ]
+        },
+        {
+          "slug": "novice-light-heavyweight",
+          "name": "novice light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ozkar Solis-Ponce",
+              "athlete_id": "255720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegq/ozkar_solisponce"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-35",
+          "name": "novice masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caleb Scott",
+              "athlete_id": "284162",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegj/caleb_scott"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sean Patterson",
+              "athlete_id": "3575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegl/sean_patterson"
+            },
+            {
+              "place": 2,
+              "athlete": "Nate Yosten",
+              "athlete_id": "232677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oego/nate_yosten"
+            },
+            {
+              "place": 3,
+              "athlete": "Caleb Scott",
+              "athlete_id": "284162",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegj/caleb_scott"
+            },
+            {
+              "place": 4,
+              "athlete": "Ozkar Solis-Ponce",
+              "athlete_id": "255720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegq/ozkar_solisponce"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nick Ferguson",
+              "athlete_id": "8737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegu/nick_ferguson"
+            },
+            {
+              "place": 2,
+              "athlete": "Sean Patterson",
+              "athlete_id": "3575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegl/sean_patterson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ashley Nelsen",
+              "athlete_id": "172237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeg4/ashley_nelsen"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline Petersen",
+              "athlete_id": "284158",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oefu/caroline_petersen"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-50",
+          "name": "novice masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nichole Rose",
+              "athlete_id": "284157",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oefs/nichole_rose"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nichole Rose",
+              "athlete_id": "284157",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oefs/nichole_rose"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Sutton",
+              "athlete_id": "113810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oefz/katie_sutton"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline Petersen",
+              "athlete_id": "284158",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oefu/caroline_petersen"
+            },
+            {
+              "place": 2,
+              "athlete": "Katie Sutton",
+              "athlete_id": "113810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oefz/katie_sutton"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline Petersen",
+              "athlete_id": "284158",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oefu/caroline_petersen"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristie Nichols",
+              "athlete_id": "139542",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oefv/kristie_nichols"
+            },
+            {
+              "place": 3,
+              "athlete": "Nichole Rose",
+              "athlete_id": "284157",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oefs/nichole_rose"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline Petersen",
+              "athlete_id": "284158",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oefu/caroline_petersen"
+            },
+            {
+              "place": 2,
+              "athlete": "Carolina Inhofe",
+              "athlete_id": "261200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeg1/carolina_inhofe"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristie Nichols",
+              "athlete_id": "139542",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oefv/kristie_nichols"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashley Nelsen",
+              "athlete_id": "172237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeg4/ashley_nelsen"
+            },
+            {
+              "place": 2,
+              "athlete": "Katie Sutton",
+              "athlete_id": "113810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oefz/katie_sutton"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Brandi Ragan",
+              "athlete_id": "284176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeih/brandi_ragan"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michele Royer",
+              "athlete_id": "284177",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeii/michele_royer"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandi Ragan",
+              "athlete_id": "284176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeih/brandi_ragan"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarah Potash",
+              "athlete_id": "282816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeik/sarah_potash"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emma Coen",
+              "athlete_id": "284173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeia/emma_coen"
+            },
+            {
+              "place": 2,
+              "athlete": "Rachel Skea",
+              "athlete_id": "284174",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeib/rachel_skea"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Roxann Powell",
+              "athlete_id": "255677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeiu/roxann_powell"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-35",
+          "name": "novice masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rachel Skea",
+              "athlete_id": "284174",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeib/rachel_skea"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-40",
+          "name": "novice masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Roxann Powell",
+              "athlete_id": "255677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeiu/roxann_powell"
+            },
+            {
+              "place": 2,
+              "athlete": "Melissa Hansen",
+              "athlete_id": "284178",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeiv/melissa_hansen"
+            },
+            {
+              "place": 3,
+              "athlete": "Amparo Jeffrey",
+              "athlete_id": "279409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeiw/amparo_jeffrey"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-50",
+          "name": "novice masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tammy Shuff",
+              "athlete_id": "278857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeim/tammy_shuff"
+            },
+            {
+              "place": 2,
+              "athlete": "Amparo Jeffrey",
+              "athlete_id": "279409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeiw/amparo_jeffrey"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandi Ragan",
+              "athlete_id": "284176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeih/brandi_ragan"
+            },
+            {
+              "place": 2,
+              "athlete": "Michele Royer",
+              "athlete_id": "284177",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeii/michele_royer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emma Coen",
+              "athlete_id": "284173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeia/emma_coen"
+            },
+            {
+              "place": 2,
+              "athlete": "Rachel Skea",
+              "athlete_id": "284174",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeib/rachel_skea"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Pacheco",
+              "athlete_id": "284175",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeif/amanda_pacheco"
+            },
+            {
+              "place": 2,
+              "athlete": "Jonalyn Pescitelli",
+              "athlete_id": "192831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oein/jonalyn_pescitelli"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Gansebom",
+              "athlete_id": "230423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeie/anna_gansebom"
+            },
+            {
+              "place": 2,
+              "athlete": "Tammy Shuff",
+              "athlete_id": "278857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeim/tammy_shuff"
+            },
+            {
+              "place": 3,
+              "athlete": "Roxann Powell",
+              "athlete_id": "255677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeiu/roxann_powell"
+            },
+            {
+              "place": 4,
+              "athlete": "Amanda Pacheco",
+              "athlete_id": "284175",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeif/amanda_pacheco"
+            },
+            {
+              "place": 5,
+              "athlete": "Melissa Hansen",
+              "athlete_id": "284178",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeiv/melissa_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Gansebom",
+              "athlete_id": "230423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeie/anna_gansebom"
+            },
+            {
+              "place": 2,
+              "athlete": "Tammy Shuff",
+              "athlete_id": "278857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeim/tammy_shuff"
+            },
+            {
+              "place": 3,
+              "athlete": "Amparo Jeffrey",
+              "athlete_id": "279409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeiw/amparo_jeffrey"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karoline Davis",
+              "athlete_id": "177306",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oej7/karoline_davis"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michele Royer",
+              "athlete_id": "284177",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeii/michele_royer"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandi Ragan",
+              "athlete_id": "284176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeih/brandi_ragan"
+            },
+            {
+              "place": 2,
+              "athlete": "Tammy Shuff",
+              "athlete_id": "278857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeim/tammy_shuff"
+            },
+            {
+              "place": 3,
+              "athlete": "Jonalyn Pescitelli",
+              "athlete_id": "192831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oein/jonalyn_pescitelli"
+            },
+            {
+              "place": 4,
+              "athlete": "Sarah Potash",
+              "athlete_id": "282816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeik/sarah_potash"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Gansebom",
+              "athlete_id": "230423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeie/anna_gansebom"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Pacheco",
+              "athlete_id": "284175",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeif/amanda_pacheco"
+            },
+            {
+              "place": 3,
+              "athlete": "Emma Coen",
+              "athlete_id": "284173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeia/emma_coen"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Roxann Powell",
+              "athlete_id": "255677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeiu/roxann_powell"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Clemence Ahiable",
+              "athlete_id": "151419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeji/clemence_ahiable"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel James",
+              "athlete_id": "272840",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejp/daniel_james"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Garrett",
+              "athlete_id": "217362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejq/jacob_garrett"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Curnutt",
+              "athlete_id": "284172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oei9/john_curnutt"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chris Zwiebel",
+              "athlete_id": "284167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehk/chris_zwiebel"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrew Daeges",
+              "athlete_id": "284170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehr/andrew_daeges"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-35",
+          "name": "novice masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Warren House",
+              "athlete_id": "144684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oei2/warren_house"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Christiansen",
+              "athlete_id": "284180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejr/christopher_christiansen"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lane Rohrich",
+              "athlete_id": "284166",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehj/lane_rohrich"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anthony Brown",
+              "athlete_id": "18557",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeje/anthony_brown"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shane Wimberley",
+              "athlete_id": "284179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejc/shane_wimberley"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrew Daeges",
+              "athlete_id": "284170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehr/andrew_daeges"
+            },
+            {
+              "place": 3,
+              "athlete": "Anthony Brown",
+              "athlete_id": "18557",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeje/anthony_brown"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brad Potts",
+              "athlete_id": "178052",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejm/brad_potts"
+            },
+            {
+              "place": 2,
+              "athlete": "Thomas Abe",
+              "athlete_id": "177489",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejn/thomas_abe"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brad Potts",
+              "athlete_id": "178052",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejm/brad_potts"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Christiansen",
+              "athlete_id": "284180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejr/christopher_christiansen"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel James",
+              "athlete_id": "272840",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejp/daniel_james"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shane Wimberley",
+              "athlete_id": "284179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejc/shane_wimberley"
+            },
+            {
+              "place": 2,
+              "athlete": "Anthony Brown",
+              "athlete_id": "18557",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeje/anthony_brown"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Clemence Ahiable",
+              "athlete_id": "151419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeji/clemence_ahiable"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Warren House",
+              "athlete_id": "144684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oei2/warren_house"
+            },
+            {
+              "place": 2,
+              "athlete": "Connor Thompson",
+              "athlete_id": "39531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejl/connor_thompson"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lane Rohrich",
+              "athlete_id": "284166",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehj/lane_rohrich"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jared Koesters",
+              "athlete_id": "284181",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejw/jared_koesters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Talon Tesina",
+              "athlete_id": "218804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehh/talon_tesina"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ethan Hunt",
+              "athlete_id": "279283",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeht/ethan_hunt"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Talon Tesina",
+              "athlete_id": "218804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehh/talon_tesina"
+            },
+            {
+              "place": 2,
+              "athlete": "Chris Zwiebel",
+              "athlete_id": "284167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehk/chris_zwiebel"
+            },
+            {
+              "place": 3,
+              "athlete": "Cody Hidlebaugh",
+              "athlete_id": "284168",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehl/cody_hidlebaugh"
+            },
+            {
+              "place": 4,
+              "athlete": "Marius Manac",
+              "athlete_id": "252258",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh8/marius_manac"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-35",
+          "name": "novice masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Thomas Powers",
+              "athlete_id": "199043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeha/thomas_powers"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-40",
+          "name": "novice masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Curnutt",
+              "athlete_id": "284172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oei9/john_curnutt"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lane Rohrich",
+              "athlete_id": "284166",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehj/lane_rohrich"
+            },
+            {
+              "place": 2,
+              "athlete": "Chris Zwiebel",
+              "athlete_id": "284167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehk/chris_zwiebel"
+            },
+            {
+              "place": 3,
+              "athlete": "Cody Hidlebaugh",
+              "athlete_id": "284168",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehl/cody_hidlebaugh"
+            },
+            {
+              "place": 4,
+              "athlete": "Andrew Daeges",
+              "athlete_id": "284170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehr/andrew_daeges"
+            },
+            {
+              "place": 5,
+              "athlete": "Kevin Goldman",
+              "athlete_id": "284165",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehb/kevin_goldman"
+            },
+            {
+              "place": 6,
+              "athlete": "Ethan Hunt",
+              "athlete_id": "279283",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeht/ethan_hunt"
+            },
+            {
+              "place": 7,
+              "athlete": "Nathan Rushton",
+              "athlete_id": "284171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehu/nathan_rushton"
+            },
+            {
+              "place": 8,
+              "athlete": "Brayden Rodriguez",
+              "athlete_id": "284169",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehn/brayden_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Stimach",
+              "athlete_id": "284164",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh6/john_stimach"
+            },
+            {
+              "place": 2,
+              "athlete": "Nate Yosten",
+              "athlete_id": "232677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oego/nate_yosten"
+            },
+            {
+              "place": 3,
+              "athlete": "Marius Manac",
+              "athlete_id": "252258",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh8/marius_manac"
+            },
+            {
+              "place": 4,
+              "athlete": "Jon Inhofe",
+              "athlete_id": "27766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh9/jon_inhofe"
+            },
+            {
+              "place": 5,
+              "athlete": "Thomas Powers",
+              "athlete_id": "199043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeha/thomas_powers"
+            },
+            {
+              "place": 6,
+              "athlete": "Kevin Goldman",
+              "athlete_id": "284165",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehb/kevin_goldman"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Daeges",
+              "athlete_id": "284170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehr/andrew_daeges"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Malchose",
+              "athlete_id": "67483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh1/brian_malchose"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Stimach",
+              "athlete_id": "284164",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh6/john_stimach"
+            },
+            {
+              "place": 2,
+              "athlete": "Jon Inhofe",
+              "athlete_id": "27766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh9/jon_inhofe"
+            },
+            {
+              "place": 3,
+              "athlete": "Thomas Powers",
+              "athlete_id": "199043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeha/thomas_powers"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cristopher Bueno",
+              "athlete_id": "284163",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh0/cristopher_bueno"
+            },
+            {
+              "place": 2,
+              "athlete": "Brian Malchose",
+              "athlete_id": "67483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh1/brian_malchose"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Ely",
+              "athlete_id": "281928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh3/tyler_ely"
+            },
+            {
+              "place": 4,
+              "athlete": "Nate Yosten",
+              "athlete_id": "232677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oego/nate_yosten"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Warren House",
+              "athlete_id": "144684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oei2/warren_house"
+            },
+            {
+              "place": 2,
+              "athlete": "Marius Manac",
+              "athlete_id": "252258",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh8/marius_manac"
+            },
+            {
+              "place": 3,
+              "athlete": "Nathan Rushton",
+              "athlete_id": "284171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehu/nathan_rushton"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Talon Tesina",
+              "athlete_id": "218804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehh/talon_tesina"
+            },
+            {
+              "place": 2,
+              "athlete": "Jordan Daake",
+              "athlete_id": "27815",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeh4/jordan_daake"
+            },
+            {
+              "place": 3,
+              "athlete": "Lane Rohrich",
+              "athlete_id": "284166",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehj/lane_rohrich"
+            },
+            {
+              "place": 4,
+              "athlete": "Chris Zwiebel",
+              "athlete_id": "284167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehk/chris_zwiebel"
+            },
+            {
+              "place": 5,
+              "athlete": "Cody Hidlebaugh",
+              "athlete_id": "284168",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehl/cody_hidlebaugh"
+            },
+            {
+              "place": 6,
+              "athlete": "Caleb Blankenship",
+              "athlete_id": "102114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegr/caleb_blankenship"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brayden Rodriguez",
+              "athlete_id": "284169",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oehn/brayden_rodriguez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ashley Nelsen",
+              "athlete_id": "172237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeg4/ashley_nelsen"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Steeby",
+              "athlete_id": "203235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeg7/hannah_steeby"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashley Nelsen",
+              "athlete_id": "172237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeg4/ashley_nelsen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jolena Torneten",
+              "athlete_id": "284160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oega/jolena_torneten"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jesly Landaverde",
+              "athlete_id": "284159",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeg9/jesly_landaverde"
+            },
+            {
+              "place": 2,
+              "athlete": "Jolena Torneten",
+              "athlete_id": "284160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oega/jolena_torneten"
+            },
+            {
+              "place": 3,
+              "athlete": "Grace Stubstad",
+              "athlete_id": "284161",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegb/grace_stubstad"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jolena Torneten",
+              "athlete_id": "284160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oega/jolena_torneten"
+            },
+            {
+              "place": 2,
+              "athlete": "Grace Stubstad",
+              "athlete_id": "284161",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegb/grace_stubstad"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heather Shaw",
+              "athlete_id": "232189",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegh/heather_shaw"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jolena Torneten",
+              "athlete_id": "284160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oega/jolena_torneten"
+            },
+            {
+              "place": 2,
+              "athlete": "Grace Stubstad",
+              "athlete_id": "284161",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegb/grace_stubstad"
+            },
+            {
+              "place": 3,
+              "athlete": "Heather Shaw",
+              "athlete_id": "232189",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oegh/heather_shaw"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashley Nelsen",
+              "athlete_id": "172237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeg4/ashley_nelsen"
+            },
+            {
+              "place": 2,
+              "athlete": "Jesly Landaverde",
+              "athlete_id": "284159",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oeg9/jesly_landaverde"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Karly Tolentino",
+              "athlete_id": "181077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oekj/karly_tolentino"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amber Vining",
+              "athlete_id": "282830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejz/amber_vining"
+            },
+            {
+              "place": 2,
+              "athlete": "Becky Cornell",
+              "athlete_id": "281933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek0/becky_cornell"
+            },
+            {
+              "place": 3,
+              "athlete": "Danielle Dockum",
+              "athlete_id": "284182",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejy/danielle_dockum"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grace Hartweg",
+              "athlete_id": "284183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek5/grace_hartweg"
+            },
+            {
+              "place": 2,
+              "athlete": "Caitlin Wilkes",
+              "athlete_id": "284184",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek6/caitlin_wilkes"
+            },
+            {
+              "place": 3,
+              "athlete": "Amy Ehinger",
+              "athlete_id": "47888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oekc/amy_ehinger"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-40",
+          "name": "novice masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Becky Cornell",
+              "athlete_id": "281933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek0/becky_cornell"
+            },
+            {
+              "place": 2,
+              "athlete": "Heather Wasilk",
+              "athlete_id": "281935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek9/heather_wasilk"
+            },
+            {
+              "place": 3,
+              "athlete": "Carol Hartweg",
+              "athlete_id": "284185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek7/carol_hartweg"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danielle Dockum",
+              "athlete_id": "284182",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejy/danielle_dockum"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grace Hartweg",
+              "athlete_id": "284183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek5/grace_hartweg"
+            },
+            {
+              "place": 2,
+              "athlete": "Caitlin Wilkes",
+              "athlete_id": "284184",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek6/caitlin_wilkes"
+            },
+            {
+              "place": 3,
+              "athlete": "Carol Hartweg",
+              "athlete_id": "284185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek7/carol_hartweg"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amber Vining",
+              "athlete_id": "282830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejz/amber_vining"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amber Kunshek",
+              "athlete_id": "65918",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oekb/amber_kunshek"
+            },
+            {
+              "place": 2,
+              "athlete": "Amy Ehinger",
+              "athlete_id": "47888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oekc/amy_ehinger"
+            },
+            {
+              "place": 3,
+              "athlete": "Heather Wasilk",
+              "athlete_id": "281935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek9/heather_wasilk"
+            },
+            {
+              "place": 4,
+              "athlete": "Becky Cornell",
+              "athlete_id": "281933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek0/becky_cornell"
+            },
+            {
+              "place": 5,
+              "athlete": "Carol Hartweg",
+              "athlete_id": "284185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek7/carol_hartweg"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amber Vining",
+              "athlete_id": "282830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejz/amber_vining"
+            },
+            {
+              "place": 2,
+              "athlete": "Becky Cornell",
+              "athlete_id": "281933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek0/becky_cornell"
+            },
+            {
+              "place": 3,
+              "athlete": "Danielle Dockum",
+              "athlete_id": "284182",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oejy/danielle_dockum"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karly Tolentino",
+              "athlete_id": "181077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oekj/karly_tolentino"
+            },
+            {
+              "place": 2,
+              "athlete": "Grace Hartweg",
+              "athlete_id": "284183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek5/grace_hartweg"
+            },
+            {
+              "place": 3,
+              "athlete": "Caitlin Wilkes",
+              "athlete_id": "284184",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek6/caitlin_wilkes"
+            },
+            {
+              "place": 4,
+              "athlete": "Amy Ehinger",
+              "athlete_id": "47888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oekc/amy_ehinger"
+            },
+            {
+              "place": 5,
+              "athlete": "Heather Wasilk",
+              "athlete_id": "281935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_duel_of_champions/oek9/heather_wasilk"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,983 @@
+{
+  "id": "2026/npc_worldwide_zenix_uplift_classic",
+  "name": "NPC Worldwide ZeniX Uplift Classic",
+  "date": "2026-06-13",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shiyun Tsuchiya",
+              "athlete_id": "199628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohlb/shiyun_tsuchiya"
+            },
+            {
+              "place": 2,
+              "athlete": "Yutarou Sagawa",
+              "athlete_id": "284906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohlf/yutarou_sagawa"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yutarou Sagawa",
+              "athlete_id": "284906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohlf/yutarou_sagawa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sakura Yamaguchi",
+              "athlete_id": "188207",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohiw/sakura_yamaguchi"
+            },
+            {
+              "place": 2,
+              "athlete": "Sana Fukuda",
+              "athlete_id": "226459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohix/sana_fukuda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Meia Iida",
+              "athlete_id": "234987",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohih/meia_iida"
+            },
+            {
+              "place": 2,
+              "athlete": "Rowena Todd",
+              "athlete_id": "238949",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohii/rowena_todd"
+            },
+            {
+              "place": 3,
+              "athlete": "Akari Horimoto",
+              "athlete_id": "272528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohij/akari_horimoto"
+            },
+            {
+              "place": 4,
+              "athlete": "Nancy Guillaume",
+              "athlete_id": "275859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohif/nancy_guillaume"
+            },
+            {
+              "place": 5,
+              "athlete": "Noriko Takeda",
+              "athlete_id": "181456",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohil/noriko_takeda"
+            },
+            {
+              "place": 6,
+              "athlete": "Kirsten Welch",
+              "athlete_id": "284886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohic/kirsten_welch"
+            },
+            {
+              "place": 7,
+              "athlete": "Ayaka Miyao",
+              "athlete_id": "259641",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohid/ayaka_miyao"
+            },
+            {
+              "place": 8,
+              "athlete": "Mayumi Akiba",
+              "athlete_id": "211593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohio/mayumi_akiba"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nancy Guillaume",
+              "athlete_id": "275859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohif/nancy_guillaume"
+            },
+            {
+              "place": 2,
+              "athlete": "Kirsten Welch",
+              "athlete_id": "284886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohic/kirsten_welch"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaori Nakamura",
+              "athlete_id": "280863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohie/kaori_nakamura"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nancy Guillaume",
+              "athlete_id": "275859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohif/nancy_guillaume"
+            },
+            {
+              "place": 2,
+              "athlete": "Ayaka Miyao",
+              "athlete_id": "259641",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohid/ayaka_miyao"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rowena Todd",
+              "athlete_id": "238949",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohii/rowena_todd"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mayumi Akiba",
+              "athlete_id": "211593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohio/mayumi_akiba"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaori Nakamura",
+              "athlete_id": "280863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohie/kaori_nakamura"
+            }
+          ]
+        },
+        {
+          "slug": "beginner",
+          "name": "beginner",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kirsten Welch",
+              "athlete_id": "284886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohic/kirsten_welch"
+            },
+            {
+              "place": 2,
+              "athlete": "Ayaka Miyao",
+              "athlete_id": "259641",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohid/ayaka_miyao"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaori Nakamura",
+              "athlete_id": "280863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohie/kaori_nakamura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Yushi Iwaki",
+              "athlete_id": "190399",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjn/yushi_iwaki"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kazuki Kato",
+              "athlete_id": "260060",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjo/kazuki_kato"
+            },
+            {
+              "place": 2,
+              "athlete": "Kai Tanuma",
+              "athlete_id": "238977",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjp/kai_tanuma"
+            },
+            {
+              "place": 3,
+              "athlete": "Shunsuke Katayama",
+              "athlete_id": "284900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjs/shunsuke_katayama"
+            },
+            {
+              "place": 4,
+              "athlete": "Daiki Osuga",
+              "athlete_id": "238995",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohk3/daiki_osuga"
+            },
+            {
+              "place": 5,
+              "athlete": "Koki Watanabe",
+              "athlete_id": "110765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjv/koki_watanabe"
+            },
+            {
+              "place": 6,
+              "athlete": "Takumi Yazawa",
+              "athlete_id": "284894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj5/takumi_yazawa"
+            },
+            {
+              "place": 7,
+              "athlete": "Takuya Tokuwaka",
+              "athlete_id": "284901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohk6/takuya_tokuwaka"
+            },
+            {
+              "place": 8,
+              "athlete": "Hiroki Wagatsuma",
+              "athlete_id": "249363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj9/hiroki_wagatsuma"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kiyotetsu Nariai",
+              "athlete_id": "284902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohk8/kiyotetsu_nariai"
+            },
+            {
+              "place": 2,
+              "athlete": "Hyoga Yoshinaga",
+              "athlete_id": "259683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjc/hyoga_yoshinaga"
+            },
+            {
+              "place": 3,
+              "athlete": "Taichi Naito",
+              "athlete_id": "284899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjj/taichi_naito"
+            },
+            {
+              "place": 4,
+              "athlete": "Shoma Yoshida",
+              "athlete_id": "222967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj1/shoma_yoshida"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryoma Kitamura",
+              "athlete_id": "239002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohkc/ryoma_kitamura"
+            },
+            {
+              "place": 2,
+              "athlete": "Makoto Ito",
+              "athlete_id": "277440",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohja/makoto_ito"
+            },
+            {
+              "place": 3,
+              "athlete": "Tatsumi Abe",
+              "athlete_id": "211639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohke/tatsumi_abe"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Takahiro Karasawa",
+              "athlete_id": "207436",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohkt/takahiro_karasawa"
+            },
+            {
+              "place": 2,
+              "athlete": "Kohei Sano",
+              "athlete_id": "223001",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohkv/kohei_sano"
+            },
+            {
+              "place": 3,
+              "athlete": "Tadanori Kanemitsu",
+              "athlete_id": "180828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohl0/tadanori_kanemitsu"
+            },
+            {
+              "place": 4,
+              "athlete": "Taru Shaashua",
+              "athlete_id": "284904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohkx/taru_shaashua"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Seiya Murayama",
+              "athlete_id": "284888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohiy/seiya_murayama"
+            },
+            {
+              "place": 2,
+              "athlete": "Okano Seiya",
+              "athlete_id": "284889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohiz/okano_seiya"
+            },
+            {
+              "place": 3,
+              "athlete": "Hosoo Rikuto",
+              "athlete_id": "284890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj0/hosoo_rikuto"
+            },
+            {
+              "place": 4,
+              "athlete": "Shoma Yoshida",
+              "athlete_id": "222967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj1/shoma_yoshida"
+            },
+            {
+              "place": 5,
+              "athlete": "Masahide Kotoyori",
+              "athlete_id": "284891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj2/masahide_kotoyori"
+            },
+            {
+              "place": 6,
+              "athlete": "Junya Inoue",
+              "athlete_id": "284892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj3/junya_inoue"
+            },
+            {
+              "place": 7,
+              "athlete": "Suzuki Yuta",
+              "athlete_id": "284893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj4/suzuki_yuta"
+            },
+            {
+              "place": 8,
+              "athlete": "Takumi Yazawa",
+              "athlete_id": "284894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj5/takumi_yazawa"
+            },
+            {
+              "place": 9,
+              "athlete": "Go Tsuchiya",
+              "athlete_id": "284895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj6/go_tsuchiya"
+            },
+            {
+              "place": 10,
+              "athlete": "Eishin Iwashita",
+              "athlete_id": "284896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj7/eishin_iwashita"
+            },
+            {
+              "place": 11,
+              "athlete": "Raito Ookawa",
+              "athlete_id": "284897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj8/raito_ookawa"
+            },
+            {
+              "place": 12,
+              "athlete": "Hiroki Wagatsuma",
+              "athlete_id": "249363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj9/hiroki_wagatsuma"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eguchi Katsuya",
+              "athlete_id": "262051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohji/eguchi_katsuya"
+            },
+            {
+              "place": 2,
+              "athlete": "Taichi Naito",
+              "athlete_id": "284899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjj/taichi_naito"
+            },
+            {
+              "place": 3,
+              "athlete": "Junya Inoue",
+              "athlete_id": "284892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj3/junya_inoue"
+            },
+            {
+              "place": 4,
+              "athlete": "Suzuki Yuta",
+              "athlete_id": "284893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj4/suzuki_yuta"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Makoto Ito",
+              "athlete_id": "277440",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohja/makoto_ito"
+            },
+            {
+              "place": 2,
+              "athlete": "Takuya Tokuwaka",
+              "athlete_id": "284901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohk6/takuya_tokuwaka"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kazuyoshi Sasaki",
+              "athlete_id": "190307",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjr/kazuyoshi_sasaki"
+            },
+            {
+              "place": 2,
+              "athlete": "Sojiro Okita",
+              "athlete_id": "152603",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjy/sojiro_okita"
+            },
+            {
+              "place": 3,
+              "athlete": "Go Tsuchiya",
+              "athlete_id": "284895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj6/go_tsuchiya"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hideaki Tsujigami",
+              "athlete_id": "280881",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohl2/hideaki_tsujigami"
+            },
+            {
+              "place": 2,
+              "athlete": "Shigeru Honda",
+              "athlete_id": "276327",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohl3/shigeru_honda"
+            },
+            {
+              "place": 3,
+              "athlete": "Tadanori Kanemitsu",
+              "athlete_id": "180828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohl0/tadanori_kanemitsu"
+            },
+            {
+              "place": 4,
+              "athlete": "Kinya Okazaki",
+              "athlete_id": "239088",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohl5/kinya_okazaki"
+            }
+          ]
+        },
+        {
+          "slug": "beginner",
+          "name": "beginner",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Makoto Ito",
+              "athlete_id": "277440",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohja/makoto_ito"
+            },
+            {
+              "place": 2,
+              "athlete": "Chihiro Morita",
+              "athlete_id": "284898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjb/chihiro_morita"
+            },
+            {
+              "place": 3,
+              "athlete": "Hyoga Yoshinaga",
+              "athlete_id": "259683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjc/hyoga_yoshinaga"
+            },
+            {
+              "place": 4,
+              "athlete": "Shoma Yoshida",
+              "athlete_id": "222967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj1/shoma_yoshida"
+            },
+            {
+              "place": 5,
+              "athlete": "Masahide Kotoyori",
+              "athlete_id": "284891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj2/masahide_kotoyori"
+            },
+            {
+              "place": 6,
+              "athlete": "Junya Inoue",
+              "athlete_id": "284892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj3/junya_inoue"
+            },
+            {
+              "place": 7,
+              "athlete": "Suzuki Yuta",
+              "athlete_id": "284893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj4/suzuki_yuta"
+            },
+            {
+              "place": 8,
+              "athlete": "Shota Tsunoda",
+              "athlete_id": "267110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjh/shota_tsunoda"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yushi Iwaki",
+              "athlete_id": "190399",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjn/yushi_iwaki"
+            },
+            {
+              "place": 2,
+              "athlete": "Kazuki Kato",
+              "athlete_id": "260060",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjo/kazuki_kato"
+            },
+            {
+              "place": 3,
+              "athlete": "Kai Tanuma",
+              "athlete_id": "238977",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjp/kai_tanuma"
+            },
+            {
+              "place": 4,
+              "athlete": "Seiya Murayama",
+              "athlete_id": "284888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohiy/seiya_murayama"
+            },
+            {
+              "place": 5,
+              "athlete": "Kazuyoshi Sasaki",
+              "athlete_id": "190307",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjr/kazuyoshi_sasaki"
+            },
+            {
+              "place": 6,
+              "athlete": "Shunsuke Katayama",
+              "athlete_id": "284900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjs/shunsuke_katayama"
+            },
+            {
+              "place": 7,
+              "athlete": "Dhayan Vadivelu",
+              "athlete_id": "199685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjt/dhayan_vadivelu"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Naoki Takahashi",
+              "athlete_id": "152600",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohkh/naoki_takahashi"
+            },
+            {
+              "place": 2,
+              "athlete": "Tatsuki Watanabe",
+              "athlete_id": "207397",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohki/tatsuki_watanabe"
+            },
+            {
+              "place": 3,
+              "athlete": "Hiroki Kokubu",
+              "athlete_id": "251085",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohkj/hiroki_kokubu"
+            },
+            {
+              "place": 4,
+              "athlete": "Kiyotetsu Nariai",
+              "athlete_id": "284902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohk8/kiyotetsu_nariai"
+            },
+            {
+              "place": 5,
+              "athlete": "Sojiro Okita",
+              "athlete_id": "152603",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjy/sojiro_okita"
+            },
+            {
+              "place": 6,
+              "athlete": "Haruka Hagimori",
+              "athlete_id": "183036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohkm/haruka_hagimori"
+            },
+            {
+              "place": 7,
+              "athlete": "Taichi Naito",
+              "athlete_id": "284899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjj/taichi_naito"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yuki Katagiri",
+              "athlete_id": "246640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohko/yuki_katagiri"
+            },
+            {
+              "place": 2,
+              "athlete": "Yuuki Kakumoto",
+              "athlete_id": "239013",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohkp/yuuki_kakumoto"
+            },
+            {
+              "place": 3,
+              "athlete": "Ryoma Kitamura",
+              "athlete_id": "239002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohkc/ryoma_kitamura"
+            },
+            {
+              "place": 4,
+              "athlete": "Riku Iizuka",
+              "athlete_id": "190434",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohkr/riku_iizuka"
+            },
+            {
+              "place": 5,
+              "athlete": "Eguchi Katsuya",
+              "athlete_id": "262051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohji/eguchi_katsuya"
+            },
+            {
+              "place": 6,
+              "athlete": "Takahiro Karasawa",
+              "athlete_id": "207436",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohkt/takahiro_karasawa"
+            },
+            {
+              "place": 7,
+              "athlete": "Kameoka Kengo",
+              "athlete_id": "284903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohku/kameoka_kengo"
+            },
+            {
+              "place": 8,
+              "athlete": "Kohei Sano",
+              "athlete_id": "223001",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohkv/kohei_sano"
+            },
+            {
+              "place": 9,
+              "athlete": "Tatsumi Abe",
+              "athlete_id": "211639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohke/tatsumi_abe"
+            },
+            {
+              "place": 10,
+              "athlete": "Taru Shaashua",
+              "athlete_id": "284904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohkx/taru_shaashua"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chihiro Morita",
+              "athlete_id": "284898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjb/chihiro_morita"
+            },
+            {
+              "place": 2,
+              "athlete": "Koki Watanabe",
+              "athlete_id": "110765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohjv/koki_watanabe"
+            },
+            {
+              "place": 3,
+              "athlete": "Raito Ookawa",
+              "athlete_id": "284897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohj8/raito_ookawa"
+            }
+          ]
+        },
+        {
+          "slug": "local",
+          "name": "local",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Seiya Murayama",
+              "athlete_id": "284888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohiy/seiya_murayama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaede Kawamata",
+              "athlete_id": "284905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohl6/kaede_kawamata"
+            },
+            {
+              "place": 2,
+              "athlete": "Tatsumi Abe",
+              "athlete_id": "211639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohke/tatsumi_abe"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaede Kawamata",
+              "athlete_id": "284905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohl6/kaede_kawamata"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kinya Okazaki",
+              "athlete_id": "239088",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohl5/kinya_okazaki"
+            }
+          ]
+        },
+        {
+          "slug": "class",
+          "name": "class",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shiyun Tsuchiya",
+              "athlete_id": "199628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohlb/shiyun_tsuchiya"
+            },
+            {
+              "place": 2,
+              "athlete": "kohei sugiura",
+              "athlete_id": "137335",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohlc/kohei_sugiura"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaede Kawamata",
+              "athlete_id": "284905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohl6/kaede_kawamata"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaede Kawamata",
+              "athlete_id": "284905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohl6/kaede_kawamata"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yamada Ayaka",
+              "athlete_id": "284887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohiv/yamada_ayaka"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ayaka Maruyama",
+              "athlete_id": "180802",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohi7/ayaka_maruyama"
+            },
+            {
+              "place": 2,
+              "athlete": "Li Hongen",
+              "athlete_id": "175279",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohi8/li_hongen"
+            },
+            {
+              "place": 3,
+              "athlete": "Kanako Machida",
+              "athlete_id": "264053",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohi9/kanako_machida"
+            },
+            {
+              "place": 4,
+              "athlete": "Honami Yoshikawa",
+              "athlete_id": "284884",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohi5/honami_yoshikawa"
+            },
+            {
+              "place": 5,
+              "athlete": "Takagaki Runa",
+              "athlete_id": "284885",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohib/takagaki_runa"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Honami Yoshikawa",
+              "athlete_id": "284884",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohi5/honami_yoshikawa"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Honami Yoshikawa",
+              "athlete_id": "284884",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_uplift_classic/ohi5/honami_yoshikawa"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

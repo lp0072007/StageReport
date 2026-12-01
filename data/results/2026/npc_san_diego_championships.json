@@ -1,0 +1,1542 @@
+{
+  "id": "2026/npc_san_diego_championships",
+  "name": "NPC San Diego Championships",
+  "date": "2026-04-04",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Cortland Anderson-Mcinnis",
+              "athlete_id": "278231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqd7/cortland_andersonmcinnis"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cortland Anderson-Mcinnis",
+              "athlete_id": "278231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqd7/cortland_andersonmcinnis"
+            },
+            {
+              "place": 2,
+              "athlete": "Sergio Camacho Jr",
+              "athlete_id": "278224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqcv/sergio_camacho_jr"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Grigorian",
+              "athlete_id": "278225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqcw/joseph_grigorian"
+            },
+            {
+              "place": 2,
+              "athlete": "Brett Bergeron",
+              "athlete_id": "278228",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqd0/brett_bergeron"
+            },
+            {
+              "place": 3,
+              "athlete": "Jesus Moran",
+              "athlete_id": "278229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqd1/jesus_moran"
+            },
+            {
+              "place": 4,
+              "athlete": "John-Paul Bowen",
+              "athlete_id": "278226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqcx/johnpaul_bowen"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Grigorian",
+              "athlete_id": "278225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqcw/joseph_grigorian"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sergio Camacho Jr",
+              "athlete_id": "278224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqcv/sergio_camacho_jr"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Grigorian",
+              "athlete_id": "278225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqcw/joseph_grigorian"
+            },
+            {
+              "place": 3,
+              "athlete": "John-Paul Bowen",
+              "athlete_id": "278226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqcx/johnpaul_bowen"
+            },
+            {
+              "place": 4,
+              "athlete": "Seamus Galligan",
+              "athlete_id": "278227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqcy/seamus_galligan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jonathan Becerra Torres",
+              "athlete_id": "233730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqd5/jonathan_becerra_torres"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jason Camacho",
+              "athlete_id": "278230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqd3/jason_camacho"
+            },
+            {
+              "place": 2,
+              "athlete": "Sergio Camacho Jr",
+              "athlete_id": "278224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqcv/sergio_camacho_jr"
+            },
+            {
+              "place": 3,
+              "athlete": "Jonathan Becerra Torres",
+              "athlete_id": "233730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqd5/jonathan_becerra_torres"
+            },
+            {
+              "place": 4,
+              "athlete": "Joseph Grigorian",
+              "athlete_id": "278225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqcw/joseph_grigorian"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brett Bergeron",
+              "athlete_id": "278228",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqd0/brett_bergeron"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Grigorian",
+              "athlete_id": "278225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqcw/joseph_grigorian"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nina Sharabidze",
+              "athlete_id": "234889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhm/nina_sharabidze"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Filios",
+              "athlete_id": "278258",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgh/kelly_filios"
+            },
+            {
+              "place": 2,
+              "athlete": "Miriam Abitbol",
+              "athlete_id": "278261",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgk/miriam_abitbol"
+            },
+            {
+              "place": 3,
+              "athlete": "Katherine Mccarty",
+              "athlete_id": "278262",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgl/katherine_mccarty"
+            },
+            {
+              "place": 4,
+              "athlete": "Samantha Angosta",
+              "athlete_id": "245275",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgq/samantha_angosta"
+            },
+            {
+              "place": 5,
+              "athlete": "Shannon Lockwood",
+              "athlete_id": "278263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgm/shannon_lockwood"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nina Sharabidze",
+              "athlete_id": "234889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhm/nina_sharabidze"
+            },
+            {
+              "place": 2,
+              "athlete": "Jade Preciado",
+              "athlete_id": "278270",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhr/jade_preciado"
+            },
+            {
+              "place": 3,
+              "athlete": "Jazmin Pervais",
+              "athlete_id": "278267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhh/jazmin_pervais"
+            },
+            {
+              "place": 4,
+              "athlete": "Kelsey Gamboa",
+              "athlete_id": "278265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqh3/kelsey_gamboa"
+            },
+            {
+              "place": 5,
+              "athlete": "Nicole Duran",
+              "athlete_id": "275861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhe/nicole_duran"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Filios",
+              "athlete_id": "278258",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgh/kelly_filios"
+            },
+            {
+              "place": 2,
+              "athlete": "Maraiah Armsby",
+              "athlete_id": "278259",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgi/maraiah_armsby"
+            },
+            {
+              "place": 3,
+              "athlete": "Deborah Aguila",
+              "athlete_id": "278260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgj/deborah_aguila"
+            },
+            {
+              "place": 4,
+              "athlete": "Miriam Abitbol",
+              "athlete_id": "278261",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgk/miriam_abitbol"
+            },
+            {
+              "place": 5,
+              "athlete": "Katherine Mccarty",
+              "athlete_id": "278262",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgl/katherine_mccarty"
+            },
+            {
+              "place": 6,
+              "athlete": "Shannon Lockwood",
+              "athlete_id": "278263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgm/shannon_lockwood"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jazmin Pervais",
+              "athlete_id": "278267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhh/jazmin_pervais"
+            },
+            {
+              "place": 2,
+              "athlete": "Tannis Ahl",
+              "athlete_id": "278268",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhi/tannis_ahl"
+            },
+            {
+              "place": 3,
+              "athlete": "Kelsey Gamboa",
+              "athlete_id": "278265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqh3/kelsey_gamboa"
+            },
+            {
+              "place": 4,
+              "athlete": "Mindy Bowen",
+              "athlete_id": "278269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhk/mindy_bowen"
+            },
+            {
+              "place": 5,
+              "athlete": "Kayla Adams",
+              "athlete_id": "140748",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgz/kayla_adams"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anastasiya Nova",
+              "athlete_id": "278264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqh0/anastasiya_nova"
+            },
+            {
+              "place": 2,
+              "athlete": "Maraiah Armsby",
+              "athlete_id": "278259",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgi/maraiah_armsby"
+            },
+            {
+              "place": 3,
+              "athlete": "Samantha Angosta",
+              "athlete_id": "245275",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgq/samantha_angosta"
+            },
+            {
+              "place": 4,
+              "athlete": "Kelsey Gamboa",
+              "athlete_id": "278265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqh3/kelsey_gamboa"
+            },
+            {
+              "place": 5,
+              "athlete": "Krystal Paul",
+              "athlete_id": "277568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgx/krystal_paul"
+            },
+            {
+              "place": 6,
+              "athlete": "Shannon Lockwood",
+              "athlete_id": "278263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgm/shannon_lockwood"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danielle Macias",
+              "athlete_id": "233170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgv/danielle_macias"
+            },
+            {
+              "place": 2,
+              "athlete": "Deborah Aguila",
+              "athlete_id": "278260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgj/deborah_aguila"
+            },
+            {
+              "place": 3,
+              "athlete": "Krystal Paul",
+              "athlete_id": "277568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgx/krystal_paul"
+            },
+            {
+              "place": 4,
+              "athlete": "Shannon Lockwood",
+              "athlete_id": "278263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgm/shannon_lockwood"
+            },
+            {
+              "place": 5,
+              "athlete": "Kayla Adams",
+              "athlete_id": "140748",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgz/kayla_adams"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chloe Gunter",
+              "athlete_id": "278266",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqh6/chloe_gunter"
+            },
+            {
+              "place": 2,
+              "athlete": "Danielle Macias",
+              "athlete_id": "233170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgv/danielle_macias"
+            },
+            {
+              "place": 3,
+              "athlete": "Kelly Filios",
+              "athlete_id": "278258",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgh/kelly_filios"
+            },
+            {
+              "place": 4,
+              "athlete": "Anastasiya Nova",
+              "athlete_id": "278264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqh0/anastasiya_nova"
+            },
+            {
+              "place": 5,
+              "athlete": "Maraiah Armsby",
+              "athlete_id": "278259",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgi/maraiah_armsby"
+            },
+            {
+              "place": 6,
+              "athlete": "Katherine Mccarty",
+              "athlete_id": "278262",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgl/katherine_mccarty"
+            },
+            {
+              "place": 7,
+              "athlete": "Samantha Angosta",
+              "athlete_id": "245275",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgq/samantha_angosta"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Deborah Aguila",
+              "athlete_id": "278260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgj/deborah_aguila"
+            },
+            {
+              "place": 2,
+              "athlete": "Miriam Abitbol",
+              "athlete_id": "278261",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgk/miriam_abitbol"
+            },
+            {
+              "place": 3,
+              "athlete": "Shannon Lockwood",
+              "athlete_id": "278263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgm/shannon_lockwood"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nina Sharabidze",
+              "athlete_id": "234889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhm/nina_sharabidze"
+            },
+            {
+              "place": 2,
+              "athlete": "Jasmine Cowan",
+              "athlete_id": "198163",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhn/jasmine_cowan"
+            },
+            {
+              "place": 3,
+              "athlete": "Kelsey Gamboa",
+              "athlete_id": "278265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqh3/kelsey_gamboa"
+            },
+            {
+              "place": 4,
+              "athlete": "Mindy Bowen",
+              "athlete_id": "278269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhk/mindy_bowen"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jade Preciado",
+              "athlete_id": "278270",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhr/jade_preciado"
+            },
+            {
+              "place": 2,
+              "athlete": "Jazmin Pervais",
+              "athlete_id": "278267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhh/jazmin_pervais"
+            },
+            {
+              "place": 3,
+              "athlete": "Krystal Paul",
+              "athlete_id": "277568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgx/krystal_paul"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelsey Gamboa",
+              "athlete_id": "278265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqh3/kelsey_gamboa"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicole Duran",
+              "athlete_id": "275861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqhe/nicole_duran"
+            },
+            {
+              "place": 3,
+              "athlete": "Shannon Lockwood",
+              "athlete_id": "278263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgm/shannon_lockwood"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katherine Mccarty",
+              "athlete_id": "278262",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqgl/katherine_mccarty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Justin Arroyo",
+              "athlete_id": "139663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqez/justin_arroyo"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Hines",
+              "athlete_id": "278241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqea/jordan_hines"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Stanley",
+              "athlete_id": "278240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe8/tyler_stanley"
+            },
+            {
+              "place": 3,
+              "athlete": "Vrej Reggie Baghoomian",
+              "athlete_id": "278243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqec/vrej_reggie_baghoomian"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bradley Roberts",
+              "athlete_id": "278238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe3/bradley_roberts"
+            },
+            {
+              "place": 2,
+              "athlete": "Rob Banis",
+              "athlete_id": "278239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe4/rob_banis"
+            },
+            {
+              "place": 3,
+              "athlete": "Seamus Galligan",
+              "athlete_id": "278227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqcy/seamus_galligan"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Hines",
+              "athlete_id": "278241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqea/jordan_hines"
+            },
+            {
+              "place": 2,
+              "athlete": "Victor Ramirez-Landa",
+              "athlete_id": "278242",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqeb/victor_ramirezlanda"
+            },
+            {
+              "place": 3,
+              "athlete": "Vrej Reggie Baghoomian",
+              "athlete_id": "278243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqec/vrej_reggie_baghoomian"
+            },
+            {
+              "place": 4,
+              "athlete": "Barry Palmer",
+              "athlete_id": "278244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqed/barry_palmer"
+            },
+            {
+              "place": 5,
+              "athlete": "Jeremy Kennington",
+              "athlete_id": "278235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdh/jeremy_kennington"
+            },
+            {
+              "place": 6,
+              "athlete": "Joel Pleasant",
+              "athlete_id": "278245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqef/joel_pleasant"
+            },
+            {
+              "place": 7,
+              "athlete": "Maurice Wiley",
+              "athlete_id": "278246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqeg/maurice_wiley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Zapien",
+              "athlete_id": "134690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqf1/michael_zapien"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Stanley",
+              "athlete_id": "278240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe8/tyler_stanley"
+            },
+            {
+              "place": 3,
+              "athlete": "Cedric Mcmillian",
+              "athlete_id": "250476",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqew/cedric_mcmillian"
+            },
+            {
+              "place": 4,
+              "athlete": "Manu Srivastava",
+              "athlete_id": "251265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe9/manu_srivastava"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Barry Palmer",
+              "athlete_id": "278244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqed/barry_palmer"
+            },
+            {
+              "place": 2,
+              "athlete": "Manu Srivastava",
+              "athlete_id": "251265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe9/manu_srivastava"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Casey Carstairs",
+              "athlete_id": "271193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe6/casey_carstairs"
+            },
+            {
+              "place": 2,
+              "athlete": "Jonathan Becerra Torres",
+              "athlete_id": "233730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqd5/jonathan_becerra_torres"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Stanley",
+              "athlete_id": "278240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe8/tyler_stanley"
+            },
+            {
+              "place": 4,
+              "athlete": "Manu Srivastava",
+              "athlete_id": "251265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe9/manu_srivastava"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeff Gilbert",
+              "athlete_id": "150009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqeq/jeff_gilbert"
+            },
+            {
+              "place": 2,
+              "athlete": "Bradley Roberts",
+              "athlete_id": "278238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe3/bradley_roberts"
+            },
+            {
+              "place": 3,
+              "athlete": "Greg Miller",
+              "athlete_id": "123303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdq/greg_miller"
+            },
+            {
+              "place": 4,
+              "athlete": "Mark Edmunds",
+              "athlete_id": "278248",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqet/mark_edmunds"
+            },
+            {
+              "place": 5,
+              "athlete": "Alonso Ruiz Garcia",
+              "athlete_id": "278247",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqeo/alonso_ruiz_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jim Reeder",
+              "athlete_id": "262800",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqel/jim_reeder"
+            },
+            {
+              "place": 2,
+              "athlete": "Rob Banis",
+              "athlete_id": "278239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe4/rob_banis"
+            },
+            {
+              "place": 3,
+              "athlete": "Greg Miller",
+              "athlete_id": "123303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdq/greg_miller"
+            },
+            {
+              "place": 4,
+              "athlete": "Alonso Ruiz Garcia",
+              "athlete_id": "278247",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqeo/alonso_ruiz_garcia"
+            },
+            {
+              "place": 5,
+              "athlete": "Randy Adams",
+              "athlete_id": "141858",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqep/randy_adams"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cedric Mcmillian",
+              "athlete_id": "250476",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqew/cedric_mcmillian"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bradley Roberts",
+              "athlete_id": "278238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe3/bradley_roberts"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Arroyo",
+              "athlete_id": "139663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqez/justin_arroyo"
+            },
+            {
+              "place": 2,
+              "athlete": "Casey Carstairs",
+              "athlete_id": "271193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe6/casey_carstairs"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Zapien",
+              "athlete_id": "134690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqf1/michael_zapien"
+            },
+            {
+              "place": 4,
+              "athlete": "Victor Ramirez-Landa",
+              "athlete_id": "278242",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqeb/victor_ramirezlanda"
+            },
+            {
+              "place": 5,
+              "athlete": "Angel Lopez",
+              "athlete_id": "12187",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqf3/angel_lopez"
+            },
+            {
+              "place": 6,
+              "athlete": "Manu Srivastava",
+              "athlete_id": "251265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe9/manu_srivastava"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Hines",
+              "athlete_id": "278241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqea/jordan_hines"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicholas Antaplyan",
+              "athlete_id": "277351",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqei/nicholas_antaplyan"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Stanley",
+              "athlete_id": "278240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe8/tyler_stanley"
+            },
+            {
+              "place": 4,
+              "athlete": "Jeremy Kennington",
+              "athlete_id": "278235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdh/jeremy_kennington"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bradley Roberts",
+              "athlete_id": "278238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe3/bradley_roberts"
+            },
+            {
+              "place": 2,
+              "athlete": "Cedric Mcmillian",
+              "athlete_id": "250476",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqew/cedric_mcmillian"
+            },
+            {
+              "place": 3,
+              "athlete": "Greg Miller",
+              "athlete_id": "123303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdq/greg_miller"
+            },
+            {
+              "place": 4,
+              "athlete": "Maurice Wiley",
+              "athlete_id": "278246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqeg/maurice_wiley"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Josh Cruz",
+              "athlete_id": "52497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdw/josh_cruz"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Derek Thomas",
+              "athlete_id": "246182",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdd/derek_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Maxim Tolkushkin",
+              "athlete_id": "278232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqde/maxim_tolkushkin"
+            },
+            {
+              "place": 3,
+              "athlete": "Greg Miller",
+              "athlete_id": "123303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdq/greg_miller"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Derek Thomas",
+              "athlete_id": "246182",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdd/derek_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Maxim Tolkushkin",
+              "athlete_id": "278232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqde/maxim_tolkushkin"
+            },
+            {
+              "place": 3,
+              "athlete": "Kevin Lisle",
+              "athlete_id": "278233",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdf/kevin_lisle"
+            },
+            {
+              "place": 4,
+              "athlete": "Justin Cheadle",
+              "athlete_id": "278234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdg/justin_cheadle"
+            },
+            {
+              "place": 5,
+              "athlete": "Jeremy Kennington",
+              "athlete_id": "278235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdh/jeremy_kennington"
+            },
+            {
+              "place": 6,
+              "athlete": "Seamus Galligan",
+              "athlete_id": "278227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqcy/seamus_galligan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jason Camacho",
+              "athlete_id": "278230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqd3/jason_camacho"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Greg Miller",
+              "athlete_id": "123303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdq/greg_miller"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Greg Miller",
+              "athlete_id": "123303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdq/greg_miller"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Guilherme Amorim",
+              "athlete_id": "277537",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe1/guilherme_amorim"
+            },
+            {
+              "place": 2,
+              "athlete": "Ryan Buchanan",
+              "athlete_id": "278237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe2/ryan_buchanan"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josh Cruz",
+              "athlete_id": "52497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdw/josh_cruz"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrew Forcinel",
+              "athlete_id": "253831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdx/andrew_forcinel"
+            },
+            {
+              "place": 3,
+              "athlete": "Jake Price",
+              "athlete_id": "278236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdy/jake_price"
+            },
+            {
+              "place": 4,
+              "athlete": "Derek Thomas",
+              "athlete_id": "246182",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdd/derek_thomas"
+            },
+            {
+              "place": 5,
+              "athlete": "Ali Sakiri",
+              "athlete_id": "247505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqe0/ali_sakiri"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cortland Anderson-Mcinnis",
+              "athlete_id": "278231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqd7/cortland_andersonmcinnis"
+            },
+            {
+              "place": 2,
+              "athlete": "Maxim Tolkushkin",
+              "athlete_id": "278232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqde/maxim_tolkushkin"
+            },
+            {
+              "place": 3,
+              "athlete": "Kevin Lisle",
+              "athlete_id": "278233",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdf/kevin_lisle"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Cheadle",
+              "athlete_id": "278234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdg/justin_cheadle"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeremy Kennington",
+              "athlete_id": "278235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdh/jeremy_kennington"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Shkreli",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Greg Miller",
+              "athlete_id": "123303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqdq/greg_miller"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lindsay Foster",
+              "athlete_id": "245289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfk/lindsay_foster"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephanie Mairs",
+              "athlete_id": "219880",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfi/stephanie_mairs"
+            },
+            {
+              "place": 3,
+              "athlete": "Alexandrea Alphonso",
+              "athlete_id": "204202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfm/alexandrea_alphonso"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexandrea Alphonso",
+              "athlete_id": "204202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfm/alexandrea_alphonso"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paola Jawad",
+              "athlete_id": "278249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfg/paola_jawad"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eden Lena",
+              "athlete_id": "277551",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfh/eden_lena"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephanie Mairs",
+              "athlete_id": "219880",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfi/stephanie_mairs"
+            },
+            {
+              "place": 3,
+              "athlete": "Paola Jawad",
+              "athlete_id": "278249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfg/paola_jawad"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lindsay Foster",
+              "athlete_id": "245289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfk/lindsay_foster"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexandrea Alphonso",
+              "athlete_id": "204202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfm/alexandrea_alphonso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Gwendolyn Baxter",
+              "athlete_id": "253127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfv/gwendolyn_baxter"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mary Tongol",
+              "athlete_id": "278254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfz/mary_tongol"
+            },
+            {
+              "place": 2,
+              "athlete": "Phyllis Blanchard",
+              "athlete_id": "275852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqg7/phyllis_blanchard"
+            },
+            {
+              "place": 3,
+              "athlete": "Benita Ansari",
+              "athlete_id": "278257",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqga/benita_ansari"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizabeth Reyes",
+              "athlete_id": "270954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfq/elizabeth_reyes"
+            },
+            {
+              "place": 2,
+              "athlete": "Kayla Catolico",
+              "athlete_id": "278250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfr/kayla_catolico"
+            },
+            {
+              "place": 3,
+              "athlete": "Brenda Ledesma",
+              "athlete_id": "278251",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfs/brenda_ledesma"
+            },
+            {
+              "place": 4,
+              "athlete": "Brandi Oneto",
+              "athlete_id": "278252",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqft/brandi_oneto"
+            },
+            {
+              "place": 5,
+              "athlete": "Octavia Wartley-Banks",
+              "athlete_id": "278253",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfu/octavia_wartleybanks"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizabeth Reyes",
+              "athlete_id": "270954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfq/elizabeth_reyes"
+            },
+            {
+              "place": 2,
+              "athlete": "Kelly Jiwon Kim",
+              "athlete_id": "175658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqg5/kelly_jiwon_kim"
+            },
+            {
+              "place": 3,
+              "athlete": "Laila Jasmine Sampal",
+              "athlete_id": "278255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqg0/laila_jasmine_sampal"
+            },
+            {
+              "place": 4,
+              "athlete": "Phyllis Blanchard",
+              "athlete_id": "275852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqg7/phyllis_blanchard"
+            },
+            {
+              "place": 5,
+              "athlete": "Kathryn Jue",
+              "athlete_id": "220941",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqg1/kathryn_jue"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mary Tongol",
+              "athlete_id": "278254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfz/mary_tongol"
+            },
+            {
+              "place": 2,
+              "athlete": "Laila Jasmine Sampal",
+              "athlete_id": "278255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqg0/laila_jasmine_sampal"
+            },
+            {
+              "place": 3,
+              "athlete": "Kathryn Jue",
+              "athlete_id": "220941",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqg1/kathryn_jue"
+            },
+            {
+              "place": 4,
+              "athlete": "Brandi Oneto",
+              "athlete_id": "278252",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqft/brandi_oneto"
+            },
+            {
+              "place": 5,
+              "athlete": "Octavia Wartley-Banks",
+              "athlete_id": "278253",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfu/octavia_wartleybanks"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Benita Ansari",
+              "athlete_id": "278257",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqga/benita_ansari"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tricia Dimacali",
+              "athlete_id": "278256",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqg9/tricia_dimacali"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Jiwon Kim",
+              "athlete_id": "175658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqg5/kelly_jiwon_kim"
+            },
+            {
+              "place": 2,
+              "athlete": "Mary Tongol",
+              "athlete_id": "278254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfz/mary_tongol"
+            },
+            {
+              "place": 3,
+              "athlete": "Laila Jasmine Sampal",
+              "athlete_id": "278255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqg0/laila_jasmine_sampal"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gwendolyn Baxter",
+              "athlete_id": "253127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfv/gwendolyn_baxter"
+            },
+            {
+              "place": 2,
+              "athlete": "Alexis Constantine",
+              "athlete_id": "199379",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfw/alexis_constantine"
+            },
+            {
+              "place": 3,
+              "athlete": "Elizabeth Reyes",
+              "athlete_id": "270954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfq/elizabeth_reyes"
+            },
+            {
+              "place": 4,
+              "athlete": "Brenda Ledesma",
+              "athlete_id": "278251",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_san_diego_championships/nqfs/brenda_ledesma"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

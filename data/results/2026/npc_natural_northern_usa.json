@@ -1,0 +1,2626 @@
+{
+  "id": "2026/npc_natural_northern_usa",
+  "name": "NPC Natural Northern USA",
+  "date": "2026-10-03",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Zak Zeinert",
+              "athlete_id": "188548",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psir/zak_zeinert"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alberto Soto",
+              "athlete_id": "132033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psj4/alberto_soto"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reed Farmerie",
+              "athlete_id": "294503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psia/reed_farmerie"
+            },
+            {
+              "place": 2,
+              "athlete": "Cole Sparks",
+              "athlete_id": "294504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psid/cole_sparks"
+            },
+            {
+              "place": 3,
+              "athlete": "Sam Johnson",
+              "athlete_id": "259329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psib/sam_johnson"
+            },
+            {
+              "place": 4,
+              "athlete": "James Sites",
+              "athlete_id": "196598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psif/james_sites"
+            },
+            {
+              "place": 5,
+              "athlete": "Joshua Daley",
+              "athlete_id": "281506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psig/joshua_daley"
+            },
+            {
+              "place": 6,
+              "athlete": "Edward Swinarski",
+              "athlete_id": "294505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psih/edward_swinarski"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Guzik",
+              "athlete_id": "251375",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psiy/matthew_guzik"
+            },
+            {
+              "place": 2,
+              "athlete": "Austin Troyer",
+              "athlete_id": "245096",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psiz/austin_troyer"
+            },
+            {
+              "place": 3,
+              "athlete": "Rylan Giglia",
+              "athlete_id": "251378",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psio/rylan_giglia"
+            },
+            {
+              "place": 4,
+              "athlete": "Noah Orellano",
+              "athlete_id": "294508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psil/noah_orellano"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Hurt",
+              "athlete_id": "294510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjl/robert_hurt"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marcus Moore",
+              "athlete_id": "51964",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psj5/marcus_moore"
+            },
+            {
+              "place": 2,
+              "athlete": "Allen Forrest",
+              "athlete_id": "59471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psj6/allen_forrest"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rocco Gasparro",
+              "athlete_id": "294506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psii/rocco_gasparro"
+            },
+            {
+              "place": 2,
+              "athlete": "Rylan Giglia",
+              "athlete_id": "251378",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psio/rylan_giglia"
+            },
+            {
+              "place": 3,
+              "athlete": "Sam Johnson",
+              "athlete_id": "259329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psib/sam_johnson"
+            },
+            {
+              "place": 4,
+              "athlete": "Allen Everett",
+              "athlete_id": "189625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psim/allen_everett"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rocco Gasparro",
+              "athlete_id": "294506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psii/rocco_gasparro"
+            },
+            {
+              "place": 2,
+              "athlete": "Cole Sparks",
+              "athlete_id": "294504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psid/cole_sparks"
+            },
+            {
+              "place": 3,
+              "athlete": "Max Mungo",
+              "athlete_id": "294507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psik/max_mungo"
+            },
+            {
+              "place": 4,
+              "athlete": "Noah Orellano",
+              "athlete_id": "294508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psil/noah_orellano"
+            },
+            {
+              "place": 5,
+              "athlete": "Allen Everett",
+              "athlete_id": "189625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psim/allen_everett"
+            }
+          ]
+        },
+        {
+          "slug": "bantamweight",
+          "name": "bantamweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Max Mungo",
+              "athlete_id": "294507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psik/max_mungo"
+            },
+            {
+              "place": 2,
+              "athlete": "Donald Mannarino",
+              "athlete_id": "11956",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psiw/donald_mannarino"
+            },
+            {
+              "place": 3,
+              "athlete": "Paul Chiarilli",
+              "athlete_id": "171246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psix/paul_chiarilli"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jon Habeshy",
+              "athlete_id": "32924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psis/jon_habeshy"
+            },
+            {
+              "place": 2,
+              "athlete": "James Sites",
+              "athlete_id": "196598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psif/james_sites"
+            },
+            {
+              "place": 3,
+              "athlete": "Thomas James",
+              "athlete_id": "270413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psji/thomas_james"
+            },
+            {
+              "place": 4,
+              "athlete": "Alberto Soto",
+              "athlete_id": "132033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psj4/alberto_soto"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Sites",
+              "athlete_id": "196598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psif/james_sites"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeffrey Shaferly",
+              "athlete_id": "294509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psj3/jeffrey_shaferly"
+            },
+            {
+              "place": 3,
+              "athlete": "Paul Chiarilli",
+              "athlete_id": "171246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psix/paul_chiarilli"
+            },
+            {
+              "place": 4,
+              "athlete": "Alberto Soto",
+              "athlete_id": "132033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psj4/alberto_soto"
+            },
+            {
+              "place": 5,
+              "athlete": "Edward Swinarski",
+              "athlete_id": "294505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psih/edward_swinarski"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Donald Mannarino",
+              "athlete_id": "11956",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psiw/donald_mannarino"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeffrey Shaferly",
+              "athlete_id": "294509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psj3/jeffrey_shaferly"
+            },
+            {
+              "place": 3,
+              "athlete": "Alberto Soto",
+              "athlete_id": "132033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psj4/alberto_soto"
+            },
+            {
+              "place": 4,
+              "athlete": "Marcus Moore",
+              "athlete_id": "51964",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psj5/marcus_moore"
+            },
+            {
+              "place": 5,
+              "athlete": "Allen Forrest",
+              "athlete_id": "59471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psj6/allen_forrest"
+            },
+            {
+              "place": 6,
+              "athlete": "Richard Simko",
+              "athlete_id": "247898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psj7/richard_simko"
+            },
+            {
+              "place": 7,
+              "athlete": "William Ash",
+              "athlete_id": "238913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psj8/william_ash"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zak Zeinert",
+              "athlete_id": "188548",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psir/zak_zeinert"
+            },
+            {
+              "place": 2,
+              "athlete": "Jon Habeshy",
+              "athlete_id": "32924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psis/jon_habeshy"
+            },
+            {
+              "place": 3,
+              "athlete": "Rocco Gasparro",
+              "athlete_id": "294506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psii/rocco_gasparro"
+            },
+            {
+              "place": 4,
+              "athlete": "Ryan Richard",
+              "athlete_id": "173810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psiu/ryan_richard"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reed Farmerie",
+              "athlete_id": "294503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psia/reed_farmerie"
+            },
+            {
+              "place": 2,
+              "athlete": "Sam Johnson",
+              "athlete_id": "259329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psib/sam_johnson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Michaela Peramaki",
+              "athlete_id": "294557",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspz/michaela_peramaki"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reagan Lutz",
+              "athlete_id": "258012",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psq7/reagan_lutz"
+            },
+            {
+              "place": 2,
+              "athlete": "Taylor Boeckmann",
+              "athlete_id": "284722",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psq8/taylor_boeckmann"
+            },
+            {
+              "place": 3,
+              "athlete": "Anna Butler",
+              "athlete_id": "294559",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psq4/anna_butler"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dorsena Koonce",
+              "athlete_id": "278875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqf/dorsena_koonce"
+            },
+            {
+              "place": 3,
+              "athlete": "Brianna Foley",
+              "athlete_id": "294554",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspw/brianna_foley"
+            },
+            {
+              "place": 4,
+              "athlete": "Leslie Barbour",
+              "athlete_id": "294556",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspy/leslie_barbour"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelique Ganong",
+              "athlete_id": "294558",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psq2/angelique_ganong"
+            },
+            {
+              "place": 2,
+              "athlete": "Crystal Collins",
+              "athlete_id": "294555",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspx/crystal_collins"
+            },
+            {
+              "place": 3,
+              "athlete": "Anna Butler",
+              "athlete_id": "294559",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psq4/anna_butler"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Misty Smith",
+              "athlete_id": "139729",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqb/misty_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Dorsena Koonce",
+              "athlete_id": "278875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqf/dorsena_koonce"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christina Escamilla",
+              "athlete_id": "56210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspt/christina_escamilla"
+            },
+            {
+              "place": 2,
+              "athlete": "Kyra Jackson",
+              "athlete_id": "284362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psp3/kyra_jackson"
+            },
+            {
+              "place": 4,
+              "athlete": "Brianna Foley",
+              "athlete_id": "294554",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspw/brianna_foley"
+            },
+            {
+              "place": 5,
+              "athlete": "Crystal Collins",
+              "athlete_id": "294555",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspx/crystal_collins"
+            },
+            {
+              "place": 6,
+              "athlete": "Leslie Barbour",
+              "athlete_id": "294556",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspy/leslie_barbour"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christina Escamilla",
+              "athlete_id": "56210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspt/christina_escamilla"
+            },
+            {
+              "place": 2,
+              "athlete": "Anna Butler",
+              "athlete_id": "294559",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psq4/anna_butler"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christina Escamilla",
+              "athlete_id": "56210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspt/christina_escamilla"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reagan Lutz",
+              "athlete_id": "258012",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psq7/reagan_lutz"
+            },
+            {
+              "place": 2,
+              "athlete": "Misty Smith",
+              "athlete_id": "139729",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqb/misty_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Taylor Boeckmann",
+              "athlete_id": "284722",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psq8/taylor_boeckmann"
+            },
+            {
+              "place": 4,
+              "athlete": "Anna Butler",
+              "athlete_id": "294559",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psq4/anna_butler"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelique Ganong",
+              "athlete_id": "294558",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psq2/angelique_ganong"
+            },
+            {
+              "place": 2,
+              "athlete": "Dorsena Koonce",
+              "athlete_id": "278875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqf/dorsena_koonce"
+            },
+            {
+              "place": 4,
+              "athlete": "Brianna Foley",
+              "athlete_id": "294554",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspw/brianna_foley"
+            },
+            {
+              "place": 5,
+              "athlete": "Bailey Ford",
+              "athlete_id": "257816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqi/bailey_ford"
+            },
+            {
+              "place": 6,
+              "athlete": "Leslie Barbour",
+              "athlete_id": "294556",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspy/leslie_barbour"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michaela Peramaki",
+              "athlete_id": "294557",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspz/michaela_peramaki"
+            },
+            {
+              "place": 2,
+              "athlete": "Sydney Strickland",
+              "athlete_id": "257037",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psq0/sydney_strickland"
+            },
+            {
+              "place": 3,
+              "athlete": "Kyra Jackson",
+              "athlete_id": "284362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psp3/kyra_jackson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Destyni Manthey",
+              "athlete_id": "260544",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoj/destyni_manthey"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emma Kuloszewski",
+              "athlete_id": "294541",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnp/emma_kuloszewski"
+            },
+            {
+              "place": 2,
+              "athlete": "Cassandra Woodlee",
+              "athlete_id": "294545",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnu/cassandra_woodlee"
+            },
+            {
+              "place": 3,
+              "athlete": "Alexandria Kimmel",
+              "athlete_id": "294543",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnr/alexandria_kimmel"
+            },
+            {
+              "place": 4,
+              "athlete": "Rae Lynn Moore",
+              "athlete_id": "227308",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnw/rae_lynn_moore"
+            },
+            {
+              "place": 5,
+              "athlete": "Maribel Torres Castro",
+              "athlete_id": "294546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnx/maribel_torres_castro"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chloe Perry",
+              "athlete_id": "251445",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pso9/chloe_perry"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrea Hill",
+              "athlete_id": "131169",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoa/andrea_hill"
+            },
+            {
+              "place": 3,
+              "athlete": "Danielle Stebbins",
+              "athlete_id": "289596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psob/danielle_stebbins"
+            },
+            {
+              "place": 4,
+              "athlete": "Samantha Gidcumb",
+              "athlete_id": "294547",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pso7/samantha_gidcumb"
+            },
+            {
+              "place": 5,
+              "athlete": "Kristina Hughes",
+              "athlete_id": "214854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psod/kristina_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Destyni Manthey",
+              "athlete_id": "260544",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoj/destyni_manthey"
+            },
+            {
+              "place": 2,
+              "athlete": "Leila Spargo",
+              "athlete_id": "294548",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoe/leila_spargo"
+            },
+            {
+              "place": 3,
+              "athlete": "Gracelynn Smith",
+              "athlete_id": "294550",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psog/gracelynn_smith"
+            }
+          ]
+        },
+        {
+          "slug": "novice-e",
+          "name": "novice e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katelyn Henderson",
+              "athlete_id": "294553",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psov/katelyn_henderson"
+            },
+            {
+              "place": 2,
+              "athlete": "Catherine Glodowski",
+              "athlete_id": "294551",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoh/catherine_glodowski"
+            },
+            {
+              "place": 3,
+              "athlete": "Memory Pearson-Moss",
+              "athlete_id": "218068",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoq/memory_pearsonmoss"
+            }
+          ]
+        },
+        {
+          "slug": "novice-f",
+          "name": "novice f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Scarlett Carey",
+              "athlete_id": "293747",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psot/scarlett_carey"
+            },
+            {
+              "place": 2,
+              "athlete": "Michelle Perry",
+              "athlete_id": "80318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoo/michelle_perry"
+            },
+            {
+              "place": 3,
+              "athlete": "Sharina Elrod",
+              "athlete_id": "232764",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psp4/sharina_elrod"
+            },
+            {
+              "place": 4,
+              "athlete": "Brianna Addis",
+              "athlete_id": "258416",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspd/brianna_addis"
+            },
+            {
+              "place": 5,
+              "athlete": "Erica Lundberg",
+              "athlete_id": "294552",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoi/erica_lundberg"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emma Kuloszewski",
+              "athlete_id": "294541",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnp/emma_kuloszewski"
+            },
+            {
+              "place": 2,
+              "athlete": "Aryana Kenner",
+              "athlete_id": "294542",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnq/aryana_kenner"
+            },
+            {
+              "place": 3,
+              "athlete": "Alexandria Kimmel",
+              "athlete_id": "294543",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnr/alexandria_kimmel"
+            },
+            {
+              "place": 4,
+              "athlete": "Arleen Kovats",
+              "athlete_id": "294544",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psns/arleen_kovats"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samantha Gidcumb",
+              "athlete_id": "294547",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pso7/samantha_gidcumb"
+            },
+            {
+              "place": 2,
+              "athlete": "Chasity Sumlin",
+              "athlete_id": "278874",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pso8/chasity_sumlin"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-c",
+          "name": "true novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leila Spargo",
+              "athlete_id": "294548",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoe/leila_spargo"
+            },
+            {
+              "place": 2,
+              "athlete": "Kayla Walters",
+              "athlete_id": "294549",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psof/kayla_walters"
+            },
+            {
+              "place": 3,
+              "athlete": "Gracelynn Smith",
+              "athlete_id": "294550",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psog/gracelynn_smith"
+            },
+            {
+              "place": 4,
+              "athlete": "Catherine Glodowski",
+              "athlete_id": "294551",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoh/catherine_glodowski"
+            },
+            {
+              "place": 5,
+              "athlete": "Erica Lundberg",
+              "athlete_id": "294552",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoi/erica_lundberg"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michelle Perry",
+              "athlete_id": "80318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoo/michelle_perry"
+            },
+            {
+              "place": 2,
+              "athlete": "Deanna Hardeman",
+              "athlete_id": "88993",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psop/deanna_hardeman"
+            },
+            {
+              "place": 3,
+              "athlete": "Memory Pearson-Moss",
+              "athlete_id": "218068",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoq/memory_pearsonmoss"
+            },
+            {
+              "place": 4,
+              "athlete": "Chasity Sumlin",
+              "athlete_id": "278874",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pso8/chasity_sumlin"
+            },
+            {
+              "place": 5,
+              "athlete": "Erica Lundberg",
+              "athlete_id": "294552",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoi/erica_lundberg"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jennifer Kropp",
+              "athlete_id": "270440",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psp2/jennifer_kropp"
+            },
+            {
+              "place": 2,
+              "athlete": "Kyra Jackson",
+              "athlete_id": "284362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psp3/kyra_jackson"
+            },
+            {
+              "place": 3,
+              "athlete": "Sharina Elrod",
+              "athlete_id": "232764",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psp4/sharina_elrod"
+            },
+            {
+              "place": 4,
+              "athlete": "Angela Perciak",
+              "athlete_id": "282785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pso3/angela_perciak"
+            },
+            {
+              "place": 5,
+              "athlete": "Kristina Hughes",
+              "athlete_id": "214854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psod/kristina_hughes"
+            },
+            {
+              "place": 6,
+              "athlete": "Rae Lynn Moore",
+              "athlete_id": "227308",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnw/rae_lynn_moore"
+            },
+            {
+              "place": 7,
+              "athlete": "Erica Lundberg",
+              "athlete_id": "294552",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoi/erica_lundberg"
+            },
+            {
+              "place": 8,
+              "athlete": "Maribel Torres Castro",
+              "athlete_id": "294546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnx/maribel_torres_castro"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angela Perciak",
+              "athlete_id": "282785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pso3/angela_perciak"
+            },
+            {
+              "place": 2,
+              "athlete": "Teresa Maguran",
+              "athlete_id": "67559",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pso4/teresa_maguran"
+            },
+            {
+              "place": 3,
+              "athlete": "Rae Lynn Moore",
+              "athlete_id": "227308",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnw/rae_lynn_moore"
+            },
+            {
+              "place": 4,
+              "athlete": "Arleen Kovats",
+              "athlete_id": "294544",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psns/arleen_kovats"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emma Kuloszewski",
+              "athlete_id": "294541",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnp/emma_kuloszewski"
+            },
+            {
+              "place": 2,
+              "athlete": "Cassandra Woodlee",
+              "athlete_id": "294545",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnu/cassandra_woodlee"
+            },
+            {
+              "place": 3,
+              "athlete": "Alexandria Kimmel",
+              "athlete_id": "294543",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnr/alexandria_kimmel"
+            },
+            {
+              "place": 4,
+              "athlete": "Rae Lynn Moore",
+              "athlete_id": "227308",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnw/rae_lynn_moore"
+            },
+            {
+              "place": 5,
+              "athlete": "Maribel Torres Castro",
+              "athlete_id": "294546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnx/maribel_torres_castro"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danielle Herman",
+              "athlete_id": "90338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspm/danielle_herman"
+            },
+            {
+              "place": 2,
+              "athlete": "Angela Perciak",
+              "athlete_id": "282785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pso3/angela_perciak"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chloe Perry",
+              "athlete_id": "251445",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pso9/chloe_perry"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrea Hill",
+              "athlete_id": "131169",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoa/andrea_hill"
+            },
+            {
+              "place": 3,
+              "athlete": "Danielle Stebbins",
+              "athlete_id": "289596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psob/danielle_stebbins"
+            },
+            {
+              "place": 4,
+              "athlete": "Kristina Hughes",
+              "athlete_id": "214854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psod/kristina_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Destyni Manthey",
+              "athlete_id": "260544",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoj/destyni_manthey"
+            },
+            {
+              "place": 2,
+              "athlete": "Gracelynn Smith",
+              "athlete_id": "294550",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psog/gracelynn_smith"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leila Spargo",
+              "athlete_id": "294548",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoe/leila_spargo"
+            },
+            {
+              "place": 2,
+              "athlete": "Katelyn Henderson",
+              "athlete_id": "294553",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psov/katelyn_henderson"
+            },
+            {
+              "place": 3,
+              "athlete": "Catherine Glodowski",
+              "athlete_id": "294551",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoh/catherine_glodowski"
+            },
+            {
+              "place": 4,
+              "athlete": "Memory Pearson-Moss",
+              "athlete_id": "218068",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoq/memory_pearsonmoss"
+            }
+          ]
+        },
+        {
+          "slug": "class-g",
+          "name": "class g",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jennifer Kropp",
+              "athlete_id": "270440",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psp2/jennifer_kropp"
+            }
+          ]
+        },
+        {
+          "slug": "class-h",
+          "name": "class h",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kayla Walters",
+              "athlete_id": "294549",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psof/kayla_walters"
+            },
+            {
+              "place": 2,
+              "athlete": "Scarlett Carey",
+              "athlete_id": "293747",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psot/scarlett_carey"
+            },
+            {
+              "place": 3,
+              "athlete": "Madelyn Boes",
+              "athlete_id": "289624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psph/madelyn_boes"
+            },
+            {
+              "place": 4,
+              "athlete": "Michelle Perry",
+              "athlete_id": "80318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoo/michelle_perry"
+            },
+            {
+              "place": 5,
+              "athlete": "Sharina Elrod",
+              "athlete_id": "232764",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psp4/sharina_elrod"
+            },
+            {
+              "place": 6,
+              "athlete": "Brianna Addis",
+              "athlete_id": "258416",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspd/brianna_addis"
+            },
+            {
+              "place": 7,
+              "athlete": "Erica Lundberg",
+              "athlete_id": "294552",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoi/erica_lundberg"
+            }
+          ]
+        },
+        {
+          "slug": "collegiate",
+          "name": "collegiate",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Scarlett Carey",
+              "athlete_id": "293747",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psot/scarlett_carey"
+            },
+            {
+              "place": 2,
+              "athlete": "Catherine Glodowski",
+              "athlete_id": "294551",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psoh/catherine_glodowski"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kenny Briggs",
+              "athlete_id": "294513",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjq/kenny_briggs"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kenny Briggs",
+              "athlete_id": "294513",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjq/kenny_briggs"
+            },
+            {
+              "place": 2,
+              "athlete": "Adam Ramsey",
+              "athlete_id": "294520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psl7/adam_ramsey"
+            },
+            {
+              "place": 3,
+              "athlete": "Maxwell Hess",
+              "athlete_id": "293745",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psm9/maxwell_hess"
+            },
+            {
+              "place": 4,
+              "athlete": "Adam Tivin",
+              "athlete_id": "294526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslh/adam_tivin"
+            },
+            {
+              "place": 5,
+              "athlete": "Patrick Mignery",
+              "athlete_id": "294527",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psli/patrick_mignery"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adam Hyde",
+              "athlete_id": "278845",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psl9/adam_hyde"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Shaferly",
+              "athlete_id": "278835",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslx/daniel_shaferly"
+            },
+            {
+              "place": 3,
+              "athlete": "John Price",
+              "athlete_id": "88003",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psll/john_price"
+            },
+            {
+              "place": 4,
+              "athlete": "Jared Alexander",
+              "athlete_id": "294523",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslb/jared_alexander"
+            },
+            {
+              "place": 5,
+              "athlete": "Mark Munson",
+              "athlete_id": "294524",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslc/mark_munson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adam Ramsey",
+              "athlete_id": "294520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psl7/adam_ramsey"
+            },
+            {
+              "place": 2,
+              "athlete": "Damar Jackson",
+              "athlete_id": "251395",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pskl/damar_jackson"
+            },
+            {
+              "place": 3,
+              "athlete": "Adam Tivin",
+              "athlete_id": "294526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslh/adam_tivin"
+            },
+            {
+              "place": 4,
+              "athlete": "Patrick Mignery",
+              "athlete_id": "294527",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psli/patrick_mignery"
+            },
+            {
+              "place": 5,
+              "athlete": "Logan Vagi",
+              "athlete_id": "294512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjp/logan_vagi"
+            },
+            {
+              "place": 6,
+              "athlete": "Willie Green",
+              "athlete_id": "49132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslk/willie_green"
+            },
+            {
+              "place": 7,
+              "athlete": "John Price",
+              "athlete_id": "88003",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psll/john_price"
+            },
+            {
+              "place": 8,
+              "athlete": "Jared Alexander",
+              "athlete_id": "294523",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslb/jared_alexander"
+            },
+            {
+              "place": 9,
+              "athlete": "Mark Munson",
+              "athlete_id": "294524",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslc/mark_munson"
+            },
+            {
+              "place": 10,
+              "athlete": "Rajesh Gopalarathinam",
+              "athlete_id": "294528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslo/rajesh_gopalarathinam"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lenny Patterson Jr",
+              "athlete_id": "294530",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslv/lenny_patterson_jr"
+            },
+            {
+              "place": 2,
+              "athlete": "Charles Quinn",
+              "athlete_id": "227265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslp/charles_quinn"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniel Shaferly",
+              "athlete_id": "278835",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslx/daniel_shaferly"
+            },
+            {
+              "place": 4,
+              "athlete": "Jared Alexander",
+              "athlete_id": "294523",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslb/jared_alexander"
+            },
+            {
+              "place": 5,
+              "athlete": "Mark Munson",
+              "athlete_id": "294524",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslc/mark_munson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charles Quinn",
+              "athlete_id": "227265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslp/charles_quinn"
+            },
+            {
+              "place": 2,
+              "athlete": "Willie Green",
+              "athlete_id": "49132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslk/willie_green"
+            },
+            {
+              "place": 3,
+              "athlete": "John Price",
+              "athlete_id": "88003",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psll/john_price"
+            },
+            {
+              "place": 4,
+              "athlete": "Jared Alexander",
+              "athlete_id": "294523",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslb/jared_alexander"
+            },
+            {
+              "place": 5,
+              "athlete": "Mark Munson",
+              "athlete_id": "294524",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslc/mark_munson"
+            },
+            {
+              "place": 6,
+              "athlete": "Danel Shaferly",
+              "athlete_id": "294529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslu/danel_shaferly"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daylen Hillman",
+              "athlete_id": "218029",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psm5/daylen_hillman"
+            },
+            {
+              "place": 2,
+              "athlete": "Rajesh Gopalarathinam",
+              "athlete_id": "294528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslo/rajesh_gopalarathinam"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maxwell Hess",
+              "athlete_id": "293745",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psm9/maxwell_hess"
+            },
+            {
+              "place": 2,
+              "athlete": "Adam Tivin",
+              "athlete_id": "294526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslh/adam_tivin"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lenny Patterson Jr",
+              "athlete_id": "294530",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslv/lenny_patterson_jr"
+            },
+            {
+              "place": 2,
+              "athlete": "Charles Quinn",
+              "athlete_id": "227265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslp/charles_quinn"
+            },
+            {
+              "place": 3,
+              "athlete": "Damar Jackson",
+              "athlete_id": "251395",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pskl/damar_jackson"
+            },
+            {
+              "place": 4,
+              "athlete": "Patrick Mignery",
+              "athlete_id": "294527",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psli/patrick_mignery"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kenny Briggs",
+              "athlete_id": "294513",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjq/kenny_briggs"
+            },
+            {
+              "place": 2,
+              "athlete": "Austin Troyer",
+              "athlete_id": "245096",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psiz/austin_troyer"
+            },
+            {
+              "place": 3,
+              "athlete": "Adam Ramsey",
+              "athlete_id": "294520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psl7/adam_ramsey"
+            },
+            {
+              "place": 4,
+              "athlete": "Kionnie Dukes",
+              "athlete_id": "294521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psl8/kionnie_dukes"
+            },
+            {
+              "place": 5,
+              "athlete": "Adam Hyde",
+              "athlete_id": "278845",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psl9/adam_hyde"
+            },
+            {
+              "place": 6,
+              "athlete": "Trevor Pinkney",
+              "athlete_id": "294522",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psla/trevor_pinkney"
+            },
+            {
+              "place": 7,
+              "athlete": "Jared Alexander",
+              "athlete_id": "294523",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslb/jared_alexander"
+            },
+            {
+              "place": 8,
+              "athlete": "Mark Munson",
+              "athlete_id": "294524",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pslc/mark_munson"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brady Banville",
+              "athlete_id": "294525",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psld/brady_banville"
+            },
+            {
+              "place": 2,
+              "athlete": "Logan Vagi",
+              "athlete_id": "294512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjp/logan_vagi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Clarence S Davis Jr",
+              "athlete_id": "294519",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pskg/clarence_s_davis_jr"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kenny Briggs",
+              "athlete_id": "294513",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjq/kenny_briggs"
+            },
+            {
+              "place": 2,
+              "athlete": "Aaren Rose",
+              "athlete_id": "127811",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psk7/aaren_rose"
+            },
+            {
+              "place": 3,
+              "athlete": "Louden Mazen",
+              "athlete_id": "294515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psju/louden_mazen"
+            },
+            {
+              "place": 4,
+              "athlete": "Rocco Gasparro",
+              "athlete_id": "294506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psii/rocco_gasparro"
+            },
+            {
+              "place": 5,
+              "athlete": "Reese Harris",
+              "athlete_id": "294516",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjv/reese_harris"
+            },
+            {
+              "place": 6,
+              "athlete": "Allen Everett",
+              "athlete_id": "189625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psim/allen_everett"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grayson Taylor",
+              "athlete_id": "294517",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjz/grayson_taylor"
+            },
+            {
+              "place": 2,
+              "athlete": "Rocco Gasparro",
+              "athlete_id": "294506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psii/rocco_gasparro"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Hissner",
+              "athlete_id": "294511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjo/tyler_hissner"
+            },
+            {
+              "place": 4,
+              "athlete": "Noah Orellano",
+              "athlete_id": "294508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psil/noah_orellano"
+            },
+            {
+              "place": 5,
+              "athlete": "Logan Vagi",
+              "athlete_id": "294512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjp/logan_vagi"
+            },
+            {
+              "place": 6,
+              "athlete": "Brian Mack",
+              "athlete_id": "294518",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psk4/brian_mack"
+            },
+            {
+              "place": 7,
+              "athlete": "Richard Simko",
+              "athlete_id": "247898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psj7/richard_simko"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kenny Briggs",
+              "athlete_id": "294513",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjq/kenny_briggs"
+            },
+            {
+              "place": 2,
+              "athlete": "Teague Kuhn",
+              "athlete_id": "294514",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjs/teague_kuhn"
+            },
+            {
+              "place": 3,
+              "athlete": "Louden Mazen",
+              "athlete_id": "294515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psju/louden_mazen"
+            },
+            {
+              "place": 4,
+              "athlete": "Reese Harris",
+              "athlete_id": "294516",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjv/reese_harris"
+            },
+            {
+              "place": 5,
+              "athlete": "Sam Johnson",
+              "athlete_id": "259329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psib/sam_johnson"
+            },
+            {
+              "place": 6,
+              "athlete": "Cole Sparks",
+              "athlete_id": "294504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psid/cole_sparks"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aaren Rose",
+              "athlete_id": "127811",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psk7/aaren_rose"
+            },
+            {
+              "place": 2,
+              "athlete": "Jon Habeshy",
+              "athlete_id": "32924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psis/jon_habeshy"
+            },
+            {
+              "place": 3,
+              "athlete": "Teejee Loucose",
+              "athlete_id": "91079",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pskq/teejee_loucose"
+            },
+            {
+              "place": 4,
+              "athlete": "Thomas James",
+              "athlete_id": "270413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psji/thomas_james"
+            },
+            {
+              "place": 5,
+              "athlete": "Allen Everett",
+              "athlete_id": "189625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psim/allen_everett"
+            },
+            {
+              "place": 6,
+              "athlete": "Paul Chiarilli",
+              "athlete_id": "171246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psix/paul_chiarilli"
+            },
+            {
+              "place": 7,
+              "athlete": "Brian Mack",
+              "athlete_id": "294518",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psk4/brian_mack"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zak Zeinert",
+              "athlete_id": "188548",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psir/zak_zeinert"
+            },
+            {
+              "place": 2,
+              "athlete": "Aaren Rose",
+              "athlete_id": "127811",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psk7/aaren_rose"
+            },
+            {
+              "place": 3,
+              "athlete": "Rocco Gasparro",
+              "athlete_id": "294506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psii/rocco_gasparro"
+            },
+            {
+              "place": 4,
+              "athlete": "Max Mungo",
+              "athlete_id": "294507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psik/max_mungo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Clarence S Davis Jr",
+              "athlete_id": "294519",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pskg/clarence_s_davis_jr"
+            },
+            {
+              "place": 2,
+              "athlete": "Grayson Taylor",
+              "athlete_id": "294517",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjz/grayson_taylor"
+            },
+            {
+              "place": 3,
+              "athlete": "Matthew Guzik",
+              "athlete_id": "251375",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psiy/matthew_guzik"
+            },
+            {
+              "place": 4,
+              "athlete": "Miles Cooper",
+              "athlete_id": "218039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pskj/miles_cooper"
+            },
+            {
+              "place": 5,
+              "athlete": "Robert Hurt",
+              "athlete_id": "294510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjl/robert_hurt"
+            },
+            {
+              "place": 6,
+              "athlete": "Damar Jackson",
+              "athlete_id": "251395",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pskl/damar_jackson"
+            },
+            {
+              "place": 7,
+              "athlete": "Sam Johnson",
+              "athlete_id": "259329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psib/sam_johnson"
+            },
+            {
+              "place": 8,
+              "athlete": "Cole Sparks",
+              "athlete_id": "294504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psid/cole_sparks"
+            },
+            {
+              "place": 9,
+              "athlete": "Abayomi Munro",
+              "athlete_id": "155226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psko/abayomi_munro"
+            },
+            {
+              "place": 10,
+              "athlete": "Noah Orellano",
+              "athlete_id": "294508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psil/noah_orellano"
+            },
+            {
+              "place": 11,
+              "athlete": "Teejee Loucose",
+              "athlete_id": "91079",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pskq/teejee_loucose"
+            },
+            {
+              "place": 12,
+              "athlete": "Brandon Rader",
+              "athlete_id": "278827",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pskr/brandon_rader"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kenny Briggs",
+              "athlete_id": "294513",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjq/kenny_briggs"
+            },
+            {
+              "place": 2,
+              "athlete": "Austin Troyer",
+              "athlete_id": "245096",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psiz/austin_troyer"
+            },
+            {
+              "place": 3,
+              "athlete": "Teague Kuhn",
+              "athlete_id": "294514",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjs/teague_kuhn"
+            },
+            {
+              "place": 4,
+              "athlete": "Reed Farmerie",
+              "athlete_id": "294503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psia/reed_farmerie"
+            },
+            {
+              "place": 5,
+              "athlete": "Louden Mazen",
+              "athlete_id": "294515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psju/louden_mazen"
+            },
+            {
+              "place": 6,
+              "athlete": "Reese Harris",
+              "athlete_id": "294516",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjv/reese_harris"
+            },
+            {
+              "place": 7,
+              "athlete": "Steven Washington Jr",
+              "athlete_id": "268046",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjw/steven_washington_jr"
+            },
+            {
+              "place": 8,
+              "athlete": "Konnor States",
+              "athlete_id": "245117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjx/konnor_states"
+            },
+            {
+              "place": 9,
+              "athlete": "Joshua Daley",
+              "athlete_id": "281506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psig/joshua_daley"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reed Farmerie",
+              "athlete_id": "294503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psia/reed_farmerie"
+            },
+            {
+              "place": 2,
+              "athlete": "Sam Johnson",
+              "athlete_id": "259329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psib/sam_johnson"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Hissner",
+              "athlete_id": "294511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjo/tyler_hissner"
+            },
+            {
+              "place": 4,
+              "athlete": "Logan Vagi",
+              "athlete_id": "294512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psjp/logan_vagi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michaela Peramaki",
+              "athlete_id": "294557",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/pspz/michaela_peramaki"
+            },
+            {
+              "place": 2,
+              "athlete": "Vette Mitchell",
+              "athlete_id": "294566",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psrh/vette_mitchell"
+            },
+            {
+              "place": 3,
+              "athlete": "Jennifer Penny",
+              "athlete_id": "294567",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psri/jennifer_penny"
+            },
+            {
+              "place": 4,
+              "athlete": "Cori Mccrary",
+              "athlete_id": "294569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psrm/cori_mccrary"
+            },
+            {
+              "place": 5,
+              "athlete": "Michele Arena",
+              "athlete_id": "294568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psrj/michele_arena"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vette Mitchell",
+              "athlete_id": "294566",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psrh/vette_mitchell"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Penny",
+              "athlete_id": "294567",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psri/jennifer_penny"
+            },
+            {
+              "place": 3,
+              "athlete": "Cori Mccrary",
+              "athlete_id": "294569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psrm/cori_mccrary"
+            },
+            {
+              "place": 4,
+              "athlete": "Michele Arena",
+              "athlete_id": "294568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psrj/michele_arena"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vette Mitchell",
+              "athlete_id": "294566",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psrh/vette_mitchell"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Penny",
+              "athlete_id": "294567",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psri/jennifer_penny"
+            },
+            {
+              "place": 3,
+              "athlete": "Michele Arena",
+              "athlete_id": "294568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psrj/michele_arena"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Christine Mcday",
+              "athlete_id": "251457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psr6/christine_mcday"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaitlyn Stefanski",
+              "athlete_id": "294564",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqx/kaitlyn_stefanski"
+            },
+            {
+              "place": 2,
+              "athlete": "Deanna Hardeman",
+              "athlete_id": "88993",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psop/deanna_hardeman"
+            },
+            {
+              "place": 3,
+              "athlete": "Krissy Frye",
+              "athlete_id": "142285",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqz/krissy_frye"
+            },
+            {
+              "place": 4,
+              "athlete": "Kristina Krummen",
+              "athlete_id": "257055",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psr0/kristina_krummen"
+            },
+            {
+              "place": 5,
+              "athlete": "Maribel Torres Castro",
+              "athlete_id": "294546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnx/maribel_torres_castro"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mariah Congedo",
+              "athlete_id": "294560",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqr/mariah_congedo"
+            },
+            {
+              "place": 2,
+              "athlete": "Kaitlynn Steele",
+              "athlete_id": "294561",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqs/kaitlynn_steele"
+            },
+            {
+              "place": 3,
+              "athlete": "Ireland Totaro",
+              "athlete_id": "294562",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqt/ireland_totaro"
+            },
+            {
+              "place": 4,
+              "athlete": "Lily Eschweiler",
+              "athlete_id": "294563",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqu/lily_eschweiler"
+            },
+            {
+              "place": 5,
+              "athlete": "Maribel Torres Castro",
+              "athlete_id": "294546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psnx/maribel_torres_castro"
+            },
+            {
+              "place": 6,
+              "athlete": "Sarah Johnson",
+              "athlete_id": "3539",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqw/sarah_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kara Wallace",
+              "athlete_id": "294565",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psr2/kara_wallace"
+            },
+            {
+              "place": 2,
+              "athlete": "Deanna Hardeman",
+              "athlete_id": "88993",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psop/deanna_hardeman"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristina Krummen",
+              "athlete_id": "257055",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psr0/kristina_krummen"
+            },
+            {
+              "place": 4,
+              "athlete": "Krissy Frye",
+              "athlete_id": "142285",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqz/krissy_frye"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christine Mcday",
+              "athlete_id": "251457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psr6/christine_mcday"
+            },
+            {
+              "place": 2,
+              "athlete": "Mariah Congedo",
+              "athlete_id": "294560",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqr/mariah_congedo"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaitlyn Stefanski",
+              "athlete_id": "294564",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqx/kaitlyn_stefanski"
+            },
+            {
+              "place": 4,
+              "athlete": "Deanna Hardeman",
+              "athlete_id": "88993",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psop/deanna_hardeman"
+            },
+            {
+              "place": 5,
+              "athlete": "Kristina Krummen",
+              "athlete_id": "257055",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psr0/kristina_krummen"
+            },
+            {
+              "place": 6,
+              "athlete": "Ireland Totaro",
+              "athlete_id": "294562",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqt/ireland_totaro"
+            },
+            {
+              "place": 7,
+              "athlete": "Lily Eschweiler",
+              "athlete_id": "294563",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqu/lily_eschweiler"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kara Wallace",
+              "athlete_id": "294565",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psr2/kara_wallace"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrea Murphy",
+              "athlete_id": "282779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psrg/andrea_murphy"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaitlynn Steele",
+              "athlete_id": "294561",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqs/kaitlynn_steele"
+            },
+            {
+              "place": 2,
+              "athlete": "Krissy Frye",
+              "athlete_id": "142285",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psqz/krissy_frye"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Mackenzie Eggleston",
+              "athlete_id": "294539",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmw/mackenzie_eggleston"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kayley Planicka",
+              "athlete_id": "254083",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmm/kayley_planicka"
+            },
+            {
+              "place": 2,
+              "athlete": "Madison Stamm",
+              "athlete_id": "294535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmn/madison_stamm"
+            },
+            {
+              "place": 3,
+              "athlete": "Kylee Klausing",
+              "athlete_id": "288926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmo/kylee_klausing"
+            },
+            {
+              "place": 4,
+              "athlete": "Jacqueline Giulivo",
+              "athlete_id": "294536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmp/jacqueline_giulivo"
+            },
+            {
+              "place": 5,
+              "athlete": "Paige Gruber",
+              "athlete_id": "294537",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmq/paige_gruber"
+            },
+            {
+              "place": 6,
+              "athlete": "Amanda Ballentine",
+              "athlete_id": "294538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmr/amanda_ballentine"
+            },
+            {
+              "place": 7,
+              "athlete": "Davina Sexton",
+              "athlete_id": "266383",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psms/davina_sexton"
+            },
+            {
+              "place": 8,
+              "athlete": "Kristina Casto",
+              "athlete_id": "257820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmt/kristina_casto"
+            },
+            {
+              "place": 9,
+              "athlete": "Allison Waltman",
+              "athlete_id": "278850",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmu/allison_waltman"
+            },
+            {
+              "place": 10,
+              "athlete": "Rachel Carlson",
+              "athlete_id": "294533",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmk/rachel_carlson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Theresa Musgrave",
+              "athlete_id": "294531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmi/theresa_musgrave"
+            },
+            {
+              "place": 2,
+              "athlete": "Rebecca Kopchak",
+              "athlete_id": "294532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmj/rebecca_kopchak"
+            },
+            {
+              "place": 3,
+              "athlete": "Rachel Carlson",
+              "athlete_id": "294533",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmk/rachel_carlson"
+            },
+            {
+              "place": 4,
+              "athlete": "Kristie Kern",
+              "athlete_id": "294534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psml/kristie_kern"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Stamm",
+              "athlete_id": "294535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmn/madison_stamm"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacqueline Giulivo",
+              "athlete_id": "294536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmp/jacqueline_giulivo"
+            },
+            {
+              "place": 3,
+              "athlete": "Araceli Guerra Sanchez",
+              "athlete_id": "294540",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psn4/araceli_guerra_sanchez"
+            },
+            {
+              "place": 4,
+              "athlete": "Paige Gruber",
+              "athlete_id": "294537",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmq/paige_gruber"
+            },
+            {
+              "place": 5,
+              "athlete": "Amanda Ballentine",
+              "athlete_id": "294538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmr/amanda_ballentine"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kylee Klausing",
+              "athlete_id": "288926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmo/kylee_klausing"
+            },
+            {
+              "place": 2,
+              "athlete": "Araceli Guerra Sanchez",
+              "athlete_id": "294540",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psn4/araceli_guerra_sanchez"
+            },
+            {
+              "place": 3,
+              "athlete": "Amanda Ballentine",
+              "athlete_id": "294538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmr/amanda_ballentine"
+            },
+            {
+              "place": 4,
+              "athlete": "Theresa Musgrave",
+              "athlete_id": "294531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmi/theresa_musgrave"
+            },
+            {
+              "place": 5,
+              "athlete": "Davina Sexton",
+              "athlete_id": "266383",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psms/davina_sexton"
+            },
+            {
+              "place": 6,
+              "athlete": "Kristina Casto",
+              "athlete_id": "257820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmt/kristina_casto"
+            },
+            {
+              "place": 7,
+              "athlete": "Rebecca Kopchak",
+              "athlete_id": "294532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmj/rebecca_kopchak"
+            },
+            {
+              "place": 8,
+              "athlete": "Allison Waltman",
+              "athlete_id": "278850",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmu/allison_waltman"
+            },
+            {
+              "place": 9,
+              "athlete": "Kristie Kern",
+              "athlete_id": "294534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psml/kristie_kern"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mackenzie Eggleston",
+              "athlete_id": "294539",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmw/mackenzie_eggleston"
+            },
+            {
+              "place": 2,
+              "athlete": "Theresa Musgrave",
+              "athlete_id": "294531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmi/theresa_musgrave"
+            },
+            {
+              "place": 3,
+              "athlete": "Davina Sexton",
+              "athlete_id": "266383",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psms/davina_sexton"
+            },
+            {
+              "place": 4,
+              "athlete": "Rebecca Kopchak",
+              "athlete_id": "294532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmj/rebecca_kopchak"
+            },
+            {
+              "place": 5,
+              "athlete": "Allison Waltman",
+              "athlete_id": "278850",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmu/allison_waltman"
+            },
+            {
+              "place": 6,
+              "athlete": "Rachel Carlson",
+              "athlete_id": "294533",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmk/rachel_carlson"
+            },
+            {
+              "place": 7,
+              "athlete": "Kristie Kern",
+              "athlete_id": "294534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psml/kristie_kern"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kayley Planicka",
+              "athlete_id": "254083",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmm/kayley_planicka"
+            },
+            {
+              "place": 2,
+              "athlete": "Madison Stamm",
+              "athlete_id": "294535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmn/madison_stamm"
+            },
+            {
+              "place": 3,
+              "athlete": "Kylee Klausing",
+              "athlete_id": "288926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmo/kylee_klausing"
+            },
+            {
+              "place": 4,
+              "athlete": "Jacqueline Giulivo",
+              "athlete_id": "294536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmp/jacqueline_giulivo"
+            },
+            {
+              "place": 5,
+              "athlete": "Araceli Guerra Sanchez",
+              "athlete_id": "294540",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psn4/araceli_guerra_sanchez"
+            },
+            {
+              "place": 6,
+              "athlete": "Paige Gruber",
+              "athlete_id": "294537",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmq/paige_gruber"
+            },
+            {
+              "place": 7,
+              "athlete": "Amanda Ballentine",
+              "athlete_id": "294538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmr/amanda_ballentine"
+            },
+            {
+              "place": 8,
+              "athlete": "Kristina Casto",
+              "athlete_id": "257820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_northern_usa/psmt/kristina_casto"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

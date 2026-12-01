@@ -1,0 +1,863 @@
+{
+  "id": "2026/npc_worldwide_estonia_grand_prix",
+  "name": "NPC Worldwide Estonia Grand Prix",
+  "date": "2026-04-12",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Martynas Savickas",
+              "athlete_id": "279125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntp1/martynas_savickas"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lukas Smagurauskas",
+              "athlete_id": "106123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntp9/lukas_smagurauskas"
+            },
+            {
+              "place": 2,
+              "athlete": "Remigijus Olisauskis",
+              "athlete_id": "279120",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntop/remigijus_olisauskis"
+            },
+            {
+              "place": 3,
+              "athlete": "Janar Groon",
+              "athlete_id": "160572",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntor/janar_groon"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martynas Savickas",
+              "athlete_id": "279125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntp1/martynas_savickas"
+            },
+            {
+              "place": 2,
+              "athlete": "Gintautas Rickus",
+              "athlete_id": "279121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntoq/gintautas_rickus"
+            },
+            {
+              "place": 3,
+              "athlete": "Zygimantas Griskonis",
+              "athlete_id": "279122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntos/zygimantas_griskonis"
+            },
+            {
+              "place": 4,
+              "athlete": "Marius Jakubonis",
+              "athlete_id": "279123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntot/marius_jakubonis"
+            },
+            {
+              "place": 5,
+              "athlete": "Margus Reek",
+              "athlete_id": "241893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntou/margus_reek"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justas Klimas",
+              "athlete_id": "279124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntow/justas_klimas"
+            },
+            {
+              "place": 2,
+              "athlete": "Remigijus Rimavicius",
+              "athlete_id": "174527",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntol/remigijus_rimavicius"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Remigijus Olisauskis",
+              "athlete_id": "279120",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntop/remigijus_olisauskis"
+            },
+            {
+              "place": 2,
+              "athlete": "Marius Jakubonis",
+              "athlete_id": "279123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntot/marius_jakubonis"
+            },
+            {
+              "place": 3,
+              "athlete": "Justas Klimas",
+              "athlete_id": "279124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntow/justas_klimas"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zygimantas Griskonis",
+              "athlete_id": "279122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntos/zygimantas_griskonis"
+            },
+            {
+              "place": 2,
+              "athlete": "Marius Jakubonis",
+              "athlete_id": "279123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntot/marius_jakubonis"
+            },
+            {
+              "place": 3,
+              "athlete": "Justas Klimas",
+              "athlete_id": "279124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntow/justas_klimas"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Remigijus Olisauskis",
+              "athlete_id": "279120",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntop/remigijus_olisauskis"
+            },
+            {
+              "place": 2,
+              "athlete": "Gintautas Rickus",
+              "athlete_id": "279121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntoq/gintautas_rickus"
+            },
+            {
+              "place": 3,
+              "athlete": "Janar Groon",
+              "athlete_id": "160572",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntor/janar_groon"
+            },
+            {
+              "place": 4,
+              "athlete": "Zygimantas Griskonis",
+              "athlete_id": "279122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntos/zygimantas_griskonis"
+            },
+            {
+              "place": 5,
+              "athlete": "Marius Jakubonis",
+              "athlete_id": "279123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntot/marius_jakubonis"
+            },
+            {
+              "place": 6,
+              "athlete": "Margus Reek",
+              "athlete_id": "241893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntou/margus_reek"
+            },
+            {
+              "place": 7,
+              "athlete": "Remigijus Rimavicius",
+              "athlete_id": "174527",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntol/remigijus_rimavicius"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gintautas Rickus",
+              "athlete_id": "279121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntoq/gintautas_rickus"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Motiejus Jocys",
+              "athlete_id": "279118",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntoa/motiejus_jocys"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marian Punane",
+              "athlete_id": "279129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpn/marian_punane"
+            },
+            {
+              "place": 2,
+              "athlete": "Vaida Budriene",
+              "athlete_id": "279130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpo/vaida_budriene"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lilija Utenko",
+              "athlete_id": "279141",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntqk/lilija_utenko"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anastasija Hotenko",
+              "athlete_id": "279138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpy/anastasija_hotenko"
+            },
+            {
+              "place": 2,
+              "athlete": "Ieva Apine",
+              "athlete_id": "279131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpp/ieva_apine"
+            },
+            {
+              "place": 3,
+              "athlete": "Sanda Raumane",
+              "athlete_id": "279133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpr/sanda_raumane"
+            },
+            {
+              "place": 4,
+              "athlete": "Dovile Eimontaite",
+              "athlete_id": "279139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntq1/dovile_eimontaite"
+            },
+            {
+              "place": 5,
+              "athlete": "Paulina Smagurauske",
+              "athlete_id": "279134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntps/paulina_smagurauske"
+            },
+            {
+              "place": 6,
+              "athlete": "Vita Kolkovska",
+              "athlete_id": "251788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpt/vita_kolkovska"
+            },
+            {
+              "place": 7,
+              "athlete": "Julianna Savtsenko",
+              "athlete_id": "251783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntq4/julianna_savtsenko"
+            },
+            {
+              "place": 8,
+              "athlete": "Anastasia Avdejeva",
+              "athlete_id": "251782",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntq5/anastasia_avdejeva"
+            },
+            {
+              "place": 9,
+              "athlete": "Laila Lielbarde",
+              "athlete_id": "221338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpu/laila_lielbarde"
+            },
+            {
+              "place": 10,
+              "athlete": "Nika Cvirko",
+              "athlete_id": "279136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpw/nika_cvirko"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ieva Apine",
+              "athlete_id": "279131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpp/ieva_apine"
+            },
+            {
+              "place": 2,
+              "athlete": "Viviena Ilze Trepule",
+              "athlete_id": "279132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpq/viviena_ilze_trepule"
+            },
+            {
+              "place": 3,
+              "athlete": "Sanda Raumane",
+              "athlete_id": "279133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpr/sanda_raumane"
+            },
+            {
+              "place": 4,
+              "athlete": "Paulina Smagurauske",
+              "athlete_id": "279134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntps/paulina_smagurauske"
+            },
+            {
+              "place": 5,
+              "athlete": "Vita Kolkovska",
+              "athlete_id": "251788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpt/vita_kolkovska"
+            },
+            {
+              "place": 6,
+              "athlete": "Laila Lielbarde",
+              "athlete_id": "221338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpu/laila_lielbarde"
+            },
+            {
+              "place": 7,
+              "athlete": "Krista Vucka",
+              "athlete_id": "279135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpv/krista_vucka"
+            },
+            {
+              "place": 8,
+              "athlete": "Nika Cvirko",
+              "athlete_id": "279136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpw/nika_cvirko"
+            },
+            {
+              "place": 9,
+              "athlete": "Jekaterina Maksimova",
+              "athlete_id": "279137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpx/jekaterina_maksimova"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dovile Eimontaite",
+              "athlete_id": "279139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntq1/dovile_eimontaite"
+            },
+            {
+              "place": 2,
+              "athlete": "Evita Lozda - Kukjane",
+              "athlete_id": "279140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntqg/evita_lozda__kukjane"
+            },
+            {
+              "place": 3,
+              "athlete": "Julianna Savtsenko",
+              "athlete_id": "251783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntq4/julianna_savtsenko"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ieva Apine",
+              "athlete_id": "279131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpp/ieva_apine"
+            },
+            {
+              "place": 2,
+              "athlete": "Viviena Ilze Trepule",
+              "athlete_id": "279132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpq/viviena_ilze_trepule"
+            },
+            {
+              "place": 3,
+              "athlete": "Sanda Raumane",
+              "athlete_id": "279133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpr/sanda_raumane"
+            },
+            {
+              "place": 4,
+              "athlete": "Dovile Eimontaite",
+              "athlete_id": "279139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntq1/dovile_eimontaite"
+            },
+            {
+              "place": 5,
+              "athlete": "Julianna Savtsenko",
+              "athlete_id": "251783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntq4/julianna_savtsenko"
+            },
+            {
+              "place": 6,
+              "athlete": "Jekaterina Maksimova",
+              "athlete_id": "279137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpx/jekaterina_maksimova"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lilija Utenko",
+              "athlete_id": "279141",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntqk/lilija_utenko"
+            },
+            {
+              "place": 2,
+              "athlete": "Anastasija Hotenko",
+              "athlete_id": "279138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpy/anastasija_hotenko"
+            },
+            {
+              "place": 3,
+              "athlete": "Laura Kolesnicenko",
+              "athlete_id": "253527",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntqm/laura_kolesnicenko"
+            },
+            {
+              "place": 4,
+              "athlete": "Vita Kolkovska",
+              "athlete_id": "251788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpt/vita_kolkovska"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reda Slavinskaite",
+              "athlete_id": "136963",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntqe/reda_slavinskaite"
+            },
+            {
+              "place": 2,
+              "athlete": "Paulina Smagurauske",
+              "athlete_id": "279134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntps/paulina_smagurauske"
+            },
+            {
+              "place": 3,
+              "athlete": "Evita Lozda - Kukjane",
+              "athlete_id": "279140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntqg/evita_lozda__kukjane"
+            },
+            {
+              "place": 4,
+              "athlete": "Anastasia Avdejeva",
+              "athlete_id": "251782",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntq5/anastasia_avdejeva"
+            },
+            {
+              "place": 5,
+              "athlete": "Laila Lielbarde",
+              "athlete_id": "221338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpu/laila_lielbarde"
+            },
+            {
+              "place": 6,
+              "athlete": "Nika Cvirko",
+              "athlete_id": "279136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpw/nika_cvirko"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Viviena Ilze Trepule",
+              "athlete_id": "279132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpq/viviena_ilze_trepule"
+            },
+            {
+              "place": 2,
+              "athlete": "Krista Vucka",
+              "athlete_id": "279135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpv/krista_vucka"
+            },
+            {
+              "place": 3,
+              "athlete": "Jekaterina Maksimova",
+              "athlete_id": "279137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpx/jekaterina_maksimova"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vitalijs Markuss",
+              "athlete_id": "279126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpd/vitalijs_markuss"
+            },
+            {
+              "place": 2,
+              "athlete": "Ardo Tammoja",
+              "athlete_id": "279127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpe/ardo_tammoja"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vitalijs Markuss",
+              "athlete_id": "279126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpd/vitalijs_markuss"
+            },
+            {
+              "place": 2,
+              "athlete": "Ardo Tammoja",
+              "athlete_id": "279127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpe/ardo_tammoja"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rasmus Klaos",
+              "athlete_id": "231213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntph/rasmus_klaos"
+            },
+            {
+              "place": 2,
+              "athlete": "Nikita Dvorkin",
+              "athlete_id": "125503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpi/nikita_dvorkin"
+            },
+            {
+              "place": 3,
+              "athlete": "Maiko Heinsalu",
+              "athlete_id": "143465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpj/maiko_heinsalu"
+            },
+            {
+              "place": 4,
+              "athlete": "Ats-Joonas Joelaid",
+              "athlete_id": "279128",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpk/atsjoonas_joelaid"
+            },
+            {
+              "place": 5,
+              "athlete": "Martynas Peleckis",
+              "athlete_id": "242061",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpl/martynas_peleckis"
+            },
+            {
+              "place": 6,
+              "athlete": "Pavel Ivanov",
+              "athlete_id": "151967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpm/pavel_ivanov"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ilja Sabanov",
+              "athlete_id": "251765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntob/ilja_sabanov"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominykas Jukumas",
+              "athlete_id": "279116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/nto8/dominykas_jukumas"
+            },
+            {
+              "place": 2,
+              "athlete": "Dmitri Penonine",
+              "athlete_id": "222919",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntoh/dmitri_penonine"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominykas Jukumas",
+              "athlete_id": "279116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/nto8/dominykas_jukumas"
+            },
+            {
+              "place": 2,
+              "athlete": "Maario Nork",
+              "athlete_id": "279117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/nto9/maario_nork"
+            },
+            {
+              "place": 3,
+              "athlete": "Motiejus Jocys",
+              "athlete_id": "279118",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntoa/motiejus_jocys"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrejs Sumarokovs",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Maario Nork",
+              "athlete_id": "279117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/nto9/maario_nork"
+            },
+            {
+              "place": 3,
+              "athlete": "Dmitri Penonine",
+              "athlete_id": "222919",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntoh/dmitri_penonine"
+            },
+            {
+              "place": 4,
+              "athlete": "Remigijus Rimavicius",
+              "athlete_id": "174527",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntol/remigijus_rimavicius"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrejs Sumarokovs",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Maario Nork",
+              "athlete_id": "279117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/nto9/maario_nork"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ilja Sabanov",
+              "athlete_id": "251765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntob/ilja_sabanov"
+            },
+            {
+              "place": 2,
+              "athlete": "Zygimantas Pranculis",
+              "athlete_id": "242069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntoc/zygimantas_pranculis"
+            },
+            {
+              "place": 3,
+              "athlete": "Dominykas Jukumas",
+              "athlete_id": "279116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/nto8/dominykas_jukumas"
+            },
+            {
+              "place": 4,
+              "athlete": "Marek Modestov",
+              "athlete_id": "279119",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntoe/marek_modestov"
+            },
+            {
+              "place": 5,
+              "athlete": "Motiejus Jocys",
+              "athlete_id": "279118",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntoa/motiejus_jocys"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Liudmyla Zakharchenko",
+              "athlete_id": "251777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntqu/liudmyla_zakharchenko"
+            },
+            {
+              "place": 2,
+              "athlete": "Jekaterina Maksimova",
+              "athlete_id": "279137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntpx/jekaterina_maksimova"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ana Ringe",
+              "athlete_id": "176725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntqw/ana_ringe"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ana Ringe",
+              "athlete_id": "176725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntqw/ana_ringe"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Viktorija Majorova",
+              "athlete_id": "279142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntqx/viktorija_majorova"
+            },
+            {
+              "place": 2,
+              "athlete": "Liubov Sazonenko",
+              "athlete_id": "279143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntqy/liubov_sazonenko"
+            },
+            {
+              "place": 3,
+              "athlete": "Natalia Kreytsvald",
+              "athlete_id": "279144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntqz/natalia_kreytsvald"
+            },
+            {
+              "place": 4,
+              "athlete": "Valentina Jemeljanenko",
+              "athlete_id": "251787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_estonia_grand_prix/ntr0/valentina_jemeljanenko"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

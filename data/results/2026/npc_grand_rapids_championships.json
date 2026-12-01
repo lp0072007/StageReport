@@ -1,0 +1,1720 @@
+{
+  "id": "2026/npc_grand_rapids_championships",
+  "name": "NPC Grand Rapids Championships",
+  "date": "2026-05-23",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Eric Crysler",
+              "athlete_id": "283883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od38/eric_crysler"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mike Krizanek",
+              "athlete_id": "256167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od36/mike_krizanek"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Crysler",
+              "athlete_id": "283883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od38/eric_crysler"
+            },
+            {
+              "place": 2,
+              "athlete": "Aaron Guimond",
+              "athlete_id": "92362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od39/aaron_guimond"
+            },
+            {
+              "place": 3,
+              "athlete": "Ryan Sunnerville",
+              "athlete_id": "283881",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od34/ryan_sunnerville"
+            },
+            {
+              "place": 4,
+              "athlete": "Christopher Lisk",
+              "athlete_id": "266364",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3b/christopher_lisk"
+            },
+            {
+              "place": 5,
+              "athlete": "Christ Brennan",
+              "athlete_id": "283882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od35/christ_brennan"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mike Rauschenberger",
+              "athlete_id": "92361",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3g/mike_rauschenberger"
+            },
+            {
+              "place": 2,
+              "athlete": "Devin Posey",
+              "athlete_id": "196481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3f/devin_posey"
+            },
+            {
+              "place": 3,
+              "athlete": "Josiah Reed",
+              "athlete_id": "102468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3i/josiah_reed"
+            },
+            {
+              "place": 4,
+              "athlete": "Robert Schroeder",
+              "athlete_id": "280948",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3j/robert_schroeder"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Sunnerville",
+              "athlete_id": "283881",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od34/ryan_sunnerville"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Lisk",
+              "athlete_id": "266364",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3b/christopher_lisk"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Devin Posey",
+              "athlete_id": "196481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3f/devin_posey"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Sunnerville",
+              "athlete_id": "283881",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od34/ryan_sunnerville"
+            },
+            {
+              "place": 2,
+              "athlete": "Christ Brennan",
+              "athlete_id": "283882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od35/christ_brennan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mike Krizanek",
+              "athlete_id": "256167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od36/mike_krizanek"
+            },
+            {
+              "place": 2,
+              "athlete": "Josiah Reed",
+              "athlete_id": "102468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3i/josiah_reed"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mike Krizanek",
+              "athlete_id": "256167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od36/mike_krizanek"
+            },
+            {
+              "place": 2,
+              "athlete": "Christ Brennan",
+              "athlete_id": "283882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od35/christ_brennan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Crysler",
+              "athlete_id": "283883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od38/eric_crysler"
+            },
+            {
+              "place": 2,
+              "athlete": "Mike Rauschenberger",
+              "athlete_id": "92361",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3g/mike_rauschenberger"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mike Rauschenberger",
+              "athlete_id": "92361",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3g/mike_rauschenberger"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Lisk",
+              "athlete_id": "266364",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3b/christopher_lisk"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Schroeder",
+              "athlete_id": "280948",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3j/robert_schroeder"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Lisk",
+              "athlete_id": "266364",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3b/christopher_lisk"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Richard Whitehead",
+              "athlete_id": "283884",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3o/richard_whitehead"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Dreyana Everett",
+              "athlete_id": "266035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od64/dreyana_everett"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Schmidt",
+              "athlete_id": "283897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5z/hannah_schmidt"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kasey Calhoon",
+              "athlete_id": "256180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od63/kasey_calhoon"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Schmidt",
+              "athlete_id": "283897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5z/hannah_schmidt"
+            },
+            {
+              "place": 2,
+              "athlete": "Alyssa Pelon",
+              "athlete_id": "283896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5v/alyssa_pelon"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Courtney Powell",
+              "athlete_id": "274074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6e/courtney_powell"
+            },
+            {
+              "place": 2,
+              "athlete": "Sondra Cunningham",
+              "athlete_id": "89114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od66/sondra_cunningham"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sondra Cunningham",
+              "athlete_id": "89114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od66/sondra_cunningham"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sondra Cunningham",
+              "athlete_id": "89114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od66/sondra_cunningham"
+            },
+            {
+              "place": 2,
+              "athlete": "TERRI SMITH",
+              "athlete_id": "46928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od67/terri_smith"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "TERRI SMITH",
+              "athlete_id": "46928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od67/terri_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Linda Stuive",
+              "athlete_id": "283898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od69/linda_stuive"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "TERRI SMITH",
+              "athlete_id": "46928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od67/terri_smith"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Courtney Powell",
+              "athlete_id": "274074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6e/courtney_powell"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Schmidt",
+              "athlete_id": "283897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5z/hannah_schmidt"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dreyana Everett",
+              "athlete_id": "266035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od64/dreyana_everett"
+            },
+            {
+              "place": 2,
+              "athlete": "Kasey Calhoon",
+              "athlete_id": "256180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od63/kasey_calhoon"
+            },
+            {
+              "place": 3,
+              "athlete": "Sondra Cunningham",
+              "athlete_id": "89114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od66/sondra_cunningham"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "TERRI SMITH",
+              "athlete_id": "46928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od67/terri_smith"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jennifer Osita",
+              "athlete_id": "281417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7a/jennifer_osita"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jennifer Osita",
+              "athlete_id": "281417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7a/jennifer_osita"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarina Locascio",
+              "athlete_id": "283905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od78/sarina_locascio"
+            },
+            {
+              "place": 3,
+              "athlete": "Alyssa Lopez",
+              "athlete_id": "26511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od79/alyssa_lopez"
+            },
+            {
+              "place": 4,
+              "athlete": "Tracy Pinkepank",
+              "athlete_id": "281411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7d/tracy_pinkepank"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Curtis",
+              "athlete_id": "283901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6o/taylor_curtis"
+            },
+            {
+              "place": 2,
+              "athlete": "Tara Will",
+              "athlete_id": "283902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6r/tara_will"
+            },
+            {
+              "place": 3,
+              "athlete": "Caitlin Callahan",
+              "athlete_id": "283903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6s/caitlin_callahan"
+            },
+            {
+              "place": 4,
+              "athlete": "Katelyn Goodrich",
+              "athlete_id": "283900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6i/katelyn_goodrich"
+            },
+            {
+              "place": 5,
+              "athlete": "Alyssa Schug",
+              "athlete_id": "251451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6y/alyssa_schug"
+            },
+            {
+              "place": 6,
+              "athlete": "Mandee Matzke",
+              "athlete_id": "258409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6z/mandee_matzke"
+            },
+            {
+              "place": 7,
+              "athlete": "Elizabeth Austin",
+              "athlete_id": "283904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6t/elizabeth_austin"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarina Locascio",
+              "athlete_id": "283905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od78/sarina_locascio"
+            },
+            {
+              "place": 2,
+              "athlete": "Alyssa Lopez",
+              "athlete_id": "26511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od79/alyssa_lopez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Curtis",
+              "athlete_id": "283901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6o/taylor_curtis"
+            },
+            {
+              "place": 2,
+              "athlete": "Tara Will",
+              "athlete_id": "283902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6r/tara_will"
+            },
+            {
+              "place": 3,
+              "athlete": "Caitlin Callahan",
+              "athlete_id": "283903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6s/caitlin_callahan"
+            },
+            {
+              "place": 4,
+              "athlete": "Elizabeth Austin",
+              "athlete_id": "283904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6t/elizabeth_austin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adrienne Didario",
+              "athlete_id": "230109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od71/adrienne_didario"
+            },
+            {
+              "place": 2,
+              "athlete": "Danielle Kella",
+              "athlete_id": "256178",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od75/danielle_kella"
+            },
+            {
+              "place": 3,
+              "athlete": "Mandee Matzke",
+              "athlete_id": "258409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6z/mandee_matzke"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tracy Pinkepank",
+              "athlete_id": "281411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7d/tracy_pinkepank"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tracy Pinkepank",
+              "athlete_id": "281411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7d/tracy_pinkepank"
+            },
+            {
+              "place": 2,
+              "athlete": "Heather Ivey",
+              "athlete_id": "252680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7j/heather_ivey"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tracy Pinkepank",
+              "athlete_id": "281411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7d/tracy_pinkepank"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robin Chavez",
+              "athlete_id": "123822",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7q/robin_chavez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-65",
+          "name": "masters 65+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robin Chavez",
+              "athlete_id": "123822",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7q/robin_chavez"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heather Ivey",
+              "athlete_id": "252680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7j/heather_ivey"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jennifer Osita",
+              "athlete_id": "281417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7a/jennifer_osita"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarina Locascio",
+              "athlete_id": "283905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od78/sarina_locascio"
+            },
+            {
+              "place": 3,
+              "athlete": "Alyssa Lopez",
+              "athlete_id": "26511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od79/alyssa_lopez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adrienne Didario",
+              "athlete_id": "230109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od71/adrienne_didario"
+            },
+            {
+              "place": 2,
+              "athlete": "Taylor Curtis",
+              "athlete_id": "283901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6o/taylor_curtis"
+            },
+            {
+              "place": 3,
+              "athlete": "Tara Will",
+              "athlete_id": "283902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6r/tara_will"
+            },
+            {
+              "place": 4,
+              "athlete": "Caitlin Callahan",
+              "athlete_id": "283903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6s/caitlin_callahan"
+            },
+            {
+              "place": 5,
+              "athlete": "Danielle Kella",
+              "athlete_id": "256178",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od75/danielle_kella"
+            },
+            {
+              "place": 6,
+              "athlete": "Mandee Matzke",
+              "athlete_id": "258409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6z/mandee_matzke"
+            },
+            {
+              "place": 7,
+              "athlete": "Elizabeth Austin",
+              "athlete_id": "283904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6t/elizabeth_austin"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katelyn Goodrich",
+              "athlete_id": "283900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6i/katelyn_goodrich"
+            },
+            {
+              "place": 2,
+              "athlete": "Alyssa Schug",
+              "athlete_id": "251451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6y/alyssa_schug"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Curtis",
+              "athlete_id": "283901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6o/taylor_curtis"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Curtis",
+              "athlete_id": "283901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6o/taylor_curtis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jordan Romanowski",
+              "athlete_id": "232125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4h/jordan_romanowski"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chase Reed",
+              "athlete_id": "112392",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3u/chase_reed"
+            },
+            {
+              "place": 2,
+              "athlete": "Timothy England",
+              "athlete_id": "252674",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3v/timothy_england"
+            },
+            {
+              "place": 3,
+              "athlete": "Devin Posey",
+              "athlete_id": "196481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3f/devin_posey"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Rocafort",
+              "athlete_id": "283887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od48/john_rocafort"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Davis",
+              "athlete_id": "85682",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3z/matt_davis"
+            },
+            {
+              "place": 2,
+              "athlete": "Steven Finfrock",
+              "athlete_id": "283885",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od41/steven_finfrock"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Scott DeBoer",
+              "athlete_id": "83962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od44/scott_deboer"
+            },
+            {
+              "place": 2,
+              "athlete": "Ian Frye",
+              "athlete_id": "149934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od45/ian_frye"
+            },
+            {
+              "place": 3,
+              "athlete": "Darryl Brown",
+              "athlete_id": "252672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4k/darryl_brown"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Scott DeBoer",
+              "athlete_id": "83962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od44/scott_deboer"
+            },
+            {
+              "place": 2,
+              "athlete": "Ian Frye",
+              "athlete_id": "149934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od45/ian_frye"
+            },
+            {
+              "place": 3,
+              "athlete": "Timothy England",
+              "athlete_id": "252674",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3v/timothy_england"
+            },
+            {
+              "place": 4,
+              "athlete": "Matthew Wendt",
+              "athlete_id": "283886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od43/matthew_wendt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryan Theile",
+              "athlete_id": "245662",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od42/bryan_theile"
+            },
+            {
+              "place": 2,
+              "athlete": "Matthew Wendt",
+              "athlete_id": "283886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od43/matthew_wendt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Rocafort",
+              "athlete_id": "283887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od48/john_rocafort"
+            },
+            {
+              "place": 2,
+              "athlete": "Matt Davis",
+              "athlete_id": "85682",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3z/matt_davis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Rocafort",
+              "athlete_id": "283887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od48/john_rocafort"
+            },
+            {
+              "place": 2,
+              "athlete": "Matt Davis",
+              "athlete_id": "85682",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3z/matt_davis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Davis",
+              "athlete_id": "85682",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3z/matt_davis"
+            },
+            {
+              "place": 2,
+              "athlete": "Chris Sevigny",
+              "athlete_id": "152940",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4f/chris_sevigny"
+            },
+            {
+              "place": 3,
+              "athlete": "David Price",
+              "athlete_id": "30442",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4g/david_price"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Rocafort",
+              "athlete_id": "283887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od48/john_rocafort"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chase Reed",
+              "athlete_id": "112392",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3u/chase_reed"
+            },
+            {
+              "place": 2,
+              "athlete": "Devin Posey",
+              "athlete_id": "196481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3f/devin_posey"
+            },
+            {
+              "place": 3,
+              "athlete": "Matt Davis",
+              "athlete_id": "85682",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3z/matt_davis"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Romanowski",
+              "athlete_id": "232125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4h/jordan_romanowski"
+            },
+            {
+              "place": 2,
+              "athlete": "Scott DeBoer",
+              "athlete_id": "83962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od44/scott_deboer"
+            },
+            {
+              "place": 3,
+              "athlete": "Ian Frye",
+              "athlete_id": "149934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od45/ian_frye"
+            },
+            {
+              "place": 4,
+              "athlete": "Darryl Brown",
+              "athlete_id": "252672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4k/darryl_brown"
+            },
+            {
+              "place": 5,
+              "athlete": "Timothy England",
+              "athlete_id": "252674",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3v/timothy_england"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Joseph Doyle",
+              "athlete_id": "283894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od58/joseph_doyle"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gavin Maurer",
+              "athlete_id": "283892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4y/gavin_maurer"
+            },
+            {
+              "place": 2,
+              "athlete": "Anthony Tomo",
+              "athlete_id": "282170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od53/anthony_tomo"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Czaiczynski",
+              "athlete_id": "283893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4z/christopher_czaiczynski"
+            },
+            {
+              "place": 4,
+              "athlete": "Michael Doherty",
+              "athlete_id": "262439",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4s/michael_doherty"
+            },
+            {
+              "place": 5,
+              "athlete": "Kyle Carter",
+              "athlete_id": "33478",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od51/kyle_carter"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Doyle",
+              "athlete_id": "283894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od58/joseph_doyle"
+            },
+            {
+              "place": 2,
+              "athlete": "Ronald Syverson",
+              "athlete_id": "82639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5e/ronald_syverson"
+            },
+            {
+              "place": 3,
+              "athlete": "Craig Kishman",
+              "athlete_id": "283888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4p/craig_kishman"
+            },
+            {
+              "place": 4,
+              "athlete": "Alec Snodgrass",
+              "athlete_id": "283891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4v/alec_snodgrass"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gavin Maurer",
+              "athlete_id": "283892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4y/gavin_maurer"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Czaiczynski",
+              "athlete_id": "283893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4z/christopher_czaiczynski"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Doherty",
+              "athlete_id": "262439",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4s/michael_doherty"
+            },
+            {
+              "place": 4,
+              "athlete": "Kyle Carter",
+              "athlete_id": "33478",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od51/kyle_carter"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Craig Kishman",
+              "athlete_id": "283888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4p/craig_kishman"
+            },
+            {
+              "place": 2,
+              "athlete": "Alec Snodgrass",
+              "athlete_id": "283891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4v/alec_snodgrass"
+            },
+            {
+              "place": 3,
+              "athlete": "Caleb Kamischke",
+              "athlete_id": "283890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4t/caleb_kamischke"
+            },
+            {
+              "place": 4,
+              "athlete": "Steven Finfrock",
+              "athlete_id": "283885",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od41/steven_finfrock"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ronald Syverson",
+              "athlete_id": "82639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5e/ronald_syverson"
+            },
+            {
+              "place": 2,
+              "athlete": "Peter Walstrom",
+              "athlete_id": "230101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5l/peter_walstrom"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Peter Walstrom",
+              "athlete_id": "230101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5l/peter_walstrom"
+            },
+            {
+              "place": 2,
+              "athlete": "Anthony Tomo",
+              "athlete_id": "282170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od53/anthony_tomo"
+            },
+            {
+              "place": 3,
+              "athlete": "Matthew Wendt",
+              "athlete_id": "283886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od43/matthew_wendt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adam Bartelmay",
+              "athlete_id": "283889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4q/adam_bartelmay"
+            },
+            {
+              "place": 2,
+              "athlete": "Matthew Wendt",
+              "athlete_id": "283886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od43/matthew_wendt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Craig Kishman",
+              "athlete_id": "283888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4p/craig_kishman"
+            },
+            {
+              "place": 2,
+              "athlete": "Adam Bartelmay",
+              "athlete_id": "283889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4q/adam_bartelmay"
+            },
+            {
+              "place": 3,
+              "athlete": "Robert Schroeder",
+              "athlete_id": "280948",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od3j/robert_schroeder"
+            },
+            {
+              "place": 4,
+              "athlete": "Michael Doherty",
+              "athlete_id": "262439",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4s/michael_doherty"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Carter",
+              "athlete_id": "33478",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od51/kyle_carter"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Doyle",
+              "athlete_id": "283894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od58/joseph_doyle"
+            },
+            {
+              "place": 2,
+              "athlete": "Joshua Hegg",
+              "athlete_id": "210335",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od59/joshua_hegg"
+            },
+            {
+              "place": 3,
+              "athlete": "Gavin Maurer",
+              "athlete_id": "283892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4y/gavin_maurer"
+            },
+            {
+              "place": 4,
+              "athlete": "Craig Kishman",
+              "athlete_id": "283888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4p/craig_kishman"
+            },
+            {
+              "place": 5,
+              "athlete": "Christopher Czaiczynski",
+              "athlete_id": "283893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4z/christopher_czaiczynski"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Peter Walstrom",
+              "athlete_id": "230101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5l/peter_walstrom"
+            },
+            {
+              "place": 2,
+              "athlete": "Adam Bartelmay",
+              "athlete_id": "283889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4q/adam_bartelmay"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ronald Syverson",
+              "athlete_id": "82639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5e/ronald_syverson"
+            },
+            {
+              "place": 2,
+              "athlete": "Ken Schooff",
+              "athlete_id": "283895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5i/ken_schooff"
+            },
+            {
+              "place": 3,
+              "athlete": "Ethan Weinrich",
+              "athlete_id": "245653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5j/ethan_weinrich"
+            },
+            {
+              "place": 4,
+              "athlete": "Alec Snodgrass",
+              "athlete_id": "283891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4v/alec_snodgrass"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caleb Kamischke",
+              "athlete_id": "283890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od4t/caleb_kamischke"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Crystal Dodds",
+              "athlete_id": "274069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5u/crystal_dodds"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Crystal Dodds",
+              "athlete_id": "274069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5u/crystal_dodds"
+            },
+            {
+              "place": 2,
+              "athlete": "Alyssa Pelon",
+              "athlete_id": "283896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5v/alyssa_pelon"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Crystal Dodds",
+              "athlete_id": "274069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5u/crystal_dodds"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Crystal Dodds",
+              "athlete_id": "274069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5u/crystal_dodds"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Pelon",
+              "athlete_id": "283896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od5v/alyssa_pelon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Katelyn Goodrich",
+              "athlete_id": "283900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6i/katelyn_goodrich"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katelyn Goodrich",
+              "athlete_id": "283900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6i/katelyn_goodrich"
+            },
+            {
+              "place": 2,
+              "athlete": "Sana Perry",
+              "athlete_id": "283899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6h/sana_perry"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sana Perry",
+              "athlete_id": "283899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6h/sana_perry"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sana Perry",
+              "athlete_id": "283899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6h/sana_perry"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julia Namou",
+              "athlete_id": "282175",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6m/julia_namou"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sana Perry",
+              "athlete_id": "283899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6h/sana_perry"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katelyn Goodrich",
+              "athlete_id": "283900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od6i/katelyn_goodrich"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Taylor Mcdonald",
+              "athlete_id": "274109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7y/taylor_mcdonald"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauren Barlow",
+              "athlete_id": "283906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7u/lauren_barlow"
+            },
+            {
+              "place": 2,
+              "athlete": "Isabella Layne",
+              "athlete_id": "257353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7t/isabella_layne"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauren Barlow",
+              "athlete_id": "283906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7u/lauren_barlow"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Syverson",
+              "athlete_id": "254069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od81/lisa_syverson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Mcdonald",
+              "athlete_id": "274109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7y/taylor_mcdonald"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Syverson",
+              "athlete_id": "254069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od81/lisa_syverson"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Mcdonald",
+              "athlete_id": "274109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7y/taylor_mcdonald"
+            },
+            {
+              "place": 2,
+              "athlete": "Lauren Barlow",
+              "athlete_id": "283906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7u/lauren_barlow"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isabella Layne",
+              "athlete_id": "257353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7t/isabella_layne"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isabella Layne",
+              "athlete_id": "257353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_grand_rapids_championships/od7t/isabella_layne"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

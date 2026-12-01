@@ -1,0 +1,1821 @@
+{
+  "id": "2026/npc_midatlantic_classic",
+  "name": "NPC Mid-Atlantic Classic",
+  "date": "2026-10-17",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "David Stranzl",
+              "athlete_id": "33818",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz68/david_stranzl"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Stranzl",
+              "athlete_id": "33818",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz68/david_stranzl"
+            },
+            {
+              "place": 2,
+              "athlete": "Rashad Luallen",
+              "athlete_id": "295994",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz5z/rashad_luallen"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Dillon",
+              "athlete_id": "238345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz5w/matthew_dillon"
+            },
+            {
+              "place": 2,
+              "athlete": "Jackson Hunt",
+              "athlete_id": "295992",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz5t/jackson_hunt"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Cambria",
+              "athlete_id": "211347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz60/matt_cambria"
+            },
+            {
+              "place": 2,
+              "athlete": "Britton Shupe",
+              "athlete_id": "52230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz61/britton_shupe"
+            },
+            {
+              "place": 3,
+              "athlete": "James Winkler",
+              "athlete_id": "80843",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz62/james_winkler"
+            },
+            {
+              "place": 4,
+              "athlete": "Monsour Majere",
+              "athlete_id": "294487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz5u/monsour_majere"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicholas Hesske",
+              "athlete_id": "218938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz64/nicholas_hesske"
+            },
+            {
+              "place": 2,
+              "athlete": "Philip Sproull",
+              "athlete_id": "295995",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz67/philip_sproull"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jackson Hunt",
+              "athlete_id": "295992",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz5t/jackson_hunt"
+            },
+            {
+              "place": 2,
+              "athlete": "Monsour Majere",
+              "athlete_id": "294487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz5u/monsour_majere"
+            },
+            {
+              "place": 3,
+              "athlete": "Brenton Mullins",
+              "athlete_id": "295993",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz5v/brenton_mullins"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Philip Sproull",
+              "athlete_id": "295995",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz67/philip_sproull"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monsour Majere",
+              "athlete_id": "294487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz5u/monsour_majere"
+            },
+            {
+              "place": 2,
+              "athlete": "Rashad Luallen",
+              "athlete_id": "295994",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz5z/rashad_luallen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicholas Hesske",
+              "athlete_id": "218938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz64/nicholas_hesske"
+            },
+            {
+              "place": 2,
+              "athlete": "James Winkler",
+              "athlete_id": "80843",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz62/james_winkler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nathalie Jolin",
+              "athlete_id": "268763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9r/nathalie_jolin"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kristine Countryman",
+              "athlete_id": "296022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9j/kristine_countryman"
+            },
+            {
+              "place": 2,
+              "athlete": "Abigail Tuttle",
+              "athlete_id": "296023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9l/abigail_tuttle"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kristine Countryman",
+              "athlete_id": "296022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9j/kristine_countryman"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie Proehl",
+              "athlete_id": "145061",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9q/jamie_proehl"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carline Collier",
+              "athlete_id": "30628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9n/carline_collier"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nathalie Jolin",
+              "athlete_id": "268763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9r/nathalie_jolin"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Abigail Tuttle",
+              "athlete_id": "296023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9l/abigail_tuttle"
+            },
+            {
+              "place": 2,
+              "athlete": "Carline Collier",
+              "athlete_id": "30628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9n/carline_collier"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kristine Countryman",
+              "athlete_id": "296022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9j/kristine_countryman"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Autumn Turner",
+              "athlete_id": "296034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzaq/autumn_turner"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caitlyn Patterson",
+              "athlete_id": "296030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pza8/caitlyn_patterson"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Savas",
+              "athlete_id": "296028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pza2/jessica_savas"
+            },
+            {
+              "place": 3,
+              "athlete": "Jackie Parrott",
+              "athlete_id": "296031",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzaa/jackie_parrott"
+            },
+            {
+              "place": 4,
+              "athlete": "Ada Montealvo",
+              "athlete_id": "296033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzah/ada_montealvo"
+            },
+            {
+              "place": 5,
+              "athlete": "Breanna Taylor",
+              "athlete_id": "296029",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pza7/breanna_taylor"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Autumn Turner",
+              "athlete_id": "296034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzaq/autumn_turner"
+            },
+            {
+              "place": 2,
+              "athlete": "Brooklynn Withers",
+              "athlete_id": "293280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzar/brooklynn_withers"
+            },
+            {
+              "place": 3,
+              "athlete": "Taylor Davis",
+              "athlete_id": "225728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9x/taylor_davis"
+            },
+            {
+              "place": 4,
+              "athlete": "Elena Montalvo",
+              "athlete_id": "296026",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9y/elena_montalvo"
+            },
+            {
+              "place": 5,
+              "athlete": "Andee Cunningham",
+              "athlete_id": "296027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9z/andee_cunningham"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caitlyn Patterson",
+              "athlete_id": "296030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pza8/caitlyn_patterson"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Savas",
+              "athlete_id": "296028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pza2/jessica_savas"
+            },
+            {
+              "place": 3,
+              "athlete": "Jackie Parrott",
+              "athlete_id": "296031",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzaa/jackie_parrott"
+            },
+            {
+              "place": 4,
+              "athlete": "Breanna Taylor",
+              "athlete_id": "296029",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pza7/breanna_taylor"
+            },
+            {
+              "place": 5,
+              "athlete": "Michelle Mccartney",
+              "athlete_id": "296032",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzac/michelle_mccartney"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chelsea Deberti",
+              "athlete_id": "296024",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9v/chelsea_deberti"
+            },
+            {
+              "place": 2,
+              "athlete": "Caitlin Brown",
+              "athlete_id": "296025",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9w/caitlin_brown"
+            },
+            {
+              "place": 3,
+              "athlete": "Taylor Davis",
+              "athlete_id": "225728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9x/taylor_davis"
+            },
+            {
+              "place": 4,
+              "athlete": "Elena Montalvo",
+              "athlete_id": "296026",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9y/elena_montalvo"
+            },
+            {
+              "place": 5,
+              "athlete": "Andee Cunningham",
+              "athlete_id": "296027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9z/andee_cunningham"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chelsea Deberti",
+              "athlete_id": "296024",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9v/chelsea_deberti"
+            },
+            {
+              "place": 2,
+              "athlete": "Caitlin Brown",
+              "athlete_id": "296025",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9w/caitlin_brown"
+            },
+            {
+              "place": 3,
+              "athlete": "Jessica Savas",
+              "athlete_id": "296028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pza2/jessica_savas"
+            },
+            {
+              "place": 4,
+              "athlete": "Andee Cunningham",
+              "athlete_id": "296027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9z/andee_cunningham"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michelle Mccartney",
+              "athlete_id": "296032",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzac/michelle_mccartney"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephanie Rofkahr",
+              "athlete_id": "124318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9s/stephanie_rofkahr"
+            },
+            {
+              "place": 2,
+              "athlete": "Jamie Proehl",
+              "athlete_id": "145061",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9q/jamie_proehl"
+            },
+            {
+              "place": 3,
+              "athlete": "Deborah Hawkinberry",
+              "athlete_id": "203892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9u/deborah_hawkinberry"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jackie Parrott",
+              "athlete_id": "296031",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzaa/jackie_parrott"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephanie Rofkahr",
+              "athlete_id": "124318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9s/stephanie_rofkahr"
+            },
+            {
+              "place": 3,
+              "athlete": "Deborah Hawkinberry",
+              "athlete_id": "203892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9u/deborah_hawkinberry"
+            },
+            {
+              "place": 4,
+              "athlete": "Tricia Brooks",
+              "athlete_id": "263202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzam/tricia_brooks"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caitlyn Patterson",
+              "athlete_id": "296030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pza8/caitlyn_patterson"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Savas",
+              "athlete_id": "296028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pza2/jessica_savas"
+            },
+            {
+              "place": 3,
+              "athlete": "Ada Montealvo",
+              "athlete_id": "296033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzah/ada_montealvo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chelsea Deberti",
+              "athlete_id": "296024",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9v/chelsea_deberti"
+            },
+            {
+              "place": 2,
+              "athlete": "Caitlin Brown",
+              "athlete_id": "296025",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9w/caitlin_brown"
+            },
+            {
+              "place": 3,
+              "athlete": "Katy Deese",
+              "athlete_id": "177451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pza6/katy_deese"
+            },
+            {
+              "place": 4,
+              "athlete": "Breanna Taylor",
+              "athlete_id": "296029",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pza7/breanna_taylor"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andee Cunningham",
+              "athlete_id": "296027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9z/andee_cunningham"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Autumn Turner",
+              "athlete_id": "296034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzaq/autumn_turner"
+            },
+            {
+              "place": 2,
+              "athlete": "Brooklynn Withers",
+              "athlete_id": "293280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzar/brooklynn_withers"
+            },
+            {
+              "place": 3,
+              "athlete": "Taylor Davis",
+              "athlete_id": "225728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz9x/taylor_davis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Rashad Shaw",
+              "athlete_id": "177429",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8r/rashad_shaw"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Akeem Littles",
+              "athlete_id": "296008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7k/akeem_littles"
+            },
+            {
+              "place": 2,
+              "athlete": "John Flores",
+              "athlete_id": "15973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7t/john_flores"
+            },
+            {
+              "place": 3,
+              "athlete": "Carlos Elizondo",
+              "athlete_id": "113140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7u/carlos_elizondo"
+            },
+            {
+              "place": 4,
+              "athlete": "Thomas Covington",
+              "athlete_id": "296009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7l/thomas_covington"
+            },
+            {
+              "place": 5,
+              "athlete": "Noah Hartford",
+              "athlete_id": "270098",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz84/noah_hartford"
+            },
+            {
+              "place": 6,
+              "athlete": "Jeremiah Johnson",
+              "athlete_id": "8752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz85/jeremiah_johnson"
+            },
+            {
+              "place": 7,
+              "athlete": "Robert Surratt",
+              "athlete_id": "296004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz71/robert_surratt"
+            },
+            {
+              "place": 8,
+              "athlete": "Justin Wheeler",
+              "athlete_id": "296000",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6u/justin_wheeler"
+            },
+            {
+              "place": 9,
+              "athlete": "Nathanael Butler",
+              "athlete_id": "296012",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7p/nathanael_butler"
+            },
+            {
+              "place": 10,
+              "athlete": "German Dijosa",
+              "athlete_id": "296018",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7y/german_dijosa"
+            },
+            {
+              "place": 11,
+              "athlete": "Josh Copeland",
+              "athlete_id": "296020",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8a/josh_copeland"
+            },
+            {
+              "place": 12,
+              "athlete": "Deveron Shephard",
+              "athlete_id": "225861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8b/deveron_shephard"
+            },
+            {
+              "place": 13,
+              "athlete": "Jonathan Hopkins",
+              "athlete_id": "285468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8c/jonathan_hopkins"
+            },
+            {
+              "place": 14,
+              "athlete": "Aaron Malcom",
+              "athlete_id": "296013",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7q/aaron_malcom"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Flores",
+              "athlete_id": "15973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7t/john_flores"
+            },
+            {
+              "place": 2,
+              "athlete": "Carlos Elizondo",
+              "athlete_id": "113140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7u/carlos_elizondo"
+            },
+            {
+              "place": 3,
+              "athlete": "Brendin Kuipers",
+              "athlete_id": "296016",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7v/brendin_kuipers"
+            },
+            {
+              "place": 4,
+              "athlete": "Timothy Fox",
+              "athlete_id": "296017",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7w/timothy_fox"
+            },
+            {
+              "place": 5,
+              "athlete": "Justin Wheeler",
+              "athlete_id": "296000",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6u/justin_wheeler"
+            },
+            {
+              "place": 6,
+              "athlete": "German Dijosa",
+              "athlete_id": "296018",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7y/german_dijosa"
+            },
+            {
+              "place": 7,
+              "athlete": "Austin Helm",
+              "athlete_id": "296019",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7z/austin_helm"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Akeem Littles",
+              "athlete_id": "296008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7k/akeem_littles"
+            },
+            {
+              "place": 2,
+              "athlete": "Thomas Covington",
+              "athlete_id": "296009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7l/thomas_covington"
+            },
+            {
+              "place": 3,
+              "athlete": "Gagan Toor",
+              "athlete_id": "296010",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7m/gagan_toor"
+            },
+            {
+              "place": 4,
+              "athlete": "Matthew Beshears",
+              "athlete_id": "296011",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7n/matthew_beshears"
+            },
+            {
+              "place": 5,
+              "athlete": "Devin Surratt",
+              "athlete_id": "296002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6x/devin_surratt"
+            },
+            {
+              "place": 6,
+              "athlete": "Nathanael Butler",
+              "athlete_id": "296012",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7p/nathanael_butler"
+            },
+            {
+              "place": 7,
+              "athlete": "Aaron Malcom",
+              "athlete_id": "296013",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7q/aaron_malcom"
+            },
+            {
+              "place": 8,
+              "athlete": "Jimmy Hayes",
+              "athlete_id": "296014",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7r/jimmy_hayes"
+            },
+            {
+              "place": 9,
+              "athlete": "Ray Stewart",
+              "athlete_id": "296015",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7s/ray_stewart"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Thomas Covington",
+              "athlete_id": "296009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7l/thomas_covington"
+            },
+            {
+              "place": 2,
+              "athlete": "Aaron Evans",
+              "athlete_id": "244650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8w/aaron_evans"
+            },
+            {
+              "place": 3,
+              "athlete": "Andrew Lee",
+              "athlete_id": "42070",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz93/andrew_lee"
+            },
+            {
+              "place": 4,
+              "athlete": "William Robinson",
+              "athlete_id": "4937",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8p/william_robinson"
+            },
+            {
+              "place": 5,
+              "athlete": "Josh Copeland",
+              "athlete_id": "296020",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8a/josh_copeland"
+            },
+            {
+              "place": 6,
+              "athlete": "Jonathan Hopkins",
+              "athlete_id": "285468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8c/jonathan_hopkins"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alejandro Puello Ogando",
+              "athlete_id": "296021",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8t/alejandro_puello_ogando"
+            },
+            {
+              "place": 2,
+              "athlete": "Thomas Covington",
+              "athlete_id": "296009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7l/thomas_covington"
+            },
+            {
+              "place": 3,
+              "athlete": "William Robinson",
+              "athlete_id": "4937",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8p/william_robinson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Timothy Fox",
+              "athlete_id": "296017",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7w/timothy_fox"
+            },
+            {
+              "place": 2,
+              "athlete": "Rodney Williams",
+              "athlete_id": "104571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8i/rodney_williams"
+            },
+            {
+              "place": 3,
+              "athlete": "Juan Frazier",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Jimmy Hayes",
+              "athlete_id": "296014",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7r/jimmy_hayes"
+            },
+            {
+              "place": 5,
+              "athlete": "Timothy Perry",
+              "athlete_id": "225864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8l/timothy_perry"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Juan Frazier",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Timothy Perry",
+              "athlete_id": "225864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8l/timothy_perry"
+            },
+            {
+              "place": 3,
+              "athlete": "Ray Stewart",
+              "athlete_id": "296015",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7s/ray_stewart"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ray Stewart",
+              "athlete_id": "296015",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7s/ray_stewart"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Flores",
+              "athlete_id": "15973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7t/john_flores"
+            },
+            {
+              "place": 2,
+              "athlete": "Carlos Elizondo",
+              "athlete_id": "113140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7u/carlos_elizondo"
+            },
+            {
+              "place": 3,
+              "athlete": "William Robinson",
+              "athlete_id": "4937",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8p/william_robinson"
+            },
+            {
+              "place": 4,
+              "athlete": "German Dijosa",
+              "athlete_id": "296018",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7y/german_dijosa"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brendin Kuipers",
+              "athlete_id": "296016",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7v/brendin_kuipers"
+            },
+            {
+              "place": 2,
+              "athlete": "Timothy Fox",
+              "athlete_id": "296017",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7w/timothy_fox"
+            },
+            {
+              "place": 3,
+              "athlete": "Justin Wheeler",
+              "athlete_id": "296000",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6u/justin_wheeler"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rashad Shaw",
+              "athlete_id": "177429",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8r/rashad_shaw"
+            },
+            {
+              "place": 2,
+              "athlete": "Akeem Littles",
+              "athlete_id": "296008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7k/akeem_littles"
+            },
+            {
+              "place": 3,
+              "athlete": "Alejandro Puello Ogando",
+              "athlete_id": "296021",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8t/alejandro_puello_ogando"
+            },
+            {
+              "place": 4,
+              "athlete": "Gagan Toor",
+              "athlete_id": "296010",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7m/gagan_toor"
+            },
+            {
+              "place": 5,
+              "athlete": "Matthew Beshears",
+              "athlete_id": "296011",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7n/matthew_beshears"
+            },
+            {
+              "place": 6,
+              "athlete": "Aaron Evans",
+              "athlete_id": "244650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8w/aaron_evans"
+            },
+            {
+              "place": 7,
+              "athlete": "Nathanael Butler",
+              "athlete_id": "296012",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7p/nathanael_butler"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Thomas Covington",
+              "athlete_id": "296009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7l/thomas_covington"
+            },
+            {
+              "place": 2,
+              "athlete": "Noah Hartford",
+              "athlete_id": "270098",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz84/noah_hartford"
+            },
+            {
+              "place": 3,
+              "athlete": "Andrew Lee",
+              "athlete_id": "42070",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz93/andrew_lee"
+            },
+            {
+              "place": 4,
+              "athlete": "Jeremiah Johnson",
+              "athlete_id": "8752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz85/jeremiah_johnson"
+            },
+            {
+              "place": 5,
+              "athlete": "Rodney Williams",
+              "athlete_id": "104571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8i/rodney_williams"
+            },
+            {
+              "place": 6,
+              "athlete": "Josh Copeland",
+              "athlete_id": "296020",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8a/josh_copeland"
+            },
+            {
+              "place": 7,
+              "athlete": "Deveron Shephard",
+              "athlete_id": "225861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz8b/deveron_shephard"
+            },
+            {
+              "place": 8,
+              "athlete": "Aaron Malcom",
+              "athlete_id": "296013",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7q/aaron_malcom"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "German Dijosa",
+              "athlete_id": "296018",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7y/german_dijosa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nathan Wohlford",
+              "athlete_id": "296005",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz75/nathan_wohlford"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Wheeler",
+              "athlete_id": "296000",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6u/justin_wheeler"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Surratt",
+              "athlete_id": "296004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz71/robert_surratt"
+            },
+            {
+              "place": 3,
+              "athlete": "Josh Feeback",
+              "athlete_id": "295998",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6q/josh_feeback"
+            },
+            {
+              "place": 4,
+              "athlete": "Chase Sikorski",
+              "athlete_id": "273164",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6f/chase_sikorski"
+            },
+            {
+              "place": 5,
+              "athlete": "Gavin Long",
+              "athlete_id": "296003",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6y/gavin_long"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nick Parks",
+              "athlete_id": "295997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6p/nick_parks"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandon Brassard",
+              "athlete_id": "295996",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6j/brandon_brassard"
+            },
+            {
+              "place": 3,
+              "athlete": "Justin Wheeler",
+              "athlete_id": "296000",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6u/justin_wheeler"
+            },
+            {
+              "place": 4,
+              "athlete": "Josh Feeback",
+              "athlete_id": "295998",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6q/josh_feeback"
+            },
+            {
+              "place": 5,
+              "athlete": "Aarav Bhattacharyya",
+              "athlete_id": "296001",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6w/aarav_bhattacharyya"
+            },
+            {
+              "place": 6,
+              "athlete": "Devin Surratt",
+              "athlete_id": "296002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6x/devin_surratt"
+            },
+            {
+              "place": 7,
+              "athlete": "Gavin Long",
+              "athlete_id": "296003",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6y/gavin_long"
+            },
+            {
+              "place": 8,
+              "athlete": "Matthew Adkins",
+              "athlete_id": "295999",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6r/matthew_adkins"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Hyde",
+              "athlete_id": "291015",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6d/joshua_hyde"
+            },
+            {
+              "place": 2,
+              "athlete": "Kenneth Marchand",
+              "athlete_id": "251849",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6e/kenneth_marchand"
+            },
+            {
+              "place": 3,
+              "athlete": "Chase Sikorski",
+              "athlete_id": "273164",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6f/chase_sikorski"
+            },
+            {
+              "place": 4,
+              "athlete": "Shaun Simons",
+              "athlete_id": "218947",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6g/shaun_simons"
+            },
+            {
+              "place": 5,
+              "athlete": "Monsour Majere",
+              "athlete_id": "294487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz5u/monsour_majere"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nate Rosen",
+              "athlete_id": "133293",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6b/nate_rosen"
+            },
+            {
+              "place": 2,
+              "athlete": "Monsour Majere",
+              "athlete_id": "294487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz5u/monsour_majere"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Winkler",
+              "athlete_id": "80843",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz62/james_winkler"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nathan Wohlford",
+              "athlete_id": "296005",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz75/nathan_wohlford"
+            },
+            {
+              "place": 2,
+              "athlete": "Darius Ramsey",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Joshua Hyde",
+              "athlete_id": "291015",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6d/joshua_hyde"
+            },
+            {
+              "place": 4,
+              "athlete": "Justin Wheeler",
+              "athlete_id": "296000",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6u/justin_wheeler"
+            },
+            {
+              "place": 5,
+              "athlete": "Nate Rosen",
+              "athlete_id": "133293",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6b/nate_rosen"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Forsyth",
+              "athlete_id": "270074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6i/matthew_forsyth"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandon Brassard",
+              "athlete_id": "295996",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6j/brandon_brassard"
+            },
+            {
+              "place": 3,
+              "athlete": "Kenneth Marchand",
+              "athlete_id": "251849",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6e/kenneth_marchand"
+            },
+            {
+              "place": 4,
+              "athlete": "Shaun Simons",
+              "athlete_id": "218947",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6g/shaun_simons"
+            },
+            {
+              "place": 5,
+              "athlete": "Monsour Majere",
+              "athlete_id": "294487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz5u/monsour_majere"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Cambria",
+              "athlete_id": "211347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz60/matt_cambria"
+            },
+            {
+              "place": 2,
+              "athlete": "Nick Parks",
+              "athlete_id": "295997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6p/nick_parks"
+            },
+            {
+              "place": 3,
+              "athlete": "Josh Feeback",
+              "athlete_id": "295998",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6q/josh_feeback"
+            },
+            {
+              "place": 4,
+              "athlete": "Matthew Adkins",
+              "athlete_id": "295999",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz6r/matthew_adkins"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zane Johnson",
+              "athlete_id": "225859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7a/zane_johnson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grace Murray",
+              "athlete_id": "296006",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7b/grace_murray"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Courtney Goss",
+              "athlete_id": "59108",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7g/courtney_goss"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grace Murray",
+              "athlete_id": "296006",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7b/grace_murray"
+            },
+            {
+              "place": 2,
+              "athlete": "Linda Lloyd",
+              "athlete_id": "296007",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7d/linda_lloyd"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Courtney Goss",
+              "athlete_id": "59108",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7g/courtney_goss"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Linda Lloyd",
+              "athlete_id": "296007",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7d/linda_lloyd"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Courtney Goss",
+              "athlete_id": "59108",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7g/courtney_goss"
+            },
+            {
+              "place": 2,
+              "athlete": "Adrien Bishoff",
+              "athlete_id": "294459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7h/adrien_bishoff"
+            },
+            {
+              "place": 3,
+              "athlete": "Linda Lloyd",
+              "athlete_id": "296007",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7d/linda_lloyd"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grace Murray",
+              "athlete_id": "296006",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pz7b/grace_murray"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zaria John-Baptiste",
+              "athlete_id": "267489",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzb0/zaria_johnbaptiste"
+            },
+            {
+              "place": 2,
+              "athlete": "A'ja Duncan",
+              "athlete_id": "296035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzaz/aja_duncan"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "A'ja Duncan",
+              "athlete_id": "296035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzaz/aja_duncan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "A'ja Duncan",
+              "athlete_id": "296035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzaz/aja_duncan"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zaria John-Baptiste",
+              "athlete_id": "267489",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzb0/zaria_johnbaptiste"
+            },
+            {
+              "place": 2,
+              "athlete": "A'ja Duncan",
+              "athlete_id": "296035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzaz/aja_duncan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Tara Allmendinger",
+              "athlete_id": "149440",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzbh/tara_allmendinger"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathryn Keller",
+              "athlete_id": "282905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzb5/kathryn_keller"
+            },
+            {
+              "place": 2,
+              "athlete": "Maritza Huerta",
+              "athlete_id": "296036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzb6/maritza_huerta"
+            },
+            {
+              "place": 3,
+              "athlete": "Allie Hinds",
+              "athlete_id": "293212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzb7/allie_hinds"
+            },
+            {
+              "place": 4,
+              "athlete": "Amanda Groce",
+              "athlete_id": "291039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzb8/amanda_groce"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Edith Andrea Herebia Rodriguez",
+              "athlete_id": "296037",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzbb/edith_andrea_herebia_rodriguez"
+            },
+            {
+              "place": 2,
+              "athlete": "Caroline Mead",
+              "athlete_id": "296038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzbc/caroline_mead"
+            },
+            {
+              "place": 3,
+              "athlete": "Maritza Huerta",
+              "athlete_id": "296036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzb6/maritza_huerta"
+            },
+            {
+              "place": 4,
+              "athlete": "Randall Joines",
+              "athlete_id": "296039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzbe/randall_joines"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tara Allmendinger",
+              "athlete_id": "149440",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzbh/tara_allmendinger"
+            },
+            {
+              "place": 2,
+              "athlete": "Krista Porter",
+              "athlete_id": "189492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzbj/krista_porter"
+            },
+            {
+              "place": 3,
+              "athlete": "Allie Hinds",
+              "athlete_id": "293212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzb7/allie_hinds"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathryn Keller",
+              "athlete_id": "282905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzb5/kathryn_keller"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Groce",
+              "athlete_id": "291039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzb8/amanda_groce"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melvaree Davis Witherspoon",
+              "athlete_id": "296040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzbq/melvaree_davis_witherspoon"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maritza Huerta",
+              "athlete_id": "296036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzb6/maritza_huerta"
+            },
+            {
+              "place": 2,
+              "athlete": "Allie Hinds",
+              "athlete_id": "293212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzb7/allie_hinds"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tara Allmendinger",
+              "athlete_id": "149440",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzbh/tara_allmendinger"
+            },
+            {
+              "place": 2,
+              "athlete": "Edith Andrea Herebia Rodriguez",
+              "athlete_id": "296037",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzbb/edith_andrea_herebia_rodriguez"
+            },
+            {
+              "place": 3,
+              "athlete": "Krista Porter",
+              "athlete_id": "189492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzbj/krista_porter"
+            },
+            {
+              "place": 4,
+              "athlete": "Kathryn Keller",
+              "athlete_id": "282905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzb5/kathryn_keller"
+            },
+            {
+              "place": 5,
+              "athlete": "Caroline Mead",
+              "athlete_id": "296038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzbc/caroline_mead"
+            },
+            {
+              "place": 6,
+              "athlete": "Randall Joines",
+              "athlete_id": "296039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_midatlantic_classic/pzbe/randall_joines"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

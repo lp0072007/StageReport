@@ -1,0 +1,1888 @@
+{
+  "id": "2026/npc_indiana_muscle",
+  "name": "NPC Indiana Muscle",
+  "date": "2026-05-16",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Brandon Hancock",
+              "athlete_id": "176468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nd/brandon_hancock"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dustin Hadley",
+              "athlete_id": "97938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4oc/dustin_hadley"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lomberto Diaz",
+              "athlete_id": "281860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4no/lomberto_diaz"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeremiah Corum",
+              "athlete_id": "281856",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ng/jeremiah_corum"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Hancock",
+              "athlete_id": "176468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nd/brandon_hancock"
+            },
+            {
+              "place": 2,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nj/preston_parris"
+            },
+            {
+              "place": 3,
+              "athlete": "Ronald Padgett",
+              "athlete_id": "103520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ne/ronald_padgett"
+            },
+            {
+              "place": 4,
+              "athlete": "Larry Chambers",
+              "athlete_id": "281858",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nl/larry_chambers"
+            },
+            {
+              "place": 5,
+              "athlete": "Jason Wheeler",
+              "athlete_id": "255264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nu/jason_wheeler"
+            },
+            {
+              "place": 6,
+              "athlete": "Kyle Hesselink",
+              "athlete_id": "281859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nn/kyle_hesselink"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Uriah Sullivan",
+              "athlete_id": "255263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4o8/uriah_sullivan"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Bell",
+              "athlete_id": "30147",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4n9/michael_bell"
+            },
+            {
+              "place": 3,
+              "athlete": "Owen Burns",
+              "athlete_id": "255265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4oa/owen_burns"
+            },
+            {
+              "place": 4,
+              "athlete": "Morgan Hauer",
+              "athlete_id": "281855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nc/morgan_hauer"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Willard Nailon",
+              "athlete_id": "112117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4o6/willard_nailon"
+            },
+            {
+              "place": 2,
+              "athlete": "David Morgan",
+              "athlete_id": "84281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4o7/david_morgan"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nj/preston_parris"
+            },
+            {
+              "place": 2,
+              "athlete": "Ronald Padgett",
+              "athlete_id": "103520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ne/ronald_padgett"
+            },
+            {
+              "place": 3,
+              "athlete": "Larry Chambers",
+              "athlete_id": "281858",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nl/larry_chambers"
+            },
+            {
+              "place": 4,
+              "athlete": "Jeremiah Corum",
+              "athlete_id": "281856",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ng/jeremiah_corum"
+            },
+            {
+              "place": 5,
+              "athlete": "Kyle Hesselink",
+              "athlete_id": "281859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nn/kyle_hesselink"
+            }
+          ]
+        },
+        {
+          "slug": "novice-middleweight",
+          "name": "novice middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Bell",
+              "athlete_id": "30147",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4n9/michael_bell"
+            },
+            {
+              "place": 2,
+              "athlete": "Moe Sutton",
+              "athlete_id": "201245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4na/moe_sutton"
+            },
+            {
+              "place": 3,
+              "athlete": "Timmy Boyd",
+              "athlete_id": "281854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nb/timmy_boyd"
+            },
+            {
+              "place": 4,
+              "athlete": "Morgan Hauer",
+              "athlete_id": "281855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nc/morgan_hauer"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Kramer",
+              "athlete_id": "201250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4o0/matthew_kramer"
+            },
+            {
+              "place": 2,
+              "athlete": "Javon Mooneyhan",
+              "athlete_id": "281862",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4o4/javon_mooneyhan"
+            },
+            {
+              "place": 3,
+              "athlete": "Arael Antonio Gonzalez",
+              "athlete_id": "230055",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4of/arael_antonio_gonzalez"
+            }
+          ]
+        },
+        {
+          "slug": "bantamweight",
+          "name": "bantamweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Javon Mooneyhan",
+              "athlete_id": "281862",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4o4/javon_mooneyhan"
+            },
+            {
+              "place": 2,
+              "athlete": "Richard De Camp",
+              "athlete_id": "201244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4o2/richard_de_camp"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Austin Kjergaard",
+              "athlete_id": "281861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nw/austin_kjergaard"
+            },
+            {
+              "place": 2,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nj/preston_parris"
+            },
+            {
+              "place": 3,
+              "athlete": "Timmy Boyd",
+              "athlete_id": "281854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nb/timmy_boyd"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Hancock",
+              "athlete_id": "176468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nd/brandon_hancock"
+            },
+            {
+              "place": 2,
+              "athlete": "Ronald Padgett",
+              "athlete_id": "103520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ne/ronald_padgett"
+            },
+            {
+              "place": 3,
+              "athlete": "Moe Sutton",
+              "athlete_id": "201245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4na/moe_sutton"
+            },
+            {
+              "place": 4,
+              "athlete": "Jeremiah Corum",
+              "athlete_id": "281856",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ng/jeremiah_corum"
+            },
+            {
+              "place": 5,
+              "athlete": "Timmy Boyd",
+              "athlete_id": "281854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nb/timmy_boyd"
+            },
+            {
+              "place": 6,
+              "athlete": "Michael Dwyer",
+              "athlete_id": "15673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ni/michael_dwyer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Dwyer",
+              "athlete_id": "15673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ni/michael_dwyer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Richard De Camp",
+              "athlete_id": "201244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4o2/richard_de_camp"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Levine",
+              "athlete_id": "114089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4o3/robert_levine"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Austin Kjergaard",
+              "athlete_id": "281861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nw/austin_kjergaard"
+            },
+            {
+              "place": 2,
+              "athlete": "Matthew Kramer",
+              "athlete_id": "201250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4o0/matthew_kramer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Dayoni Pritchett",
+              "athlete_id": "281875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pl/dayoni_pritchett"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Janette Snedecor",
+              "athlete_id": "144372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pn/janette_snedecor"
+            },
+            {
+              "place": 2,
+              "athlete": "Falon Medley",
+              "athlete_id": "281876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4po/falon_medley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Falon Medley",
+              "athlete_id": "281876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4po/falon_medley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carrie Winnecke",
+              "athlete_id": "108981",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ps/carrie_winnecke"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dayoni Pritchett",
+              "athlete_id": "281875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pl/dayoni_pritchett"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Janette Snedecor",
+              "athlete_id": "144372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pn/janette_snedecor"
+            },
+            {
+              "place": 2,
+              "athlete": "Falon Medley",
+              "athlete_id": "281876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4po/falon_medley"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Caitlin Glisson",
+              "athlete_id": "281887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rb/caitlin_glisson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angela Pluth",
+              "athlete_id": "230078",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sf/angela_pluth"
+            },
+            {
+              "place": 2,
+              "athlete": "Yariann Soto",
+              "athlete_id": "210310",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sg/yariann_soto"
+            },
+            {
+              "place": 3,
+              "athlete": "Tessa Wilson",
+              "athlete_id": "272967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ry/tessa_wilson"
+            },
+            {
+              "place": 4,
+              "athlete": "Aimee Rau",
+              "athlete_id": "281891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rf/aimee_rau"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nat Campbell",
+              "athlete_id": "281888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rc/nat_campbell"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Gries",
+              "athlete_id": "281890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4re/jessica_gries"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristin Luck",
+              "athlete_id": "251431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rm/kristin_luck"
+            },
+            {
+              "place": 4,
+              "athlete": "Josie Santel",
+              "athlete_id": "281896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rn/josie_santel"
+            },
+            {
+              "place": 5,
+              "athlete": "Anna Trevino",
+              "athlete_id": "281892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rg/anna_trevino"
+            },
+            {
+              "place": 6,
+              "athlete": "Kaitlynn Kessinger",
+              "athlete_id": "281894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ri/kaitlynn_kessinger"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caitlin Glisson",
+              "athlete_id": "281887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rb/caitlin_glisson"
+            },
+            {
+              "place": 2,
+              "athlete": "Traeston Mccutchan",
+              "athlete_id": "281889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rd/traeston_mccutchan"
+            },
+            {
+              "place": 3,
+              "athlete": "Carson Kruse",
+              "athlete_id": "281893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rh/carson_kruse"
+            },
+            {
+              "place": 4,
+              "athlete": "Jerzy Bittle",
+              "athlete_id": "281895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rj/jerzy_bittle"
+            },
+            {
+              "place": 5,
+              "athlete": "Kyla Holdren",
+              "athlete_id": "281897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4s5/kyla_holdren"
+            },
+            {
+              "place": 6,
+              "athlete": "Kara Slayback",
+              "athlete_id": "255287",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4s6/kara_slayback"
+            },
+            {
+              "place": 7,
+              "athlete": "Stefanie Brodhead",
+              "athlete_id": "238018",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4s0/stefanie_brodhead"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caitlin Glisson",
+              "athlete_id": "281887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rb/caitlin_glisson"
+            },
+            {
+              "place": 2,
+              "athlete": "Nat Campbell",
+              "athlete_id": "281888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rc/nat_campbell"
+            },
+            {
+              "place": 3,
+              "athlete": "Traeston Mccutchan",
+              "athlete_id": "281889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rd/traeston_mccutchan"
+            },
+            {
+              "place": 4,
+              "athlete": "Jessica Gries",
+              "athlete_id": "281890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4re/jessica_gries"
+            },
+            {
+              "place": 5,
+              "athlete": "Aimee Rau",
+              "athlete_id": "281891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rf/aimee_rau"
+            },
+            {
+              "place": 6,
+              "athlete": "Anna Trevino",
+              "athlete_id": "281892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rg/anna_trevino"
+            },
+            {
+              "place": 7,
+              "athlete": "Carson Kruse",
+              "athlete_id": "281893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rh/carson_kruse"
+            },
+            {
+              "place": 8,
+              "athlete": "Kaitlynn Kessinger",
+              "athlete_id": "281894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ri/kaitlynn_kessinger"
+            },
+            {
+              "place": 9,
+              "athlete": "Jerzy Bittle",
+              "athlete_id": "281895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rj/jerzy_bittle"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caitlin Glisson",
+              "athlete_id": "281887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rb/caitlin_glisson"
+            },
+            {
+              "place": 2,
+              "athlete": "Nat Campbell",
+              "athlete_id": "281888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rc/nat_campbell"
+            },
+            {
+              "place": 3,
+              "athlete": "Tessa Wilson",
+              "athlete_id": "272967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ry/tessa_wilson"
+            },
+            {
+              "place": 4,
+              "athlete": "Jennifer Maxon",
+              "athlete_id": "96633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rz/jennifer_maxon"
+            },
+            {
+              "place": 5,
+              "athlete": "Stefanie Brodhead",
+              "athlete_id": "238018",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4s0/stefanie_brodhead"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jennifer Maxon",
+              "athlete_id": "96633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rz/jennifer_maxon"
+            },
+            {
+              "place": 2,
+              "athlete": "Angela Pluth",
+              "athlete_id": "230078",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sf/angela_pluth"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aimee Rau",
+              "athlete_id": "281891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rf/aimee_rau"
+            },
+            {
+              "place": 2,
+              "athlete": "Kim Lipe",
+              "athlete_id": "170821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sk/kim_lipe"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristie Wells",
+              "athlete_id": "163825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sl/kristie_wells"
+            },
+            {
+              "place": 4,
+              "athlete": "Janet Johnson",
+              "athlete_id": "230082",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rv/janet_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kim Lipe",
+              "athlete_id": "170821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sk/kim_lipe"
+            },
+            {
+              "place": 2,
+              "athlete": "Janet Johnson",
+              "athlete_id": "230082",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rv/janet_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yariann Soto",
+              "athlete_id": "210310",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sg/yariann_soto"
+            },
+            {
+              "place": 2,
+              "athlete": "Aimee Rau",
+              "athlete_id": "281891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rf/aimee_rau"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jennifer Maxon",
+              "athlete_id": "96633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rz/jennifer_maxon"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angela Pluth",
+              "athlete_id": "230078",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sf/angela_pluth"
+            },
+            {
+              "place": 2,
+              "athlete": "Tessa Wilson",
+              "athlete_id": "272967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ry/tessa_wilson"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nat Campbell",
+              "athlete_id": "281888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rc/nat_campbell"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Gries",
+              "athlete_id": "281890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4re/jessica_gries"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristin Luck",
+              "athlete_id": "251431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rm/kristin_luck"
+            },
+            {
+              "place": 4,
+              "athlete": "Josie Santel",
+              "athlete_id": "281896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rn/josie_santel"
+            },
+            {
+              "place": 5,
+              "athlete": "Anna Trevino",
+              "athlete_id": "281892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rg/anna_trevino"
+            },
+            {
+              "place": 6,
+              "athlete": "Janet Johnson",
+              "athlete_id": "230082",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rv/janet_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caitlin Glisson",
+              "athlete_id": "281887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rb/caitlin_glisson"
+            },
+            {
+              "place": 2,
+              "athlete": "Kyla Holdren",
+              "athlete_id": "281897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4s5/kyla_holdren"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaitlynn Kessinger",
+              "athlete_id": "281894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ri/kaitlynn_kessinger"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Traeston Mccutchan",
+              "athlete_id": "281889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rd/traeston_mccutchan"
+            },
+            {
+              "place": 2,
+              "athlete": "Carson Kruse",
+              "athlete_id": "281893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rh/carson_kruse"
+            },
+            {
+              "place": 3,
+              "athlete": "Jerzy Bittle",
+              "athlete_id": "281895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4rj/jerzy_bittle"
+            },
+            {
+              "place": 4,
+              "athlete": "Kara Slayback",
+              "athlete_id": "255287",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4s6/kara_slayback"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Cole Sweetser",
+              "athlete_id": "136468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4qi/cole_sweetser"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brendan Doaks",
+              "athlete_id": "255281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4qb/brendan_doaks"
+            },
+            {
+              "place": 2,
+              "athlete": "Patrick Blocher",
+              "athlete_id": "281884",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4qc/patrick_blocher"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryce Daniels",
+              "athlete_id": "281877",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pu/bryce_daniels"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Oricchio",
+              "athlete_id": "281865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4oj/joseph_oricchio"
+            },
+            {
+              "place": 3,
+              "athlete": "Chris Black",
+              "athlete_id": "144653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q1/chris_black"
+            },
+            {
+              "place": 4,
+              "athlete": "Luke Frazier",
+              "athlete_id": "154398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q2/luke_frazier"
+            },
+            {
+              "place": 5,
+              "athlete": "Okeme Hunter",
+              "athlete_id": "281881",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q3/okeme_hunter"
+            },
+            {
+              "place": 6,
+              "athlete": "Logan Simpson",
+              "athlete_id": "176482",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q4/logan_simpson"
+            },
+            {
+              "place": 7,
+              "athlete": "Skyler Lloyd",
+              "athlete_id": "281882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q5/skyler_lloyd"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trevor Patton",
+              "athlete_id": "54552",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ql/trevor_patton"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryce Daniels",
+              "athlete_id": "281877",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pu/bryce_daniels"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Cisco",
+              "athlete_id": "281878",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pv/joseph_cisco"
+            },
+            {
+              "place": 3,
+              "athlete": "William Fulkerson",
+              "athlete_id": "281879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pw/william_fulkerson"
+            },
+            {
+              "place": 4,
+              "athlete": "Mason Mcdaniel",
+              "athlete_id": "281869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4op/mason_mcdaniel"
+            },
+            {
+              "place": 5,
+              "athlete": "Ethan Mehl",
+              "athlete_id": "281880",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4py/ethan_mehl"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cole Sweetser",
+              "athlete_id": "136468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4qi/cole_sweetser"
+            },
+            {
+              "place": 2,
+              "athlete": "Joshua Glisson",
+              "athlete_id": "230067",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4qj/joshua_glisson"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Raglin",
+              "athlete_id": "183536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4qk/michael_raglin"
+            },
+            {
+              "place": 4,
+              "athlete": "Trevor Patton",
+              "athlete_id": "54552",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ql/trevor_patton"
+            },
+            {
+              "place": 5,
+              "athlete": "Luke Frazier",
+              "athlete_id": "154398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q2/luke_frazier"
+            },
+            {
+              "place": 6,
+              "athlete": "Darby Crabtree",
+              "athlete_id": "257031",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4qn/darby_crabtree"
+            },
+            {
+              "place": 7,
+              "athlete": "Joseph Cisco",
+              "athlete_id": "281878",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pv/joseph_cisco"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "William Fulkerson",
+              "athlete_id": "281879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pw/william_fulkerson"
+            },
+            {
+              "place": 2,
+              "athlete": "Luke Frazier",
+              "athlete_id": "154398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q2/luke_frazier"
+            },
+            {
+              "place": 3,
+              "athlete": "Arael Antonio Gonzalez",
+              "athlete_id": "230055",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4of/arael_antonio_gonzalez"
+            },
+            {
+              "place": 4,
+              "athlete": "James Hubert",
+              "athlete_id": "230073",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q8/james_hubert"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeff Hagan",
+              "athlete_id": "281883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q6/jeff_hagan"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Carter",
+              "athlete_id": "47145",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q7/michael_carter"
+            },
+            {
+              "place": 3,
+              "athlete": "James Hubert",
+              "athlete_id": "230073",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q8/james_hubert"
+            },
+            {
+              "place": 4,
+              "athlete": "Daniel Kirby",
+              "athlete_id": "173183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q9/daniel_kirby"
+            },
+            {
+              "place": 5,
+              "athlete": "John Dushane",
+              "athlete_id": "281872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ot/john_dushane"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Kirby",
+              "athlete_id": "173183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q9/daniel_kirby"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brendan Doaks",
+              "athlete_id": "255281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4qb/brendan_doaks"
+            },
+            {
+              "place": 2,
+              "athlete": "Chris Black",
+              "athlete_id": "144653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q1/chris_black"
+            },
+            {
+              "place": 3,
+              "athlete": "Luke Frazier",
+              "athlete_id": "154398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q2/luke_frazier"
+            },
+            {
+              "place": 4,
+              "athlete": "Logan Simpson",
+              "athlete_id": "176482",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q4/logan_simpson"
+            },
+            {
+              "place": 5,
+              "athlete": "Patrick Blocher",
+              "athlete_id": "281884",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4qc/patrick_blocher"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cole Sweetser",
+              "athlete_id": "136468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4qi/cole_sweetser"
+            },
+            {
+              "place": 2,
+              "athlete": "Bryce Daniels",
+              "athlete_id": "281877",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pu/bryce_daniels"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Raglin",
+              "athlete_id": "183536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4qk/michael_raglin"
+            },
+            {
+              "place": 4,
+              "athlete": "William Fulkerson",
+              "athlete_id": "281879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pw/william_fulkerson"
+            },
+            {
+              "place": 5,
+              "athlete": "Okeme Hunter",
+              "athlete_id": "281881",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q3/okeme_hunter"
+            },
+            {
+              "place": 6,
+              "athlete": "Jeff Hagan",
+              "athlete_id": "281883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4q6/jeff_hagan"
+            },
+            {
+              "place": 7,
+              "athlete": "Shon Smith",
+              "athlete_id": "87970",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4qv/shon_smith"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brad Jacobs",
+              "athlete_id": "201272",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4r1/brad_jacobs"
+            },
+            {
+              "place": 2,
+              "athlete": "Caleb Gargus",
+              "athlete_id": "255278",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4r2/caleb_gargus"
+            },
+            {
+              "place": 3,
+              "athlete": "Trevor Patton",
+              "athlete_id": "54552",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ql/trevor_patton"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Roger Brodhead",
+              "athlete_id": "238004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4oy/roger_brodhead"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Kramer",
+              "athlete_id": "201250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4o0/matthew_kramer"
+            },
+            {
+              "place": 2,
+              "athlete": "David Burns",
+              "athlete_id": "281873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ph/david_burns"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Clayton Streeter",
+              "athlete_id": "281863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4og/clayton_streeter"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Oricchio",
+              "athlete_id": "281865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4oj/joseph_oricchio"
+            },
+            {
+              "place": 3,
+              "athlete": "Kurtis Anthony",
+              "athlete_id": "281867",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4om/kurtis_anthony"
+            },
+            {
+              "place": 4,
+              "athlete": "Morgan Hauer",
+              "athlete_id": "281855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nc/morgan_hauer"
+            },
+            {
+              "place": 5,
+              "athlete": "Cade Harkins",
+              "athlete_id": "281871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4os/cade_harkins"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wesley Harrison",
+              "athlete_id": "281864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4oh/wesley_harrison"
+            },
+            {
+              "place": 2,
+              "athlete": "Jamie Dowse",
+              "athlete_id": "281868",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4on/jamie_dowse"
+            },
+            {
+              "place": 3,
+              "athlete": "Owen Burns",
+              "athlete_id": "255265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4oa/owen_burns"
+            },
+            {
+              "place": 4,
+              "athlete": "Kyle Hesselink",
+              "athlete_id": "281859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nn/kyle_hesselink"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Clayton Streeter",
+              "athlete_id": "281863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4og/clayton_streeter"
+            },
+            {
+              "place": 2,
+              "athlete": "Wesley Harrison",
+              "athlete_id": "281864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4oh/wesley_harrison"
+            },
+            {
+              "place": 3,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nj/preston_parris"
+            },
+            {
+              "place": 4,
+              "athlete": "Joseph Oricchio",
+              "athlete_id": "281865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4oj/joseph_oricchio"
+            },
+            {
+              "place": 5,
+              "athlete": "Michael Bell",
+              "athlete_id": "30147",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4n9/michael_bell"
+            },
+            {
+              "place": 6,
+              "athlete": "Remington Litton",
+              "athlete_id": "281866",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ol/remington_litton"
+            },
+            {
+              "place": 7,
+              "athlete": "Kurtis Anthony",
+              "athlete_id": "281867",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4om/kurtis_anthony"
+            },
+            {
+              "place": 8,
+              "athlete": "Jamie Dowse",
+              "athlete_id": "281868",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4on/jamie_dowse"
+            },
+            {
+              "place": 9,
+              "athlete": "Morgan Hauer",
+              "athlete_id": "281855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nc/morgan_hauer"
+            },
+            {
+              "place": 10,
+              "athlete": "Mason Mcdaniel",
+              "athlete_id": "281869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4op/mason_mcdaniel"
+            },
+            {
+              "place": 11,
+              "athlete": "Kyle Hesselink",
+              "athlete_id": "281859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nn/kyle_hesselink"
+            },
+            {
+              "place": 12,
+              "athlete": "Robert Henderson",
+              "athlete_id": "281870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4or/robert_henderson"
+            },
+            {
+              "place": 13,
+              "athlete": "Cade Harkins",
+              "athlete_id": "281871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4os/cade_harkins"
+            },
+            {
+              "place": 14,
+              "athlete": "John Dushane",
+              "athlete_id": "281872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ot/john_dushane"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nj/preston_parris"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Dushane",
+              "athlete_id": "281872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ot/john_dushane"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Bell",
+              "athlete_id": "30147",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4n9/michael_bell"
+            },
+            {
+              "place": 2,
+              "athlete": "Matthew Kramer",
+              "athlete_id": "201250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4o0/matthew_kramer"
+            },
+            {
+              "place": 3,
+              "athlete": "Willard Nailon",
+              "athlete_id": "112117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4o6/willard_nailon"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nj/preston_parris"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Oricchio",
+              "athlete_id": "281865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4oj/joseph_oricchio"
+            },
+            {
+              "place": 3,
+              "athlete": "Kurtis Anthony",
+              "athlete_id": "281867",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4om/kurtis_anthony"
+            },
+            {
+              "place": 4,
+              "athlete": "Morgan Hauer",
+              "athlete_id": "281855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nc/morgan_hauer"
+            },
+            {
+              "place": 5,
+              "athlete": "Robert Henderson",
+              "athlete_id": "281870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4or/robert_henderson"
+            },
+            {
+              "place": 6,
+              "athlete": "Cade Harkins",
+              "athlete_id": "281871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4os/cade_harkins"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Roger Brodhead",
+              "athlete_id": "238004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4oy/roger_brodhead"
+            },
+            {
+              "place": 2,
+              "athlete": "Jason Wheeler",
+              "athlete_id": "255264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nu/jason_wheeler"
+            },
+            {
+              "place": 3,
+              "athlete": "Kyle Hesselink",
+              "athlete_id": "281859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4nn/kyle_hesselink"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julie Deel",
+              "athlete_id": "281874",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pj/julie_deel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julie Deel",
+              "athlete_id": "281874",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pj/julie_deel"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dayoni Pritchett",
+              "athlete_id": "281875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pl/dayoni_pritchett"
+            },
+            {
+              "place": 2,
+              "athlete": "Julie Deel",
+              "athlete_id": "281874",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4pj/julie_deel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Cody Mcdonald",
+              "athlete_id": "230334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ra/cody_mcdonald"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dubraska Peraza",
+              "athlete_id": "281885",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4r5/dubraska_peraza"
+            },
+            {
+              "place": 2,
+              "athlete": "Maria Zarco",
+              "athlete_id": "281886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4r6/maria_zarco"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Zarco",
+              "athlete_id": "281886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4r6/maria_zarco"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dubraska Peraza",
+              "athlete_id": "281885",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4r5/dubraska_peraza"
+            },
+            {
+              "place": 2,
+              "athlete": "Maria Zarco",
+              "athlete_id": "281886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4r6/maria_zarco"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cody Mcdonald",
+              "athlete_id": "230334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4ra/cody_mcdonald"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Shara Coffman",
+              "athlete_id": "281902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4t8/shara_coffman"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shara Coffman",
+              "athlete_id": "281902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4t8/shara_coffman"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Besharah",
+              "athlete_id": "281898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sw/amanda_besharah"
+            },
+            {
+              "place": 3,
+              "athlete": "Jessica Eberhardt",
+              "athlete_id": "199020",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sz/jessica_eberhardt"
+            },
+            {
+              "place": 4,
+              "athlete": "Holly Jenkins",
+              "athlete_id": "257044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4tb/holly_jenkins"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sara Shelton",
+              "athlete_id": "281899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sx/sara_shelton"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Besharah",
+              "athlete_id": "281898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sw/amanda_besharah"
+            },
+            {
+              "place": 2,
+              "athlete": "Sara Shelton",
+              "athlete_id": "281899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sx/sara_shelton"
+            },
+            {
+              "place": 3,
+              "athlete": "Shannon Onstott",
+              "athlete_id": "281900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sy/shannon_onstott"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Besharah",
+              "athlete_id": "281898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sw/amanda_besharah"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sara Shelton",
+              "athlete_id": "281899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sx/sara_shelton"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Eberhardt",
+              "athlete_id": "199020",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sz/jessica_eberhardt"
+            },
+            {
+              "place": 3,
+              "athlete": "Amy Wyland",
+              "athlete_id": "281901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4t6/amy_wyland"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Eberhardt",
+              "athlete_id": "199020",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sz/jessica_eberhardt"
+            },
+            {
+              "place": 2,
+              "athlete": "Shannon Onstott",
+              "athlete_id": "281900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sy/shannon_onstott"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shara Coffman",
+              "athlete_id": "281902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4t8/shara_coffman"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Besharah",
+              "athlete_id": "281898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sw/amanda_besharah"
+            },
+            {
+              "place": 2,
+              "athlete": "Shannon Onstott",
+              "athlete_id": "281900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sy/shannon_onstott"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Eberhardt",
+              "athlete_id": "199020",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sz/jessica_eberhardt"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sara Shelton",
+              "athlete_id": "281899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indiana_muscle/o4sx/sara_shelton"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

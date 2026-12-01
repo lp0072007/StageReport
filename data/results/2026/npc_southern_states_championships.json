@@ -1,0 +1,1942 @@
+{
+  "id": "2026/npc_southern_states_championships",
+  "name": "NPC Southern States Championships",
+  "date": "2026-07-11",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Chad Todaro",
+              "athlete_id": "24914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov82/chad_todaro"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chad Todaro",
+              "athlete_id": "24914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov82/chad_todaro"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyrone Hayes",
+              "athlete_id": "157104",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov83/tyrone_hayes"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Lagunas",
+              "athlete_id": "123341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7e/eric_lagunas"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Rangel",
+              "athlete_id": "135924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7j/joseph_rangel"
+            },
+            {
+              "place": 3,
+              "athlete": "Terry Harrelson",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joel Mitzzaravicci",
+              "athlete_id": "192071",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7q/joel_mitzzaravicci"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Schooley",
+              "athlete_id": "245703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7h/robert_schooley"
+            },
+            {
+              "place": 3,
+              "athlete": "Edward Figueroa",
+              "athlete_id": "47713",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7u/edward_figueroa"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Diaz",
+              "athlete_id": "106686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov80/joseph_diaz"
+            },
+            {
+              "place": 2,
+              "athlete": "Alejandro Benitez Mendez",
+              "athlete_id": "287752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7g/alejandro_benitez_mendez"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joe Sawyer",
+              "athlete_id": "189130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7p/joe_sawyer"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Lagunas",
+              "athlete_id": "123341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7e/eric_lagunas"
+            }
+          ]
+        },
+        {
+          "slug": "bantamweight",
+          "name": "bantamweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darryl Stein",
+              "athlete_id": "287754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7m/darryl_stein"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Lagunas",
+              "athlete_id": "123341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7e/eric_lagunas"
+            },
+            {
+              "place": 2,
+              "athlete": "Alejandro Benitez Mendez",
+              "athlete_id": "287752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7g/alejandro_benitez_mendez"
+            },
+            {
+              "place": 3,
+              "athlete": "Robert Schooley",
+              "athlete_id": "245703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7h/robert_schooley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Rangel",
+              "athlete_id": "135924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7j/joseph_rangel"
+            },
+            {
+              "place": 2,
+              "athlete": "Alejandro Benitez Mendez",
+              "athlete_id": "287752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7g/alejandro_benitez_mendez"
+            },
+            {
+              "place": 3,
+              "athlete": "Robert Schooley",
+              "athlete_id": "245703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7h/robert_schooley"
+            },
+            {
+              "place": 4,
+              "athlete": "Edward Figueroa",
+              "athlete_id": "47713",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7u/edward_figueroa"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joe Sawyer",
+              "athlete_id": "189130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7p/joe_sawyer"
+            },
+            {
+              "place": 2,
+              "athlete": "Joel Mitzzaravicci",
+              "athlete_id": "192071",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7q/joel_mitzzaravicci"
+            },
+            {
+              "place": 3,
+              "athlete": "Robert Schooley",
+              "athlete_id": "245703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7h/robert_schooley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darryl Stein",
+              "athlete_id": "287754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7m/darryl_stein"
+            },
+            {
+              "place": 2,
+              "athlete": "David Arthur Weinstock",
+              "athlete_id": "206676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7l/david_arthur_weinstock"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Arthur Weinstock",
+              "athlete_id": "206676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7l/david_arthur_weinstock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Danielle Foote",
+              "athlete_id": "161755",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovao/danielle_foote"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leah Heinzelmann",
+              "athlete_id": "287766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovaf/leah_heinzelmann"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristen Elfers",
+              "athlete_id": "255958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovai/kristen_elfers"
+            },
+            {
+              "place": 3,
+              "athlete": "Shayna Fetes",
+              "athlete_id": "287767",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovag/shayna_fetes"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leah Heinzelmann",
+              "athlete_id": "287766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovaf/leah_heinzelmann"
+            },
+            {
+              "place": 2,
+              "athlete": "Shayna Fetes",
+              "athlete_id": "287767",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovag/shayna_fetes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kim Cook",
+              "athlete_id": "237228",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovam/kim_cook"
+            },
+            {
+              "place": 2,
+              "athlete": "Gloria Quintero",
+              "athlete_id": "287768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/oval/gloria_quintero"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kristen Elfers",
+              "athlete_id": "255958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovai/kristen_elfers"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gloria Quintero",
+              "athlete_id": "287768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/oval/gloria_quintero"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danielle Foote",
+              "athlete_id": "161755",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovao/danielle_foote"
+            },
+            {
+              "place": 2,
+              "athlete": "Gloria Quintero",
+              "athlete_id": "287768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/oval/gloria_quintero"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kristen Elfers",
+              "athlete_id": "255958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovai/kristen_elfers"
+            },
+            {
+              "place": 2,
+              "athlete": "Shayna Fetes",
+              "athlete_id": "287767",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovag/shayna_fetes"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kim Cook",
+              "athlete_id": "237228",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovam/kim_cook"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leah Heinzelmann",
+              "athlete_id": "287766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovaf/leah_heinzelmann"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Madison Atwell",
+              "athlete_id": "270865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovci/madison_atwell"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brenna Callahan",
+              "athlete_id": "287783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcc/brenna_callahan"
+            },
+            {
+              "place": 2,
+              "athlete": "Ana Delima",
+              "athlete_id": "287789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcx/ana_delima"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Atwell",
+              "athlete_id": "270865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovci/madison_atwell"
+            },
+            {
+              "place": 2,
+              "athlete": "Jairelys Rodriguez",
+              "athlete_id": "235778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcj/jairelys_rodriguez"
+            },
+            {
+              "place": 3,
+              "athlete": "Gigi Sutherland",
+              "athlete_id": "287781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovca/gigi_sutherland"
+            },
+            {
+              "place": 4,
+              "athlete": "Danielle Dittmeier",
+              "athlete_id": "278445",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcl/danielle_dittmeier"
+            },
+            {
+              "place": 5,
+              "athlete": "Jessica Gustafson",
+              "athlete_id": "287784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcd/jessica_gustafson"
+            },
+            {
+              "place": 6,
+              "athlete": "Beatriz Valle",
+              "athlete_id": "287785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovce/beatriz_valle"
+            },
+            {
+              "place": 7,
+              "athlete": "Jamilah Hickman",
+              "athlete_id": "287786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcf/jamilah_hickman"
+            },
+            {
+              "place": 8,
+              "athlete": "Maria Balderacchi",
+              "athlete_id": "287787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcg/maria_balderacchi"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gigi Sutherland",
+              "athlete_id": "287781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovca/gigi_sutherland"
+            },
+            {
+              "place": 2,
+              "athlete": "Elle Osborne",
+              "athlete_id": "287782",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcb/elle_osborne"
+            },
+            {
+              "place": 3,
+              "athlete": "Brenna Callahan",
+              "athlete_id": "287783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcc/brenna_callahan"
+            },
+            {
+              "place": 4,
+              "athlete": "Jessica Gustafson",
+              "athlete_id": "287784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcd/jessica_gustafson"
+            },
+            {
+              "place": 5,
+              "athlete": "Beatriz Valle",
+              "athlete_id": "287785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovce/beatriz_valle"
+            },
+            {
+              "place": 6,
+              "athlete": "Jamilah Hickman",
+              "athlete_id": "287786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcf/jamilah_hickman"
+            },
+            {
+              "place": 7,
+              "athlete": "Maria Balderacchi",
+              "athlete_id": "287787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcg/maria_balderacchi"
+            },
+            {
+              "place": 8,
+              "athlete": "Azhuh Asia Ponte",
+              "athlete_id": "287788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovch/azhuh_asia_ponte"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephie Bruno",
+              "athlete_id": "265716",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcy/stephie_bruno"
+            },
+            {
+              "place": 2,
+              "athlete": "Brenna Callahan",
+              "athlete_id": "287783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcc/brenna_callahan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephie Bruno",
+              "athlete_id": "265716",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcy/stephie_bruno"
+            },
+            {
+              "place": 2,
+              "athlete": "Brenna Callahan",
+              "athlete_id": "287783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcc/brenna_callahan"
+            },
+            {
+              "place": 3,
+              "athlete": "Kathleen Prieto",
+              "athlete_id": "167772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovd0/kathleen_prieto"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martibexis Gill",
+              "athlete_id": "177097",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovd5/martibexis_gill"
+            },
+            {
+              "place": 2,
+              "athlete": "Kathleen Prieto",
+              "athlete_id": "167772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovd0/kathleen_prieto"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martibexis Gill",
+              "athlete_id": "177097",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovd5/martibexis_gill"
+            },
+            {
+              "place": 2,
+              "athlete": "Kathleen Prieto",
+              "athlete_id": "167772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovd0/kathleen_prieto"
+            },
+            {
+              "place": 3,
+              "athlete": "Lisa Kaplan",
+              "athlete_id": "245054",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovd7/lisa_kaplan"
+            },
+            {
+              "place": 4,
+              "athlete": "Carolina Cordoba",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Kaplan",
+              "athlete_id": "245054",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovd7/lisa_kaplan"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elle Osborne",
+              "athlete_id": "287782",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcb/elle_osborne"
+            },
+            {
+              "place": 2,
+              "athlete": "Brenna Callahan",
+              "athlete_id": "287783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcc/brenna_callahan"
+            },
+            {
+              "place": 3,
+              "athlete": "Martibexis Gill",
+              "athlete_id": "177097",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovd5/martibexis_gill"
+            },
+            {
+              "place": 4,
+              "athlete": "Azhuh Asia Ponte",
+              "athlete_id": "287788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovch/azhuh_asia_ponte"
+            },
+            {
+              "place": 5,
+              "athlete": "Lisa Kaplan",
+              "athlete_id": "245054",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovd7/lisa_kaplan"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephie Bruno",
+              "athlete_id": "265716",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcy/stephie_bruno"
+            },
+            {
+              "place": 2,
+              "athlete": "Ana Delima",
+              "athlete_id": "287789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcx/ana_delima"
+            },
+            {
+              "place": 3,
+              "athlete": "Carolina Cordoba",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Atwell",
+              "athlete_id": "270865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovci/madison_atwell"
+            },
+            {
+              "place": 2,
+              "athlete": "Jairelys Rodriguez",
+              "athlete_id": "235778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcj/jairelys_rodriguez"
+            },
+            {
+              "place": 3,
+              "athlete": "Danielle Dittmeier",
+              "athlete_id": "278445",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcl/danielle_dittmeier"
+            },
+            {
+              "place": 4,
+              "athlete": "Beatriz Valle",
+              "athlete_id": "287785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovce/beatriz_valle"
+            },
+            {
+              "place": 5,
+              "athlete": "Jamilah Hickman",
+              "athlete_id": "287786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcf/jamilah_hickman"
+            },
+            {
+              "place": 6,
+              "athlete": "Maria Balderacchi",
+              "athlete_id": "287787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcg/maria_balderacchi"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gigi Sutherland",
+              "athlete_id": "287781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovca/gigi_sutherland"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Gustafson",
+              "athlete_id": "287784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcd/jessica_gustafson"
+            },
+            {
+              "place": 3,
+              "athlete": "Kathleen Prieto",
+              "athlete_id": "167772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovd0/kathleen_prieto"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Gustafson",
+              "athlete_id": "287784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcd/jessica_gustafson"
+            },
+            {
+              "place": 2,
+              "athlete": "Ana Delima",
+              "athlete_id": "287789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcx/ana_delima"
+            },
+            {
+              "place": 3,
+              "athlete": "Jamilah Hickman",
+              "athlete_id": "287786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcf/jamilah_hickman"
+            },
+            {
+              "place": 4,
+              "athlete": "Azhuh Asia Ponte",
+              "athlete_id": "287788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovch/azhuh_asia_ponte"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamilah Hickman",
+              "athlete_id": "287786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovcf/jamilah_hickman"
+            },
+            {
+              "place": 2,
+              "athlete": "Azhuh Asia Ponte",
+              "athlete_id": "287788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovch/azhuh_asia_ponte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lucas Rodriguez",
+              "athlete_id": "103101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ova9/lucas_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nick Santivasci",
+              "athlete_id": "287761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov96/nick_santivasci"
+            },
+            {
+              "place": 2,
+              "athlete": "Nelson Hernandez",
+              "athlete_id": "220659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9r/nelson_hernandez"
+            },
+            {
+              "place": 3,
+              "athlete": "Minas Zacharia",
+              "athlete_id": "287757",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8q/minas_zacharia"
+            },
+            {
+              "place": 4,
+              "athlete": "Timothy Wright",
+              "athlete_id": "94838",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov89/timothy_wright"
+            },
+            {
+              "place": 5,
+              "athlete": "Pierrot Massenat",
+              "athlete_id": "287759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov92/pierrot_massenat"
+            },
+            {
+              "place": 6,
+              "athlete": "Michael Hughes",
+              "athlete_id": "282658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9i/michael_hughes"
+            },
+            {
+              "place": 7,
+              "athlete": "Nicolas Maggi",
+              "athlete_id": "287765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9w/nicolas_maggi"
+            },
+            {
+              "place": 8,
+              "athlete": "Kyle Collins",
+              "athlete_id": "254760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9x/kyle_collins"
+            },
+            {
+              "place": 9,
+              "athlete": "Kendal Smith",
+              "athlete_id": "246676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8b/kendal_smith"
+            },
+            {
+              "place": 10,
+              "athlete": "Antoine Comissiong",
+              "athlete_id": "287763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9c/antoine_comissiong"
+            },
+            {
+              "place": 11,
+              "athlete": "Vincenzo Zurlo",
+              "athlete_id": "287760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov95/vincenzo_zurlo"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nick Santivasci",
+              "athlete_id": "287761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov96/nick_santivasci"
+            },
+            {
+              "place": 2,
+              "athlete": "Arnold Jimenez",
+              "athlete_id": "287762",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov97/arnold_jimenez"
+            },
+            {
+              "place": 3,
+              "athlete": "Kendal Smith",
+              "athlete_id": "246676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8b/kendal_smith"
+            },
+            {
+              "place": 4,
+              "athlete": "Adriano Cristovao",
+              "athlete_id": "287755",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8c/adriano_cristovao"
+            },
+            {
+              "place": 5,
+              "athlete": "Manuel Marquez",
+              "athlete_id": "224505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9a/manuel_marquez"
+            },
+            {
+              "place": 6,
+              "athlete": "Seanan Byrnes",
+              "athlete_id": "287756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8e/seanan_byrnes"
+            },
+            {
+              "place": 7,
+              "athlete": "Antoine Comissiong",
+              "athlete_id": "287763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9c/antoine_comissiong"
+            },
+            {
+              "place": 8,
+              "athlete": "Vincenzo Zurlo",
+              "athlete_id": "287760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov95/vincenzo_zurlo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Diego Cevallos-Garzon",
+              "athlete_id": "152484",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9g/diego_cevallosgarzon"
+            },
+            {
+              "place": 2,
+              "athlete": "Timothy Wright",
+              "athlete_id": "94838",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov89/timothy_wright"
+            },
+            {
+              "place": 3,
+              "athlete": "Adriano Cristovao",
+              "athlete_id": "287755",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8c/adriano_cristovao"
+            },
+            {
+              "place": 4,
+              "athlete": "Christopher Padron",
+              "athlete_id": "222202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9p/christopher_padron"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pierrot Massenat",
+              "athlete_id": "287759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov92/pierrot_massenat"
+            },
+            {
+              "place": 2,
+              "athlete": "Mau Jackson",
+              "athlete_id": "27212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov93/mau_jackson"
+            },
+            {
+              "place": 3,
+              "athlete": "Edward Figueroa",
+              "athlete_id": "47713",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7u/edward_figueroa"
+            },
+            {
+              "place": 4,
+              "athlete": "Vincenzo Zurlo",
+              "athlete_id": "287760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov95/vincenzo_zurlo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Richard Morrison",
+              "athlete_id": "144838",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov86/richard_morrison"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nelson Hernandez",
+              "athlete_id": "220659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9r/nelson_hernandez"
+            },
+            {
+              "place": 2,
+              "athlete": "Kendal Smith",
+              "athlete_id": "246676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8b/kendal_smith"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Timothy Wright",
+              "athlete_id": "94838",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov89/timothy_wright"
+            },
+            {
+              "place": 2,
+              "athlete": "Pierrot Massenat",
+              "athlete_id": "287759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov92/pierrot_massenat"
+            },
+            {
+              "place": 3,
+              "athlete": "Angelo Sorrenti",
+              "athlete_id": "282652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8t/angelo_sorrenti"
+            },
+            {
+              "place": 4,
+              "athlete": "Vincenzo Zurlo",
+              "athlete_id": "287760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov95/vincenzo_zurlo"
+            },
+            {
+              "place": 5,
+              "athlete": "Christopher Padron",
+              "athlete_id": "222202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9p/christopher_padron"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lucas Rodriguez",
+              "athlete_id": "103101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ova9/lucas_rodriguez"
+            },
+            {
+              "place": 2,
+              "athlete": "Minas Zacharia",
+              "athlete_id": "287757",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8q/minas_zacharia"
+            },
+            {
+              "place": 3,
+              "athlete": "Christian Segovia",
+              "athlete_id": "282655",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovab/christian_segovia"
+            },
+            {
+              "place": 4,
+              "athlete": "Arnold Jimenez",
+              "athlete_id": "287762",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov97/arnold_jimenez"
+            },
+            {
+              "place": 5,
+              "athlete": "Nicolas Maggi",
+              "athlete_id": "287765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9w/nicolas_maggi"
+            },
+            {
+              "place": 6,
+              "athlete": "Kyle Collins",
+              "athlete_id": "254760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9x/kyle_collins"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Clement Oneal",
+              "athlete_id": "287764",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9f/clement_oneal"
+            },
+            {
+              "place": 2,
+              "athlete": "Diego Cevallos-Garzon",
+              "athlete_id": "152484",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9g/diego_cevallosgarzon"
+            },
+            {
+              "place": 3,
+              "athlete": "Nick Santivasci",
+              "athlete_id": "287761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov96/nick_santivasci"
+            },
+            {
+              "place": 4,
+              "athlete": "Michael Hughes",
+              "athlete_id": "282658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9i/michael_hughes"
+            },
+            {
+              "place": 5,
+              "athlete": "Manuel Marquez",
+              "athlete_id": "224505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9a/manuel_marquez"
+            },
+            {
+              "place": 6,
+              "athlete": "Seanan Byrnes",
+              "athlete_id": "287756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8e/seanan_byrnes"
+            },
+            {
+              "place": 7,
+              "athlete": "Antoine Comissiong",
+              "athlete_id": "287763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov9c/antoine_comissiong"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Seanan Byrnes",
+              "athlete_id": "287756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8e/seanan_byrnes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Joshua Tyler Freeman",
+              "athlete_id": "64973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8m/joshua_tyler_freeman"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Timothy Wright",
+              "athlete_id": "94838",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov89/timothy_wright"
+            },
+            {
+              "place": 2,
+              "athlete": "Guillermo Hernandez",
+              "athlete_id": "74069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8k/guillermo_hernandez"
+            },
+            {
+              "place": 3,
+              "athlete": "Minas Zacharia",
+              "athlete_id": "287757",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8q/minas_zacharia"
+            },
+            {
+              "place": 4,
+              "athlete": "Anthony Dearce",
+              "athlete_id": "188329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8h/anthony_dearce"
+            },
+            {
+              "place": 5,
+              "athlete": "Kendal Smith",
+              "athlete_id": "246676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8b/kendal_smith"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adriano Cristovao",
+              "athlete_id": "287755",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8c/adriano_cristovao"
+            },
+            {
+              "place": 2,
+              "athlete": "Kendal Smith",
+              "athlete_id": "246676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8b/kendal_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Seanan Byrnes",
+              "athlete_id": "287756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8e/seanan_byrnes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Timothy Wright",
+              "athlete_id": "94838",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov89/timothy_wright"
+            },
+            {
+              "place": 2,
+              "athlete": "Guillermo Hernandez",
+              "athlete_id": "74069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8k/guillermo_hernandez"
+            },
+            {
+              "place": 3,
+              "athlete": "Adriano Cristovao",
+              "athlete_id": "287755",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8c/adriano_cristovao"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lorenzo Donastorg",
+              "athlete_id": "63700",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8s/lorenzo_donastorg"
+            },
+            {
+              "place": 2,
+              "athlete": "Anthony Dearce",
+              "athlete_id": "188329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8h/anthony_dearce"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Arthur Tamasi",
+              "athlete_id": "279571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov85/arthur_tamasi"
+            },
+            {
+              "place": 2,
+              "athlete": "Richard Morrison",
+              "athlete_id": "144838",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov86/richard_morrison"
+            },
+            {
+              "place": 3,
+              "athlete": "Darryl Stein",
+              "athlete_id": "287754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7m/darryl_stein"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darryl Stein",
+              "athlete_id": "287754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov7m/darryl_stein"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Noah Andrews",
+              "athlete_id": "284707",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov88/noah_andrews"
+            },
+            {
+              "place": 2,
+              "athlete": "Timothy Wright",
+              "athlete_id": "94838",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov89/timothy_wright"
+            },
+            {
+              "place": 3,
+              "athlete": "Joseph Diaz",
+              "athlete_id": "106686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov80/joseph_diaz"
+            },
+            {
+              "place": 4,
+              "athlete": "Kendal Smith",
+              "athlete_id": "246676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8b/kendal_smith"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Tyler Freeman",
+              "athlete_id": "64973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8m/joshua_tyler_freeman"
+            },
+            {
+              "place": 2,
+              "athlete": "Marcos Alvarez",
+              "athlete_id": "117212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8n/marcos_alvarez"
+            },
+            {
+              "place": 3,
+              "athlete": "Guillermo Hernandez",
+              "athlete_id": "74069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8k/guillermo_hernandez"
+            },
+            {
+              "place": 4,
+              "athlete": "Arthur Tamasi",
+              "athlete_id": "279571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov85/arthur_tamasi"
+            },
+            {
+              "place": 5,
+              "athlete": "Minas Zacharia",
+              "athlete_id": "287757",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8q/minas_zacharia"
+            },
+            {
+              "place": 6,
+              "athlete": "Adriano Cristovao",
+              "athlete_id": "287755",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8c/adriano_cristovao"
+            },
+            {
+              "place": 7,
+              "athlete": "Lorenzo Donastorg",
+              "athlete_id": "63700",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8s/lorenzo_donastorg"
+            },
+            {
+              "place": 8,
+              "athlete": "Angelo Sorrenti",
+              "athlete_id": "282652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8t/angelo_sorrenti"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Richard Morrison",
+              "athlete_id": "144838",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov86/richard_morrison"
+            },
+            {
+              "place": 2,
+              "athlete": "Anthony Dearce",
+              "athlete_id": "188329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8h/anthony_dearce"
+            },
+            {
+              "place": 3,
+              "athlete": "Seanan Byrnes",
+              "athlete_id": "287756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8e/seanan_byrnes"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicholas Schubach",
+              "athlete_id": "287758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov91/nicholas_schubach"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Seanan Byrnes",
+              "athlete_id": "287756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ov8e/seanan_byrnes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Sara Travers",
+              "athlete_id": "287771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovaw/sara_travers"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sara Travers",
+              "athlete_id": "287771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovaw/sara_travers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Angelica Del Rosario",
+              "athlete_id": "287769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovau/angelica_del_rosario"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelica Del Rosario",
+              "athlete_id": "287769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovau/angelica_del_rosario"
+            },
+            {
+              "place": 2,
+              "athlete": "Sara Travers",
+              "athlete_id": "287771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovaw/sara_travers"
+            },
+            {
+              "place": 3,
+              "athlete": "Amy Madrigal",
+              "athlete_id": "287772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovax/amy_madrigal"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelica Del Rosario",
+              "athlete_id": "287769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovau/angelica_del_rosario"
+            },
+            {
+              "place": 2,
+              "athlete": "Valerie Edwards",
+              "athlete_id": "287770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovav/valerie_edwards"
+            },
+            {
+              "place": 3,
+              "athlete": "Sara Travers",
+              "athlete_id": "287771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovaw/sara_travers"
+            },
+            {
+              "place": 4,
+              "athlete": "Amy Madrigal",
+              "athlete_id": "287772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovax/amy_madrigal"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Valerie Edwards",
+              "athlete_id": "287770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovav/valerie_edwards"
+            },
+            {
+              "place": 2,
+              "athlete": "Amy Madrigal",
+              "athlete_id": "287772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovax/amy_madrigal"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelica Del Rosario",
+              "athlete_id": "287769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovau/angelica_del_rosario"
+            },
+            {
+              "place": 2,
+              "athlete": "Valerie Edwards",
+              "athlete_id": "287770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovav/valerie_edwards"
+            },
+            {
+              "place": 3,
+              "athlete": "Sara Travers",
+              "athlete_id": "287771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovaw/sara_travers"
+            },
+            {
+              "place": 4,
+              "athlete": "Amy Madrigal",
+              "athlete_id": "287772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovax/amy_madrigal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ashley Darling",
+              "athlete_id": "287773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovb8/ashley_darling"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashley Darling",
+              "athlete_id": "287773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovb8/ashley_darling"
+            },
+            {
+              "place": 2,
+              "athlete": "Paulette Logrono",
+              "athlete_id": "287774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovb9/paulette_logrono"
+            },
+            {
+              "place": 3,
+              "athlete": "Lauren Hickey",
+              "athlete_id": "153516",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbi/lauren_hickey"
+            },
+            {
+              "place": 4,
+              "athlete": "Eve Brock",
+              "athlete_id": "139640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbj/eve_brock"
+            },
+            {
+              "place": 5,
+              "athlete": "Tia Korbe",
+              "athlete_id": "287779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbe/tia_korbe"
+            },
+            {
+              "place": 6,
+              "athlete": "Silvia Romero",
+              "athlete_id": "99968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbl/silvia_romero"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashley Darling",
+              "athlete_id": "287773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovb8/ashley_darling"
+            },
+            {
+              "place": 2,
+              "athlete": "Paulette Logrono",
+              "athlete_id": "287774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovb9/paulette_logrono"
+            },
+            {
+              "place": 3,
+              "athlete": "Jaylene Guerra",
+              "athlete_id": "287775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovba/jaylene_guerra"
+            },
+            {
+              "place": 4,
+              "athlete": "Samelis Sanz",
+              "athlete_id": "287776",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbb/samelis_sanz"
+            },
+            {
+              "place": 5,
+              "athlete": "Darliesha Tamasi",
+              "athlete_id": "287777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbc/darliesha_tamasi"
+            },
+            {
+              "place": 6,
+              "athlete": "Caroline Muchenje",
+              "athlete_id": "287778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbd/caroline_muchenje"
+            },
+            {
+              "place": 7,
+              "athlete": "Tia Korbe",
+              "athlete_id": "287779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbe/tia_korbe"
+            },
+            {
+              "place": 8,
+              "athlete": "Juliet Harrington",
+              "athlete_id": "287780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbf/juliet_harrington"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eve Brock",
+              "athlete_id": "139640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbj/eve_brock"
+            },
+            {
+              "place": 2,
+              "athlete": "Caroline Muchenje",
+              "athlete_id": "287778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbd/caroline_muchenje"
+            },
+            {
+              "place": 3,
+              "athlete": "Silvia Romero",
+              "athlete_id": "99968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbl/silvia_romero"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darliesha Tamasi",
+              "athlete_id": "287777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbc/darliesha_tamasi"
+            },
+            {
+              "place": 2,
+              "athlete": "Eve Brock",
+              "athlete_id": "139640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbj/eve_brock"
+            },
+            {
+              "place": 3,
+              "athlete": "Caroline Muchenje",
+              "athlete_id": "287778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbd/caroline_muchenje"
+            },
+            {
+              "place": 4,
+              "athlete": "Silvia Romero",
+              "athlete_id": "99968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbl/silvia_romero"
+            },
+            {
+              "place": 5,
+              "athlete": "Tracy Morrison",
+              "athlete_id": "118336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbx/tracy_morrison"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Silvia Romero",
+              "athlete_id": "99968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbl/silvia_romero"
+            },
+            {
+              "place": 2,
+              "athlete": "Juliet Harrington",
+              "athlete_id": "287780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbf/juliet_harrington"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darliesha Tamasi",
+              "athlete_id": "287777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbc/darliesha_tamasi"
+            },
+            {
+              "place": 2,
+              "athlete": "Caroline Muchenje",
+              "athlete_id": "287778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbd/caroline_muchenje"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jaylene Guerra",
+              "athlete_id": "287775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovba/jaylene_guerra"
+            },
+            {
+              "place": 2,
+              "athlete": "Lauren Hickey",
+              "athlete_id": "153516",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbi/lauren_hickey"
+            },
+            {
+              "place": 3,
+              "athlete": "Nachalie Fleita",
+              "athlete_id": "279597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbw/nachalie_fleita"
+            },
+            {
+              "place": 4,
+              "athlete": "Tracy Morrison",
+              "athlete_id": "118336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbx/tracy_morrison"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashley Darling",
+              "athlete_id": "287773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovb8/ashley_darling"
+            },
+            {
+              "place": 2,
+              "athlete": "Samelis Sanz",
+              "athlete_id": "287776",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbb/samelis_sanz"
+            },
+            {
+              "place": 3,
+              "athlete": "Courtney Dinkel",
+              "athlete_id": "33887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbo/courtney_dinkel"
+            },
+            {
+              "place": 4,
+              "athlete": "Eve Brock",
+              "athlete_id": "139640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbj/eve_brock"
+            },
+            {
+              "place": 5,
+              "athlete": "Tia Korbe",
+              "athlete_id": "287779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbe/tia_korbe"
+            },
+            {
+              "place": 6,
+              "athlete": "Allie Hickling",
+              "athlete_id": "270443",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbr/allie_hickling"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jaylene Guerra",
+              "athlete_id": "287775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovba/jaylene_guerra"
+            },
+            {
+              "place": 2,
+              "athlete": "Juliet Harrington",
+              "athlete_id": "287780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southern_states_championships/ovbf/juliet_harrington"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

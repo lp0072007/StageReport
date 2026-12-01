@@ -1,0 +1,1456 @@
+{
+  "id": "2026/npc_connecticut_grand_prix",
+  "name": "NPC Connecticut Grand Prix",
+  "date": "2026-06-13",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jeremy Boland",
+              "athlete_id": "90666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfb/jeremy_boland"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeremy Boland",
+              "athlete_id": "90666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfb/jeremy_boland"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Naja",
+              "athlete_id": "285331",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okft/daniel_naja"
+            },
+            {
+              "place": 2,
+              "athlete": "Madison Malfa",
+              "athlete_id": "202831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfu/madison_malfa"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nana Frimpong",
+              "athlete_id": "285330",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfm/nana_frimpong"
+            },
+            {
+              "place": 2,
+              "athlete": "Peter Jacangelo",
+              "athlete_id": "285328",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfc/peter_jacangelo"
+            },
+            {
+              "place": 3,
+              "athlete": "Jose Nunez",
+              "athlete_id": "217304",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfo/jose_nunez"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "William Hayes",
+              "athlete_id": "191043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfd/william_hayes"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Astacio",
+              "athlete_id": "197592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfe/joseph_astacio"
+            },
+            {
+              "place": 3,
+              "athlete": "Derrick DiLuzio",
+              "athlete_id": "19273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okff/derrick_diluzio"
+            },
+            {
+              "place": 4,
+              "athlete": "Mateus Aldighieri",
+              "athlete_id": "285329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfj/mateus_aldighieri"
+            },
+            {
+              "place": 5,
+              "athlete": "Melvin Williams",
+              "athlete_id": "9661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfk/melvin_williams"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mateus Aldighieri",
+              "athlete_id": "285329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfj/mateus_aldighieri"
+            },
+            {
+              "place": 2,
+              "athlete": "Melvin Williams",
+              "athlete_id": "9661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfk/melvin_williams"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nana Frimpong",
+              "athlete_id": "285330",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfm/nana_frimpong"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeremy Boland",
+              "athlete_id": "90666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfb/jeremy_boland"
+            },
+            {
+              "place": 2,
+              "athlete": "Peter Jacangelo",
+              "athlete_id": "285328",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfc/peter_jacangelo"
+            },
+            {
+              "place": 3,
+              "athlete": "William Hayes",
+              "athlete_id": "191043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfd/william_hayes"
+            },
+            {
+              "place": 4,
+              "athlete": "Joseph Astacio",
+              "athlete_id": "197592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfe/joseph_astacio"
+            },
+            {
+              "place": 5,
+              "athlete": "Derrick DiLuzio",
+              "athlete_id": "19273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okff/derrick_diluzio"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricky Laterreur",
+              "athlete_id": "283913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfs/ricky_laterreur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Candida Alves",
+              "athlete_id": "257294",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okhx/candida_alves"
+            },
+            {
+              "place": 2,
+              "athlete": "Amy Powers",
+              "athlete_id": "153717",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okho/amy_powers"
+            },
+            {
+              "place": 3,
+              "athlete": "Edith Walker",
+              "athlete_id": "285339",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/oki2/edith_walker"
+            },
+            {
+              "place": 4,
+              "athlete": "Ayana K Domingo",
+              "athlete_id": "106024",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okhr/ayana_k_domingo"
+            },
+            {
+              "place": 5,
+              "athlete": "Melissa Delvalle",
+              "athlete_id": "234550",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okhv/melissa_delvalle"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Candida Alves",
+              "athlete_id": "257294",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okhx/candida_alves"
+            },
+            {
+              "place": 2,
+              "athlete": "Amy Powers",
+              "athlete_id": "153717",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okho/amy_powers"
+            },
+            {
+              "place": 3,
+              "athlete": "Sheila Coleman",
+              "athlete_id": "14224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okhs/sheila_coleman"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Powers",
+              "athlete_id": "153717",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okho/amy_powers"
+            },
+            {
+              "place": 2,
+              "athlete": "Melissa Delvalle",
+              "athlete_id": "234550",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okhv/melissa_delvalle"
+            },
+            {
+              "place": 3,
+              "athlete": "Donna Pavao",
+              "athlete_id": "93023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okht/donna_pavao"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Powers",
+              "athlete_id": "153717",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okho/amy_powers"
+            },
+            {
+              "place": 2,
+              "athlete": "Ayana K Domingo",
+              "athlete_id": "106024",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okhr/ayana_k_domingo"
+            },
+            {
+              "place": 3,
+              "athlete": "Sheila Coleman",
+              "athlete_id": "14224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okhs/sheila_coleman"
+            },
+            {
+              "place": 4,
+              "athlete": "Donna Pavao",
+              "athlete_id": "93023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okht/donna_pavao"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Adela Turbett",
+              "athlete_id": "285346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okiy/adela_turbett"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cecilia Hernandez",
+              "athlete_id": "282668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj9/cecilia_hernandez"
+            },
+            {
+              "place": 2,
+              "athlete": "Olivia Allain",
+              "athlete_id": "271051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okja/olivia_allain"
+            },
+            {
+              "place": 3,
+              "athlete": "Josie Haney",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Jaiden Torres",
+              "athlete_id": "285349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okje/jaiden_torres"
+            },
+            {
+              "place": 5,
+              "athlete": "Juliet Romeo",
+              "athlete_id": "283953",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjg/juliet_romeo"
+            },
+            {
+              "place": 6,
+              "athlete": "Taylor Maguire",
+              "athlete_id": "285347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okiz/taylor_maguire"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adela Turbett",
+              "athlete_id": "285346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okiy/adela_turbett"
+            },
+            {
+              "place": 2,
+              "athlete": "Ciara Walsh",
+              "athlete_id": "283960",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjo/ciara_walsh"
+            },
+            {
+              "place": 3,
+              "athlete": "Jalia Williams",
+              "athlete_id": "283959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjp/jalia_williams"
+            },
+            {
+              "place": 4,
+              "athlete": "Sarah Barker",
+              "athlete_id": "125908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjr/sarah_barker"
+            },
+            {
+              "place": 5,
+              "athlete": "Lotus Vianney",
+              "athlete_id": "285350",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjs/lotus_vianney"
+            },
+            {
+              "place": 6,
+              "athlete": "Erica Suarez",
+              "athlete_id": "153763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj8/erica_suarez"
+            },
+            {
+              "place": 7,
+              "athlete": "Caitlyn King",
+              "athlete_id": "285348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj0/caitlyn_king"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adela Turbett",
+              "athlete_id": "285346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okiy/adela_turbett"
+            },
+            {
+              "place": 2,
+              "athlete": "Taylor Maguire",
+              "athlete_id": "285347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okiz/taylor_maguire"
+            },
+            {
+              "place": 3,
+              "athlete": "Caitlyn King",
+              "athlete_id": "285348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj0/caitlyn_king"
+            },
+            {
+              "place": 4,
+              "athlete": "Dawn Bailey",
+              "athlete_id": "285345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okix/dawn_bailey"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daria Bogatyreva",
+              "athlete_id": "128489",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj5/daria_bogatyreva"
+            },
+            {
+              "place": 2,
+              "athlete": "Pamela Ciccone",
+              "athlete_id": "269973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj3/pamela_ciccone"
+            },
+            {
+              "place": 3,
+              "athlete": "Anastassia Aida",
+              "athlete_id": "233423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj7/anastassia_aida"
+            },
+            {
+              "place": 4,
+              "athlete": "Erica Suarez",
+              "athlete_id": "153763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj8/erica_suarez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josie Haney",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Pamela Ciccone",
+              "athlete_id": "269973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj3/pamela_ciccone"
+            },
+            {
+              "place": 3,
+              "athlete": "Erica Moccio",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dawn Bailey",
+              "athlete_id": "285345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okix/dawn_bailey"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cecilia Hernandez",
+              "athlete_id": "282668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj9/cecilia_hernandez"
+            },
+            {
+              "place": 2,
+              "athlete": "Olivia Allain",
+              "athlete_id": "271051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okja/olivia_allain"
+            },
+            {
+              "place": 3,
+              "athlete": "Jillian Horne",
+              "athlete_id": "234739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjb/jillian_horne"
+            },
+            {
+              "place": 4,
+              "athlete": "Daria Bogatyreva",
+              "athlete_id": "128489",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj5/daria_bogatyreva"
+            },
+            {
+              "place": 5,
+              "athlete": "Josie Haney",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 6,
+              "athlete": "Jaiden Torres",
+              "athlete_id": "285349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okje/jaiden_torres"
+            },
+            {
+              "place": 7,
+              "athlete": "Pamela Ciccone",
+              "athlete_id": "269973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj3/pamela_ciccone"
+            },
+            {
+              "place": 8,
+              "athlete": "Juliet Romeo",
+              "athlete_id": "283953",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjg/juliet_romeo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adela Turbett",
+              "athlete_id": "285346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okiy/adela_turbett"
+            },
+            {
+              "place": 2,
+              "athlete": "Ciara Walsh",
+              "athlete_id": "283960",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjo/ciara_walsh"
+            },
+            {
+              "place": 3,
+              "athlete": "Jalia Williams",
+              "athlete_id": "283959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjp/jalia_williams"
+            },
+            {
+              "place": 4,
+              "athlete": "Anastassia Aida",
+              "athlete_id": "233423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj7/anastassia_aida"
+            },
+            {
+              "place": 5,
+              "athlete": "Sarah Barker",
+              "athlete_id": "125908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjr/sarah_barker"
+            },
+            {
+              "place": 6,
+              "athlete": "Lotus Vianney",
+              "athlete_id": "285350",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjs/lotus_vianney"
+            },
+            {
+              "place": 7,
+              "athlete": "Erica Moccio",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 8,
+              "athlete": "Taylor Maguire",
+              "athlete_id": "285347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okiz/taylor_maguire"
+            },
+            {
+              "place": 9,
+              "athlete": "Caitlyn King",
+              "athlete_id": "285348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okj0/caitlyn_king"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ciara Walsh",
+              "athlete_id": "283960",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjo/ciara_walsh"
+            },
+            {
+              "place": 2,
+              "athlete": "Jalia Williams",
+              "athlete_id": "283959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjp/jalia_williams"
+            },
+            {
+              "place": 3,
+              "athlete": "Juliet Romeo",
+              "athlete_id": "283953",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okjg/juliet_romeo"
+            },
+            {
+              "place": 4,
+              "athlete": "Taylor Maguire",
+              "athlete_id": "285347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okiz/taylor_maguire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Adrian Jordan-Tellado",
+              "athlete_id": "281675",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfv/adrian_jordantellado"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sebastian Aliberti",
+              "athlete_id": "284663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okg0/sebastian_aliberti"
+            },
+            {
+              "place": 2,
+              "athlete": "Antony Rodriguez",
+              "athlete_id": "211752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgg/antony_rodriguez"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniel Usher",
+              "athlete_id": "285332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfx/daniel_usher"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Harr",
+              "athlete_id": "285333",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgi/matthew_harr"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adrian Jordan-Tellado",
+              "athlete_id": "281675",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfv/adrian_jordantellado"
+            },
+            {
+              "place": 2,
+              "athlete": "Derrick DiLuzio",
+              "athlete_id": "19273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okff/derrick_diluzio"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniel Usher",
+              "athlete_id": "285332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfx/daniel_usher"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carlos Lopez",
+              "athlete_id": "13958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfy/carlos_lopez"
+            },
+            {
+              "place": 2,
+              "athlete": "Jason Lagrange",
+              "athlete_id": "88268",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okg4/jason_lagrange"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Pascale",
+              "athlete_id": "283945",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okg9/christopher_pascale"
+            },
+            {
+              "place": 4,
+              "athlete": "Steve Gunter",
+              "athlete_id": "253802",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okg5/steve_gunter"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carlos Lopez",
+              "athlete_id": "13958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfy/carlos_lopez"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrew Wharton",
+              "athlete_id": "121966",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okg6/andrew_wharton"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Pascale",
+              "athlete_id": "283945",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okg9/christopher_pascale"
+            },
+            {
+              "place": 4,
+              "athlete": "Kevin Backus",
+              "athlete_id": "284659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okga/kevin_backus"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Wharton",
+              "athlete_id": "121966",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okg6/andrew_wharton"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carlos Lopez",
+              "athlete_id": "13958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfy/carlos_lopez"
+            },
+            {
+              "place": 2,
+              "athlete": "Johnny Ho",
+              "athlete_id": "19260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfz/johnny_ho"
+            },
+            {
+              "place": 3,
+              "athlete": "Sebastian Aliberti",
+              "athlete_id": "284663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okg0/sebastian_aliberti"
+            },
+            {
+              "place": 4,
+              "athlete": "Daniel Usher",
+              "athlete_id": "285332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfx/daniel_usher"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adrian Jordan-Tellado",
+              "athlete_id": "281675",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfv/adrian_jordantellado"
+            },
+            {
+              "place": 2,
+              "athlete": "Brett Araniti",
+              "athlete_id": "257253",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okg3/brett_araniti"
+            },
+            {
+              "place": 3,
+              "athlete": "Jason Lagrange",
+              "athlete_id": "88268",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okg4/jason_lagrange"
+            },
+            {
+              "place": 4,
+              "athlete": "Steve Gunter",
+              "athlete_id": "253802",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okg5/steve_gunter"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Harr",
+              "athlete_id": "285333",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgi/matthew_harr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Abel Lopes",
+              "athlete_id": "271072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okh3/abel_lopes"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Pancirer",
+              "athlete_id": "241871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgl/michael_pancirer"
+            },
+            {
+              "place": 2,
+              "athlete": "Piterson Flores",
+              "athlete_id": "285335",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgt/piterson_flores"
+            },
+            {
+              "place": 3,
+              "athlete": "Alex Jackson",
+              "athlete_id": "115907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgu/alex_jackson"
+            },
+            {
+              "place": 4,
+              "athlete": "Jose Nunez",
+              "athlete_id": "217304",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfo/jose_nunez"
+            },
+            {
+              "place": 5,
+              "athlete": "Chad Desilets",
+              "athlete_id": "283923",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgw/chad_desilets"
+            },
+            {
+              "place": 6,
+              "athlete": "Jaden Reyes",
+              "athlete_id": "285334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgr/jaden_reyes"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Naja",
+              "athlete_id": "285331",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okft/daniel_naja"
+            },
+            {
+              "place": 2,
+              "athlete": "Piterson Flores",
+              "athlete_id": "285335",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgt/piterson_flores"
+            },
+            {
+              "place": 3,
+              "athlete": "Shaun Remillard",
+              "athlete_id": "285336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okh0/shaun_remillard"
+            },
+            {
+              "place": 4,
+              "athlete": "Nate Fuller",
+              "athlete_id": "285337",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okh1/nate_fuller"
+            },
+            {
+              "place": 5,
+              "athlete": "Jaden Reyes",
+              "athlete_id": "285334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgr/jaden_reyes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Piterson Flores",
+              "athlete_id": "285335",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgt/piterson_flores"
+            },
+            {
+              "place": 2,
+              "athlete": "Johnny Ho",
+              "athlete_id": "19260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfz/johnny_ho"
+            },
+            {
+              "place": 3,
+              "athlete": "Chris Meadows",
+              "athlete_id": "26234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okh7/chris_meadows"
+            },
+            {
+              "place": 4,
+              "athlete": "Madison Malfa",
+              "athlete_id": "202831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfu/madison_malfa"
+            },
+            {
+              "place": 5,
+              "athlete": "Nate Fuller",
+              "athlete_id": "285337",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okh1/nate_fuller"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mauricio Riascos",
+              "athlete_id": "95861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okhf/mauricio_riascos"
+            },
+            {
+              "place": 2,
+              "athlete": "Joe Schrimpf",
+              "athlete_id": "171337",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okh9/joe_schrimpf"
+            },
+            {
+              "place": 3,
+              "athlete": "Luis Sanchez",
+              "athlete_id": "59730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgq/luis_sanchez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luis Sanchez",
+              "athlete_id": "59730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgq/luis_sanchez"
+            },
+            {
+              "place": 2,
+              "athlete": "Kevin Noonan",
+              "athlete_id": "238108",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okhd/kevin_noonan"
+            },
+            {
+              "place": 3,
+              "athlete": "Pablo Perez",
+              "athlete_id": "188894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okhe/pablo_perez"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dillon Cespedes",
+              "athlete_id": "236731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgk/dillon_cespedes"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Pancirer",
+              "athlete_id": "241871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgl/michael_pancirer"
+            },
+            {
+              "place": 3,
+              "athlete": "Johnny Ho",
+              "athlete_id": "19260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfz/johnny_ho"
+            },
+            {
+              "place": 4,
+              "athlete": "Jose Nunez",
+              "athlete_id": "217304",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfo/jose_nunez"
+            },
+            {
+              "place": 5,
+              "athlete": "Kelvin Essilfie",
+              "athlete_id": "258898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgo/kelvin_essilfie"
+            },
+            {
+              "place": 6,
+              "athlete": "Ricky Laterreur",
+              "athlete_id": "283913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfs/ricky_laterreur"
+            },
+            {
+              "place": 7,
+              "athlete": "Luis Sanchez",
+              "athlete_id": "59730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgq/luis_sanchez"
+            },
+            {
+              "place": 8,
+              "athlete": "Jaden Reyes",
+              "athlete_id": "285334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgr/jaden_reyes"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Abel Lopes",
+              "athlete_id": "271072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okh3/abel_lopes"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Naja",
+              "athlete_id": "285331",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okft/daniel_naja"
+            },
+            {
+              "place": 3,
+              "athlete": "Piterson Flores",
+              "athlete_id": "285335",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgt/piterson_flores"
+            },
+            {
+              "place": 4,
+              "athlete": "Alex Jackson",
+              "athlete_id": "115907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgu/alex_jackson"
+            },
+            {
+              "place": 5,
+              "athlete": "Chris Meadows",
+              "athlete_id": "26234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okh7/chris_meadows"
+            },
+            {
+              "place": 6,
+              "athlete": "Brett Araniti",
+              "athlete_id": "257253",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okg3/brett_araniti"
+            },
+            {
+              "place": 7,
+              "athlete": "Joe Schrimpf",
+              "athlete_id": "171337",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okh9/joe_schrimpf"
+            },
+            {
+              "place": 8,
+              "athlete": "Madison Malfa",
+              "athlete_id": "202831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okfu/madison_malfa"
+            },
+            {
+              "place": 9,
+              "athlete": "Chad Desilets",
+              "athlete_id": "283923",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgw/chad_desilets"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelvin Essilfie",
+              "athlete_id": "258898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okgo/kelvin_essilfie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Powers",
+              "athlete_id": "153717",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okho/amy_powers"
+            },
+            {
+              "place": 2,
+              "athlete": "Makena Sullivan",
+              "athlete_id": "285338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okhp/makena_sullivan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Giselle Santana",
+              "athlete_id": "246101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okin/giselle_santana"
+            },
+            {
+              "place": 2,
+              "athlete": "Laura Goldstein",
+              "athlete_id": "41078",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okip/laura_goldstein"
+            },
+            {
+              "place": 3,
+              "athlete": "Leydi Herreno Vasquez",
+              "athlete_id": "285344",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okiu/leydi_herreno_vasquez"
+            },
+            {
+              "place": 4,
+              "athlete": "Aliviah Walker",
+              "athlete_id": "285343",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okir/aliviah_walker"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Giselle Santana",
+              "athlete_id": "246101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okin/giselle_santana"
+            },
+            {
+              "place": 2,
+              "athlete": "Aliviah Walker",
+              "athlete_id": "285343",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okir/aliviah_walker"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aliviah Walker",
+              "athlete_id": "285343",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okir/aliviah_walker"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Giselle Santana",
+              "athlete_id": "246101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okin/giselle_santana"
+            },
+            {
+              "place": 2,
+              "athlete": "Laura Goldstein",
+              "athlete_id": "41078",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okip/laura_goldstein"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Giselle Santana",
+              "athlete_id": "246101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okin/giselle_santana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Campoli",
+              "athlete_id": "243720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okib/katie_campoli"
+            },
+            {
+              "place": 2,
+              "athlete": "Brooke Karpel",
+              "athlete_id": "285341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/oki8/brooke_karpel"
+            },
+            {
+              "place": 3,
+              "athlete": "Caitlin Hughes",
+              "athlete_id": "119563",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okig/caitlin_hughes"
+            },
+            {
+              "place": 4,
+              "athlete": "Corinne Woszczyna",
+              "athlete_id": "283968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okic/corinne_woszczyna"
+            },
+            {
+              "place": 5,
+              "athlete": "Kelly Angiollo",
+              "athlete_id": "285340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/oki5/kelly_angiollo"
+            },
+            {
+              "place": 6,
+              "athlete": "Sophia Villa",
+              "athlete_id": "285342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okia/sophia_villa"
+            },
+            {
+              "place": 7,
+              "athlete": "Danielle Lataille",
+              "athlete_id": "43749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/oki6/danielle_lataille"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Campoli",
+              "athlete_id": "243720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okib/katie_campoli"
+            },
+            {
+              "place": 2,
+              "athlete": "Corinne Woszczyna",
+              "athlete_id": "283968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okic/corinne_woszczyna"
+            },
+            {
+              "place": 3,
+              "athlete": "Kelly Angiollo",
+              "athlete_id": "285340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/oki5/kelly_angiollo"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brooke Karpel",
+              "athlete_id": "285341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/oki8/brooke_karpel"
+            },
+            {
+              "place": 2,
+              "athlete": "Kelly Angiollo",
+              "athlete_id": "285340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/oki5/kelly_angiollo"
+            },
+            {
+              "place": 3,
+              "athlete": "Sophia Villa",
+              "athlete_id": "285342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okia/sophia_villa"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Angiollo",
+              "athlete_id": "285340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/oki5/kelly_angiollo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Angiollo",
+              "athlete_id": "285340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/oki5/kelly_angiollo"
+            },
+            {
+              "place": 2,
+              "athlete": "Danielle Lataille",
+              "athlete_id": "43749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/oki6/danielle_lataille"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brooke Karpel",
+              "athlete_id": "285341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/oki8/brooke_karpel"
+            },
+            {
+              "place": 2,
+              "athlete": "Sophia Villa",
+              "athlete_id": "285342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_connecticut_grand_prix/okia/sophia_villa"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,905 @@
+{
+  "id": "2026/npc_worldwide_zenix_open_central_west_championship",
+  "name": "NPC Worldwide ZeniX Open Central West Championship",
+  "date": "2026-10-24",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Masaki Kawammura",
+              "athlete_id": "298634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbym/masaki_kawammura"
+            },
+            {
+              "place": 2,
+              "athlete": "Itta Shinohara",
+              "athlete_id": "249423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbyn/itta_shinohara"
+            },
+            {
+              "place": 3,
+              "athlete": "Yamashina Shori",
+              "athlete_id": "298787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbyo/yamashina_shori"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Masayo Hosokawa",
+              "athlete_id": "214432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwo/masayo_hosokawa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mayara Murakami",
+              "athlete_id": "264054",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbw7/mayara_murakami"
+            },
+            {
+              "place": 2,
+              "athlete": "Mirei Chibana",
+              "athlete_id": "262467",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbw8/mirei_chibana"
+            },
+            {
+              "place": 3,
+              "athlete": "Yasumi Akane",
+              "athlete_id": "295387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbw9/yasumi_akane"
+            },
+            {
+              "place": 4,
+              "athlete": "Aiko Fujiwara",
+              "athlete_id": "298694",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwa/aiko_fujiwara"
+            },
+            {
+              "place": 5,
+              "athlete": "Yuko Kuriyama",
+              "athlete_id": "203656",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwb/yuko_kuriyama"
+            },
+            {
+              "place": 6,
+              "athlete": "Aki Tsuboi",
+              "athlete_id": "214429",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwc/aki_tsuboi"
+            },
+            {
+              "place": 7,
+              "athlete": "Misato Izumi",
+              "athlete_id": "259015",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbw5/misato_izumi"
+            },
+            {
+              "place": 8,
+              "athlete": "Miki Inoue",
+              "athlete_id": "265332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwe/miki_inoue"
+            },
+            {
+              "place": 9,
+              "athlete": "Kana Dohi",
+              "athlete_id": "218109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwf/kana_dohi"
+            },
+            {
+              "place": 10,
+              "athlete": "Yurie Arisue",
+              "athlete_id": "246274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbw6/yurie_arisue"
+            },
+            {
+              "place": 11,
+              "athlete": "Marin Watase",
+              "athlete_id": "218092",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwh/marin_watase"
+            },
+            {
+              "place": 12,
+              "athlete": "Ayumi Mori",
+              "athlete_id": "246277",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwi/ayumi_mori"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Misato Izumi",
+              "athlete_id": "259015",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbw5/misato_izumi"
+            },
+            {
+              "place": 2,
+              "athlete": "Yurie Arisue",
+              "athlete_id": "246274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbw6/yurie_arisue"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aki Tsuboi",
+              "athlete_id": "214429",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwc/aki_tsuboi"
+            },
+            {
+              "place": 2,
+              "athlete": "Ayumi Mori",
+              "athlete_id": "246277",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwi/ayumi_mori"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Urashima Tatsufumi",
+              "athlete_id": "141267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxo/urashima_tatsufumi"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hoangvan Nam",
+              "athlete_id": "298776",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwx/hoangvan_nam"
+            },
+            {
+              "place": 2,
+              "athlete": "Kudon Katsuhiro",
+              "athlete_id": "291850",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbx3/kudon_katsuhiro"
+            },
+            {
+              "place": 3,
+              "athlete": "Hideaki Morino",
+              "athlete_id": "298781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbx4/hideaki_morino"
+            },
+            {
+              "place": 4,
+              "athlete": "Kenta Unokuchi",
+              "athlete_id": "298778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwz/kenta_unokuchi"
+            },
+            {
+              "place": 5,
+              "athlete": "Yusuke Sugimoto",
+              "athlete_id": "231627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbx6/yusuke_sugimoto"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fujisawa Kaito",
+              "athlete_id": "298775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwt/fujisawa_kaito"
+            },
+            {
+              "place": 2,
+              "athlete": "Oka Yuuki",
+              "athlete_id": "296494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwu/oka_yuuki"
+            },
+            {
+              "place": 3,
+              "athlete": "Shohei Kimura",
+              "athlete_id": "265388",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwv/shohei_kimura"
+            },
+            {
+              "place": 4,
+              "athlete": "Katagiri Junpei",
+              "athlete_id": "298774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwr/katagiri_junpei"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Masami Richard Muroni",
+              "athlete_id": "218305",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxq/masami_richard_muroni"
+            },
+            {
+              "place": 2,
+              "athlete": "Katsumasa Ichino",
+              "athlete_id": "188182",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxr/katsumasa_ichino"
+            },
+            {
+              "place": 3,
+              "athlete": "Guohao Luo",
+              "athlete_id": "250511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxw/guohao_luo"
+            },
+            {
+              "place": 4,
+              "athlete": "Yasuhiro Watanabe",
+              "athlete_id": "205064",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qby0/yasuhiro_watanabe"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hoangvan Nam",
+              "athlete_id": "298776",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwx/hoangvan_nam"
+            },
+            {
+              "place": 2,
+              "athlete": "Shuto Kawaguchi",
+              "athlete_id": "298777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwy/shuto_kawaguchi"
+            },
+            {
+              "place": 3,
+              "athlete": "Kenta Unokuchi",
+              "athlete_id": "298778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwz/kenta_unokuchi"
+            },
+            {
+              "place": 4,
+              "athlete": "Masaki Kobayashi",
+              "athlete_id": "298779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbx0/masaki_kobayashi"
+            },
+            {
+              "place": 5,
+              "athlete": "Yusuke Moritada",
+              "athlete_id": "298780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbx1/yusuke_moritada"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tetsuro Honda",
+              "athlete_id": "188244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxh/tetsuro_honda"
+            },
+            {
+              "place": 2,
+              "athlete": "Katsuyoshi Yamaguchi",
+              "athlete_id": "214475",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qby2/katsuyoshi_yamaguchi"
+            },
+            {
+              "place": 3,
+              "athlete": "Yasuhiro Watanabe",
+              "athlete_id": "205064",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qby0/yasuhiro_watanabe"
+            },
+            {
+              "place": 4,
+              "athlete": "Mitsuru Sakamoto",
+              "athlete_id": "277610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qby4/mitsuru_sakamoto"
+            }
+          ]
+        },
+        {
+          "slug": "beginner",
+          "name": "beginner",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kazuya Ishikawa",
+              "athlete_id": "265431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwp/kazuya_ishikawa"
+            },
+            {
+              "place": 2,
+              "athlete": "Urano Shoya",
+              "athlete_id": "298773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwq/urano_shoya"
+            },
+            {
+              "place": 3,
+              "athlete": "Katagiri Junpei",
+              "athlete_id": "298774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwr/katagiri_junpei"
+            },
+            {
+              "place": 4,
+              "athlete": "Saito Daisuke",
+              "athlete_id": "298750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbws/saito_daisuke"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taisei Sone",
+              "athlete_id": "264080",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbx7/taisei_sone"
+            },
+            {
+              "place": 2,
+              "athlete": "Matsubara Shun",
+              "athlete_id": "298639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbx8/matsubara_shun"
+            },
+            {
+              "place": 3,
+              "athlete": "Shuri Wakimoto",
+              "athlete_id": "218191",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbx9/shuri_wakimoto"
+            },
+            {
+              "place": 4,
+              "athlete": "Hoangvan Nam",
+              "athlete_id": "298776",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwx/hoangvan_nam"
+            },
+            {
+              "place": 5,
+              "athlete": "Urano Shoya",
+              "athlete_id": "298773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwq/urano_shoya"
+            },
+            {
+              "place": 6,
+              "athlete": "Sho Kakutani",
+              "athlete_id": "298782",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxc/sho_kakutani"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Soudai Kawaguchi",
+              "athlete_id": "259073",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxd/soudai_kawaguchi"
+            },
+            {
+              "place": 2,
+              "athlete": "Ryohei Horikawa",
+              "athlete_id": "213559",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxe/ryohei_horikawa"
+            },
+            {
+              "place": 3,
+              "athlete": "Takeuchi Shunya",
+              "athlete_id": "298638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxf/takeuchi_shunya"
+            },
+            {
+              "place": 4,
+              "athlete": "Imagawa Kouma",
+              "athlete_id": "298636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxg/imagawa_kouma"
+            },
+            {
+              "place": 5,
+              "athlete": "Tetsuro Honda",
+              "athlete_id": "188244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxh/tetsuro_honda"
+            },
+            {
+              "place": 6,
+              "athlete": "Yoza Seiya",
+              "athlete_id": "298783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxi/yoza_seiya"
+            },
+            {
+              "place": 7,
+              "athlete": "Yoji Togawa",
+              "athlete_id": "137281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxj/yoji_togawa"
+            },
+            {
+              "place": 8,
+              "athlete": "Fujisawa Kaito",
+              "athlete_id": "298775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwt/fujisawa_kaito"
+            },
+            {
+              "place": 9,
+              "athlete": "Hideaki Morino",
+              "athlete_id": "298781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbx4/hideaki_morino"
+            },
+            {
+              "place": 10,
+              "athlete": "Kazuya Ishikawa",
+              "athlete_id": "265431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwp/kazuya_ishikawa"
+            },
+            {
+              "place": 11,
+              "athlete": "Yusuke Sugimoto",
+              "athlete_id": "231627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbx6/yusuke_sugimoto"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Urashima Tatsufumi",
+              "athlete_id": "141267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxo/urashima_tatsufumi"
+            },
+            {
+              "place": 2,
+              "athlete": "Jun Shimazaki",
+              "athlete_id": "218161",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxp/jun_shimazaki"
+            },
+            {
+              "place": 3,
+              "athlete": "Masami Richard Muroni",
+              "athlete_id": "218305",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxq/masami_richard_muroni"
+            },
+            {
+              "place": 4,
+              "athlete": "Katsumasa Ichino",
+              "athlete_id": "188182",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxr/katsumasa_ichino"
+            },
+            {
+              "place": 5,
+              "athlete": "Yuji Sakata",
+              "athlete_id": "188254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxs/yuji_sakata"
+            },
+            {
+              "place": 6,
+              "athlete": "Shohei Nakagawa",
+              "athlete_id": "298784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxt/shohei_nakagawa"
+            },
+            {
+              "place": 7,
+              "athlete": "Atsuo Yonesu",
+              "athlete_id": "188255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxu/atsuo_yonesu"
+            },
+            {
+              "place": 8,
+              "athlete": "Shohei Kimura",
+              "athlete_id": "265388",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwv/shohei_kimura"
+            },
+            {
+              "place": 9,
+              "athlete": "Guohao Luo",
+              "athlete_id": "250511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxw/guohao_luo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryuichiro Nojima",
+              "athlete_id": "240963",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qby5/ryuichiro_nojima"
+            },
+            {
+              "place": 2,
+              "athlete": "Junya Nagata",
+              "athlete_id": "240964",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qby6/junya_nagata"
+            },
+            {
+              "place": 3,
+              "athlete": "Min Khant Aung",
+              "athlete_id": "231671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qby7/min_khant_aung"
+            },
+            {
+              "place": 4,
+              "athlete": "Shohei Nakagawa",
+              "athlete_id": "298784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxt/shohei_nakagawa"
+            },
+            {
+              "place": 5,
+              "athlete": "Guohao Luo",
+              "athlete_id": "250511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxw/guohao_luo"
+            },
+            {
+              "place": 6,
+              "athlete": "Kato Shun",
+              "athlete_id": "298785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbya/kato_shun"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hikaru Kawahara",
+              "athlete_id": "298786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbyl/hikaru_kawahara"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katsuyoshi Yamaguchi",
+              "athlete_id": "214475",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qby2/katsuyoshi_yamaguchi"
+            }
+          ]
+        },
+        {
+          "slug": "class",
+          "name": "class",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shoichi Kin",
+              "athlete_id": "188197",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbyc/shoichi_kin"
+            },
+            {
+              "place": 2,
+              "athlete": "Ryuichiro Nojima",
+              "athlete_id": "240963",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qby5/ryuichiro_nojima"
+            },
+            {
+              "place": 3,
+              "athlete": "Junya Nagata",
+              "athlete_id": "240964",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qby6/junya_nagata"
+            },
+            {
+              "place": 4,
+              "athlete": "Yuma Shintani",
+              "athlete_id": "188243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbyf/yuma_shintani"
+            },
+            {
+              "place": 5,
+              "athlete": "Tabei Naoya",
+              "athlete_id": "292095",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbyg/tabei_naoya"
+            },
+            {
+              "place": 6,
+              "athlete": "Min Khant Aung",
+              "athlete_id": "231671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qby7/min_khant_aung"
+            },
+            {
+              "place": 7,
+              "athlete": "Katsuyoshi Yamaguchi",
+              "athlete_id": "214475",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qby2/katsuyoshi_yamaguchi"
+            },
+            {
+              "place": 8,
+              "athlete": "Sho Kakutani",
+              "athlete_id": "298782",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbxc/sho_kakutani"
+            },
+            {
+              "place": 9,
+              "athlete": "Kato Shun",
+              "athlete_id": "298785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbya/kato_shun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karina Nishiyama",
+              "athlete_id": "238556",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwl/karina_nishiyama"
+            },
+            {
+              "place": 2,
+              "athlete": "Elaine Miranda",
+              "athlete_id": "250223",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwm/elaine_miranda"
+            },
+            {
+              "place": 3,
+              "athlete": "Ai Nagai",
+              "athlete_id": "188127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbwn/ai_nagai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Oshiro Rubysaara",
+              "athlete_id": "298771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvo/oshiro_rubysaara"
+            },
+            {
+              "place": 2,
+              "athlete": "Saki Matsuoka",
+              "athlete_id": "298769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvg/saki_matsuoka"
+            },
+            {
+              "place": 3,
+              "athlete": "Nanaha Murakami",
+              "athlete_id": "298621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvh/nanaha_murakami"
+            },
+            {
+              "place": 4,
+              "athlete": "Chiho Ikushima",
+              "athlete_id": "262183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvr/chiho_ikushima"
+            },
+            {
+              "place": 5,
+              "athlete": "Yumeno Shimooka",
+              "athlete_id": "298689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvi/yumeno_shimooka"
+            },
+            {
+              "place": 6,
+              "athlete": "Soyoki Abo",
+              "athlete_id": "221984",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvt/soyoki_abo"
+            },
+            {
+              "place": 7,
+              "athlete": "Chikako Suzuki",
+              "athlete_id": "246273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvk/chikako_suzuki"
+            },
+            {
+              "place": 8,
+              "athlete": "Miki Kuroda",
+              "athlete_id": "218114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvl/miki_kuroda"
+            },
+            {
+              "place": 9,
+              "athlete": "Maho Toda",
+              "athlete_id": "265328",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvw/maho_toda"
+            },
+            {
+              "place": 10,
+              "athlete": "Chikane Maemoto",
+              "athlete_id": "298772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvx/chikane_maemoto"
+            },
+            {
+              "place": 11,
+              "athlete": "Akiko Hirokawa",
+              "athlete_id": "265330",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvm/akiko_hirokawa"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nanaha Murakami",
+              "athlete_id": "298621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvh/nanaha_murakami"
+            },
+            {
+              "place": 2,
+              "athlete": "Soyoki Abo",
+              "athlete_id": "221984",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvt/soyoki_abo"
+            },
+            {
+              "place": 3,
+              "athlete": "Chiho Ikushima",
+              "athlete_id": "262183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvr/chiho_ikushima"
+            },
+            {
+              "place": 4,
+              "athlete": "Chikane Maemoto",
+              "athlete_id": "298772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvx/chikane_maemoto"
+            },
+            {
+              "place": 5,
+              "athlete": "Maho Toda",
+              "athlete_id": "265328",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvw/maho_toda"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Saki Matsuoka",
+              "athlete_id": "298769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvg/saki_matsuoka"
+            },
+            {
+              "place": 2,
+              "athlete": "Nanaha Murakami",
+              "athlete_id": "298621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvh/nanaha_murakami"
+            },
+            {
+              "place": 3,
+              "athlete": "Yumeno Shimooka",
+              "athlete_id": "298689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvi/yumeno_shimooka"
+            },
+            {
+              "place": 4,
+              "athlete": "Aki Matsuo",
+              "athlete_id": "298770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvj/aki_matsuo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chikako Suzuki",
+              "athlete_id": "246273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvk/chikako_suzuki"
+            },
+            {
+              "place": 2,
+              "athlete": "Miki Kuroda",
+              "athlete_id": "218114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvl/miki_kuroda"
+            },
+            {
+              "place": 3,
+              "athlete": "Akiko Hirokawa",
+              "athlete_id": "265330",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvm/akiko_hirokawa"
+            },
+            {
+              "place": 4,
+              "athlete": "Aki Matsuo",
+              "athlete_id": "298770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvj/aki_matsuo"
+            }
+          ]
+        },
+        {
+          "slug": "beginner",
+          "name": "beginner",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yumeno Shimooka",
+              "athlete_id": "298689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_zenix_open_central_west_championship/qbvi/yumeno_shimooka"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1703 @@
+{
+  "id": "2026/npc_worldwide_cup_of_poland_regional",
+  "name": "NPC Worldwide Cup of Poland Regional",
+  "date": "2026-10-10",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Krystian Samojluk",
+              "athlete_id": "174234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxt0/krystian_samojluk"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Krystian Samojluk",
+              "athlete_id": "174234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxt0/krystian_samojluk"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mateusz Kowalski",
+              "athlete_id": "198585",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtb/mateusz_kowalski"
+            },
+            {
+              "place": 2,
+              "athlete": "Lukasz Grabowiec",
+              "athlete_id": "253904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxss/lukasz_grabowiec"
+            },
+            {
+              "place": 3,
+              "athlete": "Lukasz Szczepanski",
+              "athlete_id": "295669",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxt7/lukasz_szczepanski"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Piotr Wyparlo",
+              "athlete_id": "295661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsq/piotr_wyparlo"
+            },
+            {
+              "place": 2,
+              "athlete": "Grzegorz Dyrcz",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Krystian Lukaszewicz",
+              "athlete_id": "231155",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxts/krystian_lukaszewicz"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dawid Baranowski",
+              "athlete_id": "295662",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsr/dawid_baranowski"
+            },
+            {
+              "place": 2,
+              "athlete": "Oleksandr Kovalchuk",
+              "athlete_id": "295667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsy/oleksandr_kovalchuk"
+            },
+            {
+              "place": 3,
+              "athlete": "Krystian Pietrus",
+              "athlete_id": "240624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxto/krystian_pietrus"
+            },
+            {
+              "place": 4,
+              "athlete": "Dawid Sochacki",
+              "athlete_id": "295668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsz/dawid_sochacki"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Krystian Samojluk",
+              "athlete_id": "174234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxt0/krystian_samojluk"
+            },
+            {
+              "place": 2,
+              "athlete": "Dawid Baranowski",
+              "athlete_id": "295662",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsr/dawid_baranowski"
+            },
+            {
+              "place": 3,
+              "athlete": "Ales Holecek",
+              "athlete_id": "295660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsp/ales_holecek"
+            },
+            {
+              "place": 4,
+              "athlete": "Oleksandr Kovalchuk",
+              "athlete_id": "295667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsy/oleksandr_kovalchuk"
+            },
+            {
+              "place": 5,
+              "athlete": "Dawid Sochacki",
+              "athlete_id": "295668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsz/dawid_sochacki"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Piotr Wyparlo",
+              "athlete_id": "295661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsq/piotr_wyparlo"
+            },
+            {
+              "place": 2,
+              "athlete": "Dawid Baranowski",
+              "athlete_id": "295662",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsr/dawid_baranowski"
+            },
+            {
+              "place": 3,
+              "athlete": "Lukasz Grabowiec",
+              "athlete_id": "253904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxss/lukasz_grabowiec"
+            },
+            {
+              "place": 4,
+              "athlete": "Ales Holecek",
+              "athlete_id": "295660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsp/ales_holecek"
+            },
+            {
+              "place": 5,
+              "athlete": "Kacper Zakrzewski",
+              "athlete_id": "295663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsu/kacper_zakrzewski"
+            },
+            {
+              "place": 6,
+              "athlete": "Michal Furtak",
+              "athlete_id": "295664",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsv/michal_furtak"
+            },
+            {
+              "place": 7,
+              "athlete": "Jacek Czech",
+              "athlete_id": "295665",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsw/jacek_czech"
+            },
+            {
+              "place": 8,
+              "athlete": "Pawel Krawiecki",
+              "athlete_id": "295666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsx/pawel_krawiecki"
+            },
+            {
+              "place": 9,
+              "athlete": "Oleksandr Kovalchuk",
+              "athlete_id": "295667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsy/oleksandr_kovalchuk"
+            },
+            {
+              "place": 10,
+              "athlete": "Dawid Sochacki",
+              "athlete_id": "295668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsz/dawid_sochacki"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mateusz Kowalski",
+              "athlete_id": "198585",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtb/mateusz_kowalski"
+            },
+            {
+              "place": 2,
+              "athlete": "Dawid Baranowski",
+              "athlete_id": "295662",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsr/dawid_baranowski"
+            },
+            {
+              "place": 3,
+              "athlete": "Oleksandr Kovalchuk",
+              "athlete_id": "295667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsy/oleksandr_kovalchuk"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lukasz Grabowiec",
+              "athlete_id": "253904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxss/lukasz_grabowiec"
+            },
+            {
+              "place": 2,
+              "athlete": "Michal Furtak",
+              "athlete_id": "295664",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsv/michal_furtak"
+            },
+            {
+              "place": 3,
+              "athlete": "Lukasz Szczepanski",
+              "athlete_id": "295669",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxt7/lukasz_szczepanski"
+            },
+            {
+              "place": 4,
+              "athlete": "Grzegorz Dyrcz",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 5,
+              "athlete": "Jacek Czech",
+              "athlete_id": "295665",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsw/jacek_czech"
+            },
+            {
+              "place": 6,
+              "athlete": "Pawel Krawiecki",
+              "athlete_id": "295666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsx/pawel_krawiecki"
+            }
+          ]
+        },
+        {
+          "slug": "beginner",
+          "name": "beginner",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Piotr Wyparlo",
+              "athlete_id": "295661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsq/piotr_wyparlo"
+            },
+            {
+              "place": 2,
+              "athlete": "Dawid Baranowski",
+              "athlete_id": "295662",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsr/dawid_baranowski"
+            },
+            {
+              "place": 3,
+              "athlete": "Kacper Zakrzewski",
+              "athlete_id": "295663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsu/kacper_zakrzewski"
+            },
+            {
+              "place": 4,
+              "athlete": "Oleksandr Kovalchuk",
+              "athlete_id": "295667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsy/oleksandr_kovalchuk"
+            },
+            {
+              "place": 5,
+              "athlete": "Dawid Sochacki",
+              "athlete_id": "295668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsz/dawid_sochacki"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ales Holecek",
+              "athlete_id": "295660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsp/ales_holecek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Magdalena Chamala",
+              "athlete_id": "227962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxyk/magdalena_chamala"
+            },
+            {
+              "place": 2,
+              "athlete": "Eliza Koba",
+              "athlete_id": "295021",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxyn/eliza_koba"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Magdalena Chamala",
+              "athlete_id": "227962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxyk/magdalena_chamala"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eliza Koba",
+              "athlete_id": "295021",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxyn/eliza_koba"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bozena Baldyga",
+              "athlete_id": "269839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxyi/bozena_baldyga"
+            },
+            {
+              "place": 2,
+              "athlete": "Magdalena Chamala",
+              "athlete_id": "227962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxyk/magdalena_chamala"
+            }
+          ]
+        },
+        {
+          "slug": "beginner",
+          "name": "beginner",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bozena Baldyga",
+              "athlete_id": "269839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxyi/bozena_baldyga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kateryna Maiorova",
+              "athlete_id": "174281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvr/kateryna_maiorova"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kateryna Maiorova",
+              "athlete_id": "174281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvr/kateryna_maiorova"
+            },
+            {
+              "place": 2,
+              "athlete": "Karolina Niedbala",
+              "athlete_id": "295644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv1/karolina_niedbala"
+            },
+            {
+              "place": 3,
+              "athlete": "Nikola Wojtkiw",
+              "athlete_id": "295075",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv2/nikola_wojtkiw"
+            },
+            {
+              "place": 4,
+              "athlete": "Luiza Kaczynska",
+              "athlete_id": "293709",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvu/luiza_kaczynska"
+            },
+            {
+              "place": 5,
+              "athlete": "Izabela Kielczyk",
+              "athlete_id": "165159",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxve/izabela_kielczyk"
+            },
+            {
+              "place": 6,
+              "athlete": "Julia Sowinska",
+              "athlete_id": "295085",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv6/julia_sowinska"
+            },
+            {
+              "place": 7,
+              "athlete": "Marcelina Wegierska",
+              "athlete_id": "253970",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv7/marcelina_wegierska"
+            },
+            {
+              "place": 8,
+              "athlete": "Klaudia Czyzowska",
+              "athlete_id": "269447",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv8/klaudia_czyzowska"
+            },
+            {
+              "place": 9,
+              "athlete": "Mylana Ternovska",
+              "athlete_id": "295004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxva/mylana_ternovska"
+            },
+            {
+              "place": 10,
+              "athlete": "Paulina Kula",
+              "athlete_id": "295680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvk/paulina_kula"
+            },
+            {
+              "place": 11,
+              "athlete": "Monika Szwinkowska",
+              "athlete_id": "144074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxw1/monika_szwinkowska"
+            },
+            {
+              "place": 12,
+              "athlete": "Aneta Ernest",
+              "athlete_id": "295677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvb/aneta_ernest"
+            },
+            {
+              "place": 13,
+              "athlete": "Agnieszka Zuczek",
+              "athlete_id": "295681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvo/agnieszka_zuczek"
+            },
+            {
+              "place": 14,
+              "athlete": "Iwona Gruszka",
+              "athlete_id": "295683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvq/iwona_gruszka"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karolina Niedbala",
+              "athlete_id": "295644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv1/karolina_niedbala"
+            },
+            {
+              "place": 2,
+              "athlete": "Nikola Wojtkiw",
+              "athlete_id": "295075",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv2/nikola_wojtkiw"
+            },
+            {
+              "place": 3,
+              "athlete": "Patrycja Procz",
+              "athlete_id": "295679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvj/patrycja_procz"
+            },
+            {
+              "place": 4,
+              "athlete": "Paulina Kula",
+              "athlete_id": "295680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvk/paulina_kula"
+            },
+            {
+              "place": 5,
+              "athlete": "Anna Piskunova",
+              "athlete_id": "295676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv9/anna_piskunova"
+            },
+            {
+              "place": 6,
+              "athlete": "Aneta Ernest",
+              "athlete_id": "295677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvb/aneta_ernest"
+            },
+            {
+              "place": 7,
+              "athlete": "Dorota Gil-Mitura",
+              "athlete_id": "295678",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvc/dorota_gilmitura"
+            },
+            {
+              "place": 8,
+              "athlete": "Agnieszka Zuczek",
+              "athlete_id": "295681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvo/agnieszka_zuczek"
+            },
+            {
+              "place": 9,
+              "athlete": "Agnieszka Dalecka-Kwidzinska",
+              "athlete_id": "295682",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvp/agnieszka_daleckakwidzinska"
+            },
+            {
+              "place": 10,
+              "athlete": "Iwona Gruszka",
+              "athlete_id": "295683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvq/iwona_gruszka"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Izabela Kielczyk",
+              "athlete_id": "165159",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxve/izabela_kielczyk"
+            },
+            {
+              "place": 2,
+              "athlete": "Monika Szwinkowska",
+              "athlete_id": "144074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxw1/monika_szwinkowska"
+            },
+            {
+              "place": 3,
+              "athlete": "Agnieszka Dalecka-Kwidzinska",
+              "athlete_id": "295682",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvp/agnieszka_daleckakwidzinska"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Zuczek",
+              "athlete_id": "295086",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxwj/anna_zuczek"
+            },
+            {
+              "place": 2,
+              "athlete": "Dorota Gil-Mitura",
+              "athlete_id": "295678",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvc/dorota_gilmitura"
+            },
+            {
+              "place": 3,
+              "athlete": "Karolina Kowalska",
+              "athlete_id": "253981",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxws/karolina_kowalska"
+            },
+            {
+              "place": 4,
+              "athlete": "Izabela Piatek",
+              "athlete_id": "295090",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxwt/izabela_piatek"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Beata Bandurska",
+              "athlete_id": "144084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxwh/beata_bandurska"
+            },
+            {
+              "place": 2,
+              "athlete": "Beata Pruszewicz",
+              "athlete_id": "269827",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxwi/beata_pruszewicz"
+            }
+          ]
+        },
+        {
+          "slug": "beginner-a",
+          "name": "beginner a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karolina Niedbala",
+              "athlete_id": "295644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv1/karolina_niedbala"
+            },
+            {
+              "place": 2,
+              "athlete": "Nikola Wojtkiw",
+              "athlete_id": "295075",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv2/nikola_wojtkiw"
+            },
+            {
+              "place": 3,
+              "athlete": "Julia Sowinska",
+              "athlete_id": "295085",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv6/julia_sowinska"
+            },
+            {
+              "place": 4,
+              "athlete": "Marcelina Wegierska",
+              "athlete_id": "253970",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv7/marcelina_wegierska"
+            },
+            {
+              "place": 5,
+              "athlete": "Klaudia Czyzowska",
+              "athlete_id": "269447",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv8/klaudia_czyzowska"
+            },
+            {
+              "place": 6,
+              "athlete": "Anna Piskunova",
+              "athlete_id": "295676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv9/anna_piskunova"
+            },
+            {
+              "place": 7,
+              "athlete": "Mylana Ternovska",
+              "athlete_id": "295004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxva/mylana_ternovska"
+            },
+            {
+              "place": 8,
+              "athlete": "Aneta Ernest",
+              "athlete_id": "295677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvb/aneta_ernest"
+            },
+            {
+              "place": 9,
+              "athlete": "Dorota Gil-Mitura",
+              "athlete_id": "295678",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvc/dorota_gilmitura"
+            },
+            {
+              "place": 10,
+              "athlete": "Nadia Anna Robertsdottir",
+              "athlete_id": "295647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv3/nadia_anna_robertsdottir"
+            }
+          ]
+        },
+        {
+          "slug": "beginner-b",
+          "name": "beginner b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Zuczek",
+              "athlete_id": "295086",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxwj/anna_zuczek"
+            },
+            {
+              "place": 2,
+              "athlete": "Luiza Kaczynska",
+              "athlete_id": "293709",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvu/luiza_kaczynska"
+            },
+            {
+              "place": 3,
+              "athlete": "Patrycja Procz",
+              "athlete_id": "295679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvj/patrycja_procz"
+            },
+            {
+              "place": 4,
+              "athlete": "Paulina Kula",
+              "athlete_id": "295680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvk/paulina_kula"
+            },
+            {
+              "place": 5,
+              "athlete": "Agnieszka Dalecka-Kwidzinska",
+              "athlete_id": "295682",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvp/agnieszka_daleckakwidzinska"
+            },
+            {
+              "place": 6,
+              "athlete": "Iwona Gruszka",
+              "athlete_id": "295683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvq/iwona_gruszka"
+            },
+            {
+              "place": 7,
+              "athlete": "Izabela Piatek",
+              "athlete_id": "295090",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxwt/izabela_piatek"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Izabela Kielczyk",
+              "athlete_id": "165159",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxve/izabela_kielczyk"
+            },
+            {
+              "place": 2,
+              "athlete": "Mylana Ternovska",
+              "athlete_id": "295004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxva/mylana_ternovska"
+            },
+            {
+              "place": 3,
+              "athlete": "Nadia Anna Robertsdottir",
+              "athlete_id": "295647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv3/nadia_anna_robertsdottir"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nikola Wojtkiw",
+              "athlete_id": "295075",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv2/nikola_wojtkiw"
+            },
+            {
+              "place": 2,
+              "athlete": "Marcelina Wegierska",
+              "athlete_id": "253970",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv7/marcelina_wegierska"
+            },
+            {
+              "place": 3,
+              "athlete": "Klaudia Czyzowska",
+              "athlete_id": "269447",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv8/klaudia_czyzowska"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kateryna Maiorova",
+              "athlete_id": "174281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvr/kateryna_maiorova"
+            },
+            {
+              "place": 2,
+              "athlete": "Karolina Niedbala",
+              "athlete_id": "295644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv1/karolina_niedbala"
+            },
+            {
+              "place": 3,
+              "athlete": "Diossana Pacheco",
+              "athlete_id": "291680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxw7/diossana_pacheco"
+            },
+            {
+              "place": 4,
+              "athlete": "Julia Sowinska",
+              "athlete_id": "295085",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv6/julia_sowinska"
+            },
+            {
+              "place": 5,
+              "athlete": "Anna Piskunova",
+              "athlete_id": "295676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv9/anna_piskunova"
+            },
+            {
+              "place": 6,
+              "athlete": "Monika Szwinkowska",
+              "athlete_id": "144074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxw1/monika_szwinkowska"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Zuczek",
+              "athlete_id": "295086",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxwj/anna_zuczek"
+            },
+            {
+              "place": 2,
+              "athlete": "Luiza Kaczynska",
+              "athlete_id": "293709",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvu/luiza_kaczynska"
+            },
+            {
+              "place": 3,
+              "athlete": "Beata Bandurska",
+              "athlete_id": "144084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxwh/beata_bandurska"
+            },
+            {
+              "place": 4,
+              "athlete": "Patrycja Procz",
+              "athlete_id": "295679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvj/patrycja_procz"
+            },
+            {
+              "place": 5,
+              "athlete": "Paulina Kula",
+              "athlete_id": "295680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvk/paulina_kula"
+            },
+            {
+              "place": 6,
+              "athlete": "Beata Pruszewicz",
+              "athlete_id": "269827",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxwi/beata_pruszewicz"
+            },
+            {
+              "place": 7,
+              "athlete": "Iwona Gruszka",
+              "athlete_id": "295683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxvq/iwona_gruszka"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karolina Niedbala",
+              "athlete_id": "295644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv1/karolina_niedbala"
+            },
+            {
+              "place": 2,
+              "athlete": "Nikola Wojtkiw",
+              "athlete_id": "295075",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv2/nikola_wojtkiw"
+            },
+            {
+              "place": 3,
+              "athlete": "Nadia Anna Robertsdottir",
+              "athlete_id": "295647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxv3/nadia_anna_robertsdottir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Wojciech Frankowski",
+              "athlete_id": "295040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxf/wojciech_frankowski"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Patryk Minecki",
+              "athlete_id": "295687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxa/patryk_minecki"
+            },
+            {
+              "place": 2,
+              "athlete": "Mateusz Kalka",
+              "athlete_id": "204507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxb/mateusz_kalka"
+            },
+            {
+              "place": 3,
+              "athlete": "Michal Oleksak",
+              "athlete_id": "295051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxj/michal_oleksak"
+            },
+            {
+              "place": 4,
+              "athlete": "Mieszko Brzezicki",
+              "athlete_id": "295688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxc/mieszko_brzezicki"
+            },
+            {
+              "place": 5,
+              "athlete": "Kamil Konopka",
+              "athlete_id": "240619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxp/kamil_konopka"
+            },
+            {
+              "place": 6,
+              "athlete": "Maciej Surdyk",
+              "athlete_id": "291667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxq/maciej_surdyk"
+            },
+            {
+              "place": 7,
+              "athlete": "Marcin Poltorak",
+              "athlete_id": "295689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxe/marcin_poltorak"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Patryk Minecki",
+              "athlete_id": "295687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxa/patryk_minecki"
+            },
+            {
+              "place": 2,
+              "athlete": "Mateusz Kalka",
+              "athlete_id": "204507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxb/mateusz_kalka"
+            },
+            {
+              "place": 3,
+              "athlete": "Mieszko Brzezicki",
+              "athlete_id": "295688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxc/mieszko_brzezicki"
+            },
+            {
+              "place": 4,
+              "athlete": "Piotr Tecza",
+              "athlete_id": "295686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxx9/piotr_tecza"
+            },
+            {
+              "place": 5,
+              "athlete": "Marcin Poltorak",
+              "athlete_id": "295689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxe/marcin_poltorak"
+            }
+          ]
+        },
+        {
+          "slug": "masters",
+          "name": "masters",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maciej Surdyk",
+              "athlete_id": "291667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxq/maciej_surdyk"
+            }
+          ]
+        },
+        {
+          "slug": "beginner",
+          "name": "beginner",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wojciech Frankowski",
+              "athlete_id": "295040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxf/wojciech_frankowski"
+            },
+            {
+              "place": 2,
+              "athlete": "Patryk Minecki",
+              "athlete_id": "295687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxa/patryk_minecki"
+            },
+            {
+              "place": 3,
+              "athlete": "Yaroslav Horbovyi",
+              "athlete_id": "295690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxh/yaroslav_horbovyi"
+            },
+            {
+              "place": 4,
+              "athlete": "Mateusz Kalka",
+              "athlete_id": "204507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxb/mateusz_kalka"
+            },
+            {
+              "place": 5,
+              "athlete": "Michal Oleksak",
+              "athlete_id": "295051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxj/michal_oleksak"
+            },
+            {
+              "place": 6,
+              "athlete": "Mieszko Brzezicki",
+              "athlete_id": "295688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxc/mieszko_brzezicki"
+            },
+            {
+              "place": 7,
+              "athlete": "Piotr Tecza",
+              "athlete_id": "295686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxx9/piotr_tecza"
+            },
+            {
+              "place": 8,
+              "athlete": "Marcin Poltorak",
+              "athlete_id": "295689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxe/marcin_poltorak"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wojciech Frankowski",
+              "athlete_id": "295040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxf/wojciech_frankowski"
+            },
+            {
+              "place": 2,
+              "athlete": "Patryk Minecki",
+              "athlete_id": "295687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxa/patryk_minecki"
+            },
+            {
+              "place": 3,
+              "athlete": "Yaroslav Horbovyi",
+              "athlete_id": "295690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxh/yaroslav_horbovyi"
+            },
+            {
+              "place": 4,
+              "athlete": "Mateusz Kalka",
+              "athlete_id": "204507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxb/mateusz_kalka"
+            },
+            {
+              "place": 5,
+              "athlete": "Mieszko Brzezicki",
+              "athlete_id": "295688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxc/mieszko_brzezicki"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Roman-Oles Rachytskyi",
+              "athlete_id": "295691",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxn/romanoles_rachytskyi"
+            },
+            {
+              "place": 2,
+              "athlete": "Michal Oleksak",
+              "athlete_id": "295051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxj/michal_oleksak"
+            },
+            {
+              "place": 3,
+              "athlete": "Kamil Konopka",
+              "athlete_id": "240619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxp/kamil_konopka"
+            },
+            {
+              "place": 4,
+              "athlete": "Maciej Surdyk",
+              "athlete_id": "291667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxq/maciej_surdyk"
+            },
+            {
+              "place": 5,
+              "athlete": "Piotr Tecza",
+              "athlete_id": "295686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxx9/piotr_tecza"
+            },
+            {
+              "place": 6,
+              "athlete": "Marcin Poltorak",
+              "athlete_id": "295689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxxe/marcin_poltorak"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Piotr Tecza",
+              "athlete_id": "295686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxx9/piotr_tecza"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Pawel Fruga",
+              "athlete_id": "295675",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxuo/pawel_fruga"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pawel Angulski",
+              "athlete_id": "295671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtz/pawel_angulski"
+            },
+            {
+              "place": 2,
+              "athlete": "Szymon Krysztofiak",
+              "athlete_id": "174219",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxuc/szymon_krysztofiak"
+            },
+            {
+              "place": 3,
+              "athlete": "Tobiasz Galazka",
+              "athlete_id": "219439",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtv/tobiasz_galazka"
+            },
+            {
+              "place": 4,
+              "athlete": "Milosz Nezwal",
+              "athlete_id": "269779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu6/milosz_nezwal"
+            },
+            {
+              "place": 5,
+              "athlete": "Vladyslav Khokhlov",
+              "athlete_id": "269784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxuf/vladyslav_khokhlov"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pawel Fruga",
+              "athlete_id": "295675",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxuo/pawel_fruga"
+            },
+            {
+              "place": 2,
+              "athlete": "Mariusz Leszczynski",
+              "athlete_id": "240679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxuh/mariusz_leszczynski"
+            },
+            {
+              "place": 3,
+              "athlete": "Dmytro Shevtsiv",
+              "athlete_id": "295672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu0/dmytro_shevtsiv"
+            },
+            {
+              "place": 4,
+              "athlete": "Tomasz Zukowski",
+              "athlete_id": "174255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxur/tomasz_zukowski"
+            },
+            {
+              "place": 5,
+              "athlete": "Krzysztof Babij",
+              "athlete_id": "295670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtx/krzysztof_babij"
+            },
+            {
+              "place": 6,
+              "athlete": "Radoslaw Bialobrzewski",
+              "athlete_id": "269787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxty/radoslaw_bialobrzewski"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pawel Angulski",
+              "athlete_id": "295671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtz/pawel_angulski"
+            },
+            {
+              "place": 2,
+              "athlete": "Dmytro Shevtsiv",
+              "athlete_id": "295672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu0/dmytro_shevtsiv"
+            },
+            {
+              "place": 3,
+              "athlete": "Andrii Karapata",
+              "athlete_id": "295673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu1/andrii_karapata"
+            },
+            {
+              "place": 4,
+              "athlete": "Michal Furtak",
+              "athlete_id": "295664",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsv/michal_furtak"
+            },
+            {
+              "place": 5,
+              "athlete": "Krzysztof Babij",
+              "athlete_id": "295670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtx/krzysztof_babij"
+            },
+            {
+              "place": 6,
+              "athlete": "Kacper Pozniak",
+              "athlete_id": "295674",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu4/kacper_pozniak"
+            }
+          ]
+        },
+        {
+          "slug": "masters",
+          "name": "masters",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Artur Wilk",
+              "athlete_id": "231166",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtu/artur_wilk"
+            },
+            {
+              "place": 2,
+              "athlete": "Tobiasz Galazka",
+              "athlete_id": "219439",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtv/tobiasz_galazka"
+            },
+            {
+              "place": 3,
+              "athlete": "Michal Furtak",
+              "athlete_id": "295664",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxsv/michal_furtak"
+            },
+            {
+              "place": 4,
+              "athlete": "Krzysztof Babij",
+              "athlete_id": "295670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtx/krzysztof_babij"
+            },
+            {
+              "place": 5,
+              "athlete": "Radoslaw Bialobrzewski",
+              "athlete_id": "269787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxty/radoslaw_bialobrzewski"
+            }
+          ]
+        },
+        {
+          "slug": "beginner",
+          "name": "beginner",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pawel Angulski",
+              "athlete_id": "295671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtz/pawel_angulski"
+            },
+            {
+              "place": 2,
+              "athlete": "Mariusz Leszczynski",
+              "athlete_id": "240679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxuh/mariusz_leszczynski"
+            },
+            {
+              "place": 3,
+              "athlete": "Michal Daniel",
+              "athlete_id": "219449",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxui/michal_daniel"
+            },
+            {
+              "place": 4,
+              "athlete": "Dmytro Shevtsiv",
+              "athlete_id": "295672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu0/dmytro_shevtsiv"
+            },
+            {
+              "place": 5,
+              "athlete": "Artur Wilk",
+              "athlete_id": "231166",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtu/artur_wilk"
+            },
+            {
+              "place": 6,
+              "athlete": "Andrii Karapata",
+              "athlete_id": "295673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu1/andrii_karapata"
+            },
+            {
+              "place": 7,
+              "athlete": "Vladyslav Khokhlov",
+              "athlete_id": "269784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxuf/vladyslav_khokhlov"
+            },
+            {
+              "place": 8,
+              "athlete": "Kacper Pozniak",
+              "athlete_id": "295674",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu4/kacper_pozniak"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Szymon Krysztofiak",
+              "athlete_id": "174219",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxuc/szymon_krysztofiak"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pawel Angulski",
+              "athlete_id": "295671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtz/pawel_angulski"
+            },
+            {
+              "place": 2,
+              "athlete": "Jan Jaworski",
+              "athlete_id": "212958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu5/jan_jaworski"
+            },
+            {
+              "place": 3,
+              "athlete": "Milosz Nezwal",
+              "athlete_id": "269779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu6/milosz_nezwal"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pawel Fruga",
+              "athlete_id": "295675",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxuo/pawel_fruga"
+            },
+            {
+              "place": 2,
+              "athlete": "Dmytro Shevtsiv",
+              "athlete_id": "295672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu0/dmytro_shevtsiv"
+            },
+            {
+              "place": 3,
+              "athlete": "Tobiasz Galazka",
+              "athlete_id": "219439",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxtv/tobiasz_galazka"
+            },
+            {
+              "place": 4,
+              "athlete": "Tomasz Zukowski",
+              "athlete_id": "174255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxur/tomasz_zukowski"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mariusz Leszczynski",
+              "athlete_id": "240679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxuh/mariusz_leszczynski"
+            },
+            {
+              "place": 2,
+              "athlete": "Michal Daniel",
+              "athlete_id": "219449",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxui/michal_daniel"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jan Jaworski",
+              "athlete_id": "212958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu5/jan_jaworski"
+            },
+            {
+              "place": 2,
+              "athlete": "Milosz Nezwal",
+              "athlete_id": "269779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu6/milosz_nezwal"
+            },
+            {
+              "place": 3,
+              "athlete": "Kacper Pozniak",
+              "athlete_id": "295674",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxu4/kacper_pozniak"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justyna Soltysiak",
+              "athlete_id": "295083",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxx1/justyna_soltysiak"
+            },
+            {
+              "place": 2,
+              "athlete": "Paulina Gillan",
+              "athlete_id": "295685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxx6/paulina_gillan"
+            },
+            {
+              "place": 3,
+              "athlete": "Aleksandra Cegielko",
+              "athlete_id": "295684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxx2/aleksandra_cegielko"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justyna Soltysiak",
+              "athlete_id": "295083",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxx1/justyna_soltysiak"
+            },
+            {
+              "place": 2,
+              "athlete": "Aleksandra Cegielko",
+              "athlete_id": "295684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxx2/aleksandra_cegielko"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paulina Gillan",
+              "athlete_id": "295685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxx6/paulina_gillan"
+            }
+          ]
+        },
+        {
+          "slug": "beginner",
+          "name": "beginner",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justyna Soltysiak",
+              "athlete_id": "295083",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxx1/justyna_soltysiak"
+            },
+            {
+              "place": 2,
+              "athlete": "Aleksandra Cegielko",
+              "athlete_id": "295684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxx2/aleksandra_cegielko"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elena Nalecz",
+              "athlete_id": "295658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxy6/elena_nalecz"
+            },
+            {
+              "place": 2,
+              "athlete": "Yelyzaveta Chornoriz",
+              "athlete_id": "295692",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxy8/yelyzaveta_chornoriz"
+            },
+            {
+              "place": 3,
+              "athlete": "Mariia Holubieva",
+              "athlete_id": "253964",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxy7/mariia_holubieva"
+            },
+            {
+              "place": 4,
+              "athlete": "Wiktoria Mikolajczyk",
+              "athlete_id": "272474",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxya/wiktoria_mikolajczyk"
+            },
+            {
+              "place": 5,
+              "athlete": "Aleksandra Masunova",
+              "athlete_id": "295693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxyb/aleksandra_masunova"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wiktoria Mikolajczyk",
+              "athlete_id": "272474",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxya/wiktoria_mikolajczyk"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yelyzaveta Chornoriz",
+              "athlete_id": "295692",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxy8/yelyzaveta_chornoriz"
+            },
+            {
+              "place": 2,
+              "athlete": "Mariia Holubieva",
+              "athlete_id": "253964",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxy7/mariia_holubieva"
+            },
+            {
+              "place": 3,
+              "athlete": "Wiktoria Mikolajczyk",
+              "athlete_id": "272474",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxya/wiktoria_mikolajczyk"
+            },
+            {
+              "place": 4,
+              "athlete": "Aleksandra Masunova",
+              "athlete_id": "295693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxyb/aleksandra_masunova"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elena Nalecz",
+              "athlete_id": "295658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxy6/elena_nalecz"
+            },
+            {
+              "place": 2,
+              "athlete": "Mariia Holubieva",
+              "athlete_id": "253964",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cup_of_poland_regional/pxy7/mariia_holubieva"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

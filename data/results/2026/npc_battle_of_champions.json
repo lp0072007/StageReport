@@ -1,0 +1,921 @@
+{
+  "id": "2026/npc_battle_of_champions",
+  "name": "NPC Battle of Champions",
+  "date": "2026-10-31",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Alex Windhaeuser",
+              "athlete_id": "297456",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qt/alex_windhaeuser"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Windhaeuser",
+              "athlete_id": "297456",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qt/alex_windhaeuser"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jason Rottinghaus",
+              "athlete_id": "297455",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qs/jason_rottinghaus"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ismael Arias Garcia",
+              "athlete_id": "295457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qq/ismael_arias_garcia"
+            },
+            {
+              "place": 2,
+              "athlete": "Caleb Walton",
+              "athlete_id": "296041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qr/caleb_walton"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-40",
+          "name": "novice masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paul Hibbing",
+              "athlete_id": "297454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qn/paul_hibbing"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paul Hibbing",
+              "athlete_id": "297454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qn/paul_hibbing"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paul Hibbing",
+              "athlete_id": "297454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qn/paul_hibbing"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Maday",
+              "athlete_id": "139352",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5ql/brian_maday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Terri Miller",
+              "athlete_id": "295481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5si/terri_miller"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-40",
+          "name": "novice masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Terri Miller",
+              "athlete_id": "295481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5si/terri_miller"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Terri Miller",
+              "athlete_id": "295481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5si/terri_miller"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexandria Baltes",
+              "athlete_id": "149975",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rx/alexandria_baltes"
+            },
+            {
+              "place": 2,
+              "athlete": "Avery Grover",
+              "athlete_id": "256817",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5ry/avery_grover"
+            },
+            {
+              "place": 3,
+              "athlete": "Terasa Gillen",
+              "athlete_id": "297461",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rt/terasa_gillen"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexandria Baltes",
+              "athlete_id": "149975",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rx/alexandria_baltes"
+            },
+            {
+              "place": 2,
+              "athlete": "Avery Grover",
+              "athlete_id": "256817",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5ry/avery_grover"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-35",
+          "name": "novice masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Terasa Gillen",
+              "athlete_id": "297461",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rt/terasa_gillen"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-40",
+          "name": "novice masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Terasa Gillen",
+              "athlete_id": "297461",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rt/terasa_gillen"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-60",
+          "name": "novice masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lynn Barkema",
+              "athlete_id": "297462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5s0/lynn_barkema"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Terasa Gillen",
+              "athlete_id": "297461",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rt/terasa_gillen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Terasa Gillen",
+              "athlete_id": "297461",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rt/terasa_gillen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lynn Barkema",
+              "athlete_id": "297462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5s0/lynn_barkema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jon Win",
+              "athlete_id": "247030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qg/jon_win"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeff Ferrel",
+              "athlete_id": "151413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qd/jeff_ferrel"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dallas Deboer",
+              "athlete_id": "297452",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5q8/dallas_deboer"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeff Ferrel",
+              "athlete_id": "151413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qd/jeff_ferrel"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-35",
+          "name": "novice masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeff Ferrel",
+              "athlete_id": "151413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qd/jeff_ferrel"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-40",
+          "name": "novice masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Denny Hensley",
+              "athlete_id": "274153",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qb/denny_hensley"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-50",
+          "name": "novice masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tracy Coffland",
+              "athlete_id": "297453",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5q9/tracy_coffland"
+            },
+            {
+              "place": 2,
+              "athlete": "Denny Hensley",
+              "athlete_id": "274153",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qb/denny_hensley"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicholas Jepsen",
+              "athlete_id": "297451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5q7/nicholas_jepsen"
+            },
+            {
+              "place": 2,
+              "athlete": "Dallas Deboer",
+              "athlete_id": "297452",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5q8/dallas_deboer"
+            },
+            {
+              "place": 3,
+              "athlete": "Tracy Coffland",
+              "athlete_id": "297453",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5q9/tracy_coffland"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeff Ferrel",
+              "athlete_id": "151413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qd/jeff_ferrel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Denny Hensley",
+              "athlete_id": "274153",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qb/denny_hensley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Denny Hensley",
+              "athlete_id": "274153",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qb/denny_hensley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Maday",
+              "athlete_id": "139352",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5ql/brian_maday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jon Win",
+              "athlete_id": "247030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qg/jon_win"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle O'neill",
+              "athlete_id": "297459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5r3/kyle_oneill"
+            },
+            {
+              "place": 2,
+              "athlete": "Dakota Vanhauen",
+              "athlete_id": "272754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qx/dakota_vanhauen"
+            },
+            {
+              "place": 3,
+              "athlete": "Ben Kenobbie",
+              "athlete_id": "297458",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qz/ben_kenobbie"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-40",
+          "name": "novice masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paul Hibbing",
+              "athlete_id": "297454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qn/paul_hibbing"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle O'neill",
+              "athlete_id": "297459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5r3/kyle_oneill"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeremy Sexton",
+              "athlete_id": "297457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qy/jeremy_sexton"
+            },
+            {
+              "place": 3,
+              "athlete": "Ben Kenobbie",
+              "athlete_id": "297458",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qz/ben_kenobbie"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeremy Sexton",
+              "athlete_id": "297457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qy/jeremy_sexton"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paul Hibbing",
+              "athlete_id": "297454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qn/paul_hibbing"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelo Normand",
+              "athlete_id": "69906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5r6/angelo_normand"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Maday",
+              "athlete_id": "139352",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5ql/brian_maday"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jon Win",
+              "athlete_id": "247030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qg/jon_win"
+            },
+            {
+              "place": 2,
+              "athlete": "Ismael Arias Garcia",
+              "athlete_id": "295457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qq/ismael_arias_garcia"
+            },
+            {
+              "place": 3,
+              "athlete": "Dakota Vanhauen",
+              "athlete_id": "272754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qx/dakota_vanhauen"
+            },
+            {
+              "place": 4,
+              "athlete": "Jeremy Sexton",
+              "athlete_id": "297457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qy/jeremy_sexton"
+            },
+            {
+              "place": 5,
+              "athlete": "Ben Kenobbie",
+              "athlete_id": "297458",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qz/ben_kenobbie"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caleb Walton",
+              "athlete_id": "296041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qr/caleb_walton"
+            },
+            {
+              "place": 2,
+              "athlete": "Kyle O'neill",
+              "athlete_id": "297459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5r3/kyle_oneill"
+            },
+            {
+              "place": 3,
+              "athlete": "Pete Dezeeuw",
+              "athlete_id": "217345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5r4/pete_dezeeuw"
+            },
+            {
+              "place": 4,
+              "athlete": "Jason Rottinghaus",
+              "athlete_id": "297455",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5qs/jason_rottinghaus"
+            },
+            {
+              "place": 5,
+              "athlete": "Angelo Normand",
+              "athlete_id": "69906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5r6/angelo_normand"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dawn Doyle",
+              "athlete_id": "211161",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rj/dawn_doyle"
+            },
+            {
+              "place": 2,
+              "athlete": "Sossy Crawford",
+              "athlete_id": "297460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rl/sossy_crawford"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-60",
+          "name": "novice masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dawn Doyle",
+              "athlete_id": "211161",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rj/dawn_doyle"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sossy Crawford",
+              "athlete_id": "297460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rl/sossy_crawford"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Casie Pexa",
+              "athlete_id": "215064",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5ri/casie_pexa"
+            },
+            {
+              "place": 2,
+              "athlete": "Dawn Doyle",
+              "athlete_id": "211161",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rj/dawn_doyle"
+            },
+            {
+              "place": 3,
+              "athlete": "Eleanore Ferrel",
+              "athlete_id": "185601",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rf/eleanore_ferrel"
+            },
+            {
+              "place": 4,
+              "athlete": "Sossy Crawford",
+              "athlete_id": "297460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rl/sossy_crawford"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eleanore Ferrel",
+              "athlete_id": "185601",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rf/eleanore_ferrel"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-35",
+          "name": "novice masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eleanore Ferrel",
+              "athlete_id": "185601",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rf/eleanore_ferrel"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-60",
+          "name": "novice masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dawn Doyle",
+              "athlete_id": "211161",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rj/dawn_doyle"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eleanore Ferrel",
+              "athlete_id": "185601",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rf/eleanore_ferrel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Casie Pexa",
+              "athlete_id": "215064",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5ri/casie_pexa"
+            },
+            {
+              "place": 2,
+              "athlete": "Sossy Crawford",
+              "athlete_id": "297460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5rl/sossy_crawford"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kellie Pacanowski",
+              "athlete_id": "263094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5sg/kellie_pacanowski"
+            },
+            {
+              "place": 2,
+              "athlete": "Brenda Diego",
+              "athlete_id": "297467",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5sf/brenda_diego"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brenda Diego",
+              "athlete_id": "297467",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5sf/brenda_diego"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paige Harry",
+              "athlete_id": "252703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5s8/paige_harry"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Pelzer",
+              "athlete_id": "297463",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5s4/amanda_pelzer"
+            },
+            {
+              "place": 3,
+              "athlete": "Courtney Mapel",
+              "athlete_id": "297464",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5s5/courtney_mapel"
+            },
+            {
+              "place": 4,
+              "athlete": "Maria Azpeitia",
+              "athlete_id": "297465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5sb/maria_azpeitia"
+            },
+            {
+              "place": 5,
+              "athlete": "Skyler Dezeeuw",
+              "athlete_id": "297466",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5sc/skyler_dezeeuw"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paige Harry",
+              "athlete_id": "252703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5s8/paige_harry"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-35",
+          "name": "novice masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Azpeitia",
+              "athlete_id": "297465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5sb/maria_azpeitia"
+            }
+          ]
+        },
+        {
+          "slug": "novice-masters-40",
+          "name": "novice masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Pelzer",
+              "athlete_id": "297463",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5s4/amanda_pelzer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Pelzer",
+              "athlete_id": "297463",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5s4/amanda_pelzer"
+            },
+            {
+              "place": 2,
+              "athlete": "Courtney Mapel",
+              "athlete_id": "297464",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5s5/courtney_mapel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Pelzer",
+              "athlete_id": "297463",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_champions/q5s4/amanda_pelzer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

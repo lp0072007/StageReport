@@ -1,0 +1,905 @@
+{
+  "id": "2026/npc_worldwide_rl_coaching_cup",
+  "name": "NPC Worldwide RL Coaching Cup",
+  "date": "2026-06-07",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Mofoluwaso Olufemi",
+              "athlete_id": "260180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogt3/mofoluwaso_olufemi"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mofoluwaso Olufemi",
+              "athlete_id": "260180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogt3/mofoluwaso_olufemi"
+            },
+            {
+              "place": 2,
+              "athlete": "Jonathan Morgan",
+              "athlete_id": "206416",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogt4/jonathan_morgan"
+            },
+            {
+              "place": 3,
+              "athlete": "Nathanael Aasmaa",
+              "athlete_id": "284742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogt0/nathanael_aasmaa"
+            },
+            {
+              "place": 4,
+              "athlete": "Chris Depper",
+              "athlete_id": "284743",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogt1/chris_depper"
+            },
+            {
+              "place": 5,
+              "athlete": "Teodor Dragoev",
+              "athlete_id": "159558",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogt7/teodor_dragoev"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lewis Jones",
+              "athlete_id": "209272",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtd/lewis_jones"
+            },
+            {
+              "place": 2,
+              "athlete": "Gareth Davies",
+              "athlete_id": "263314",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogte/gareth_davies"
+            },
+            {
+              "place": 3,
+              "athlete": "Stuart Holmes",
+              "athlete_id": "284747",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtf/stuart_holmes"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Simmons",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Fredas Jasus",
+              "athlete_id": "284744",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogt2/fredas_jasus"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricky Crawford",
+              "athlete_id": "215462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtb/ricky_crawford"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nathanael Aasmaa",
+              "athlete_id": "284742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogt0/nathanael_aasmaa"
+            },
+            {
+              "place": 2,
+              "athlete": "Chris Depper",
+              "athlete_id": "284743",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogt1/chris_depper"
+            },
+            {
+              "place": 3,
+              "athlete": "Fredas Jasus",
+              "athlete_id": "284744",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogt2/fredas_jasus"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mateusz Wiktor",
+              "athlete_id": "284746",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogta/mateusz_wiktor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricky Crawford",
+              "athlete_id": "215462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtb/ricky_crawford"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Chloe Davies",
+              "athlete_id": "284760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogu8/chloe_davies"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrea Beers",
+              "athlete_id": "160280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogu7/andrea_beers"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chloe Davies",
+              "athlete_id": "284760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogu8/chloe_davies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Claire Murphy",
+              "athlete_id": "233459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogv3/claire_murphy"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sydney Irving",
+              "athlete_id": "209304",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogur/sydney_irving"
+            },
+            {
+              "place": 2,
+              "athlete": "Holly Broad-Weller",
+              "athlete_id": "284768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/oguo/holly_broadweller"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paige Gilmour",
+              "athlete_id": "284766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogum/paige_gilmour"
+            },
+            {
+              "place": 2,
+              "athlete": "Dayanne Da Silva Moraes Budgen",
+              "athlete_id": "284770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/oguq/dayanne_da_silva_moraes_budgen"
+            },
+            {
+              "place": 3,
+              "athlete": "Jessica Fox",
+              "athlete_id": "284772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/oguy/jessica_fox"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paige Gilmour",
+              "athlete_id": "284766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogum/paige_gilmour"
+            },
+            {
+              "place": 2,
+              "athlete": "Sophie Lusk",
+              "athlete_id": "284767",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogun/sophie_lusk"
+            },
+            {
+              "place": 3,
+              "athlete": "Holly Broad-Weller",
+              "athlete_id": "284768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/oguo/holly_broadweller"
+            },
+            {
+              "place": 4,
+              "athlete": "Jo Eales",
+              "athlete_id": "284769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogup/jo_eales"
+            },
+            {
+              "place": 5,
+              "athlete": "Dayanne Da Silva Moraes Budgen",
+              "athlete_id": "284770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/oguq/dayanne_da_silva_moraes_budgen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jo Eales",
+              "athlete_id": "284769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogup/jo_eales"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Linda Kellett",
+              "athlete_id": "284771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/oguv/linda_kellett"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Devnani",
+              "athlete_id": "173623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogv8/katie_devnani"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jade Nield",
+              "athlete_id": "212131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogv9/jade_nield"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mia Johnson",
+              "athlete_id": "215133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogva/mia_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sydney Irving",
+              "athlete_id": "209304",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogur/sydney_irving"
+            },
+            {
+              "place": 2,
+              "athlete": "Holly Broad-Weller",
+              "athlete_id": "284768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/oguo/holly_broadweller"
+            },
+            {
+              "place": 3,
+              "athlete": "Linda Kellett",
+              "athlete_id": "284771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/oguv/linda_kellett"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jo Eales",
+              "athlete_id": "284769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogup/jo_eales"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Fox",
+              "athlete_id": "284772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/oguy/jessica_fox"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Claire Murphy",
+              "athlete_id": "233459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogv3/claire_murphy"
+            },
+            {
+              "place": 2,
+              "athlete": "Paige Gilmour",
+              "athlete_id": "284766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogum/paige_gilmour"
+            },
+            {
+              "place": 3,
+              "athlete": "Jasmine Tofts-Bennett",
+              "athlete_id": "284773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogv5/jasmine_toftsbennett"
+            }
+          ]
+        },
+        {
+          "slug": "class-g",
+          "name": "class g",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dayanne Da Silva Moraes Budgen",
+              "athlete_id": "284770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/oguq/dayanne_da_silva_moraes_budgen"
+            }
+          ]
+        },
+        {
+          "slug": "class-h",
+          "name": "class h",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kellis Abunaw",
+              "athlete_id": "284774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogvb/kellis_abunaw"
+            },
+            {
+              "place": 2,
+              "athlete": "Georgia Mckibbin",
+              "athlete_id": "260209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogvc/georgia_mckibbin"
+            },
+            {
+              "place": 3,
+              "athlete": "Olha Kostetska",
+              "athlete_id": "260206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogvd/olha_kostetska"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sophie Lusk",
+              "athlete_id": "284767",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogun/sophie_lusk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ieuan Lewis",
+              "athlete_id": "284755",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtx/ieuan_lewis"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Renato Pinto",
+              "athlete_id": "284754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogts/renato_pinto"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ieuan Lewis",
+              "athlete_id": "284755",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtx/ieuan_lewis"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarmad Al-Kiar",
+              "athlete_id": "284756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogty/sarmad_alkiar"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lewis James",
+              "athlete_id": "284752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogto/lewis_james"
+            },
+            {
+              "place": 2,
+              "athlete": "Ross Tuck",
+              "athlete_id": "284753",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtp/ross_tuck"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lee Bushell",
+              "athlete_id": "284758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogu1/lee_bushell"
+            },
+            {
+              "place": 2,
+              "athlete": "Elliot Taylor",
+              "athlete_id": "257763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtv/elliot_taylor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ross Tuck",
+              "athlete_id": "284753",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtp/ross_tuck"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Nesbitt",
+              "athlete_id": "213776",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogu6/michael_nesbitt"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lewis James",
+              "athlete_id": "284752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogto/lewis_james"
+            },
+            {
+              "place": 2,
+              "athlete": "Hamza Guizani",
+              "athlete_id": "225263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtr/hamza_guizani"
+            },
+            {
+              "place": 3,
+              "athlete": "Renato Pinto",
+              "athlete_id": "284754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogts/renato_pinto"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Pritchard",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarmad Al-Kiar",
+              "athlete_id": "284756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogty/sarmad_alkiar"
+            },
+            {
+              "place": 3,
+              "athlete": "Lee Bushell",
+              "athlete_id": "284758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogu1/lee_bushell"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ieuan Lewis",
+              "athlete_id": "284755",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtx/ieuan_lewis"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ross Tuck",
+              "athlete_id": "284753",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtp/ross_tuck"
+            },
+            {
+              "place": 2,
+              "athlete": "Elliot Taylor",
+              "athlete_id": "257763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtv/elliot_taylor"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mason Rogers",
+              "athlete_id": "284759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogu3/mason_rogers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ryan Gabellone",
+              "athlete_id": "174990",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtl/ryan_gabellone"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Haci Sahbaz",
+              "athlete_id": "284748",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtg/haci_sahbaz"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeremy Moss",
+              "athlete_id": "284750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtj/jeremy_moss"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Harry Blackburn",
+              "athlete_id": "284749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogth/harry_blackburn"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeremy Moss",
+              "athlete_id": "284750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtj/jeremy_moss"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Gabellone",
+              "athlete_id": "174990",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtl/ryan_gabellone"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Burke",
+              "athlete_id": "162812",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtm/daniel_burke"
+            },
+            {
+              "place": 3,
+              "athlete": "Ali Diarrassouba",
+              "athlete_id": "284751",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogtn/ali_diarrassouba"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Harry Blackburn",
+              "athlete_id": "284749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogth/harry_blackburn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Radford",
+              "athlete_id": "284761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogu9/nicole_radford"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauren Evans",
+              "athlete_id": "141045",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogua/lauren_evans"
+            },
+            {
+              "place": 2,
+              "athlete": "Georgia Wilkinson",
+              "athlete_id": "284762",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogub/georgia_wilkinson"
+            },
+            {
+              "place": 3,
+              "athlete": "Nicole Radford",
+              "athlete_id": "284761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogu9/nicole_radford"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jaime Fowler",
+              "athlete_id": "240334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/oguh/jaime_fowler"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Roxanne Molino-Williams",
+              "athlete_id": "284763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogud/roxanne_molinowilliams"
+            },
+            {
+              "place": 2,
+              "athlete": "Hollie Morriss",
+              "athlete_id": "284764",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogue/hollie_morriss"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rachael Evans",
+              "athlete_id": "76799",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogul/rachael_evans"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jaime Fowler",
+              "athlete_id": "240334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/oguh/jaime_fowler"
+            },
+            {
+              "place": 2,
+              "athlete": "Roxanne Molino-Williams",
+              "athlete_id": "284763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogud/roxanne_molinowilliams"
+            },
+            {
+              "place": 3,
+              "athlete": "Hollie Morriss",
+              "athlete_id": "284764",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogue/hollie_morriss"
+            },
+            {
+              "place": 4,
+              "athlete": "Poppy Savage",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Roxanne Molino-Williams",
+              "athlete_id": "284763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_rl_coaching_cup/ogud/roxanne_molinowilliams"
+            },
+            {
+              "place": 2,
+              "athlete": "Poppy Savage",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

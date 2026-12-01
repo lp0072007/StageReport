@@ -1,0 +1,2787 @@
+{
+  "id": "2026/npc_muscle_beach_classic",
+  "name": "NPC Muscle Beach Classic",
+  "date": "2026-10-10",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Collin Stuart",
+              "athlete_id": "234172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusp/collin_stuart"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Collin Stuart",
+              "athlete_id": "234172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusp/collin_stuart"
+            },
+            {
+              "place": 2,
+              "athlete": "Aaron Denman",
+              "athlete_id": "69633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusv/aaron_denman"
+            },
+            {
+              "place": 3,
+              "athlete": "Anthony Trejo",
+              "athlete_id": "155491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusw/anthony_trejo"
+            },
+            {
+              "place": 4,
+              "athlete": "Tyler Foreman",
+              "athlete_id": "145770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puss/tyler_foreman"
+            },
+            {
+              "place": 5,
+              "athlete": "Behdin Karimi-Razkani",
+              "athlete_id": "295103",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusy/behdin_karimirazkani"
+            },
+            {
+              "place": 6,
+              "athlete": "David Cammack",
+              "athlete_id": "275486",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusz/david_cammack"
+            },
+            {
+              "place": 7,
+              "athlete": "Chris Hendrix",
+              "athlete_id": "87996",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusl/chris_hendrix"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Turley",
+              "athlete_id": "150063",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/put1/michael_turley"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Spearman",
+              "athlete_id": "244267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusj/jacob_spearman"
+            },
+            {
+              "place": 3,
+              "athlete": "Charles Judd",
+              "athlete_id": "223820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pust/charles_judd"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Drew Kauffman",
+              "athlete_id": "243277",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/put7/drew_kauffman"
+            },
+            {
+              "place": 2,
+              "athlete": "Mark Lee",
+              "athlete_id": "44357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusq/mark_lee"
+            },
+            {
+              "place": 3,
+              "athlete": "Everett Jolivet",
+              "athlete_id": "116074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/put9/everett_jolivet"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacob Spearman",
+              "athlete_id": "244267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusj/jacob_spearman"
+            },
+            {
+              "place": 2,
+              "athlete": "Luke Beekman",
+              "athlete_id": "232213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusk/luke_beekman"
+            },
+            {
+              "place": 3,
+              "athlete": "Chris Hendrix",
+              "athlete_id": "87996",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusl/chris_hendrix"
+            },
+            {
+              "place": 4,
+              "athlete": "Thomas Robertshaw",
+              "athlete_id": "282849",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusm/thomas_robertshaw"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-heavyweight",
+          "name": "true novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adrian Clay",
+              "athlete_id": "295102",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusn/adrian_clay"
+            },
+            {
+              "place": 2,
+              "athlete": "Chris Hendrix",
+              "athlete_id": "87996",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusl/chris_hendrix"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Collin Stuart",
+              "athlete_id": "234172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusp/collin_stuart"
+            },
+            {
+              "place": 2,
+              "athlete": "Mark Lee",
+              "athlete_id": "44357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusq/mark_lee"
+            },
+            {
+              "place": 3,
+              "athlete": "Adrian Clay",
+              "athlete_id": "295102",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusn/adrian_clay"
+            },
+            {
+              "place": 4,
+              "athlete": "Tyler Foreman",
+              "athlete_id": "145770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puss/tyler_foreman"
+            },
+            {
+              "place": 5,
+              "athlete": "Charles Judd",
+              "athlete_id": "223820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pust/charles_judd"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Turley",
+              "athlete_id": "150063",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/put1/michael_turley"
+            },
+            {
+              "place": 2,
+              "athlete": "Mark Lee",
+              "athlete_id": "44357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusq/mark_lee"
+            },
+            {
+              "place": 3,
+              "athlete": "David Anthony",
+              "athlete_id": "295104",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/put6/david_anthony"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Terry Nelson",
+              "athlete_id": "295105",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puta/terry_nelson"
+            },
+            {
+              "place": 2,
+              "athlete": "Carlton Rollins",
+              "athlete_id": "271137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putb/carlton_rollins"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Mobley",
+              "athlete_id": "26717",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putc/brian_mobley"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Austin Franks",
+              "athlete_id": "162449",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putd/austin_franks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kacy Thomas",
+              "athlete_id": "268362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzw/kacy_thomas"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Megan Swain",
+              "athlete_id": "268374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzo/megan_swain"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nickie Payne",
+              "athlete_id": "173507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzt/nickie_payne"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarah Corley",
+              "athlete_id": "295137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzy/sarah_corley"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julia Pittman",
+              "athlete_id": "295138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0i/julia_pittman"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kacy Thomas",
+              "athlete_id": "268362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzw/kacy_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Swain",
+              "athlete_id": "268374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzo/megan_swain"
+            },
+            {
+              "place": 3,
+              "athlete": "Sarah Corley",
+              "athlete_id": "295137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzy/sarah_corley"
+            },
+            {
+              "place": 4,
+              "athlete": "Mary Rodriguez",
+              "athlete_id": "33996",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzz/mary_rodriguez"
+            },
+            {
+              "place": 5,
+              "athlete": "Leslie Nott",
+              "athlete_id": "127070",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv00/leslie_nott"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kacy Thomas",
+              "athlete_id": "268362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzw/kacy_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Swain",
+              "athlete_id": "268374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzo/megan_swain"
+            },
+            {
+              "place": 3,
+              "athlete": "Danielle Jones",
+              "athlete_id": "85510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv03/danielle_jones"
+            },
+            {
+              "place": 4,
+              "athlete": "Leslie Nott",
+              "athlete_id": "127070",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv00/leslie_nott"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kacy Thomas",
+              "athlete_id": "268362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzw/kacy_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Nickie Payne",
+              "athlete_id": "173507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzt/nickie_payne"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kacy Thomas",
+              "athlete_id": "268362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzw/kacy_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Natasha Mcquade",
+              "athlete_id": "295139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0l/natasha_mcquade"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julia Pittman",
+              "athlete_id": "295138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0i/julia_pittman"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Megan Swain",
+              "athlete_id": "268374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzo/megan_swain"
+            },
+            {
+              "place": 2,
+              "athlete": "Leslie Nott",
+              "athlete_id": "127070",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv00/leslie_nott"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kacy Thomas",
+              "athlete_id": "268362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzw/kacy_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Ericka Jackson",
+              "athlete_id": "258650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0d/ericka_jackson"
+            },
+            {
+              "place": 3,
+              "athlete": "Danielle Jones",
+              "athlete_id": "85510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv03/danielle_jones"
+            },
+            {
+              "place": 4,
+              "athlete": "Nickie Payne",
+              "athlete_id": "173507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzt/nickie_payne"
+            },
+            {
+              "place": 5,
+              "athlete": "Sarah Corley",
+              "athlete_id": "295137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzy/sarah_corley"
+            },
+            {
+              "place": 6,
+              "athlete": "Mary Rodriguez",
+              "athlete_id": "33996",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzz/mary_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Natasha Mcquade",
+              "athlete_id": "295139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0l/natasha_mcquade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ava Bryn Salazar",
+              "athlete_id": "239899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puyc/ava_bryn_salazar"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brianna Shouse",
+              "athlete_id": "262459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puy3/brianna_shouse"
+            },
+            {
+              "place": 2,
+              "athlete": "Chelsea Johnson",
+              "athlete_id": "82780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puy4/chelsea_johnson"
+            },
+            {
+              "place": 3,
+              "athlete": "Jamie Johnston",
+              "athlete_id": "295131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxt/jamie_johnston"
+            },
+            {
+              "place": 4,
+              "athlete": "Christina Featherly",
+              "athlete_id": "295129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxn/christina_featherly"
+            },
+            {
+              "place": 5,
+              "athlete": "Claudette Fragueiro",
+              "athlete_id": "229124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxo/claudette_fragueiro"
+            },
+            {
+              "place": 6,
+              "athlete": "Julia Mireles",
+              "athlete_id": "295132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puy8/julia_mireles"
+            },
+            {
+              "place": 7,
+              "athlete": "Alexa Byrom",
+              "athlete_id": "258667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxq/alexa_byrom"
+            },
+            {
+              "place": 8,
+              "athlete": "Veronica Escamilla",
+              "athlete_id": "200267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxx/veronica_escamilla"
+            },
+            {
+              "place": 9,
+              "athlete": "Amika Cisneros",
+              "athlete_id": "262462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puyb/amika_cisneros"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Riley Johnson",
+              "athlete_id": "203206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puz6/riley_johnson"
+            },
+            {
+              "place": 2,
+              "athlete": "Sina Chambless",
+              "athlete_id": "292970",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxv/sina_chambless"
+            },
+            {
+              "place": 3,
+              "athlete": "Lindsey Harkrider",
+              "athlete_id": "268372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxp/lindsey_harkrider"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Suppe- Nicol",
+              "athlete_id": "295136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzf/madison_suppe_nicol"
+            },
+            {
+              "place": 2,
+              "athlete": "Olivia Cyr",
+              "athlete_id": "275592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzg/olivia_cyr"
+            },
+            {
+              "place": 3,
+              "athlete": "Christa Mcbain",
+              "athlete_id": "295130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxr/christa_mcbain"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie Johnston",
+              "athlete_id": "295131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxt/jamie_johnston"
+            },
+            {
+              "place": 2,
+              "athlete": "Lisa Taylor",
+              "athlete_id": "139077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxu/lisa_taylor"
+            },
+            {
+              "place": 3,
+              "athlete": "Kelcey Molyneux",
+              "athlete_id": "295133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puye/kelcey_molyneux"
+            },
+            {
+              "place": 4,
+              "athlete": "Christina Featherly",
+              "athlete_id": "295129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxn/christina_featherly"
+            },
+            {
+              "place": 5,
+              "athlete": "Julia Mireles",
+              "athlete_id": "295132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puy8/julia_mireles"
+            },
+            {
+              "place": 6,
+              "athlete": "Abbey Akinlade",
+              "athlete_id": "295134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puym/abbey_akinlade"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kira Schulte",
+              "athlete_id": "295135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puz3/kira_schulte"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chelsea Johnson",
+              "athlete_id": "82780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puy4/chelsea_johnson"
+            },
+            {
+              "place": 2,
+              "athlete": "Cleia Dodson",
+              "athlete_id": "141168",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puyo/cleia_dodson"
+            },
+            {
+              "place": 3,
+              "athlete": "Alicia Nance",
+              "athlete_id": "124949",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxk/alicia_nance"
+            },
+            {
+              "place": 4,
+              "athlete": "Diana Gomez",
+              "athlete_id": "233237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puyp/diana_gomez"
+            },
+            {
+              "place": 5,
+              "athlete": "Holly Schirard",
+              "athlete_id": "101111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxl/holly_schirard"
+            },
+            {
+              "place": 6,
+              "athlete": "Casey Lisenby",
+              "athlete_id": "277643",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puyy/casey_lisenby"
+            },
+            {
+              "place": 7,
+              "athlete": "Taia Jones",
+              "athlete_id": "261602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxm/taia_jones"
+            },
+            {
+              "place": 8,
+              "athlete": "Julia Mireles",
+              "athlete_id": "295132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puy8/julia_mireles"
+            },
+            {
+              "place": 9,
+              "athlete": "Lindsey Harkrider",
+              "athlete_id": "268372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxp/lindsey_harkrider"
+            },
+            {
+              "place": 10,
+              "athlete": "Amika Cisneros",
+              "athlete_id": "262462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puyb/amika_cisneros"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alicia Nance",
+              "athlete_id": "124949",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxk/alicia_nance"
+            },
+            {
+              "place": 2,
+              "athlete": "Holly Schirard",
+              "athlete_id": "101111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxl/holly_schirard"
+            },
+            {
+              "place": 3,
+              "athlete": "Taia Jones",
+              "athlete_id": "261602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxm/taia_jones"
+            },
+            {
+              "place": 4,
+              "athlete": "Christina Featherly",
+              "athlete_id": "295129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxn/christina_featherly"
+            },
+            {
+              "place": 5,
+              "athlete": "Claudette Fragueiro",
+              "athlete_id": "229124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxo/claudette_fragueiro"
+            },
+            {
+              "place": 6,
+              "athlete": "Lindsey Harkrider",
+              "athlete_id": "268372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxp/lindsey_harkrider"
+            },
+            {
+              "place": 7,
+              "athlete": "Alexa Byrom",
+              "athlete_id": "258667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxq/alexa_byrom"
+            },
+            {
+              "place": 8,
+              "athlete": "Christa Mcbain",
+              "athlete_id": "295130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxr/christa_mcbain"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Holly Schirard",
+              "athlete_id": "101111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxl/holly_schirard"
+            },
+            {
+              "place": 2,
+              "athlete": "Jamie Johnston",
+              "athlete_id": "295131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxt/jamie_johnston"
+            },
+            {
+              "place": 3,
+              "athlete": "Lisa Taylor",
+              "athlete_id": "139077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxu/lisa_taylor"
+            },
+            {
+              "place": 4,
+              "athlete": "Sina Chambless",
+              "athlete_id": "292970",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxv/sina_chambless"
+            },
+            {
+              "place": 5,
+              "athlete": "Alexa Byrom",
+              "athlete_id": "258667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxq/alexa_byrom"
+            },
+            {
+              "place": 6,
+              "athlete": "Veronica Escamilla",
+              "athlete_id": "200267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxx/veronica_escamilla"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Holly Schirard",
+              "athlete_id": "101111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxl/holly_schirard"
+            },
+            {
+              "place": 2,
+              "athlete": "Erin Elliott",
+              "athlete_id": "9305",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxz/erin_elliott"
+            },
+            {
+              "place": 3,
+              "athlete": "Malli Ford",
+              "athlete_id": "169974",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puy0/malli_ford"
+            },
+            {
+              "place": 4,
+              "athlete": "Alexa Byrom",
+              "athlete_id": "258667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxq/alexa_byrom"
+            },
+            {
+              "place": 5,
+              "athlete": "Veronica Escamilla",
+              "athlete_id": "200267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxx/veronica_escamilla"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie Johnston",
+              "athlete_id": "295131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxt/jamie_johnston"
+            },
+            {
+              "place": 2,
+              "athlete": "Lisa Taylor",
+              "athlete_id": "139077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxu/lisa_taylor"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Claudette Fragueiro",
+              "athlete_id": "229124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxo/claudette_fragueiro"
+            },
+            {
+              "place": 2,
+              "athlete": "Amika Cisneros",
+              "athlete_id": "262462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puyb/amika_cisneros"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ava Bryn Salazar",
+              "athlete_id": "239899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puyc/ava_bryn_salazar"
+            },
+            {
+              "place": 2,
+              "athlete": "Brianna Shouse",
+              "athlete_id": "262459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puy3/brianna_shouse"
+            },
+            {
+              "place": 3,
+              "athlete": "Kelcey Molyneux",
+              "athlete_id": "295133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puye/kelcey_molyneux"
+            },
+            {
+              "place": 4,
+              "athlete": "Erin Elliott",
+              "athlete_id": "9305",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxz/erin_elliott"
+            },
+            {
+              "place": 5,
+              "athlete": "Alexa Byrom",
+              "athlete_id": "258667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxq/alexa_byrom"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chelsea Johnson",
+              "athlete_id": "82780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puy4/chelsea_johnson"
+            },
+            {
+              "place": 2,
+              "athlete": "Cleia Dodson",
+              "athlete_id": "141168",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puyo/cleia_dodson"
+            },
+            {
+              "place": 3,
+              "athlete": "Diana Gomez",
+              "athlete_id": "233237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puyp/diana_gomez"
+            },
+            {
+              "place": 4,
+              "athlete": "Christina Featherly",
+              "athlete_id": "295129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxn/christina_featherly"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Casey Lisenby",
+              "athlete_id": "277643",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puyy/casey_lisenby"
+            },
+            {
+              "place": 2,
+              "athlete": "Taia Jones",
+              "athlete_id": "261602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxm/taia_jones"
+            },
+            {
+              "place": 3,
+              "athlete": "Lindsey Harkrider",
+              "athlete_id": "268372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxp/lindsey_harkrider"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alicia Nance",
+              "athlete_id": "124949",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxk/alicia_nance"
+            },
+            {
+              "place": 2,
+              "athlete": "Holly Schirard",
+              "athlete_id": "101111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxl/holly_schirard"
+            },
+            {
+              "place": 3,
+              "athlete": "Riley Johnson",
+              "athlete_id": "203206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puz6/riley_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "class-g",
+          "name": "class g",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olivia Cyr",
+              "athlete_id": "275592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzg/olivia_cyr"
+            },
+            {
+              "place": 2,
+              "athlete": "Christa Mcbain",
+              "athlete_id": "295130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puxr/christa_mcbain"
+            }
+          ]
+        },
+        {
+          "slug": "class-h",
+          "name": "class h",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Suppe- Nicol",
+              "athlete_id": "295136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzf/madison_suppe_nicol"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Tyson Braziel",
+              "athlete_id": "206176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwi/tyson_braziel"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nathan Kitchen",
+              "athlete_id": "294294",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvb/nathan_kitchen"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Silguero",
+              "athlete_id": "295117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvc/michael_silguero"
+            },
+            {
+              "place": 3,
+              "athlete": "Elijah Franco",
+              "athlete_id": "263926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puuj/elijah_franco"
+            },
+            {
+              "place": 4,
+              "athlete": "Michael Moreno",
+              "athlete_id": "30213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puve/michael_moreno"
+            },
+            {
+              "place": 5,
+              "athlete": "Guy Singh",
+              "athlete_id": "243274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv1/guy_singh"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyson Braziel",
+              "athlete_id": "206176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwi/tyson_braziel"
+            },
+            {
+              "place": 2,
+              "athlete": "Gabriel Ferrer",
+              "athlete_id": "295115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv4/gabriel_ferrer"
+            },
+            {
+              "place": 3,
+              "athlete": "Marquis Hancock",
+              "athlete_id": "295125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwd/marquis_hancock"
+            },
+            {
+              "place": 4,
+              "athlete": "Joseph Cyr",
+              "athlete_id": "295127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwl/joseph_cyr"
+            },
+            {
+              "place": 5,
+              "athlete": "Braden Romero",
+              "athlete_id": "268347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwm/braden_romero"
+            },
+            {
+              "place": 6,
+              "athlete": "Mark Tacquard",
+              "athlete_id": "295118",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvo/mark_tacquard"
+            },
+            {
+              "place": 7,
+              "athlete": "Rayce Kaufmann",
+              "athlete_id": "81977",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv7/rayce_kaufmann"
+            },
+            {
+              "place": 8,
+              "athlete": "Warren Swain",
+              "athlete_id": "295113",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puuy/warren_swain"
+            },
+            {
+              "place": 9,
+              "athlete": "Jared Zapata",
+              "athlete_id": "295122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puw4/jared_zapata"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Blake Gibson",
+              "athlete_id": "288876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu2/blake_gibson"
+            },
+            {
+              "place": 2,
+              "athlete": "Chris Chaput",
+              "athlete_id": "116238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvs/chris_chaput"
+            },
+            {
+              "place": 3,
+              "athlete": "Anthony Crellen",
+              "athlete_id": "295119",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvt/anthony_crellen"
+            },
+            {
+              "place": 4,
+              "athlete": "Corbin Cornwell",
+              "athlete_id": "295120",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvu/corbin_cornwell"
+            },
+            {
+              "place": 5,
+              "athlete": "Nicolas Sobrino",
+              "athlete_id": "295121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvv/nicolas_sobrino"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marquis Hancock",
+              "athlete_id": "295125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwd/marquis_hancock"
+            },
+            {
+              "place": 2,
+              "athlete": "Phillip Schultz",
+              "athlete_id": "295126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwe/phillip_schultz"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Silguero",
+              "athlete_id": "295117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvc/michael_silguero"
+            },
+            {
+              "place": 4,
+              "athlete": "Michael Dohmann",
+              "athlete_id": "295114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puuz/michael_dohmann"
+            },
+            {
+              "place": 5,
+              "athlete": "Michael Moreno",
+              "athlete_id": "30213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puve/michael_moreno"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gabriel Ferrer",
+              "athlete_id": "295115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv4/gabriel_ferrer"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Cyr",
+              "athlete_id": "295127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwl/joseph_cyr"
+            },
+            {
+              "place": 3,
+              "athlete": "Anthony Crellen",
+              "athlete_id": "295119",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvt/anthony_crellen"
+            },
+            {
+              "place": 4,
+              "athlete": "Mark Tacquard",
+              "athlete_id": "295118",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvo/mark_tacquard"
+            },
+            {
+              "place": 5,
+              "athlete": "Corbin Cornwell",
+              "athlete_id": "295120",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvu/corbin_cornwell"
+            },
+            {
+              "place": 6,
+              "athlete": "Warren Swain",
+              "athlete_id": "295113",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puuy/warren_swain"
+            },
+            {
+              "place": 7,
+              "athlete": "Jesus De Luna",
+              "athlete_id": "295128",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pux6/jesus_de_luna"
+            },
+            {
+              "place": 8,
+              "athlete": "Caden Hodge",
+              "athlete_id": "295123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puw7/caden_hodge"
+            },
+            {
+              "place": 9,
+              "athlete": "Matt Radosz",
+              "athlete_id": "295116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv8/matt_radosz"
+            },
+            {
+              "place": 10,
+              "athlete": "Jared Zapata",
+              "athlete_id": "295122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puw4/jared_zapata"
+            },
+            {
+              "place": 11,
+              "athlete": "Gerald Varnado",
+              "athlete_id": "295124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puw8/gerald_varnado"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyson Braziel",
+              "athlete_id": "206176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwi/tyson_braziel"
+            },
+            {
+              "place": 2,
+              "athlete": "Gabriel Ferrer",
+              "athlete_id": "295115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv4/gabriel_ferrer"
+            },
+            {
+              "place": 3,
+              "athlete": "Chris Chaput",
+              "athlete_id": "116238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvs/chris_chaput"
+            },
+            {
+              "place": 4,
+              "athlete": "Casey Rose Jones",
+              "athlete_id": "56177",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv6/casey_rose_jones"
+            },
+            {
+              "place": 5,
+              "athlete": "Anthony Rocha",
+              "athlete_id": "85079",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvj/anthony_rocha"
+            },
+            {
+              "place": 6,
+              "athlete": "Rayce Kaufmann",
+              "athlete_id": "81977",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv7/rayce_kaufmann"
+            },
+            {
+              "place": 7,
+              "athlete": "Gerald Varnado",
+              "athlete_id": "295124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puw8/gerald_varnado"
+            },
+            {
+              "place": 8,
+              "athlete": "Nicolas Sobrino",
+              "athlete_id": "295121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvv/nicolas_sobrino"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gabriel Ferrer",
+              "athlete_id": "295115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv4/gabriel_ferrer"
+            },
+            {
+              "place": 2,
+              "athlete": "Trey Conner",
+              "athlete_id": "194483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv5/trey_conner"
+            },
+            {
+              "place": 3,
+              "athlete": "Casey Rose Jones",
+              "athlete_id": "56177",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv6/casey_rose_jones"
+            },
+            {
+              "place": 4,
+              "athlete": "Rayce Kaufmann",
+              "athlete_id": "81977",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv7/rayce_kaufmann"
+            },
+            {
+              "place": 5,
+              "athlete": "Matt Radosz",
+              "athlete_id": "295116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv8/matt_radosz"
+            },
+            {
+              "place": 6,
+              "athlete": "Guy Singh",
+              "athlete_id": "243274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv1/guy_singh"
+            },
+            {
+              "place": 7,
+              "athlete": "Everett Jolivet",
+              "athlete_id": "116074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/put9/everett_jolivet"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Blake Gibson",
+              "athlete_id": "288876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu2/blake_gibson"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Pyle",
+              "athlete_id": "199085",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvk/jacob_pyle"
+            },
+            {
+              "place": 3,
+              "athlete": "Mark Tacquard",
+              "athlete_id": "295118",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvo/mark_tacquard"
+            },
+            {
+              "place": 4,
+              "athlete": "Ken Flakes",
+              "athlete_id": "295110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puub/ken_flakes"
+            },
+            {
+              "place": 5,
+              "athlete": "Guy Singh",
+              "athlete_id": "243274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv1/guy_singh"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Steward",
+              "athlete_id": "258636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puw1/brian_steward"
+            },
+            {
+              "place": 2,
+              "athlete": "Warren Swain",
+              "athlete_id": "295113",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puuy/warren_swain"
+            },
+            {
+              "place": 3,
+              "athlete": "Phillip Schultz",
+              "athlete_id": "295126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwe/phillip_schultz"
+            },
+            {
+              "place": 4,
+              "athlete": "Michael Moreno",
+              "athlete_id": "30213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puve/michael_moreno"
+            },
+            {
+              "place": 5,
+              "athlete": "Guy Singh",
+              "athlete_id": "243274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv1/guy_singh"
+            },
+            {
+              "place": 6,
+              "athlete": "Deron Sams",
+              "athlete_id": "277629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv3/deron_sams"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Colan Ford",
+              "athlete_id": "183499",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putv/colan_ford"
+            },
+            {
+              "place": 2,
+              "athlete": "Warren Swain",
+              "athlete_id": "295113",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puuy/warren_swain"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Dohmann",
+              "athlete_id": "295114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puuz/michael_dohmann"
+            },
+            {
+              "place": 4,
+              "athlete": "Tom Buzek",
+              "athlete_id": "205683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv0/tom_buzek"
+            },
+            {
+              "place": 5,
+              "athlete": "Guy Singh",
+              "athlete_id": "243274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv1/guy_singh"
+            },
+            {
+              "place": 6,
+              "athlete": "Brian Mobley",
+              "athlete_id": "26717",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putc/brian_mobley"
+            },
+            {
+              "place": 7,
+              "athlete": "Deron Sams",
+              "athlete_id": "277629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv3/deron_sams"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nathan Kitchen",
+              "athlete_id": "294294",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvb/nathan_kitchen"
+            },
+            {
+              "place": 2,
+              "athlete": "Peter Tang",
+              "athlete_id": "294293",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvh/peter_tang"
+            },
+            {
+              "place": 3,
+              "athlete": "Trey Conner",
+              "athlete_id": "194483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv5/trey_conner"
+            },
+            {
+              "place": 4,
+              "athlete": "Anthony Rocha",
+              "athlete_id": "85079",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvj/anthony_rocha"
+            },
+            {
+              "place": 5,
+              "athlete": "Jacob Pyle",
+              "athlete_id": "199085",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvk/jacob_pyle"
+            },
+            {
+              "place": 6,
+              "athlete": "Elijah Franco",
+              "athlete_id": "263926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puuj/elijah_franco"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyson Braziel",
+              "athlete_id": "206176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwi/tyson_braziel"
+            },
+            {
+              "place": 2,
+              "athlete": "Marquis Hancock",
+              "athlete_id": "295125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwd/marquis_hancock"
+            },
+            {
+              "place": 3,
+              "athlete": "Braden Romero",
+              "athlete_id": "268347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwm/braden_romero"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Cyr",
+              "athlete_id": "295127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puwl/joseph_cyr"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Blake Gibson",
+              "athlete_id": "288876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu2/blake_gibson"
+            },
+            {
+              "place": 2,
+              "athlete": "Gabriel Ferrer",
+              "athlete_id": "295115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv4/gabriel_ferrer"
+            },
+            {
+              "place": 3,
+              "athlete": "Anthony Crellen",
+              "athlete_id": "295119",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvt/anthony_crellen"
+            },
+            {
+              "place": 4,
+              "athlete": "Casey Rose Jones",
+              "athlete_id": "56177",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv6/casey_rose_jones"
+            },
+            {
+              "place": 5,
+              "athlete": "Isaiah Battle",
+              "athlete_id": "132361",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puw0/isaiah_battle"
+            },
+            {
+              "place": 6,
+              "athlete": "Brian Steward",
+              "athlete_id": "258636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puw1/brian_steward"
+            },
+            {
+              "place": 7,
+              "athlete": "Mark Tacquard",
+              "athlete_id": "295118",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvo/mark_tacquard"
+            },
+            {
+              "place": 8,
+              "athlete": "Nicolas Sobrino",
+              "athlete_id": "295121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvv/nicolas_sobrino"
+            },
+            {
+              "place": 9,
+              "athlete": "Jared Zapata",
+              "athlete_id": "295122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puw4/jared_zapata"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jarod Bender",
+              "athlete_id": "272668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puw5/jarod_bender"
+            },
+            {
+              "place": 2,
+              "athlete": "Ken Flakes",
+              "athlete_id": "295110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puub/ken_flakes"
+            },
+            {
+              "place": 3,
+              "athlete": "Caden Hodge",
+              "athlete_id": "295123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puw7/caden_hodge"
+            },
+            {
+              "place": 4,
+              "athlete": "Gerald Varnado",
+              "athlete_id": "295124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puw8/gerald_varnado"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chris Chaput",
+              "athlete_id": "116238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvs/chris_chaput"
+            },
+            {
+              "place": 2,
+              "athlete": "Milo Andablo",
+              "athlete_id": "147357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu4/milo_andablo"
+            },
+            {
+              "place": 3,
+              "athlete": "Corbin Cornwell",
+              "athlete_id": "295120",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puvu/corbin_cornwell"
+            },
+            {
+              "place": 4,
+              "athlete": "Matt Radosz",
+              "athlete_id": "295116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puv8/matt_radosz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jake Bartell",
+              "athlete_id": "201316",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu6/jake_bartell"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elijah Franco",
+              "athlete_id": "263926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puuj/elijah_franco"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luke Beekman",
+              "athlete_id": "232213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusk/luke_beekman"
+            },
+            {
+              "place": 2,
+              "athlete": "Thomas Robertshaw",
+              "athlete_id": "282849",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusm/thomas_robertshaw"
+            },
+            {
+              "place": 3,
+              "athlete": "Jeffrey Mcnear",
+              "athlete_id": "285938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putj/jeffrey_mcnear"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mark Graham",
+              "athlete_id": "295109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu1/mark_graham"
+            },
+            {
+              "place": 2,
+              "athlete": "Blake Gibson",
+              "athlete_id": "288876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu2/blake_gibson"
+            },
+            {
+              "place": 3,
+              "athlete": "Jacob Spearman",
+              "athlete_id": "244267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusj/jacob_spearman"
+            },
+            {
+              "place": 4,
+              "athlete": "Milo Andablo",
+              "athlete_id": "147357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu4/milo_andablo"
+            },
+            {
+              "place": 5,
+              "athlete": "Behdin Karimi-Razkani",
+              "athlete_id": "295103",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusy/behdin_karimirazkani"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Arthur Guillory",
+              "athlete_id": "295111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puuf/arthur_guillory"
+            },
+            {
+              "place": 2,
+              "athlete": "Patrick Juan",
+              "athlete_id": "295112",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puug/patrick_juan"
+            },
+            {
+              "place": 3,
+              "athlete": "Elijah Franco",
+              "athlete_id": "263926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puuj/elijah_franco"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mark Graham",
+              "athlete_id": "295109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu1/mark_graham"
+            },
+            {
+              "place": 2,
+              "athlete": "Blake Gibson",
+              "athlete_id": "288876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu2/blake_gibson"
+            },
+            {
+              "place": 3,
+              "athlete": "Dylan Choate",
+              "athlete_id": "295106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putg/dylan_choate"
+            },
+            {
+              "place": 4,
+              "athlete": "Ryan Geer",
+              "athlete_id": "295107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puti/ryan_geer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luke Beekman",
+              "athlete_id": "232213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusk/luke_beekman"
+            },
+            {
+              "place": 2,
+              "athlete": "Isaac Kelley",
+              "athlete_id": "157597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putf/isaac_kelley"
+            },
+            {
+              "place": 3,
+              "athlete": "Dylan Choate",
+              "athlete_id": "295106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putg/dylan_choate"
+            },
+            {
+              "place": 4,
+              "athlete": "Tyler Foreman",
+              "athlete_id": "145770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puss/tyler_foreman"
+            },
+            {
+              "place": 5,
+              "athlete": "Ryan Geer",
+              "athlete_id": "295107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puti/ryan_geer"
+            },
+            {
+              "place": 6,
+              "athlete": "Jeffrey Mcnear",
+              "athlete_id": "285938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putj/jeffrey_mcnear"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isaac Kelley",
+              "athlete_id": "157597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putf/isaac_kelley"
+            },
+            {
+              "place": 2,
+              "athlete": "Matthew Kurtz",
+              "athlete_id": "112531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puul/matthew_kurtz"
+            },
+            {
+              "place": 3,
+              "athlete": "Everett Jolivet",
+              "athlete_id": "116074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/put9/everett_jolivet"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Blake Gibson",
+              "athlete_id": "288876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu2/blake_gibson"
+            },
+            {
+              "place": 2,
+              "athlete": "Ken Flakes",
+              "athlete_id": "295110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puub/ken_flakes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anthony George",
+              "athlete_id": "12580",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putu/anthony_george"
+            },
+            {
+              "place": 2,
+              "athlete": "Kevin Franklin",
+              "athlete_id": "288864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putx/kevin_franklin"
+            },
+            {
+              "place": 3,
+              "athlete": "Carlton Rollins",
+              "athlete_id": "271137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putb/carlton_rollins"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Terry Nelson",
+              "athlete_id": "295105",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puta/terry_nelson"
+            },
+            {
+              "place": 2,
+              "athlete": "Anthony George",
+              "athlete_id": "12580",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putu/anthony_george"
+            },
+            {
+              "place": 3,
+              "athlete": "Colan Ford",
+              "athlete_id": "183499",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putv/colan_ford"
+            },
+            {
+              "place": 4,
+              "athlete": "Brian Mobley",
+              "athlete_id": "26717",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putc/brian_mobley"
+            },
+            {
+              "place": 5,
+              "athlete": "Kevin Franklin",
+              "athlete_id": "288864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putx/kevin_franklin"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Drew Kauffman",
+              "athlete_id": "243277",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/put7/drew_kauffman"
+            },
+            {
+              "place": 2,
+              "athlete": "Arthur Guillory",
+              "athlete_id": "295111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puuf/arthur_guillory"
+            },
+            {
+              "place": 3,
+              "athlete": "Patrick Juan",
+              "athlete_id": "295112",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puug/patrick_juan"
+            },
+            {
+              "place": 4,
+              "athlete": "Austin Franks",
+              "athlete_id": "162449",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putd/austin_franks"
+            },
+            {
+              "place": 5,
+              "athlete": "Jeffrey Mcnear",
+              "athlete_id": "285938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putj/jeffrey_mcnear"
+            },
+            {
+              "place": 6,
+              "athlete": "Elijah Franco",
+              "athlete_id": "263926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puuj/elijah_franco"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Boudreaux",
+              "athlete_id": "238125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putn/jordan_boudreaux"
+            },
+            {
+              "place": 2,
+              "athlete": "Luke Beekman",
+              "athlete_id": "232213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusk/luke_beekman"
+            },
+            {
+              "place": 3,
+              "athlete": "Thomas Robertshaw",
+              "athlete_id": "282849",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusm/thomas_robertshaw"
+            },
+            {
+              "place": 4,
+              "athlete": "Dylan Choate",
+              "athlete_id": "295106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/putg/dylan_choate"
+            },
+            {
+              "place": 5,
+              "athlete": "Tyler Foreman",
+              "athlete_id": "145770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puss/tyler_foreman"
+            },
+            {
+              "place": 6,
+              "athlete": "Bryan Bonilla",
+              "athlete_id": "295108",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puts/bryan_bonilla"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jake Bartell",
+              "athlete_id": "201316",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu6/jake_bartell"
+            },
+            {
+              "place": 2,
+              "athlete": "Mark Graham",
+              "athlete_id": "295109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu1/mark_graham"
+            },
+            {
+              "place": 3,
+              "athlete": "Blake Gibson",
+              "athlete_id": "288876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu2/blake_gibson"
+            },
+            {
+              "place": 4,
+              "athlete": "Carlos Benavides",
+              "athlete_id": "45945",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu9/carlos_benavides"
+            },
+            {
+              "place": 5,
+              "athlete": "Jacob Spearman",
+              "athlete_id": "244267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pusj/jacob_spearman"
+            },
+            {
+              "place": 6,
+              "athlete": "Ken Flakes",
+              "athlete_id": "295110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puub/ken_flakes"
+            },
+            {
+              "place": 7,
+              "athlete": "Milo Andablo",
+              "athlete_id": "147357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puu4/milo_andablo"
+            },
+            {
+              "place": 8,
+              "athlete": "Ryan Geer",
+              "athlete_id": "295107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puti/ryan_geer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie Trevino",
+              "athlete_id": "115329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzl/jamie_trevino"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie Trevino",
+              "athlete_id": "115329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzl/jamie_trevino"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jamie Trevino",
+              "athlete_id": "115329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzl/jamie_trevino"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie Trevino",
+              "athlete_id": "115329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzl/jamie_trevino"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Swain",
+              "athlete_id": "268374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzo/megan_swain"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nickie Payne",
+              "athlete_id": "173507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzt/nickie_payne"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie Trevino",
+              "athlete_id": "115329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzl/jamie_trevino"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Swain",
+              "athlete_id": "268374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzo/megan_swain"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nickie Payne",
+              "athlete_id": "173507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzt/nickie_payne"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie Trevino",
+              "athlete_id": "115329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzl/jamie_trevino"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Swain",
+              "athlete_id": "268374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzo/megan_swain"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nickie Payne",
+              "athlete_id": "173507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/puzt/nickie_payne"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Breanna Richardson",
+              "athlete_id": "288887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0u/breanna_richardson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Staphany Guerrero",
+              "athlete_id": "237725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0n/staphany_guerrero"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Breanna Richardson",
+              "athlete_id": "288887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0u/breanna_richardson"
+            },
+            {
+              "place": 2,
+              "athlete": "Angelena Tornabene",
+              "athlete_id": "275568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0v/angelena_tornabene"
+            },
+            {
+              "place": 3,
+              "athlete": "Jc Flores",
+              "athlete_id": "295142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0w/jc_flores"
+            },
+            {
+              "place": 4,
+              "athlete": "Dominique Davis",
+              "athlete_id": "295141",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0s/dominique_davis"
+            },
+            {
+              "place": 5,
+              "athlete": "Janelle Perez",
+              "athlete_id": "200255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0y/janelle_perez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominique Davis",
+              "athlete_id": "295141",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0s/dominique_davis"
+            },
+            {
+              "place": 2,
+              "athlete": "Rose Sunseri",
+              "athlete_id": "295140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0r/rose_sunseri"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sahara Opoku",
+              "athlete_id": "295144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv16/sahara_opoku"
+            },
+            {
+              "place": 2,
+              "athlete": "Lauren Walling",
+              "athlete_id": "295145",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv17/lauren_walling"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Breanna Richardson",
+              "athlete_id": "288887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0u/breanna_richardson"
+            },
+            {
+              "place": 2,
+              "athlete": "Sahara Opoku",
+              "athlete_id": "295144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv16/sahara_opoku"
+            },
+            {
+              "place": 3,
+              "athlete": "Lauren Walling",
+              "athlete_id": "295145",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv17/lauren_walling"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rose Sunseri",
+              "athlete_id": "295140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0r/rose_sunseri"
+            },
+            {
+              "place": 2,
+              "athlete": "Lisa Edwards-Sams",
+              "athlete_id": "295143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv15/lisa_edwardssams"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Staphany Guerrero",
+              "athlete_id": "237725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0n/staphany_guerrero"
+            },
+            {
+              "place": 2,
+              "athlete": "Christina Sowell",
+              "athlete_id": "294321",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0q/christina_sowell"
+            },
+            {
+              "place": 3,
+              "athlete": "Rose Sunseri",
+              "athlete_id": "295140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0r/rose_sunseri"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Breanna Richardson",
+              "athlete_id": "288887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0u/breanna_richardson"
+            },
+            {
+              "place": 2,
+              "athlete": "Angelena Tornabene",
+              "athlete_id": "275568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0v/angelena_tornabene"
+            },
+            {
+              "place": 3,
+              "athlete": "Jc Flores",
+              "athlete_id": "295142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0w/jc_flores"
+            },
+            {
+              "place": 4,
+              "athlete": "Dominique Davis",
+              "athlete_id": "295141",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0s/dominique_davis"
+            },
+            {
+              "place": 5,
+              "athlete": "Janelle Perez",
+              "athlete_id": "200255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0y/janelle_perez"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Staphany Guerrero",
+              "athlete_id": "237725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv0n/staphany_guerrero"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ainsley Sierra",
+              "athlete_id": "210739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1d/ainsley_sierra"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ainsley Sierra",
+              "athlete_id": "210739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1d/ainsley_sierra"
+            },
+            {
+              "place": 2,
+              "athlete": "Taylor Roberts",
+              "athlete_id": "268393",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1h/taylor_roberts"
+            },
+            {
+              "place": 3,
+              "athlete": "Tahshika Veniey",
+              "athlete_id": "244414",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1e/tahshika_veniey"
+            },
+            {
+              "place": 4,
+              "athlete": "Pamela Paez",
+              "athlete_id": "268381",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1j/pamela_paez"
+            },
+            {
+              "place": 5,
+              "athlete": "Angelica Benavides",
+              "athlete_id": "295146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1b/angelica_benavides"
+            },
+            {
+              "place": 6,
+              "athlete": "Colleen Baker",
+              "athlete_id": "194546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1l/colleen_baker"
+            },
+            {
+              "place": 7,
+              "athlete": "Jelen Trejo",
+              "athlete_id": "295148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1m/jelen_trejo"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelica Benavides",
+              "athlete_id": "295146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1b/angelica_benavides"
+            },
+            {
+              "place": 2,
+              "athlete": "Shantel Webber",
+              "athlete_id": "295147",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1c/shantel_webber"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ainsley Sierra",
+              "athlete_id": "210739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1d/ainsley_sierra"
+            },
+            {
+              "place": 2,
+              "athlete": "Tahshika Veniey",
+              "athlete_id": "244414",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1e/tahshika_veniey"
+            },
+            {
+              "place": 3,
+              "athlete": "Angelica Benavides",
+              "athlete_id": "295146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1b/angelica_benavides"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tahshika Veniey",
+              "athlete_id": "244414",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1e/tahshika_veniey"
+            },
+            {
+              "place": 2,
+              "athlete": "Kate Caughlin",
+              "athlete_id": "115050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1q/kate_caughlin"
+            },
+            {
+              "place": 3,
+              "athlete": "Lindsey Pirtle",
+              "athlete_id": "203628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1r/lindsey_pirtle"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lindsey Pirtle",
+              "athlete_id": "203628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1r/lindsey_pirtle"
+            },
+            {
+              "place": 2,
+              "athlete": "Shantel Webber",
+              "athlete_id": "295147",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1c/shantel_webber"
+            },
+            {
+              "place": 3,
+              "athlete": "Beverly Garrett",
+              "athlete_id": "266911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1y/beverly_garrett"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shantel Webber",
+              "athlete_id": "295147",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1c/shantel_webber"
+            },
+            {
+              "place": 2,
+              "athlete": "Beverly Garrett",
+              "athlete_id": "266911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1y/beverly_garrett"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelica Benavides",
+              "athlete_id": "295146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1b/angelica_benavides"
+            },
+            {
+              "place": 2,
+              "athlete": "Jelen Trejo",
+              "athlete_id": "295148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1m/jelen_trejo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ainsley Sierra",
+              "athlete_id": "210739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1d/ainsley_sierra"
+            },
+            {
+              "place": 2,
+              "athlete": "Pamela Paez",
+              "athlete_id": "268381",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1j/pamela_paez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tahshika Veniey",
+              "athlete_id": "244414",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1e/tahshika_veniey"
+            },
+            {
+              "place": 2,
+              "athlete": "Kate Caughlin",
+              "athlete_id": "115050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1q/kate_caughlin"
+            },
+            {
+              "place": 3,
+              "athlete": "Colleen Baker",
+              "athlete_id": "194546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1l/colleen_baker"
+            },
+            {
+              "place": 4,
+              "athlete": "Lindsey Pirtle",
+              "athlete_id": "203628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1r/lindsey_pirtle"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Roberts",
+              "athlete_id": "268393",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_beach_classic/pv1h/taylor_roberts"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

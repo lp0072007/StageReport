@@ -1,0 +1,1119 @@
+{
+  "id": "2026/npc_capital_grand_prix",
+  "name": "NPC Capital Grand Prix",
+  "date": "2026-10-10",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Brendan Bichell",
+              "athlete_id": "210957",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvm9/brendan_bichell"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caleb Alexander",
+              "athlete_id": "295266",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvm5/caleb_alexander"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brendan Bichell",
+              "athlete_id": "210957",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvm9/brendan_bichell"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricky Ahir",
+              "athlete_id": "187751",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvm2/ricky_ahir"
+            },
+            {
+              "place": 2,
+              "athlete": "Langston Brooks",
+              "athlete_id": "54816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvm4/langston_brooks"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chui Hin Chun",
+              "athlete_id": "195373",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvm8/chui_hin_chun"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-heavyweight",
+          "name": "true novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caleb Alexander",
+              "athlete_id": "295266",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvm5/caleb_alexander"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricky Ahir",
+              "athlete_id": "187751",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvm2/ricky_ahir"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Langston Brooks",
+              "athlete_id": "54816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvm4/langston_brooks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Hailey Miller",
+              "athlete_id": "295277",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvoj/hailey_miller"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madalyn Hallmark",
+              "athlete_id": "208864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvoh/madalyn_hallmark"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erica Alston",
+              "athlete_id": "170439",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvof/erica_alston"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hailey Miller",
+              "athlete_id": "295277",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvoj/hailey_miller"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madalyn Hallmark",
+              "athlete_id": "208864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvoh/madalyn_hallmark"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erica Alston",
+              "athlete_id": "170439",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvof/erica_alston"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Olivia Raymond",
+              "athlete_id": "295273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnu/olivia_raymond"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olivia Raymond",
+              "athlete_id": "295273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnu/olivia_raymond"
+            },
+            {
+              "place": 2,
+              "athlete": "Dylan Beckner",
+              "athlete_id": "112023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnw/dylan_beckner"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rebecca Sepich",
+              "athlete_id": "295275",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvo0/rebecca_sepich"
+            },
+            {
+              "place": 2,
+              "athlete": "Sheeba Bali",
+              "athlete_id": "295276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvo1/sheeba_bali"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olivia Raymond",
+              "athlete_id": "295273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnu/olivia_raymond"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rebecca Sepich",
+              "athlete_id": "295275",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvo0/rebecca_sepich"
+            },
+            {
+              "place": 2,
+              "athlete": "Sheeba Bali",
+              "athlete_id": "295276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvo1/sheeba_bali"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jackie Enos Cenac",
+              "athlete_id": "264038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvny/jackie_enos_cenac"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rebecca Sepich",
+              "athlete_id": "295275",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvo0/rebecca_sepich"
+            },
+            {
+              "place": 2,
+              "athlete": "Sheeba Bali",
+              "athlete_id": "295276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvo1/sheeba_bali"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jackie Enos Cenac",
+              "athlete_id": "264038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvny/jackie_enos_cenac"
+            },
+            {
+              "place": 2,
+              "athlete": "Mary Motley",
+              "athlete_id": "227872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvoa/mary_motley"
+            },
+            {
+              "place": 3,
+              "athlete": "Jaymi Graves",
+              "athlete_id": "295274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnz/jaymi_graves"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sheeba Bali",
+              "athlete_id": "295276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvo1/sheeba_bali"
+            },
+            {
+              "place": 2,
+              "athlete": "Jaymi Graves",
+              "athlete_id": "295274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnz/jaymi_graves"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olivia Raymond",
+              "athlete_id": "295273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnu/olivia_raymond"
+            },
+            {
+              "place": 2,
+              "athlete": "Jackie Enos Cenac",
+              "athlete_id": "264038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvny/jackie_enos_cenac"
+            },
+            {
+              "place": 3,
+              "athlete": "Jaymi Graves",
+              "athlete_id": "295274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnz/jaymi_graves"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dylan Beckner",
+              "athlete_id": "112023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnw/dylan_beckner"
+            },
+            {
+              "place": 2,
+              "athlete": "Mary Motley",
+              "athlete_id": "227872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvoa/mary_motley"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rebecca Sepich",
+              "athlete_id": "295275",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvo0/rebecca_sepich"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nathaniel Holyfield",
+              "athlete_id": "120210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvn2/nathaniel_holyfield"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizeu Mota",
+              "athlete_id": "271035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmx/elizeu_mota"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zachary Otte",
+              "athlete_id": "183556",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmr/zachary_otte"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeremy Walters",
+              "athlete_id": "295270",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvn1/jeremy_walters"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeremy Walters",
+              "athlete_id": "295270",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvn1/jeremy_walters"
+            },
+            {
+              "place": 2,
+              "athlete": "Gagandeep Toor",
+              "athlete_id": "295271",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvn7/gagandeep_toor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Khemeran Ing",
+              "athlete_id": "247066",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmv/khemeran_ing"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Randolph Churchill",
+              "athlete_id": "250563",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvn3/randolph_churchill"
+            },
+            {
+              "place": 2,
+              "athlete": "Thomas Saldari",
+              "athlete_id": "276612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmz/thomas_saldari"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Khemeran Ing",
+              "athlete_id": "247066",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmv/khemeran_ing"
+            },
+            {
+              "place": 2,
+              "athlete": "Thomas Saldari",
+              "athlete_id": "276612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmz/thomas_saldari"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Khemeran Ing",
+              "athlete_id": "247066",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmv/khemeran_ing"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Lima",
+              "athlete_id": "145359",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmj/daniel_lima"
+            },
+            {
+              "place": 3,
+              "athlete": "Elizeu Mota",
+              "athlete_id": "271035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmx/elizeu_mota"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mark Litfin",
+              "athlete_id": "7423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmi/mark_litfin"
+            },
+            {
+              "place": 2,
+              "athlete": "Thomas Saldari",
+              "athlete_id": "276612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmz/thomas_saldari"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nathaniel Holyfield",
+              "athlete_id": "120210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvn2/nathaniel_holyfield"
+            },
+            {
+              "place": 2,
+              "athlete": "Randolph Churchill",
+              "athlete_id": "250563",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvn3/randolph_churchill"
+            },
+            {
+              "place": 3,
+              "athlete": "Zachary Otte",
+              "athlete_id": "183556",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmr/zachary_otte"
+            },
+            {
+              "place": 4,
+              "athlete": "Jeremy Walters",
+              "athlete_id": "295270",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvn1/jeremy_walters"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Matt Girard",
+              "athlete_id": "100364",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmg/matt_girard"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aj Bowman",
+              "athlete_id": "295267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvma/aj_bowman"
+            },
+            {
+              "place": 2,
+              "athlete": "Ricky Ahir",
+              "athlete_id": "187751",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvm2/ricky_ahir"
+            },
+            {
+              "place": 3,
+              "athlete": "Anthony Petry",
+              "athlete_id": "295160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmc/anthony_petry"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dante Diangelis",
+              "athlete_id": "295269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmm/dante_diangelis"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Lima",
+              "athlete_id": "145359",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmj/daniel_lima"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charles Basham Iii",
+              "athlete_id": "295268",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmk/charles_basham_iii"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dante Diangelis",
+              "athlete_id": "295269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmm/dante_diangelis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Voya Dronjak",
+              "athlete_id": "172170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmu/voya_dronjak"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charles Basham Iii",
+              "athlete_id": "295268",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmk/charles_basham_iii"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anthony Petry",
+              "athlete_id": "295160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmc/anthony_petry"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aj Bowman",
+              "athlete_id": "295267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvma/aj_bowman"
+            },
+            {
+              "place": 2,
+              "athlete": "Ricky Ahir",
+              "athlete_id": "187751",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvm2/ricky_ahir"
+            },
+            {
+              "place": 3,
+              "athlete": "Anthony Petry",
+              "athlete_id": "295160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmc/anthony_petry"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Girard",
+              "athlete_id": "100364",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmg/matt_girard"
+            },
+            {
+              "place": 2,
+              "athlete": "Brendan Bichell",
+              "athlete_id": "210957",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvm9/brendan_bichell"
+            },
+            {
+              "place": 3,
+              "athlete": "Mark Litfin",
+              "athlete_id": "7423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmi/mark_litfin"
+            },
+            {
+              "place": 4,
+              "athlete": "Daniel Lima",
+              "athlete_id": "145359",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmj/daniel_lima"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Roy Selby",
+              "athlete_id": "289432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmp/roy_selby"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Waldhauser",
+              "athlete_id": "88368",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmq/daniel_waldhauser"
+            },
+            {
+              "place": 3,
+              "athlete": "Zachary Otte",
+              "athlete_id": "183556",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmr/zachary_otte"
+            },
+            {
+              "place": 4,
+              "athlete": "Dante Diangelis",
+              "athlete_id": "295269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvmm/dante_diangelis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Schubert",
+              "athlete_id": "295272",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvne/amy_schubert"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Schubert",
+              "athlete_id": "295272",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvne/amy_schubert"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Schubert",
+              "athlete_id": "295272",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvne/amy_schubert"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Schubert",
+              "athlete_id": "295272",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvne/amy_schubert"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Alicia Melendez",
+              "athlete_id": "295278",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvok/alicia_melendez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alicia Melendez",
+              "athlete_id": "295278",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvok/alicia_melendez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stacey Maldonado-Urena",
+              "athlete_id": "295279",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvol/stacey_maldonadourena"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Grigg",
+              "athlete_id": "197127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvon/jessica_grigg"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alicia Melendez",
+              "athlete_id": "295278",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvok/alicia_melendez"
+            },
+            {
+              "place": 2,
+              "athlete": "Stacey Maldonado-Urena",
+              "athlete_id": "295279",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvol/stacey_maldonadourena"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stacey Maldonado-Urena",
+              "athlete_id": "295279",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvol/stacey_maldonadourena"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Grigg",
+              "athlete_id": "197127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvon/jessica_grigg"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-b",
+          "name": "masters 40+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samantha Canfield",
+              "athlete_id": "206334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvor/samantha_canfield"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alicia Melendez",
+              "athlete_id": "295278",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvok/alicia_melendez"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stacey Maldonado-Urena",
+              "athlete_id": "295279",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvol/stacey_maldonadourena"
+            },
+            {
+              "place": 2,
+              "athlete": "Samantha Canfield",
+              "athlete_id": "206334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvor/samantha_canfield"
+            },
+            {
+              "place": 3,
+              "athlete": "Jessica Grigg",
+              "athlete_id": "197127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvon/jessica_grigg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Melinda Jih",
+              "athlete_id": "16792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnj/melinda_jih"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexis Collins",
+              "athlete_id": "78063",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvni/alexis_collins"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexis Collins",
+              "athlete_id": "78063",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvni/alexis_collins"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melinda Jih",
+              "athlete_id": "16792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnj/melinda_jih"
+            },
+            {
+              "place": 2,
+              "athlete": "Alexis Collins",
+              "athlete_id": "78063",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvni/alexis_collins"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexis Collins",
+              "athlete_id": "78063",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvni/alexis_collins"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Thandi Myeni",
+              "athlete_id": "277698",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnp/thandi_myeni"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melinda Jih",
+              "athlete_id": "16792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnj/melinda_jih"
+            },
+            {
+              "place": 2,
+              "athlete": "Kelly Combs",
+              "athlete_id": "31799",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnt/kelly_combs"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mckenna Krakowiecki",
+              "athlete_id": "266269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnn/mckenna_krakowiecki"
+            },
+            {
+              "place": 2,
+              "athlete": "Alexis Collins",
+              "athlete_id": "78063",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvni/alexis_collins"
+            },
+            {
+              "place": 3,
+              "athlete": "Thandi Myeni",
+              "athlete_id": "277698",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnp/thandi_myeni"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mckenna Krakowiecki",
+              "athlete_id": "266269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_capital_grand_prix/pvnn/mckenna_krakowiecki"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

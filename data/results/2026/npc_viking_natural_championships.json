@@ -1,0 +1,869 @@
+{
+  "id": "2026/npc_viking_natural_championships",
+  "name": "NPC Viking Natural Championships",
+  "date": "2026-08-08",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Justin Powell",
+              "athlete_id": "289459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4y7/justin_powell"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hudson Doussett",
+              "athlete_id": "269500",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4ye/hudson_doussett"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Applegate",
+              "athlete_id": "243986",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yf/tyler_applegate"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jaden Lindquist",
+              "athlete_id": "204121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4y8/jaden_lindquist"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Powell",
+              "athlete_id": "289459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4y7/justin_powell"
+            },
+            {
+              "place": 2,
+              "athlete": "Jaden Lindquist",
+              "athlete_id": "204121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4y8/jaden_lindquist"
+            },
+            {
+              "place": 3,
+              "athlete": "Nathan Radu",
+              "athlete_id": "258642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4y9/nathan_radu"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Powell",
+              "athlete_id": "289459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4y7/justin_powell"
+            },
+            {
+              "place": 2,
+              "athlete": "Spencer Zappe",
+              "athlete_id": "289460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yc/spencer_zappe"
+            },
+            {
+              "place": 3,
+              "athlete": "Nathan Radu",
+              "athlete_id": "258642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4y9/nathan_radu"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Skyler Smith",
+              "athlete_id": "50619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4y6/skyler_smith"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lindsey Enniss",
+              "athlete_id": "289469",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zl/lindsey_enniss"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shiah Drake",
+              "athlete_id": "289468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zi/shiah_drake"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shiah Drake",
+              "athlete_id": "289468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zi/shiah_drake"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shiah Drake",
+              "athlete_id": "289468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zi/shiah_drake"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nicole Knudson",
+              "athlete_id": "237987",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50g/nicole_knudson"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sydney Peart",
+              "athlete_id": "289471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zs/sydney_peart"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicole Davis",
+              "athlete_id": "22742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p501/nicole_davis"
+            },
+            {
+              "place": 3,
+              "athlete": "Marianne Draper",
+              "athlete_id": "289475",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zw/marianne_draper"
+            },
+            {
+              "place": 4,
+              "athlete": "Meadow Bullock",
+              "athlete_id": "289476",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zx/meadow_bullock"
+            },
+            {
+              "place": 5,
+              "athlete": "Zoie Tauanuu",
+              "athlete_id": "289477",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zy/zoie_tauanuu"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sydney Peart",
+              "athlete_id": "289471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zs/sydney_peart"
+            },
+            {
+              "place": 2,
+              "athlete": "Natalia Maxfield",
+              "athlete_id": "289472",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zt/natalia_maxfield"
+            },
+            {
+              "place": 3,
+              "athlete": "Miriam Ray",
+              "athlete_id": "289473",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zu/miriam_ray"
+            },
+            {
+              "place": 4,
+              "athlete": "Agostina Guaglianone",
+              "athlete_id": "289474",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zv/agostina_guaglianone"
+            },
+            {
+              "place": 5,
+              "athlete": "Marianne Draper",
+              "athlete_id": "289475",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zw/marianne_draper"
+            },
+            {
+              "place": 6,
+              "athlete": "Meadow Bullock",
+              "athlete_id": "289476",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zx/meadow_bullock"
+            },
+            {
+              "place": 7,
+              "athlete": "Zoie Tauanuu",
+              "athlete_id": "289477",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zy/zoie_tauanuu"
+            },
+            {
+              "place": 8,
+              "athlete": "Harmony Mayhew",
+              "athlete_id": "289478",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zz/harmony_mayhew"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karie Coats",
+              "athlete_id": "253468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p505/karie_coats"
+            },
+            {
+              "place": 2,
+              "athlete": "Meadow Bullock",
+              "athlete_id": "289476",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zx/meadow_bullock"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karie Coats",
+              "athlete_id": "253468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p505/karie_coats"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicole Davis",
+              "athlete_id": "22742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p501/nicole_davis"
+            },
+            {
+              "place": 3,
+              "athlete": "Marianne Draper",
+              "athlete_id": "289475",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zw/marianne_draper"
+            },
+            {
+              "place": 4,
+              "athlete": "Meadow Bullock",
+              "athlete_id": "289476",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zx/meadow_bullock"
+            },
+            {
+              "place": 5,
+              "athlete": "Zoie Tauanuu",
+              "athlete_id": "289477",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zy/zoie_tauanuu"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sydney Peart",
+              "athlete_id": "289471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zs/sydney_peart"
+            },
+            {
+              "place": 2,
+              "athlete": "Miriam Ray",
+              "athlete_id": "289473",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zu/miriam_ray"
+            },
+            {
+              "place": 3,
+              "athlete": "Agostina Guaglianone",
+              "athlete_id": "289474",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zv/agostina_guaglianone"
+            },
+            {
+              "place": 4,
+              "athlete": "Harmony Mayhew",
+              "athlete_id": "289478",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zz/harmony_mayhew"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Knudson",
+              "athlete_id": "237987",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50g/nicole_knudson"
+            },
+            {
+              "place": 2,
+              "athlete": "Natalia Maxfield",
+              "athlete_id": "289472",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zt/natalia_maxfield"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Que Walker",
+              "athlete_id": "289465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4z7/que_walker"
+            },
+            {
+              "place": 2,
+              "athlete": "Ephraim Maxfield",
+              "athlete_id": "225173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yq/ephraim_maxfield"
+            },
+            {
+              "place": 3,
+              "athlete": "Omar Campos",
+              "athlete_id": "76000",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4z9/omar_campos"
+            },
+            {
+              "place": 4,
+              "athlete": "Magdiel Rodriguez",
+              "athlete_id": "289466",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4za/magdiel_rodriguez"
+            },
+            {
+              "place": 5,
+              "athlete": "Dylan Rawe",
+              "athlete_id": "279385",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zb/dylan_rawe"
+            },
+            {
+              "place": 6,
+              "athlete": "Derrick Jackman",
+              "athlete_id": "289463",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4z0/derrick_jackman"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ismael Urcia",
+              "athlete_id": "289467",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zd/ismael_urcia"
+            },
+            {
+              "place": 2,
+              "athlete": "Dylan Rawe",
+              "athlete_id": "279385",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zb/dylan_rawe"
+            },
+            {
+              "place": 3,
+              "athlete": "Magdiel Rodriguez",
+              "athlete_id": "289466",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4za/magdiel_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ismael Urcia",
+              "athlete_id": "289467",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zd/ismael_urcia"
+            },
+            {
+              "place": 2,
+              "athlete": "Omar Campos",
+              "athlete_id": "76000",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4z9/omar_campos"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Derrick Jackman",
+              "athlete_id": "289463",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4z0/derrick_jackman"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Mathew Daley",
+              "athlete_id": "80479",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yo/mathew_daley"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jaden Lindquist",
+              "athlete_id": "204121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4y8/jaden_lindquist"
+            },
+            {
+              "place": 2,
+              "athlete": "Hudson Doussett",
+              "athlete_id": "269500",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4ye/hudson_doussett"
+            },
+            {
+              "place": 3,
+              "athlete": "Brayden Baldes",
+              "athlete_id": "289461",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yi/brayden_baldes"
+            },
+            {
+              "place": 4,
+              "athlete": "Spencer Zappe",
+              "athlete_id": "289460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yc/spencer_zappe"
+            },
+            {
+              "place": 5,
+              "athlete": "Tyler Greenwood",
+              "athlete_id": "289462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yk/tyler_greenwood"
+            },
+            {
+              "place": 6,
+              "athlete": "Nathan Radu",
+              "athlete_id": "258642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4y9/nathan_radu"
+            },
+            {
+              "place": 7,
+              "athlete": "Aidan Singerhoff-Grossgebauer",
+              "athlete_id": "269497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4ym/aidan_singerhoffgrossgebauer"
+            },
+            {
+              "place": 8,
+              "athlete": "Kent Thurston",
+              "athlete_id": "172036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yn/kent_thurston"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brayden Baldes",
+              "athlete_id": "289461",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yi/brayden_baldes"
+            },
+            {
+              "place": 2,
+              "athlete": "Spencer Zappe",
+              "athlete_id": "289460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yc/spencer_zappe"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Greenwood",
+              "athlete_id": "289462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yk/tyler_greenwood"
+            },
+            {
+              "place": 4,
+              "athlete": "Luke Vincent",
+              "athlete_id": "289464",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4z4/luke_vincent"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kent Thurston",
+              "athlete_id": "172036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yn/kent_thurston"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Powell",
+              "athlete_id": "289459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4y7/justin_powell"
+            },
+            {
+              "place": 2,
+              "athlete": "Evan Waskom",
+              "athlete_id": "162190",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yw/evan_waskom"
+            },
+            {
+              "place": 3,
+              "athlete": "Brayden Baldes",
+              "athlete_id": "289461",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yi/brayden_baldes"
+            },
+            {
+              "place": 4,
+              "athlete": "Tyler Greenwood",
+              "athlete_id": "289462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yk/tyler_greenwood"
+            },
+            {
+              "place": 5,
+              "athlete": "Nathan Radu",
+              "athlete_id": "258642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4y9/nathan_radu"
+            },
+            {
+              "place": 6,
+              "athlete": "Derrick Jackman",
+              "athlete_id": "289463",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4z0/derrick_jackman"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mathew Daley",
+              "athlete_id": "80479",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yo/mathew_daley"
+            },
+            {
+              "place": 2,
+              "athlete": "Jaden Lindquist",
+              "athlete_id": "204121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4y8/jaden_lindquist"
+            },
+            {
+              "place": 3,
+              "athlete": "Ephraim Maxfield",
+              "athlete_id": "225173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yq/ephraim_maxfield"
+            },
+            {
+              "place": 4,
+              "athlete": "Hudson Doussett",
+              "athlete_id": "269500",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4ye/hudson_doussett"
+            },
+            {
+              "place": 5,
+              "athlete": "Spencer Zappe",
+              "athlete_id": "289460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yc/spencer_zappe"
+            },
+            {
+              "place": 6,
+              "athlete": "Tyler Applegate",
+              "athlete_id": "243986",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yf/tyler_applegate"
+            },
+            {
+              "place": 7,
+              "athlete": "Kent Thurston",
+              "athlete_id": "172036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4yn/kent_thurston"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lindsey Enniss",
+              "athlete_id": "289469",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zl/lindsey_enniss"
+            },
+            {
+              "place": 2,
+              "athlete": "Talia Whatcott",
+              "athlete_id": "289470",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zm/talia_whatcott"
+            },
+            {
+              "place": 3,
+              "athlete": "Kayla Lunceford",
+              "athlete_id": "285083",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zq/kayla_lunceford"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kayla Lunceford",
+              "athlete_id": "285083",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zq/kayla_lunceford"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Talia Whatcott",
+              "athlete_id": "289470",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zm/talia_whatcott"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Talia Whatcott",
+              "athlete_id": "289470",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p4zm/talia_whatcott"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexis Wright",
+              "athlete_id": "262753",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50l/alexis_wright"
+            },
+            {
+              "place": 2,
+              "athlete": "Avery Cazzell",
+              "athlete_id": "289479",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50i/avery_cazzell"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristel Bergholm",
+              "athlete_id": "289480",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50j/kristel_bergholm"
+            },
+            {
+              "place": 4,
+              "athlete": "Ellee Hill",
+              "athlete_id": "289481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50k/ellee_hill"
+            },
+            {
+              "place": 5,
+              "athlete": "Whitley Welch",
+              "athlete_id": "227165",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50v/whitley_welch"
+            },
+            {
+              "place": 6,
+              "athlete": "Alisha Schofield",
+              "athlete_id": "231713",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50p/alisha_schofield"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexis Wright",
+              "athlete_id": "262753",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50l/alexis_wright"
+            },
+            {
+              "place": 2,
+              "athlete": "Avery Cazzell",
+              "athlete_id": "289479",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50i/avery_cazzell"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristel Bergholm",
+              "athlete_id": "289480",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50j/kristel_bergholm"
+            },
+            {
+              "place": 4,
+              "athlete": "Ellee Hill",
+              "athlete_id": "289481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50k/ellee_hill"
+            },
+            {
+              "place": 5,
+              "athlete": "Alisha Schofield",
+              "athlete_id": "231713",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50p/alisha_schofield"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Avery Cazzell",
+              "athlete_id": "289479",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50i/avery_cazzell"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristel Bergholm",
+              "athlete_id": "289480",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50j/kristel_bergholm"
+            },
+            {
+              "place": 3,
+              "athlete": "Ellee Hill",
+              "athlete_id": "289481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50k/ellee_hill"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kristel Bergholm",
+              "athlete_id": "289480",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_viking_natural_championships/p50j/kristel_bergholm"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1881 @@
+{
+  "id": "2026/cpa_alberta_open",
+  "name": "CPA Alberta Open",
+  "date": "2026-05-30",
+  "year": 2026,
+  "org": "cpa",
+  "federation": "CPA",
+  "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Alexander Mejuto",
+              "athlete_id": "169804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obs9/alexander_mejuto"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexander Mejuto",
+              "athlete_id": "169804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obs9/alexander_mejuto"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Jensen",
+              "athlete_id": "147092",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obry/justin_jensen"
+            },
+            {
+              "place": 2,
+              "athlete": "Peter Robinson",
+              "athlete_id": "283587",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr5/peter_robinson"
+            },
+            {
+              "place": 3,
+              "athlete": "David Marentette",
+              "athlete_id": "283588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr6/david_marentette"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacob Butcher",
+              "athlete_id": "186628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrp/jacob_butcher"
+            },
+            {
+              "place": 2,
+              "athlete": "Landon Schultz",
+              "athlete_id": "234508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrq/landon_schultz"
+            },
+            {
+              "place": 3,
+              "athlete": "John Mark Nicolet",
+              "athlete_id": "206214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrr/john_mark_nicolet"
+            },
+            {
+              "place": 4,
+              "athlete": "Brandon Phillips",
+              "athlete_id": "187568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrd/brandon_phillips"
+            },
+            {
+              "place": 5,
+              "athlete": "Dustin Whitney",
+              "athlete_id": "175547",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrf/dustin_whitney"
+            },
+            {
+              "place": 6,
+              "athlete": "Nick Fetterly",
+              "athlete_id": "283590",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr8/nick_fetterly"
+            },
+            {
+              "place": 7,
+              "athlete": "Rick Roberts",
+              "athlete_id": "259345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obri/rick_roberts"
+            },
+            {
+              "place": 8,
+              "athlete": "Jason Cramm",
+              "athlete_id": "256573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obro/jason_cramm"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dylan Barton",
+              "athlete_id": "271237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr4/dylan_barton"
+            },
+            {
+              "place": 2,
+              "athlete": "Vincent Emde",
+              "athlete_id": "283591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obra/vincent_emde"
+            },
+            {
+              "place": 3,
+              "athlete": "Darcy Devos",
+              "athlete_id": "283592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrb/darcy_devos"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Cull",
+              "athlete_id": "283589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr7/alex_cull"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Marentette",
+              "athlete_id": "283588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr6/david_marentette"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dylan Barton",
+              "athlete_id": "271237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr4/dylan_barton"
+            },
+            {
+              "place": 2,
+              "athlete": "Peter Robinson",
+              "athlete_id": "283587",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr5/peter_robinson"
+            },
+            {
+              "place": 3,
+              "athlete": "David Marentette",
+              "athlete_id": "283588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr6/david_marentette"
+            },
+            {
+              "place": 4,
+              "athlete": "Alex Cull",
+              "athlete_id": "283589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr7/alex_cull"
+            },
+            {
+              "place": 5,
+              "athlete": "Nick Fetterly",
+              "athlete_id": "283590",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr8/nick_fetterly"
+            }
+          ]
+        },
+        {
+          "slug": "bantamweight",
+          "name": "bantamweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Keith O'quinn",
+              "athlete_id": "283594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrj/keith_oquinn"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vincent Emde",
+              "athlete_id": "283591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obra/vincent_emde"
+            },
+            {
+              "place": 2,
+              "athlete": "Nick Fetterly",
+              "athlete_id": "283590",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr8/nick_fetterly"
+            },
+            {
+              "place": 3,
+              "athlete": "Rick Roberts",
+              "athlete_id": "259345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obri/rick_roberts"
+            },
+            {
+              "place": 4,
+              "athlete": "Jason Cramm",
+              "athlete_id": "256573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obro/jason_cramm"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Oleg Minkovsky",
+              "athlete_id": "283593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrc/oleg_minkovsky"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandon Phillips",
+              "athlete_id": "187568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrd/brandon_phillips"
+            },
+            {
+              "place": 3,
+              "athlete": "Vincent Emde",
+              "athlete_id": "283591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obra/vincent_emde"
+            },
+            {
+              "place": 4,
+              "athlete": "Dustin Whitney",
+              "athlete_id": "175547",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrf/dustin_whitney"
+            },
+            {
+              "place": 5,
+              "athlete": "David Marentette",
+              "athlete_id": "283588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr6/david_marentette"
+            },
+            {
+              "place": 6,
+              "athlete": "Alex Cull",
+              "athlete_id": "283589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr7/alex_cull"
+            },
+            {
+              "place": 7,
+              "athlete": "Rick Roberts",
+              "athlete_id": "259345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obri/rick_roberts"
+            },
+            {
+              "place": 8,
+              "athlete": "Keith O'quinn",
+              "athlete_id": "283594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrj/keith_oquinn"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vincent Emde",
+              "athlete_id": "283591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obra/vincent_emde"
+            },
+            {
+              "place": 2,
+              "athlete": "Shawn Joy",
+              "athlete_id": "256591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obs2/shawn_joy"
+            },
+            {
+              "place": 3,
+              "athlete": "Darcy Devos",
+              "athlete_id": "283592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrb/darcy_devos"
+            },
+            {
+              "place": 4,
+              "athlete": "Todd Hooper",
+              "athlete_id": "283595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obs4/todd_hooper"
+            },
+            {
+              "place": 5,
+              "athlete": "Miles Assoun",
+              "athlete_id": "283596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obs5/miles_assoun"
+            },
+            {
+              "place": 6,
+              "athlete": "Ray Jewan",
+              "athlete_id": "169254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obs6/ray_jewan"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Salim Dhalla",
+              "athlete_id": "283597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obs8/salim_dhalla"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Amanda Donkersley",
+              "athlete_id": "283033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obv7/amanda_donkersley"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Laye",
+              "athlete_id": "277758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obv4/katie_laye"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Donkersley",
+              "athlete_id": "283033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obv7/amanda_donkersley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Donkersley",
+              "athlete_id": "283033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obv7/amanda_donkersley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Traci Fisher",
+              "athlete_id": "157781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obva/traci_fisher"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Laye",
+              "athlete_id": "277758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obv4/katie_laye"
+            },
+            {
+              "place": 2,
+              "athlete": "Sophia Gabriel",
+              "athlete_id": "179363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obv6/sophia_gabriel"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Traci Fisher",
+              "athlete_id": "157781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obva/traci_fisher"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Donkersley",
+              "athlete_id": "283033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obv7/amanda_donkersley"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Yana Chulyi",
+              "athlete_id": "256608",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvm/yana_chulyi"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yana Chulyi",
+              "athlete_id": "256608",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvm/yana_chulyi"
+            },
+            {
+              "place": 2,
+              "athlete": "Viktoriia Kharytoniuk",
+              "athlete_id": "283610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvd/viktoriia_kharytoniuk"
+            },
+            {
+              "place": 3,
+              "athlete": "Hana Sturdy",
+              "athlete_id": "230600",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvo/hana_sturdy"
+            },
+            {
+              "place": 4,
+              "athlete": "Kate Paulson",
+              "athlete_id": "283612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvp/kate_paulson"
+            },
+            {
+              "place": 5,
+              "athlete": "Anastasia Grebenyuk",
+              "athlete_id": "283613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvq/anastasia_grebenyuk"
+            },
+            {
+              "place": 6,
+              "athlete": "Jill Lawless",
+              "athlete_id": "223910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvk/jill_lawless"
+            },
+            {
+              "place": 7,
+              "athlete": "Kiley Helmer",
+              "athlete_id": "283611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvh/kiley_helmer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Viktoriia Kharytoniuk",
+              "athlete_id": "283610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvd/viktoriia_kharytoniuk"
+            },
+            {
+              "place": 2,
+              "athlete": "Colby Redhead",
+              "athlete_id": "234534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvf/colby_redhead"
+            },
+            {
+              "place": 3,
+              "athlete": "Jill Lawless",
+              "athlete_id": "223910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvk/jill_lawless"
+            },
+            {
+              "place": 4,
+              "athlete": "Kiley Helmer",
+              "athlete_id": "283611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvh/kiley_helmer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melanie Hogewoning",
+              "athlete_id": "214975",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvt/melanie_hogewoning"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacelyn Desnoyers",
+              "athlete_id": "181285",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obw4/jacelyn_desnoyers"
+            },
+            {
+              "place": 3,
+              "athlete": "Sheri Mcallister",
+              "athlete_id": "247810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvv/sheri_mcallister"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melanie Hogewoning",
+              "athlete_id": "214975",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvt/melanie_hogewoning"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacelyn Desnoyers",
+              "athlete_id": "181285",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obw4/jacelyn_desnoyers"
+            },
+            {
+              "place": 3,
+              "athlete": "Bethany Simpson",
+              "athlete_id": "252661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obw0/bethany_simpson"
+            },
+            {
+              "place": 4,
+              "athlete": "Sheri Mcallister",
+              "athlete_id": "247810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvv/sheri_mcallister"
+            },
+            {
+              "place": 5,
+              "athlete": "Kristina Shore",
+              "athlete_id": "227094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwa/kristina_shore"
+            },
+            {
+              "place": 6,
+              "athlete": "Karena Hartson",
+              "athlete_id": "256607",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwb/karena_hartson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sheri Mcallister",
+              "athlete_id": "247810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvv/sheri_mcallister"
+            },
+            {
+              "place": 2,
+              "athlete": "Karena Hartson",
+              "athlete_id": "256607",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwb/karena_hartson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Teagan Sochaski",
+              "athlete_id": "283614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwi/teagan_sochaski"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Nixon Moore",
+              "athlete_id": "283022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwc/madison_nixon_moore"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacelyn Desnoyers",
+              "athlete_id": "181285",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obw4/jacelyn_desnoyers"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mya Dextrase",
+              "athlete_id": "163214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvc/mya_dextrase"
+            },
+            {
+              "place": 2,
+              "athlete": "Viktoriia Kharytoniuk",
+              "athlete_id": "283610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvd/viktoriia_kharytoniuk"
+            },
+            {
+              "place": 3,
+              "athlete": "Camille Tremblay",
+              "athlete_id": "195311",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obve/camille_tremblay"
+            },
+            {
+              "place": 4,
+              "athlete": "Colby Redhead",
+              "athlete_id": "234534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvf/colby_redhead"
+            },
+            {
+              "place": 5,
+              "athlete": "Sophia Gabriel",
+              "athlete_id": "179363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obv6/sophia_gabriel"
+            },
+            {
+              "place": 6,
+              "athlete": "Kiley Helmer",
+              "athlete_id": "283611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvh/kiley_helmer"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrea Perez",
+              "athlete_id": "1297",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwg/andrea_perez"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristina Shore",
+              "athlete_id": "227094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwa/kristina_shore"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yana Chulyi",
+              "athlete_id": "256608",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvm/yana_chulyi"
+            },
+            {
+              "place": 2,
+              "athlete": "Hana Sturdy",
+              "athlete_id": "230600",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvo/hana_sturdy"
+            },
+            {
+              "place": 3,
+              "athlete": "Kate Paulson",
+              "athlete_id": "283612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvp/kate_paulson"
+            },
+            {
+              "place": 4,
+              "athlete": "Bethany Simpson",
+              "athlete_id": "252661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obw0/bethany_simpson"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melanie Hogewoning",
+              "athlete_id": "214975",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvt/melanie_hogewoning"
+            },
+            {
+              "place": 2,
+              "athlete": "Jada Graham",
+              "athlete_id": "256610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvu/jada_graham"
+            },
+            {
+              "place": 3,
+              "athlete": "Sheri Mcallister",
+              "athlete_id": "247810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvv/sheri_mcallister"
+            },
+            {
+              "place": 4,
+              "athlete": "Jill Lawless",
+              "athlete_id": "223910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvk/jill_lawless"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jada Graham",
+              "athlete_id": "256610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvu/jada_graham"
+            },
+            {
+              "place": 2,
+              "athlete": "Anastasia Grebenyuk",
+              "athlete_id": "283613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvq/anastasia_grebenyuk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jonathon Suchan",
+              "athlete_id": "234510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obum/jonathon_suchan"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tejwant Singh Sekhon",
+              "athlete_id": "201547",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtv/tejwant_singh_sekhon"
+            },
+            {
+              "place": 2,
+              "athlete": "Jake Eddy",
+              "athlete_id": "283604",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtr/jake_eddy"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Evan Finkbeiner",
+              "athlete_id": "283599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsc/evan_finkbeiner"
+            },
+            {
+              "place": 2,
+              "athlete": "Jake Eddy",
+              "athlete_id": "283604",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtr/jake_eddy"
+            },
+            {
+              "place": 3,
+              "athlete": "Stephan Prigione",
+              "athlete_id": "283605",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obts/stephan_prigione"
+            },
+            {
+              "place": 4,
+              "athlete": "Salim Dhalla",
+              "athlete_id": "283597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obs8/salim_dhalla"
+            },
+            {
+              "place": 5,
+              "athlete": "Dwayne Edgewood",
+              "athlete_id": "283606",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtu/dwayne_edgewood"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tejwant Singh Sekhon",
+              "athlete_id": "201547",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtv/tejwant_singh_sekhon"
+            },
+            {
+              "place": 2,
+              "athlete": "Dan Coss",
+              "athlete_id": "245187",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuc/dan_coss"
+            },
+            {
+              "place": 3,
+              "athlete": "Chase Garbitt",
+              "athlete_id": "283029",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obul/chase_garbitt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dan Coss",
+              "athlete_id": "245187",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuc/dan_coss"
+            },
+            {
+              "place": 2,
+              "athlete": "Fernando Borrayo",
+              "athlete_id": "192734",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obud/fernando_borrayo"
+            },
+            {
+              "place": 3,
+              "athlete": "Stephan Prigione",
+              "athlete_id": "283605",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obts/stephan_prigione"
+            },
+            {
+              "place": 4,
+              "athlete": "Jonathan Walters",
+              "athlete_id": "164216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuf/jonathan_walters"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fernando Borrayo",
+              "athlete_id": "192734",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obud/fernando_borrayo"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephan Prigione",
+              "athlete_id": "283605",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obts/stephan_prigione"
+            },
+            {
+              "place": 3,
+              "athlete": "Jonathan Walters",
+              "athlete_id": "164216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuf/jonathan_walters"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dwayne Edgewood",
+              "athlete_id": "283606",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtu/dwayne_edgewood"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tejwant Singh Sekhon",
+              "athlete_id": "201547",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtv/tejwant_singh_sekhon"
+            },
+            {
+              "place": 2,
+              "athlete": "Salim Dhalla",
+              "athlete_id": "283597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obs8/salim_dhalla"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vladyslav Verbytskyi",
+              "athlete_id": "261262",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obu6/vladyslav_verbytskyi"
+            },
+            {
+              "place": 2,
+              "athlete": "Roy Bacsal",
+              "athlete_id": "259349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obu7/roy_bacsal"
+            },
+            {
+              "place": 3,
+              "athlete": "Patrick Douglas",
+              "athlete_id": "201545",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obu8/patrick_douglas"
+            },
+            {
+              "place": 4,
+              "athlete": "Gurpreet Dhaliwal",
+              "athlete_id": "217937",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obu9/gurpreet_dhaliwal"
+            },
+            {
+              "place": 5,
+              "athlete": "Jake Eddy",
+              "athlete_id": "283604",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtr/jake_eddy"
+            },
+            {
+              "place": 6,
+              "athlete": "Rosedeep Singh",
+              "athlete_id": "283607",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtz/rosedeep_singh"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Noah Clark",
+              "athlete_id": "169012",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obu0/noah_clark"
+            },
+            {
+              "place": 2,
+              "athlete": "Arman Daftari",
+              "athlete_id": "206820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obu1/arman_daftari"
+            },
+            {
+              "place": 3,
+              "athlete": "Evan Finkbeiner",
+              "athlete_id": "283599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsc/evan_finkbeiner"
+            },
+            {
+              "place": 4,
+              "athlete": "Stephan Prigione",
+              "athlete_id": "283605",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obts/stephan_prigione"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jonathon Suchan",
+              "athlete_id": "234510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obum/jonathon_suchan"
+            },
+            {
+              "place": 2,
+              "athlete": "Ayad Yousifshahi",
+              "athlete_id": "283028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obun/ayad_yousifshahi"
+            },
+            {
+              "place": 3,
+              "athlete": "Dan Coss",
+              "athlete_id": "245187",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuc/dan_coss"
+            },
+            {
+              "place": 4,
+              "athlete": "Chase Garbitt",
+              "athlete_id": "283029",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obul/chase_garbitt"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Evan Finkbeiner",
+              "athlete_id": "283599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsc/evan_finkbeiner"
+            },
+            {
+              "place": 2,
+              "athlete": "Jake Eddy",
+              "athlete_id": "283604",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtr/jake_eddy"
+            },
+            {
+              "place": 3,
+              "athlete": "Rosedeep Singh",
+              "athlete_id": "283607",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtz/rosedeep_singh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Mike Gray",
+              "athlete_id": "258765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsg/mike_gray"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Simisim",
+              "athlete_id": "234513",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obt0/john_simisim"
+            },
+            {
+              "place": 2,
+              "athlete": "Jonn Schoolkate",
+              "athlete_id": "201528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsx/jonn_schoolkate"
+            },
+            {
+              "place": 3,
+              "athlete": "Daxton Genik",
+              "athlete_id": "256574",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obth/daxton_genik"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rhys Macgillivray",
+              "athlete_id": "283598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsa/rhys_macgillivray"
+            },
+            {
+              "place": 2,
+              "athlete": "Dylan Barton",
+              "athlete_id": "271237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr4/dylan_barton"
+            },
+            {
+              "place": 3,
+              "athlete": "Evan Finkbeiner",
+              "athlete_id": "283599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsc/evan_finkbeiner"
+            },
+            {
+              "place": 4,
+              "athlete": "Dawson Suitor",
+              "athlete_id": "283600",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsd/dawson_suitor"
+            },
+            {
+              "place": 5,
+              "athlete": "Alex Cull",
+              "athlete_id": "283589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr7/alex_cull"
+            },
+            {
+              "place": 6,
+              "athlete": "Chris Shore",
+              "athlete_id": "283601",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsf/chris_shore"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mike Gray",
+              "athlete_id": "258765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsg/mike_gray"
+            },
+            {
+              "place": 2,
+              "athlete": "Rick Roberts",
+              "athlete_id": "259345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obri/rick_roberts"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mike Gray",
+              "athlete_id": "258765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsg/mike_gray"
+            },
+            {
+              "place": 2,
+              "athlete": "Oleg Minkovsky",
+              "athlete_id": "283593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrc/oleg_minkovsky"
+            },
+            {
+              "place": 3,
+              "athlete": "Leigh Abat",
+              "athlete_id": "214950",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obss/leigh_abat"
+            },
+            {
+              "place": 4,
+              "athlete": "Brandon Phillips",
+              "athlete_id": "187568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrd/brandon_phillips"
+            },
+            {
+              "place": 5,
+              "athlete": "Dustin Whitney",
+              "athlete_id": "175547",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrf/dustin_whitney"
+            },
+            {
+              "place": 6,
+              "athlete": "Alex Cull",
+              "athlete_id": "283589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr7/alex_cull"
+            },
+            {
+              "place": 7,
+              "athlete": "Rick Roberts",
+              "athlete_id": "259345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obri/rick_roberts"
+            },
+            {
+              "place": 8,
+              "athlete": "Jonn Schoolkate",
+              "athlete_id": "201528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsx/jonn_schoolkate"
+            },
+            {
+              "place": 9,
+              "athlete": "Chris Shore",
+              "athlete_id": "283601",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsf/chris_shore"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shawn Joy",
+              "athlete_id": "256591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obs2/shawn_joy"
+            },
+            {
+              "place": 2,
+              "athlete": "Todd Hooper",
+              "athlete_id": "283595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obs4/todd_hooper"
+            },
+            {
+              "place": 3,
+              "athlete": "Andy Rambacus",
+              "athlete_id": "283602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsp/andy_rambacus"
+            },
+            {
+              "place": 4,
+              "athlete": "Ray Jewan",
+              "athlete_id": "169254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obs6/ray_jewan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darcy Devos",
+              "athlete_id": "283592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrb/darcy_devos"
+            },
+            {
+              "place": 2,
+              "athlete": "Bruce Harvey",
+              "athlete_id": "283603",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obt6/bruce_harvey"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leigh Abat",
+              "athlete_id": "214950",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obss/leigh_abat"
+            },
+            {
+              "place": 2,
+              "athlete": "John Simisim",
+              "athlete_id": "234513",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obt0/john_simisim"
+            },
+            {
+              "place": 3,
+              "athlete": "Dawson Suitor",
+              "athlete_id": "283600",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsd/dawson_suitor"
+            },
+            {
+              "place": 4,
+              "athlete": "Alex Cull",
+              "athlete_id": "283589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr7/alex_cull"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mike Gray",
+              "athlete_id": "258765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsg/mike_gray"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Blundon",
+              "athlete_id": "175543",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsh/robert_blundon"
+            },
+            {
+              "place": 3,
+              "athlete": "Landon Schultz",
+              "athlete_id": "234508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrq/landon_schultz"
+            },
+            {
+              "place": 4,
+              "athlete": "John Mark Nicolet",
+              "athlete_id": "206214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrr/john_mark_nicolet"
+            },
+            {
+              "place": 5,
+              "athlete": "Dylan Barton",
+              "athlete_id": "271237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obr4/dylan_barton"
+            },
+            {
+              "place": 6,
+              "athlete": "Evan Finkbeiner",
+              "athlete_id": "283599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsc/evan_finkbeiner"
+            },
+            {
+              "place": 7,
+              "athlete": "Brandon Phillips",
+              "athlete_id": "187568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrd/brandon_phillips"
+            },
+            {
+              "place": 8,
+              "athlete": "Dustin Whitney",
+              "athlete_id": "175547",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrf/dustin_whitney"
+            },
+            {
+              "place": 9,
+              "athlete": "Rick Roberts",
+              "athlete_id": "259345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obri/rick_roberts"
+            },
+            {
+              "place": 10,
+              "athlete": "Andy Rambacus",
+              "athlete_id": "283602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsp/andy_rambacus"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacob Butcher",
+              "athlete_id": "186628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obrp/jacob_butcher"
+            },
+            {
+              "place": 2,
+              "athlete": "Rhys Macgillivray",
+              "athlete_id": "283598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsa/rhys_macgillivray"
+            },
+            {
+              "place": 3,
+              "athlete": "Oluwasina Adekuajo",
+              "athlete_id": "187660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtd/oluwasina_adekuajo"
+            },
+            {
+              "place": 4,
+              "athlete": "Ryan Butt",
+              "athlete_id": "214934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obte/ryan_butt"
+            },
+            {
+              "place": 5,
+              "athlete": "Joseph Perry",
+              "athlete_id": "58786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtf/joseph_perry"
+            },
+            {
+              "place": 6,
+              "athlete": "Jonn Schoolkate",
+              "athlete_id": "201528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsx/jonn_schoolkate"
+            },
+            {
+              "place": 7,
+              "athlete": "Daxton Genik",
+              "athlete_id": "256574",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obth/daxton_genik"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Seth Chalmers",
+              "athlete_id": "259342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obtl/seth_chalmers"
+            },
+            {
+              "place": 2,
+              "athlete": "Chris Shore",
+              "athlete_id": "283601",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsf/chris_shore"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rhys Macgillivray",
+              "athlete_id": "283598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsa/rhys_macgillivray"
+            },
+            {
+              "place": 2,
+              "athlete": "Evan Finkbeiner",
+              "athlete_id": "283599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obsc/evan_finkbeiner"
+            },
+            {
+              "place": 3,
+              "athlete": "Daxton Genik",
+              "athlete_id": "256574",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obth/daxton_genik"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karen Conway",
+              "athlete_id": "128451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obur/karen_conway"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karen Conway",
+              "athlete_id": "128451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obur/karen_conway"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Karen Conway",
+              "athlete_id": "128451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obur/karen_conway"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tabitha Kolodziej",
+              "athlete_id": "283609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuy/tabitha_kolodziej"
+            },
+            {
+              "place": 2,
+              "athlete": "Lori-Ann Fisher",
+              "athlete_id": "283608",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuv/loriann_fisher"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lori-Ann Fisher",
+              "athlete_id": "283608",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuv/loriann_fisher"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tabitha Kolodziej",
+              "athlete_id": "283609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuy/tabitha_kolodziej"
+            },
+            {
+              "place": 2,
+              "athlete": "Kerri Jewan",
+              "athlete_id": "212468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuw/kerri_jewan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kerri Jewan",
+              "athlete_id": "212468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuw/kerri_jewan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karen Conway",
+              "athlete_id": "128451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obur/karen_conway"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karen Conway",
+              "athlete_id": "128451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obur/karen_conway"
+            },
+            {
+              "place": 2,
+              "athlete": "Lori-Ann Fisher",
+              "athlete_id": "283608",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuv/loriann_fisher"
+            },
+            {
+              "place": 3,
+              "athlete": "Kerri Jewan",
+              "athlete_id": "212468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuw/kerri_jewan"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tabitha Kolodziej",
+              "athlete_id": "283609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obuy/tabitha_kolodziej"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Brittney Jordan",
+              "athlete_id": "283615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwj/brittney_jordan"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Colby Redhead",
+              "athlete_id": "234534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvf/colby_redhead"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brittney Jordan",
+              "athlete_id": "283615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwj/brittney_jordan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joanne Maki",
+              "athlete_id": "163215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwn/joanne_maki"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Hilton",
+              "athlete_id": "256599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwo/amanda_hilton"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joanne Maki",
+              "athlete_id": "163215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwn/joanne_maki"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joanne Maki",
+              "athlete_id": "163215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwn/joanne_maki"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brittney Jordan",
+              "athlete_id": "283615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwj/brittney_jordan"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Colby Redhead",
+              "athlete_id": "234534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obvf/colby_redhead"
+            },
+            {
+              "place": 2,
+              "athlete": "Joanne Maki",
+              "athlete_id": "163215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwn/joanne_maki"
+            },
+            {
+              "place": 3,
+              "athlete": "Amanda Hilton",
+              "athlete_id": "256599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwo/amanda_hilton"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Emma Posada Estrada",
+              "athlete_id": "272283",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwt/emma_posada_estrada"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emma Posada Estrada",
+              "athlete_id": "272283",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwt/emma_posada_estrada"
+            },
+            {
+              "place": 2,
+              "athlete": "Nikita Johnson",
+              "athlete_id": "153569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwu/nikita_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nikita Johnson",
+              "athlete_id": "153569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwu/nikita_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chelsea Parent",
+              "athlete_id": "256617",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwz/chelsea_parent"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emma Posada Estrada",
+              "athlete_id": "272283",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwt/emma_posada_estrada"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chelsea Parent",
+              "athlete_id": "256617",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwz/chelsea_parent"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Danh",
+              "athlete_id": "283616",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obww/nicole_danh"
+            },
+            {
+              "place": 2,
+              "athlete": "Nikita Johnson",
+              "athlete_id": "153569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_alberta_open/obwu/nikita_johnson"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

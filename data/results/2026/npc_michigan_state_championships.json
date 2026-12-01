@@ -1,0 +1,1204 @@
+{
+  "id": "2026/npc_michigan_state_championships",
+  "name": "NPC Michigan State Championships",
+  "date": "2026-06-06",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Alan Gregory",
+              "athlete_id": "284187",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oel4/alan_gregory"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alan Gregory",
+              "athlete_id": "284187",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oel4/alan_gregory"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Romeo Jackson",
+              "athlete_id": "129050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeku/romeo_jackson"
+            },
+            {
+              "place": 2,
+              "athlete": "Zach Reynolds",
+              "athlete_id": "159109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oekv/zach_reynolds"
+            },
+            {
+              "place": 3,
+              "athlete": "James Costley",
+              "athlete_id": "106909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oekw/james_costley"
+            },
+            {
+              "place": 4,
+              "athlete": "Eric Bates",
+              "athlete_id": "172740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oekq/eric_bates"
+            },
+            {
+              "place": 5,
+              "athlete": "Daniel Dunlap",
+              "athlete_id": "201315",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeks/daniel_dunlap"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Knight",
+              "athlete_id": "125162",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oekz/joshua_knight"
+            },
+            {
+              "place": 2,
+              "athlete": "John Frantz",
+              "athlete_id": "204220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oel0/john_frantz"
+            },
+            {
+              "place": 3,
+              "athlete": "Aaron Guimond",
+              "athlete_id": "92362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oel1/aaron_guimond"
+            },
+            {
+              "place": 4,
+              "athlete": "Brooks Johnson",
+              "athlete_id": "284186",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oel2/brooks_johnson"
+            },
+            {
+              "place": 5,
+              "athlete": "Travis Geerts",
+              "athlete_id": "120098",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oekr/travis_geerts"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gunnar Steele",
+              "athlete_id": "245651",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelb/gunnar_steele"
+            },
+            {
+              "place": 2,
+              "athlete": "Cameron Fern",
+              "athlete_id": "284189",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelc/cameron_fern"
+            }
+          ]
+        },
+        {
+          "slug": "novice-middleweight",
+          "name": "novice middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Swincicki",
+              "athlete_id": "255743",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oel5/michael_swincicki"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeff Bord",
+              "athlete_id": "284188",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oel8/jeff_bord"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brooks Johnson",
+              "athlete_id": "284186",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oel2/brooks_johnson"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeff Bord",
+              "athlete_id": "284188",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oel8/jeff_bord"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alan Gregory",
+              "athlete_id": "284187",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oel4/alan_gregory"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Swincicki",
+              "athlete_id": "255743",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oel5/michael_swincicki"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Bates",
+              "athlete_id": "172740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oekq/eric_bates"
+            },
+            {
+              "place": 2,
+              "athlete": "Travis Geerts",
+              "athlete_id": "120098",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oekr/travis_geerts"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniel Dunlap",
+              "athlete_id": "201315",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeks/daniel_dunlap"
+            },
+            {
+              "place": 4,
+              "athlete": "John Gallagher",
+              "athlete_id": "541",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oekp/john_gallagher"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Gallagher",
+              "athlete_id": "541",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oekp/john_gallagher"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeff Bord",
+              "athlete_id": "284188",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oel8/jeff_bord"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chelsea Truttmann",
+              "athlete_id": "232131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeml/chelsea_truttmann"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Courtney Holdwick",
+              "athlete_id": "252683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemv/courtney_holdwick"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Courtney Holdwick",
+              "athlete_id": "252683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemv/courtney_holdwick"
+            },
+            {
+              "place": 2,
+              "athlete": "Lindsey Riggs",
+              "athlete_id": "284195",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemw/lindsey_riggs"
+            },
+            {
+              "place": 3,
+              "athlete": "Paulette Lange",
+              "athlete_id": "284196",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemx/paulette_lange"
+            },
+            {
+              "place": 4,
+              "athlete": "Lydia Grembos",
+              "athlete_id": "284197",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemy/lydia_grembos"
+            },
+            {
+              "place": 5,
+              "athlete": "Sherry-Ann Martin",
+              "athlete_id": "147766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemo/sherryann_martin"
+            },
+            {
+              "place": 6,
+              "athlete": "Dorothy Krawczyk",
+              "athlete_id": "258415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemn/dorothy_krawczyk"
+            },
+            {
+              "place": 7,
+              "athlete": "Heidi Riter",
+              "athlete_id": "270430",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oems/heidi_riter"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amiyah Walker",
+              "athlete_id": "221574",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oene/amiyah_walker"
+            },
+            {
+              "place": 2,
+              "athlete": "Fallon Tremblay",
+              "athlete_id": "284193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemq/fallon_tremblay"
+            },
+            {
+              "place": 3,
+              "athlete": "Tara Will",
+              "athlete_id": "283902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenf/tara_will"
+            },
+            {
+              "place": 4,
+              "athlete": "Ashlyn Tapp",
+              "athlete_id": "241642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenh/ashlyn_tapp"
+            },
+            {
+              "place": 5,
+              "athlete": "Madison Buse",
+              "athlete_id": "284198",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenb/madison_buse"
+            },
+            {
+              "place": 6,
+              "athlete": "Xining Zhang",
+              "athlete_id": "284199",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenj/xining_zhang"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fallon Tremblay",
+              "athlete_id": "284193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemq/fallon_tremblay"
+            },
+            {
+              "place": 2,
+              "athlete": "Lindsey Riggs",
+              "athlete_id": "284195",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemw/lindsey_riggs"
+            },
+            {
+              "place": 3,
+              "athlete": "Madison Buse",
+              "athlete_id": "284198",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenb/madison_buse"
+            },
+            {
+              "place": 4,
+              "athlete": "Lydia Grembos",
+              "athlete_id": "284197",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemy/lydia_grembos"
+            },
+            {
+              "place": 5,
+              "athlete": "Amanda Gumola",
+              "athlete_id": "284194",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemt/amanda_gumola"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fallon Tremblay",
+              "athlete_id": "284193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemq/fallon_tremblay"
+            },
+            {
+              "place": 2,
+              "athlete": "Lindsey Riggs",
+              "athlete_id": "284195",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemw/lindsey_riggs"
+            },
+            {
+              "place": 3,
+              "athlete": "Alison Aubry",
+              "athlete_id": "245673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenk/alison_aubry"
+            },
+            {
+              "place": 4,
+              "athlete": "Heidi Riter",
+              "athlete_id": "270430",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oems/heidi_riter"
+            },
+            {
+              "place": 5,
+              "athlete": "Trisha Vaeyens",
+              "athlete_id": "232772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemu/trisha_vaeyens"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fallon Tremblay",
+              "athlete_id": "284193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemq/fallon_tremblay"
+            },
+            {
+              "place": 2,
+              "athlete": "Dorothy Krawczyk",
+              "athlete_id": "258415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemn/dorothy_krawczyk"
+            },
+            {
+              "place": 3,
+              "athlete": "Heidi Riter",
+              "athlete_id": "270430",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oems/heidi_riter"
+            },
+            {
+              "place": 4,
+              "athlete": "Amanda Gumola",
+              "athlete_id": "284194",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemt/amanda_gumola"
+            },
+            {
+              "place": 5,
+              "athlete": "Trisha Vaeyens",
+              "athlete_id": "232772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemu/trisha_vaeyens"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sherry-Ann Martin",
+              "athlete_id": "147766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemo/sherryann_martin"
+            },
+            {
+              "place": 2,
+              "athlete": "Dorothy Krawczyk",
+              "athlete_id": "258415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemn/dorothy_krawczyk"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dorothy Krawczyk",
+              "athlete_id": "258415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemn/dorothy_krawczyk"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Courtney Holdwick",
+              "athlete_id": "252683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemv/courtney_holdwick"
+            },
+            {
+              "place": 2,
+              "athlete": "Lindsey Riggs",
+              "athlete_id": "284195",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemw/lindsey_riggs"
+            },
+            {
+              "place": 3,
+              "athlete": "Paulette Lange",
+              "athlete_id": "284196",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemx/paulette_lange"
+            },
+            {
+              "place": 4,
+              "athlete": "Lydia Grembos",
+              "athlete_id": "284197",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemy/lydia_grembos"
+            },
+            {
+              "place": 5,
+              "athlete": "Sherry-Ann Martin",
+              "athlete_id": "147766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemo/sherryann_martin"
+            },
+            {
+              "place": 6,
+              "athlete": "Dorothy Krawczyk",
+              "athlete_id": "258415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemn/dorothy_krawczyk"
+            },
+            {
+              "place": 7,
+              "athlete": "Heidi Riter",
+              "athlete_id": "270430",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oems/heidi_riter"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amiyah Walker",
+              "athlete_id": "221574",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oene/amiyah_walker"
+            },
+            {
+              "place": 2,
+              "athlete": "Tara Will",
+              "athlete_id": "283902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenf/tara_will"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristen Simmons",
+              "athlete_id": "216576",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeng/kristen_simmons"
+            },
+            {
+              "place": 4,
+              "athlete": "Ashlyn Tapp",
+              "athlete_id": "241642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenh/ashlyn_tapp"
+            },
+            {
+              "place": 5,
+              "athlete": "Madison Buse",
+              "athlete_id": "284198",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenb/madison_buse"
+            },
+            {
+              "place": 6,
+              "athlete": "Xining Zhang",
+              "athlete_id": "284199",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenj/xining_zhang"
+            },
+            {
+              "place": 7,
+              "athlete": "Alison Aubry",
+              "athlete_id": "245673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenk/alison_aubry"
+            },
+            {
+              "place": 8,
+              "athlete": "Amanda Gumola",
+              "athlete_id": "284194",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemt/amanda_gumola"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fallon Tremblay",
+              "athlete_id": "284193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemq/fallon_tremblay"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Buse",
+              "athlete_id": "284198",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenb/madison_buse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ryan Wright",
+              "athlete_id": "49486",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelf/ryan_wright"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Khen Slagle",
+              "athlete_id": "280046",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oem8/khen_slagle"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lei Lyu",
+              "athlete_id": "244436",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oem6/lei_lyu"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Truttmann",
+              "athlete_id": "281401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oem7/jacob_truttmann"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Turner Waston",
+              "athlete_id": "284192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemg/turner_waston"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Mansour",
+              "athlete_id": "204231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oem9/michael_mansour"
+            },
+            {
+              "place": 2,
+              "athlete": "Rogelio Melendez",
+              "athlete_id": "123264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oema/rogelio_melendez"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Green",
+              "athlete_id": "19794",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oem2/michael_green"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Green",
+              "athlete_id": "19794",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oem2/michael_green"
+            },
+            {
+              "place": 2,
+              "athlete": "Craig Tomaszewski",
+              "athlete_id": "183534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelp/craig_tomaszewski"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josh Krawczyk",
+              "athlete_id": "140823",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelw/josh_krawczyk"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Wright",
+              "athlete_id": "49486",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelf/ryan_wright"
+            },
+            {
+              "place": 2,
+              "athlete": "Lei Lyu",
+              "athlete_id": "244436",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oem6/lei_lyu"
+            },
+            {
+              "place": 3,
+              "athlete": "Jacob Truttmann",
+              "athlete_id": "281401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oem7/jacob_truttmann"
+            },
+            {
+              "place": 4,
+              "athlete": "Khen Slagle",
+              "athlete_id": "280046",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oem8/khen_slagle"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Romanowski",
+              "athlete_id": "232125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemc/jordan_romanowski"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Mansour",
+              "athlete_id": "204231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oem9/michael_mansour"
+            },
+            {
+              "place": 3,
+              "athlete": "Rogelio Melendez",
+              "athlete_id": "123264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oema/rogelio_melendez"
+            },
+            {
+              "place": 4,
+              "athlete": "Satchel Carnine",
+              "athlete_id": "204647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemf/satchel_carnine"
+            },
+            {
+              "place": 5,
+              "athlete": "Turner Waston",
+              "athlete_id": "284192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemg/turner_waston"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ryan Wright",
+              "athlete_id": "49486",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelf/ryan_wright"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dustin Price",
+              "athlete_id": "129807",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelg/dustin_price"
+            },
+            {
+              "place": 2,
+              "athlete": "Gabriel LaPean",
+              "athlete_id": "130978",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelh/gabriel_lapean"
+            },
+            {
+              "place": 3,
+              "athlete": "Maxwell Tinker",
+              "athlete_id": "284191",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oell/maxwell_tinker"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gabriel LaPean",
+              "athlete_id": "130978",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelh/gabriel_lapean"
+            },
+            {
+              "place": 2,
+              "athlete": "Maxwell Tinker",
+              "athlete_id": "284191",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oell/maxwell_tinker"
+            },
+            {
+              "place": 3,
+              "athlete": "Luis Aguilar",
+              "athlete_id": "11186",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oels/luis_aguilar"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Craig Tomaszewski",
+              "athlete_id": "183534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelp/craig_tomaszewski"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josh Krawczyk",
+              "athlete_id": "140823",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelw/josh_krawczyk"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Wright",
+              "athlete_id": "49486",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelf/ryan_wright"
+            },
+            {
+              "place": 2,
+              "athlete": "Dustin Price",
+              "athlete_id": "129807",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelg/dustin_price"
+            },
+            {
+              "place": 3,
+              "athlete": "Gabriel LaPean",
+              "athlete_id": "130978",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelh/gabriel_lapean"
+            },
+            {
+              "place": 4,
+              "athlete": "Gunnar Steele",
+              "athlete_id": "245651",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelb/gunnar_steele"
+            },
+            {
+              "place": 5,
+              "athlete": "Hadi Mazloum",
+              "athlete_id": "187089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelj/hadi_mazloum"
+            },
+            {
+              "place": 6,
+              "athlete": "Lennon Nofs",
+              "athlete_id": "284190",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelk/lennon_nofs"
+            },
+            {
+              "place": 7,
+              "athlete": "Maxwell Tinker",
+              "athlete_id": "284191",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oell/maxwell_tinker"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Sherrell",
+              "athlete_id": "232116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelm/kyle_sherrell"
+            },
+            {
+              "place": 2,
+              "athlete": "Cody Wyatt",
+              "athlete_id": "277589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeln/cody_wyatt"
+            },
+            {
+              "place": 3,
+              "athlete": "James Costley",
+              "athlete_id": "106909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oekw/james_costley"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gunnar Steele",
+              "athlete_id": "245651",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelb/gunnar_steele"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "April Brnabic",
+              "athlete_id": "232130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oely/april_brnabic"
+            },
+            {
+              "place": 2,
+              "athlete": "Karen Clauda",
+              "athlete_id": "245659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelx/karen_clauda"
+            },
+            {
+              "place": 3,
+              "athlete": "Crystal Dodds",
+              "athlete_id": "274069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oem0/crystal_dodds"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Crystal Dodds",
+              "athlete_id": "274069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oem0/crystal_dodds"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karen Clauda",
+              "athlete_id": "245659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oelx/karen_clauda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Natasha Amara Simpson",
+              "athlete_id": "55654",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oemm/natasha_amara_simpson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Samantha Clore",
+              "athlete_id": "92398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeo1/samantha_clore"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samantha Clore",
+              "athlete_id": "92398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeo1/samantha_clore"
+            },
+            {
+              "place": 2,
+              "athlete": "Lauren Barlow",
+              "athlete_id": "283906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeo2/lauren_barlow"
+            },
+            {
+              "place": 3,
+              "athlete": "Lilly Beath",
+              "athlete_id": "284200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenz/lilly_beath"
+            },
+            {
+              "place": 4,
+              "athlete": "Isabella Layne",
+              "athlete_id": "257353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeo0/isabella_layne"
+            },
+            {
+              "place": 5,
+              "athlete": "Mary Sharp",
+              "athlete_id": "284201",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeo5/mary_sharp"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samantha Clore",
+              "athlete_id": "92398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeo1/samantha_clore"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashley Macey",
+              "athlete_id": "159127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeo7/ashley_macey"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lilly Beath",
+              "athlete_id": "284200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenz/lilly_beath"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashley Macey",
+              "athlete_id": "159127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeo7/ashley_macey"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samantha Clore",
+              "athlete_id": "92398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeo1/samantha_clore"
+            },
+            {
+              "place": 2,
+              "athlete": "Lauren Barlow",
+              "athlete_id": "283906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeo2/lauren_barlow"
+            },
+            {
+              "place": 3,
+              "athlete": "Jordyn Bommersbach",
+              "athlete_id": "280051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeoe/jordyn_bommersbach"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isabella Layne",
+              "athlete_id": "257353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeo0/isabella_layne"
+            },
+            {
+              "place": 2,
+              "athlete": "Mary Sharp",
+              "athlete_id": "284201",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeo5/mary_sharp"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lilly Beath",
+              "athlete_id": "284200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oenz/lilly_beath"
+            },
+            {
+              "place": 2,
+              "athlete": "Isabella Layne",
+              "athlete_id": "257353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_michigan_state_championships/oeo0/isabella_layne"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

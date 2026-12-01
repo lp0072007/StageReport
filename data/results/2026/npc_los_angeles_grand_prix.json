@@ -1,0 +1,1762 @@
+{
+  "id": "2026/npc_los_angeles_grand_prix",
+  "name": "NPC Los Angeles Grand Prix",
+  "date": "2026-04-25",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ray Martinez",
+              "athlete_id": "94904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjm/ray_martinez"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jimmy Miller",
+              "athlete_id": "219870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjn/jimmy_miller"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Vega",
+              "athlete_id": "161871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjt/daniel_vega"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ray Martinez",
+              "athlete_id": "94904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjm/ray_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Jose Paez",
+              "athlete_id": "58583",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjp/jose_paez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ray Martinez",
+              "athlete_id": "94904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjm/ray_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Jimmy Miller",
+              "athlete_id": "219870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjn/jimmy_miller"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Junie Vicente",
+              "athlete_id": "24501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjq/junie_vicente"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Junie Vicente",
+              "athlete_id": "24501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjq/junie_vicente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Toni Beckker",
+              "athlete_id": "280248",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxls/toni_beckker"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ciera Crawford",
+              "athlete_id": "238902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxly/ciera_crawford"
+            },
+            {
+              "place": 2,
+              "athlete": "Kacie Giroux",
+              "athlete_id": "280252",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxm8/kacie_giroux"
+            },
+            {
+              "place": 3,
+              "athlete": "Hailey Springer",
+              "athlete_id": "280250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlv/hailey_springer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Toni Beckker",
+              "athlete_id": "280248",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxls/toni_beckker"
+            },
+            {
+              "place": 2,
+              "athlete": "Vivien Valencia",
+              "athlete_id": "280249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlt/vivien_valencia"
+            },
+            {
+              "place": 3,
+              "athlete": "Colleen Curry",
+              "athlete_id": "107833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlu/colleen_curry"
+            },
+            {
+              "place": 4,
+              "athlete": "Hailey Springer",
+              "athlete_id": "280250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlv/hailey_springer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kerri Jex",
+              "athlete_id": "262808",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxm0/kerri_jex"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kerri Jex",
+              "athlete_id": "262808",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxm0/kerri_jex"
+            },
+            {
+              "place": 2,
+              "athlete": "Colete Levingston",
+              "athlete_id": "160051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxm1/colete_levingston"
+            },
+            {
+              "place": 3,
+              "athlete": "Christi Walton",
+              "athlete_id": "280251",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxm5/christi_walton"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Toni Beckker",
+              "athlete_id": "280248",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxls/toni_beckker"
+            },
+            {
+              "place": 2,
+              "athlete": "Ciera Crawford",
+              "athlete_id": "238902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxly/ciera_crawford"
+            },
+            {
+              "place": 3,
+              "athlete": "Vivien Valencia",
+              "athlete_id": "280249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlt/vivien_valencia"
+            },
+            {
+              "place": 4,
+              "athlete": "Kerri Jex",
+              "athlete_id": "262808",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxm0/kerri_jex"
+            },
+            {
+              "place": 5,
+              "athlete": "Colete Levingston",
+              "athlete_id": "160051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxm1/colete_levingston"
+            },
+            {
+              "place": 6,
+              "athlete": "Hailey Springer",
+              "athlete_id": "280250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlv/hailey_springer"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Colleen Curry",
+              "athlete_id": "107833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlu/colleen_curry"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Colete Levingston",
+              "athlete_id": "160051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxm1/colete_levingston"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Hazel Colon",
+              "athlete_id": "177680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo8/hazel_colon"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hazel Colon",
+              "athlete_id": "177680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo8/hazel_colon"
+            },
+            {
+              "place": 2,
+              "athlete": "Erendira Gonzalez",
+              "athlete_id": "238891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo9/erendira_gonzalez"
+            },
+            {
+              "place": 3,
+              "athlete": "Courtney Finney",
+              "athlete_id": "280268",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo6/courtney_finney"
+            },
+            {
+              "place": 4,
+              "athlete": "Taleen Kurdian",
+              "athlete_id": "280270",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxob/taleen_kurdian"
+            },
+            {
+              "place": 5,
+              "athlete": "Krystal Figueroa",
+              "athlete_id": "259588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxoc/krystal_figueroa"
+            },
+            {
+              "place": 6,
+              "athlete": "Mengyao Zhao",
+              "athlete_id": "280269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo7/mengyao_zhao"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julie Marcano",
+              "athlete_id": "280274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxor/julie_marcano"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Courtney Finney",
+              "athlete_id": "280268",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo6/courtney_finney"
+            },
+            {
+              "place": 2,
+              "athlete": "Mengyao Zhao",
+              "athlete_id": "280269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo7/mengyao_zhao"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lizbeth Tena",
+              "athlete_id": "280272",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxop/lizbeth_tena"
+            },
+            {
+              "place": 2,
+              "athlete": "Haley Mladenovic",
+              "athlete_id": "280273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxoq/haley_mladenovic"
+            },
+            {
+              "place": 3,
+              "athlete": "Julie Marcano",
+              "athlete_id": "280274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxor/julie_marcano"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sabrina Andrade",
+              "athlete_id": "280271",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxok/sabrina_andrade"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Reisinger",
+              "athlete_id": "253128",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxp2/megan_reisinger"
+            },
+            {
+              "place": 3,
+              "athlete": "Lindsay Young",
+              "athlete_id": "159495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxox/lindsay_young"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hazel Colon",
+              "athlete_id": "177680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo8/hazel_colon"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephanie Ramirez",
+              "athlete_id": "28912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxon/stephanie_ramirez"
+            },
+            {
+              "place": 3,
+              "athlete": "Kayla Adams",
+              "athlete_id": "140748",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxp6/kayla_adams"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Deborah Hunka",
+              "athlete_id": "168094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxoz/deborah_hunka"
+            },
+            {
+              "place": 2,
+              "athlete": "Michele Garcia",
+              "athlete_id": "280275",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxp0/michele_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justine Puentes",
+              "athlete_id": "236061",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxoe/justine_puentes"
+            },
+            {
+              "place": 2,
+              "athlete": "Courtney Finney",
+              "athlete_id": "280268",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo6/courtney_finney"
+            },
+            {
+              "place": 3,
+              "athlete": "Kelly Filios",
+              "athlete_id": "278258",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxog/kelly_filios"
+            },
+            {
+              "place": 4,
+              "athlete": "Taleen Kurdian",
+              "athlete_id": "280270",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxob/taleen_kurdian"
+            },
+            {
+              "place": 5,
+              "athlete": "Krystal Figueroa",
+              "athlete_id": "259588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxoc/krystal_figueroa"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hazel Colon",
+              "athlete_id": "177680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo8/hazel_colon"
+            },
+            {
+              "place": 2,
+              "athlete": "Sabrina Andrade",
+              "athlete_id": "280271",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxok/sabrina_andrade"
+            },
+            {
+              "place": 3,
+              "athlete": "Erendira Gonzalez",
+              "athlete_id": "238891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo9/erendira_gonzalez"
+            },
+            {
+              "place": 4,
+              "athlete": "Lauren Bongartz",
+              "athlete_id": "175380",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxom/lauren_bongartz"
+            },
+            {
+              "place": 5,
+              "athlete": "Stephanie Ramirez",
+              "athlete_id": "28912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxon/stephanie_ramirez"
+            },
+            {
+              "place": 6,
+              "athlete": "Mengyao Zhao",
+              "athlete_id": "280269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo7/mengyao_zhao"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashlyn Tapp",
+              "athlete_id": "241642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxou/ashlyn_tapp"
+            },
+            {
+              "place": 2,
+              "athlete": "Lizbeth Tena",
+              "athlete_id": "280272",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxop/lizbeth_tena"
+            },
+            {
+              "place": 3,
+              "athlete": "Haley Mladenovic",
+              "athlete_id": "280273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxoq/haley_mladenovic"
+            },
+            {
+              "place": 4,
+              "athlete": "Lindsay Young",
+              "athlete_id": "159495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxox/lindsay_young"
+            },
+            {
+              "place": 5,
+              "athlete": "Tia Levine",
+              "athlete_id": "210266",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxoy/tia_levine"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rachel Van Voris",
+              "athlete_id": "238148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxp1/rachel_van_voris"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Reisinger",
+              "athlete_id": "253128",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxp2/megan_reisinger"
+            },
+            {
+              "place": 3,
+              "athlete": "Deborah Hunka",
+              "athlete_id": "168094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxoz/deborah_hunka"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taleen Kurdian",
+              "athlete_id": "280270",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxob/taleen_kurdian"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julie Marcano",
+              "athlete_id": "280274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxor/julie_marcano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Matteo Bobak",
+              "athlete_id": "237167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlb/matteo_bobak"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Randy Quintal",
+              "athlete_id": "280244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxks/randy_quintal"
+            },
+            {
+              "place": 2,
+              "athlete": "Jyno Viray",
+              "athlete_id": "280221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkv/jyno_viray"
+            },
+            {
+              "place": 3,
+              "athlete": "Ramiro Rodriguez",
+              "athlete_id": "280245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkt/ramiro_rodriguez"
+            },
+            {
+              "place": 4,
+              "athlete": "Adrian Rodriguez",
+              "athlete_id": "196704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkx/adrian_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samuel Ajayi",
+              "athlete_id": "280241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxko/samuel_ajayi"
+            },
+            {
+              "place": 2,
+              "athlete": "Matt Fleming",
+              "athlete_id": "243043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxle/matt_fleming"
+            },
+            {
+              "place": 3,
+              "athlete": "Kevin Garcia",
+              "athlete_id": "37163",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxl8/kevin_garcia"
+            },
+            {
+              "place": 4,
+              "athlete": "Dylan Demuth",
+              "athlete_id": "280243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkr/dylan_demuth"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Randy Quintal",
+              "athlete_id": "280244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxks/randy_quintal"
+            },
+            {
+              "place": 2,
+              "athlete": "Ramiro Rodriguez",
+              "athlete_id": "280245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkt/ramiro_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tommy Castellon",
+              "athlete_id": "280239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkk/tommy_castellon"
+            },
+            {
+              "place": 2,
+              "athlete": "Boxin Huo",
+              "athlete_id": "280240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkn/boxin_huo"
+            },
+            {
+              "place": 3,
+              "athlete": "Juan Reyes",
+              "athlete_id": "102932",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxl5/juan_reyes"
+            },
+            {
+              "place": 4,
+              "athlete": "Jason Zeigler",
+              "athlete_id": "280246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxl6/jason_zeigler"
+            },
+            {
+              "place": 5,
+              "athlete": "Andrew Washington",
+              "athlete_id": "280242",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkq/andrew_washington"
+            },
+            {
+              "place": 6,
+              "athlete": "Kevin Garcia",
+              "athlete_id": "37163",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxl8/kevin_garcia"
+            },
+            {
+              "place": 7,
+              "athlete": "Dylan Demuth",
+              "athlete_id": "280243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkr/dylan_demuth"
+            },
+            {
+              "place": 8,
+              "athlete": "Marc Anthony Cruz",
+              "athlete_id": "280247",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxla/marc_anthony_cruz"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Boxin Huo",
+              "athlete_id": "280240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkn/boxin_huo"
+            },
+            {
+              "place": 2,
+              "athlete": "Matt Fleming",
+              "athlete_id": "243043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxle/matt_fleming"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erik Stirling",
+              "athlete_id": "236019",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkm/erik_stirling"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Burks",
+              "athlete_id": "244873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxln/eric_burks"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Randy Quintal",
+              "athlete_id": "280244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxks/randy_quintal"
+            },
+            {
+              "place": 2,
+              "athlete": "Jyno Viray",
+              "athlete_id": "280221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkv/jyno_viray"
+            },
+            {
+              "place": 3,
+              "athlete": "Emmett Negron",
+              "athlete_id": "250080",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxl0/emmett_negron"
+            },
+            {
+              "place": 4,
+              "athlete": "Ramiro Rodriguez",
+              "athlete_id": "280245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkt/ramiro_rodriguez"
+            },
+            {
+              "place": 5,
+              "athlete": "Adrian Rodriguez",
+              "athlete_id": "196704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkx/adrian_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matteo Bobak",
+              "athlete_id": "237167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlb/matteo_bobak"
+            },
+            {
+              "place": 2,
+              "athlete": "Henry Wang",
+              "athlete_id": "139661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlc/henry_wang"
+            },
+            {
+              "place": 3,
+              "athlete": "Juan Reyes",
+              "athlete_id": "102932",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxl5/juan_reyes"
+            },
+            {
+              "place": 4,
+              "athlete": "Matt Fleming",
+              "athlete_id": "243043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxle/matt_fleming"
+            },
+            {
+              "place": 5,
+              "athlete": "Marc Anthony Cruz",
+              "athlete_id": "280247",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxla/marc_anthony_cruz"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tommy Castellon",
+              "athlete_id": "280239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkk/tommy_castellon"
+            },
+            {
+              "place": 2,
+              "athlete": "Rustan Tolentino",
+              "athlete_id": "130094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxk8/rustan_tolentino"
+            },
+            {
+              "place": 3,
+              "athlete": "Erik Stirling",
+              "athlete_id": "236019",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkm/erik_stirling"
+            },
+            {
+              "place": 4,
+              "athlete": "Boxin Huo",
+              "athlete_id": "280240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkn/boxin_huo"
+            },
+            {
+              "place": 5,
+              "athlete": "Samuel Ajayi",
+              "athlete_id": "280241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxko/samuel_ajayi"
+            },
+            {
+              "place": 6,
+              "athlete": "Jomarri Gable",
+              "athlete_id": "196483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkp/jomarri_gable"
+            },
+            {
+              "place": 7,
+              "athlete": "Andrew Washington",
+              "athlete_id": "280242",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkq/andrew_washington"
+            },
+            {
+              "place": 8,
+              "athlete": "Dylan Demuth",
+              "athlete_id": "280243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkr/dylan_demuth"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jason Zeigler",
+              "athlete_id": "280246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxl6/jason_zeigler"
+            },
+            {
+              "place": 2,
+              "athlete": "Eric Burks",
+              "athlete_id": "244873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxln/eric_burks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jose Paez",
+              "athlete_id": "58583",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjp/jose_paez"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trevor Woo",
+              "athlete_id": "249263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxk5/trevor_woo"
+            },
+            {
+              "place": 2,
+              "athlete": "Ryan Garland",
+              "athlete_id": "24661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxk6/ryan_garland"
+            },
+            {
+              "place": 3,
+              "athlete": "Ryan Mathis",
+              "athlete_id": "280237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjy/ryan_mathis"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ray Martinez",
+              "athlete_id": "94904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjm/ray_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Gelzon Orantes",
+              "athlete_id": "280234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjv/gelzon_orantes"
+            },
+            {
+              "place": 3,
+              "athlete": "Jesus Munguia",
+              "athlete_id": "280235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjw/jesus_munguia"
+            },
+            {
+              "place": 4,
+              "athlete": "Ithalo Ramalho",
+              "athlete_id": "280236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjx/ithalo_ramalho"
+            },
+            {
+              "place": 5,
+              "athlete": "Ryan Mathis",
+              "athlete_id": "280237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjy/ryan_mathis"
+            },
+            {
+              "place": 6,
+              "athlete": "Cristian Gomez-Chacon",
+              "athlete_id": "95645",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjz/cristian_gomezchacon"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Garland",
+              "athlete_id": "24661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxk6/ryan_garland"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Rose",
+              "athlete_id": "223738",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkf/john_rose"
+            },
+            {
+              "place": 2,
+              "athlete": "Walter Foulkes",
+              "athlete_id": "277350",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkh/walter_foulkes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Rose",
+              "athlete_id": "223738",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkf/john_rose"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jose Paez",
+              "athlete_id": "58583",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjp/jose_paez"
+            },
+            {
+              "place": 2,
+              "athlete": "Junie Vicente",
+              "athlete_id": "24501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjq/junie_vicente"
+            },
+            {
+              "place": 3,
+              "athlete": "Brenton Ramiro",
+              "athlete_id": "247504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxk2/brenton_ramiro"
+            },
+            {
+              "place": 4,
+              "athlete": "Mauricio Salas",
+              "athlete_id": "147735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxk3/mauricio_salas"
+            },
+            {
+              "place": 5,
+              "athlete": "Ithalo Ramalho",
+              "athlete_id": "280236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjx/ithalo_ramalho"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rustan Tolentino",
+              "athlete_id": "130094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxk8/rustan_tolentino"
+            },
+            {
+              "place": 2,
+              "athlete": "Gelzon Orantes",
+              "athlete_id": "280234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjv/gelzon_orantes"
+            },
+            {
+              "place": 3,
+              "athlete": "Jesus Munguia",
+              "athlete_id": "280235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjw/jesus_munguia"
+            },
+            {
+              "place": 4,
+              "athlete": "Maxim Tolkushkin",
+              "athlete_id": "278232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkb/maxim_tolkushkin"
+            },
+            {
+              "place": 5,
+              "athlete": "Trevor Woo",
+              "athlete_id": "249263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxk5/trevor_woo"
+            },
+            {
+              "place": 6,
+              "athlete": "Marcus Nasrollahy",
+              "athlete_id": "280238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxkd/marcus_nasrollahy"
+            },
+            {
+              "place": 7,
+              "athlete": "Ryan Mathis",
+              "athlete_id": "280237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxjy/ryan_mathis"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Garland",
+              "athlete_id": "24661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxk6/ryan_garland"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Pamela Campbell",
+              "athlete_id": "103436",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlq/pamela_campbell"
+            }
+          ]
+        },
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pamela Campbell",
+              "athlete_id": "103436",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlq/pamela_campbell"
+            },
+            {
+              "place": 2,
+              "athlete": "Mercedes Dozal",
+              "athlete_id": "250454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlr/mercedes_dozal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Katelyn Moran",
+              "athlete_id": "130107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmb/katelyn_moran"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alissa Vasquez",
+              "athlete_id": "280253",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmd/alissa_vasquez"
+            },
+            {
+              "place": 2,
+              "athlete": "Rebekka Ghazaryan",
+              "athlete_id": "280254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxme/rebekka_ghazaryan"
+            },
+            {
+              "place": 3,
+              "athlete": "Claire Holt",
+              "athlete_id": "280255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmj/claire_holt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kacie Giroux",
+              "athlete_id": "280252",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxm8/kacie_giroux"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarita Phipps",
+              "athlete_id": "233644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmg/sarita_phipps"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jadore Baldwin",
+              "athlete_id": "280256",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmn/jadore_baldwin"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katelyn Moran",
+              "athlete_id": "130107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmb/katelyn_moran"
+            },
+            {
+              "place": 2,
+              "athlete": "Vivien Valencia",
+              "athlete_id": "280249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxlt/vivien_valencia"
+            },
+            {
+              "place": 3,
+              "athlete": "Alissa Vasquez",
+              "athlete_id": "280253",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmd/alissa_vasquez"
+            },
+            {
+              "place": 4,
+              "athlete": "Rebekka Ghazaryan",
+              "athlete_id": "280254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxme/rebekka_ghazaryan"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kacie Giroux",
+              "athlete_id": "280252",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxm8/kacie_giroux"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarita Phipps",
+              "athlete_id": "233644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmg/sarita_phipps"
+            },
+            {
+              "place": 3,
+              "athlete": "Claire Holt",
+              "athlete_id": "280255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmj/claire_holt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ahava Bellgreene",
+              "athlete_id": "280257",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmo/ahava_bellgreene"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Serena Hernandez",
+              "athlete_id": "280258",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmp/serena_hernandez"
+            },
+            {
+              "place": 2,
+              "athlete": "Victoria Bulquerin",
+              "athlete_id": "216231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmw/victoria_bulquerin"
+            },
+            {
+              "place": 3,
+              "athlete": "Sarah Mcdonald",
+              "athlete_id": "154282",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmx/sarah_mcdonald"
+            },
+            {
+              "place": 4,
+              "athlete": "Jameice Muskrath",
+              "athlete_id": "280261",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxms/jameice_muskrath"
+            },
+            {
+              "place": 5,
+              "athlete": "Kelly Lindley",
+              "athlete_id": "107757",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmu/kelly_lindley"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jillian Rodriguez",
+              "athlete_id": "195894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnq/jillian_rodriguez"
+            },
+            {
+              "place": 2,
+              "athlete": "Chelsea Phemister",
+              "athlete_id": "280266",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnk/chelsea_phemister"
+            },
+            {
+              "place": 3,
+              "athlete": "Jiniee Park",
+              "athlete_id": "256761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnw/jiniee_park"
+            },
+            {
+              "place": 4,
+              "athlete": "Patricia Sierra",
+              "athlete_id": "262819",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxn8/patricia_sierra"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ahava Bellgreene",
+              "athlete_id": "280257",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmo/ahava_bellgreene"
+            },
+            {
+              "place": 2,
+              "athlete": "Serena Hernandez",
+              "athlete_id": "280258",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmp/serena_hernandez"
+            },
+            {
+              "place": 3,
+              "athlete": "Breanna Rodriguez",
+              "athlete_id": "280259",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmq/breanna_rodriguez"
+            },
+            {
+              "place": 4,
+              "athlete": "Marlyn Muro",
+              "athlete_id": "280260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmr/marlyn_muro"
+            },
+            {
+              "place": 5,
+              "athlete": "Jameice Muskrath",
+              "athlete_id": "280261",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxms/jameice_muskrath"
+            },
+            {
+              "place": 6,
+              "athlete": "Sandie Mena",
+              "athlete_id": "280262",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmt/sandie_mena"
+            },
+            {
+              "place": 7,
+              "athlete": "Kelly Lindley",
+              "athlete_id": "107757",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmu/kelly_lindley"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sophia Vazquez",
+              "athlete_id": "280267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnl/sophia_vazquez"
+            },
+            {
+              "place": 2,
+              "athlete": "Cynthia Martin",
+              "athlete_id": "258673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnm/cynthia_martin"
+            },
+            {
+              "place": 3,
+              "athlete": "Angela Abeyta",
+              "athlete_id": "280264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxna/angela_abeyta"
+            },
+            {
+              "place": 4,
+              "athlete": "Chelsea Phemister",
+              "athlete_id": "280266",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnk/chelsea_phemister"
+            },
+            {
+              "place": 5,
+              "athlete": "Mariela Iglesias",
+              "athlete_id": "280263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxn9/mariela_iglesias"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Victoria Bulquerin",
+              "athlete_id": "216231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmw/victoria_bulquerin"
+            },
+            {
+              "place": 2,
+              "athlete": "Breanna Rodriguez",
+              "athlete_id": "280259",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmq/breanna_rodriguez"
+            },
+            {
+              "place": 3,
+              "athlete": "Whitney Lawrence",
+              "athlete_id": "38381",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxn4/whitney_lawrence"
+            },
+            {
+              "place": 4,
+              "athlete": "Chelsea Phemister",
+              "athlete_id": "280266",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnk/chelsea_phemister"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heather Lindsay",
+              "athlete_id": "280265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnc/heather_lindsay"
+            },
+            {
+              "place": 2,
+              "athlete": "Jiniee Park",
+              "athlete_id": "256761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnw/jiniee_park"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angela Abeyta",
+              "athlete_id": "280264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxna/angela_abeyta"
+            },
+            {
+              "place": 2,
+              "athlete": "Kelly Lindley",
+              "athlete_id": "107757",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmu/kelly_lindley"
+            },
+            {
+              "place": 3,
+              "athlete": "Heather Lindsay",
+              "athlete_id": "280265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnc/heather_lindsay"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carol Ann Arredondo",
+              "athlete_id": "87704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxn6/carol_ann_arredondo"
+            },
+            {
+              "place": 2,
+              "athlete": "Kelly Lindley",
+              "athlete_id": "107757",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmu/kelly_lindley"
+            },
+            {
+              "place": 3,
+              "athlete": "Patricia Sierra",
+              "athlete_id": "262819",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxn8/patricia_sierra"
+            },
+            {
+              "place": 4,
+              "athlete": "Mariela Iglesias",
+              "athlete_id": "280263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxn9/mariela_iglesias"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sandie Mena",
+              "athlete_id": "280262",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmt/sandie_mena"
+            },
+            {
+              "place": 2,
+              "athlete": "Carol Ann Arredondo",
+              "athlete_id": "87704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxn6/carol_ann_arredondo"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ahava Bellgreene",
+              "athlete_id": "280257",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmo/ahava_bellgreene"
+            },
+            {
+              "place": 2,
+              "athlete": "Vivian Ngo",
+              "athlete_id": "95176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo2/vivian_ngo"
+            },
+            {
+              "place": 3,
+              "athlete": "Victoria Bulquerin",
+              "athlete_id": "216231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmw/victoria_bulquerin"
+            },
+            {
+              "place": 4,
+              "athlete": "Nicole Flanagan",
+              "athlete_id": "146820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxo4/nicole_flanagan"
+            },
+            {
+              "place": 5,
+              "athlete": "Sarah Mcdonald",
+              "athlete_id": "154282",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmx/sarah_mcdonald"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Serena Hernandez",
+              "athlete_id": "280258",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmp/serena_hernandez"
+            },
+            {
+              "place": 2,
+              "athlete": "Paige Pickler",
+              "athlete_id": "141886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxn1/paige_pickler"
+            },
+            {
+              "place": 3,
+              "athlete": "Arabella Ishkhanian",
+              "athlete_id": "277563",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxn2/arabella_ishkhanian"
+            },
+            {
+              "place": 4,
+              "athlete": "Jameice Muskrath",
+              "athlete_id": "280261",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxms/jameice_muskrath"
+            },
+            {
+              "place": 5,
+              "athlete": "Whitney Lawrence",
+              "athlete_id": "38381",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxn4/whitney_lawrence"
+            },
+            {
+              "place": 6,
+              "athlete": "Kelly Lindley",
+              "athlete_id": "107757",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmu/kelly_lindley"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jillian Rodriguez",
+              "athlete_id": "195894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnq/jillian_rodriguez"
+            },
+            {
+              "place": 2,
+              "athlete": "Sophia Vazquez",
+              "athlete_id": "280267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnl/sophia_vazquez"
+            },
+            {
+              "place": 3,
+              "athlete": "Angela Abeyta",
+              "athlete_id": "280264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxna/angela_abeyta"
+            },
+            {
+              "place": 4,
+              "athlete": "Chelsea Phemister",
+              "athlete_id": "280266",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnk/chelsea_phemister"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jiniee Park",
+              "athlete_id": "256761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxnw/jiniee_park"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marlyn Muro",
+              "athlete_id": "280260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmr/marlyn_muro"
+            },
+            {
+              "place": 2,
+              "athlete": "Sandie Mena",
+              "athlete_id": "280262",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_los_angeles_grand_prix/nxmt/sandie_mena"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

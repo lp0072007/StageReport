@@ -1,0 +1,1834 @@
+{
+  "id": "2026/npc_chzld_classic",
+  "name": "NPC CHZLD Classic",
+  "date": "2026-06-20",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Max Stevens",
+              "athlete_id": "26201",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5a/max_stevens"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Max Stevens",
+              "athlete_id": "26201",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5a/max_stevens"
+            },
+            {
+              "place": 2,
+              "athlete": "Matthew Hornig",
+              "athlete_id": "285478",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4e/matthew_hornig"
+            },
+            {
+              "place": 3,
+              "athlete": "Anthony Kellerson",
+              "athlete_id": "285481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4i/anthony_kellerson"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danny Mclennan",
+              "athlete_id": "270830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4q/danny_mclennan"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Schooley",
+              "athlete_id": "245703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4m/robert_schooley"
+            },
+            {
+              "place": 3,
+              "athlete": "James Caterino",
+              "athlete_id": "276588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4o/james_caterino"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Lucido",
+              "athlete_id": "285484",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol54/robert_lucido"
+            },
+            {
+              "place": 2,
+              "athlete": "Luis Gonzalez",
+              "athlete_id": "88712",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4f/luis_gonzalez"
+            },
+            {
+              "place": 3,
+              "athlete": "William Prince",
+              "athlete_id": "41289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4v/william_prince"
+            },
+            {
+              "place": 4,
+              "athlete": "Joe Sawyer",
+              "athlete_id": "189130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4p/joe_sawyer"
+            },
+            {
+              "place": 5,
+              "athlete": "Josh Graham",
+              "athlete_id": "280645",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4l/josh_graham"
+            },
+            {
+              "place": 6,
+              "athlete": "Wyndham Brewer",
+              "athlete_id": "285482",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4j/wyndham_brewer"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reymon Perez",
+              "athlete_id": "285479",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4g/reymon_perez"
+            },
+            {
+              "place": 2,
+              "athlete": "Josh Graham",
+              "athlete_id": "280645",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4l/josh_graham"
+            },
+            {
+              "place": 3,
+              "athlete": "Robert Schooley",
+              "athlete_id": "245703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4m/robert_schooley"
+            },
+            {
+              "place": 4,
+              "athlete": "Humberto Batista",
+              "athlete_id": "285480",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4h/humberto_batista"
+            },
+            {
+              "place": 5,
+              "athlete": "James Caterino",
+              "athlete_id": "276588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4o/james_caterino"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Hornig",
+              "athlete_id": "285478",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4e/matthew_hornig"
+            },
+            {
+              "place": 2,
+              "athlete": "Luis Gonzalez",
+              "athlete_id": "88712",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4f/luis_gonzalez"
+            },
+            {
+              "place": 3,
+              "athlete": "Reymon Perez",
+              "athlete_id": "285479",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4g/reymon_perez"
+            },
+            {
+              "place": 4,
+              "athlete": "Humberto Batista",
+              "athlete_id": "285480",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4h/humberto_batista"
+            },
+            {
+              "place": 5,
+              "athlete": "Anthony Kellerson",
+              "athlete_id": "285481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4i/anthony_kellerson"
+            },
+            {
+              "place": 6,
+              "athlete": "Wyndham Brewer",
+              "athlete_id": "285482",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4j/wyndham_brewer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josh Graham",
+              "athlete_id": "280645",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4l/josh_graham"
+            },
+            {
+              "place": 2,
+              "athlete": "Humberto Batista",
+              "athlete_id": "285480",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4h/humberto_batista"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luis Gonzalez",
+              "athlete_id": "88712",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4f/luis_gonzalez"
+            },
+            {
+              "place": 2,
+              "athlete": "William Prince",
+              "athlete_id": "41289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4v/william_prince"
+            },
+            {
+              "place": 3,
+              "athlete": "Reymon Perez",
+              "athlete_id": "285479",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4g/reymon_perez"
+            },
+            {
+              "place": 4,
+              "athlete": "Danny Mclennan",
+              "athlete_id": "270830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4q/danny_mclennan"
+            },
+            {
+              "place": 5,
+              "athlete": "Robert Schooley",
+              "athlete_id": "245703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4m/robert_schooley"
+            },
+            {
+              "place": 6,
+              "athlete": "Humberto Batista",
+              "athlete_id": "285480",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4h/humberto_batista"
+            },
+            {
+              "place": 7,
+              "athlete": "Anthony Kellerson",
+              "athlete_id": "285481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4i/anthony_kellerson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joe Sawyer",
+              "athlete_id": "189130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4p/joe_sawyer"
+            },
+            {
+              "place": 2,
+              "athlete": "Danny Mclennan",
+              "athlete_id": "270830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4q/danny_mclennan"
+            },
+            {
+              "place": 3,
+              "athlete": "Robert Schooley",
+              "athlete_id": "245703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4m/robert_schooley"
+            },
+            {
+              "place": 4,
+              "athlete": "Jesus Yera",
+              "athlete_id": "285483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4s/jesus_yera"
+            },
+            {
+              "place": 5,
+              "athlete": "Humberto Batista",
+              "athlete_id": "285480",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4h/humberto_batista"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Javier Ugarte",
+              "athlete_id": "237922",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5d/javier_ugarte"
+            },
+            {
+              "place": 2,
+              "athlete": "Danny Mclennan",
+              "athlete_id": "270830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4q/danny_mclennan"
+            },
+            {
+              "place": 3,
+              "athlete": "James Caterino",
+              "athlete_id": "276588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4o/james_caterino"
+            },
+            {
+              "place": 4,
+              "athlete": "Edwin Roberts",
+              "athlete_id": "270833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5g/edwin_roberts"
+            },
+            {
+              "place": 5,
+              "athlete": "Glenn Adkins",
+              "athlete_id": "95511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5h/glenn_adkins"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Terry Cooley",
+              "athlete_id": "62970",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5l/terry_cooley"
+            },
+            {
+              "place": 2,
+              "athlete": "Glenn Adkins",
+              "athlete_id": "95511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5h/glenn_adkins"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Humberto Batista",
+              "athlete_id": "285480",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4h/humberto_batista"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marcie Miller",
+              "athlete_id": "243361",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol7z/marcie_miller"
+            },
+            {
+              "place": 2,
+              "athlete": "Tami Chandra",
+              "athlete_id": "233633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol83/tami_chandra"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paige Henry",
+              "athlete_id": "285492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol7x/paige_henry"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paige Henry",
+              "athlete_id": "285492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol7x/paige_henry"
+            },
+            {
+              "place": 2,
+              "athlete": "Marcie Miller",
+              "athlete_id": "243361",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol7z/marcie_miller"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paige Henry",
+              "athlete_id": "285492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol7x/paige_henry"
+            },
+            {
+              "place": 2,
+              "athlete": "Marcie Miller",
+              "athlete_id": "243361",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol7z/marcie_miller"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Taylor Peoples",
+              "athlete_id": "104548",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol9t/taylor_peoples"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaitlyn Flanagan",
+              "athlete_id": "245089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8l/kaitlyn_flanagan"
+            },
+            {
+              "place": 2,
+              "athlete": "Aurora Bunata",
+              "athlete_id": "285495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8i/aurora_bunata"
+            },
+            {
+              "place": 3,
+              "athlete": "Kimberly Zorrilla",
+              "athlete_id": "285496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8j/kimberly_zorrilla"
+            },
+            {
+              "place": 4,
+              "athlete": "Janet Lorenzo",
+              "athlete_id": "229955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8o/janet_lorenzo"
+            },
+            {
+              "place": 5,
+              "athlete": "Massiel Arredondo",
+              "athlete_id": "285497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8k/massiel_arredondo"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexandra Hincu",
+              "athlete_id": "211205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol96/alexandra_hincu"
+            },
+            {
+              "place": 2,
+              "athlete": "Breanna Sibole",
+              "athlete_id": "265720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol97/breanna_sibole"
+            },
+            {
+              "place": 3,
+              "athlete": "Lizeth Castro",
+              "athlete_id": "285498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8y/lizeth_castro"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aurora Bunata",
+              "athlete_id": "285495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8i/aurora_bunata"
+            },
+            {
+              "place": 2,
+              "athlete": "Kimberly Zorrilla",
+              "athlete_id": "285496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8j/kimberly_zorrilla"
+            },
+            {
+              "place": 3,
+              "athlete": "Massiel Arredondo",
+              "athlete_id": "285497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8k/massiel_arredondo"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lizeth Castro",
+              "athlete_id": "285498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8y/lizeth_castro"
+            },
+            {
+              "place": 2,
+              "athlete": "Rebecca Kellerman",
+              "athlete_id": "285499",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8z/rebecca_kellerman"
+            },
+            {
+              "place": 3,
+              "athlete": "Rebecca Lopes",
+              "athlete_id": "285500",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol90/rebecca_lopes"
+            },
+            {
+              "place": 4,
+              "athlete": "Roxana Brustur",
+              "athlete_id": "285501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol91/roxana_brustur"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniele Vitorino",
+              "athlete_id": "187296",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol92/daniele_vitorino"
+            },
+            {
+              "place": 2,
+              "athlete": "Kaitlyn Flanagan",
+              "athlete_id": "245089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8l/kaitlyn_flanagan"
+            },
+            {
+              "place": 3,
+              "athlete": "Lacey Vestal",
+              "athlete_id": "232529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol94/lacey_vestal"
+            },
+            {
+              "place": 4,
+              "athlete": "Roxana Brustur",
+              "athlete_id": "285501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol91/roxana_brustur"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lacey Vestal",
+              "athlete_id": "232529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol94/lacey_vestal"
+            },
+            {
+              "place": 2,
+              "athlete": "Zulay Bahamon",
+              "athlete_id": "146132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol9i/zulay_bahamon"
+            },
+            {
+              "place": 3,
+              "athlete": "Amber Zuniga",
+              "athlete_id": "131202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8t/amber_zuniga"
+            },
+            {
+              "place": 4,
+              "athlete": "Sindey Wolfe",
+              "athlete_id": "21042",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8u/sindey_wolfe"
+            },
+            {
+              "place": 5,
+              "athlete": "Janet Lorenzo",
+              "athlete_id": "229955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8o/janet_lorenzo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lacey Vestal",
+              "athlete_id": "232529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol94/lacey_vestal"
+            },
+            {
+              "place": 2,
+              "athlete": "Zulay Bahamon",
+              "athlete_id": "146132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol9i/zulay_bahamon"
+            },
+            {
+              "place": 3,
+              "athlete": "Shani Doro",
+              "athlete_id": "218761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol9j/shani_doro"
+            },
+            {
+              "place": 4,
+              "athlete": "Christine Phipps",
+              "athlete_id": "147722",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol9k/christine_phipps"
+            },
+            {
+              "place": 5,
+              "athlete": "Sindey Wolfe",
+              "athlete_id": "21042",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8u/sindey_wolfe"
+            },
+            {
+              "place": 6,
+              "athlete": "Janet Lorenzo",
+              "athlete_id": "229955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8o/janet_lorenzo"
+            },
+            {
+              "place": 7,
+              "athlete": "Tricia Mcgimpsey",
+              "athlete_id": "270927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol9g/tricia_mcgimpsey"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shani Doro",
+              "athlete_id": "218761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol9j/shani_doro"
+            },
+            {
+              "place": 2,
+              "athlete": "Christine Phipps",
+              "athlete_id": "147722",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol9k/christine_phipps"
+            },
+            {
+              "place": 3,
+              "athlete": "Sindey Wolfe",
+              "athlete_id": "21042",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8u/sindey_wolfe"
+            },
+            {
+              "place": 4,
+              "athlete": "Tricia Mcgimpsey",
+              "athlete_id": "270927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol9g/tricia_mcgimpsey"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaitlyn Flanagan",
+              "athlete_id": "245089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8l/kaitlyn_flanagan"
+            },
+            {
+              "place": 2,
+              "athlete": "Aurora Bunata",
+              "athlete_id": "285495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8i/aurora_bunata"
+            },
+            {
+              "place": 3,
+              "athlete": "Kimberly Zorrilla",
+              "athlete_id": "285496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8j/kimberly_zorrilla"
+            },
+            {
+              "place": 4,
+              "athlete": "Amber Zuniga",
+              "athlete_id": "131202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8t/amber_zuniga"
+            },
+            {
+              "place": 5,
+              "athlete": "Sindey Wolfe",
+              "athlete_id": "21042",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8u/sindey_wolfe"
+            },
+            {
+              "place": 6,
+              "athlete": "Janet Lorenzo",
+              "athlete_id": "229955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8o/janet_lorenzo"
+            },
+            {
+              "place": 7,
+              "athlete": "Massiel Arredondo",
+              "athlete_id": "285497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8k/massiel_arredondo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Peoples",
+              "athlete_id": "104548",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol9t/taylor_peoples"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniele Vitorino",
+              "athlete_id": "187296",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol92/daniele_vitorino"
+            },
+            {
+              "place": 3,
+              "athlete": "Leonela Acosta",
+              "athlete_id": "272174",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol9v/leonela_acosta"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lizeth Castro",
+              "athlete_id": "285498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8y/lizeth_castro"
+            },
+            {
+              "place": 2,
+              "athlete": "Tricia Mcgimpsey",
+              "athlete_id": "270927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol9g/tricia_mcgimpsey"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexandra Hincu",
+              "athlete_id": "211205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol96/alexandra_hincu"
+            },
+            {
+              "place": 2,
+              "athlete": "Breanna Sibole",
+              "athlete_id": "265720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol97/breanna_sibole"
+            },
+            {
+              "place": 3,
+              "athlete": "Morgan Stefan",
+              "athlete_id": "270853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol98/morgan_stefan"
+            },
+            {
+              "place": 4,
+              "athlete": "Rebecca Kellerman",
+              "athlete_id": "285499",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8z/rebecca_kellerman"
+            },
+            {
+              "place": 5,
+              "athlete": "Rebecca Lopes",
+              "athlete_id": "285500",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol90/rebecca_lopes"
+            },
+            {
+              "place": 6,
+              "athlete": "Roxana Brustur",
+              "athlete_id": "285501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol91/roxana_brustur"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aurora Bunata",
+              "athlete_id": "285495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8i/aurora_bunata"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Joshua Crandall",
+              "athlete_id": "285490",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6p/joshua_crandall"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gutierrez Lopez",
+              "athlete_id": "285488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6f/gutierrez_lopez"
+            },
+            {
+              "place": 2,
+              "athlete": "Eric Zamy",
+              "athlete_id": "285486",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5u/eric_zamy"
+            },
+            {
+              "place": 3,
+              "athlete": "Troy Madriz",
+              "athlete_id": "93158",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6h/troy_madriz"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Crandall",
+              "athlete_id": "285490",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6p/joshua_crandall"
+            },
+            {
+              "place": 2,
+              "athlete": "Alexei Pipney",
+              "athlete_id": "285491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6q/alexei_pipney"
+            },
+            {
+              "place": 3,
+              "athlete": "Christian Segovia",
+              "athlete_id": "282655",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol7f/christian_segovia"
+            },
+            {
+              "place": 4,
+              "athlete": "Helder Camara",
+              "athlete_id": "280650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6l/helder_camara"
+            },
+            {
+              "place": 5,
+              "athlete": "Onassi Valdes",
+              "athlete_id": "245038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6n/onassi_valdes"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Zamy",
+              "athlete_id": "285486",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5u/eric_zamy"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Crandall",
+              "athlete_id": "285490",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6p/joshua_crandall"
+            },
+            {
+              "place": 2,
+              "athlete": "Alexei Pipney",
+              "athlete_id": "285491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6q/alexei_pipney"
+            },
+            {
+              "place": 3,
+              "athlete": "Victor Belandria",
+              "athlete_id": "285489",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6m/victor_belandria"
+            },
+            {
+              "place": 4,
+              "athlete": "Alvaro Herrera",
+              "athlete_id": "285487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5w/alvaro_herrera"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexei Pipney",
+              "athlete_id": "285491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6q/alexei_pipney"
+            },
+            {
+              "place": 2,
+              "athlete": "Gabriel Avelar",
+              "athlete_id": "266293",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol77/gabriel_avelar"
+            },
+            {
+              "place": 3,
+              "athlete": "Jems Melidor",
+              "athlete_id": "84188",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6x/jems_melidor"
+            },
+            {
+              "place": 4,
+              "athlete": "David Doro",
+              "athlete_id": "218784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6k/david_doro"
+            },
+            {
+              "place": 5,
+              "athlete": "Helder Camara",
+              "athlete_id": "280650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6l/helder_camara"
+            },
+            {
+              "place": 6,
+              "athlete": "Onassi Valdes",
+              "athlete_id": "245038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6n/onassi_valdes"
+            },
+            {
+              "place": 7,
+              "athlete": "Christopher Padron",
+              "athlete_id": "222202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6z/christopher_padron"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Sparks",
+              "athlete_id": "159696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6i/michael_sparks"
+            },
+            {
+              "place": 2,
+              "athlete": "Guiseppe Troisi",
+              "athlete_id": "48803",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6j/guiseppe_troisi"
+            },
+            {
+              "place": 3,
+              "athlete": "David Doro",
+              "athlete_id": "218784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6k/david_doro"
+            },
+            {
+              "place": 4,
+              "athlete": "Helder Camara",
+              "athlete_id": "280650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6l/helder_camara"
+            },
+            {
+              "place": 5,
+              "athlete": "Victor Belandria",
+              "athlete_id": "285489",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6m/victor_belandria"
+            },
+            {
+              "place": 6,
+              "athlete": "Onassi Valdes",
+              "athlete_id": "245038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6n/onassi_valdes"
+            },
+            {
+              "place": 7,
+              "athlete": "Troy Madriz",
+              "athlete_id": "93158",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6h/troy_madriz"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dave Wentz",
+              "athlete_id": "285485",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5n/dave_wentz"
+            },
+            {
+              "place": 2,
+              "athlete": "David Doro",
+              "athlete_id": "218784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6k/david_doro"
+            },
+            {
+              "place": 3,
+              "athlete": "Kevin Burritt",
+              "athlete_id": "199876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol72/kevin_burritt"
+            },
+            {
+              "place": 4,
+              "athlete": "Kevin Backus",
+              "athlete_id": "284659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol73/kevin_backus"
+            },
+            {
+              "place": 5,
+              "athlete": "Jonathan Reeves",
+              "athlete_id": "260288",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol74/jonathan_reeves"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Edwin Roberts",
+              "athlete_id": "270833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5g/edwin_roberts"
+            },
+            {
+              "place": 2,
+              "athlete": "Jonathan Reeves",
+              "athlete_id": "260288",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol74/jonathan_reeves"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gutierrez Lopez",
+              "athlete_id": "285488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6f/gutierrez_lopez"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Sparks",
+              "athlete_id": "159696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6i/michael_sparks"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jems Melidor",
+              "athlete_id": "84188",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6x/jems_melidor"
+            },
+            {
+              "place": 2,
+              "athlete": "Eric Zamy",
+              "athlete_id": "285486",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5u/eric_zamy"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Padron",
+              "athlete_id": "222202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6z/christopher_padron"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexei Pipney",
+              "athlete_id": "285491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6q/alexei_pipney"
+            },
+            {
+              "place": 2,
+              "athlete": "David Doro",
+              "athlete_id": "218784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6k/david_doro"
+            },
+            {
+              "place": 3,
+              "athlete": "Alvaro Herrera",
+              "athlete_id": "285487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5w/alvaro_herrera"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Crandall",
+              "athlete_id": "285490",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6p/joshua_crandall"
+            },
+            {
+              "place": 2,
+              "athlete": "Derek Hoeckh",
+              "athlete_id": "89890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol76/derek_hoeckh"
+            },
+            {
+              "place": 3,
+              "athlete": "Gabriel Avelar",
+              "athlete_id": "266293",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol77/gabriel_avelar"
+            },
+            {
+              "place": 4,
+              "athlete": "Helder Camara",
+              "athlete_id": "280650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6l/helder_camara"
+            },
+            {
+              "place": 5,
+              "athlete": "Victor Belandria",
+              "athlete_id": "285489",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6m/victor_belandria"
+            },
+            {
+              "place": 6,
+              "athlete": "Onassi Valdes",
+              "athlete_id": "245038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6n/onassi_valdes"
+            },
+            {
+              "place": 7,
+              "athlete": "Kevin Burritt",
+              "athlete_id": "199876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol72/kevin_burritt"
+            },
+            {
+              "place": 8,
+              "athlete": "Michael Hughes",
+              "athlete_id": "282658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol7c/michael_hughes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Matthew Cowley",
+              "athlete_id": "149749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6a/matthew_cowley"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Zamy",
+              "athlete_id": "285486",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5u/eric_zamy"
+            },
+            {
+              "place": 2,
+              "athlete": "Jasen Ruiz",
+              "athlete_id": "200666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5s/jasen_ruiz"
+            },
+            {
+              "place": 3,
+              "athlete": "Brannon Fowler",
+              "athlete_id": "114875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol69/brannon_fowler"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Zamy",
+              "athlete_id": "285486",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5u/eric_zamy"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Lucido",
+              "athlete_id": "285484",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol54/robert_lucido"
+            },
+            {
+              "place": 3,
+              "athlete": "Alvaro Herrera",
+              "athlete_id": "285487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5w/alvaro_herrera"
+            },
+            {
+              "place": 4,
+              "athlete": "Wyndham Brewer",
+              "athlete_id": "285482",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4j/wyndham_brewer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Cowley",
+              "athlete_id": "149749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6a/matthew_cowley"
+            },
+            {
+              "place": 2,
+              "athlete": "Jasen Ruiz",
+              "athlete_id": "200666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5s/jasen_ruiz"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "William Prince",
+              "athlete_id": "41289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4v/william_prince"
+            },
+            {
+              "place": 2,
+              "athlete": "Jasen Ruiz",
+              "athlete_id": "200666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5s/jasen_ruiz"
+            },
+            {
+              "place": 3,
+              "athlete": "Humberto Batista",
+              "athlete_id": "285480",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4h/humberto_batista"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dave Wentz",
+              "athlete_id": "285485",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5n/dave_wentz"
+            },
+            {
+              "place": 2,
+              "athlete": "Jesus Yera",
+              "athlete_id": "285483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4s/jesus_yera"
+            },
+            {
+              "place": 3,
+              "athlete": "Joe Sawyer",
+              "athlete_id": "189130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4p/joe_sawyer"
+            },
+            {
+              "place": 4,
+              "athlete": "Humberto Batista",
+              "athlete_id": "285480",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4h/humberto_batista"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alejandro Ruiz",
+              "athlete_id": "190551",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol65/alejandro_ruiz"
+            },
+            {
+              "place": 2,
+              "athlete": "William Prince",
+              "athlete_id": "41289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4v/william_prince"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marcos Alvarez",
+              "athlete_id": "117212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5y/marcos_alvarez"
+            },
+            {
+              "place": 2,
+              "athlete": "Eric Zamy",
+              "athlete_id": "285486",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5u/eric_zamy"
+            },
+            {
+              "place": 3,
+              "athlete": "Robert Lucido",
+              "athlete_id": "285484",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol54/robert_lucido"
+            },
+            {
+              "place": 4,
+              "athlete": "Dave Wentz",
+              "athlete_id": "285485",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5n/dave_wentz"
+            },
+            {
+              "place": 5,
+              "athlete": "Jasen Ruiz",
+              "athlete_id": "200666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5s/jasen_ruiz"
+            },
+            {
+              "place": 6,
+              "athlete": "Alvaro Herrera",
+              "athlete_id": "285487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol5w/alvaro_herrera"
+            },
+            {
+              "place": 7,
+              "athlete": "Wyndham Brewer",
+              "athlete_id": "285482",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol4j/wyndham_brewer"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Cowley",
+              "athlete_id": "149749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6a/matthew_cowley"
+            },
+            {
+              "place": 2,
+              "athlete": "Trevor Rodgers",
+              "athlete_id": "198340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol6b/trevor_rodgers"
+            },
+            {
+              "place": 3,
+              "athlete": "Brannon Fowler",
+              "athlete_id": "114875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol69/brannon_fowler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leea Wood",
+              "athlete_id": "221532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol7t/leea_wood"
+            },
+            {
+              "place": 2,
+              "athlete": "Bonnie Beer",
+              "athlete_id": "268433",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol7u/bonnie_beer"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leea Wood",
+              "athlete_id": "221532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol7t/leea_wood"
+            },
+            {
+              "place": 2,
+              "athlete": "Bonnie Beer",
+              "athlete_id": "268433",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol7u/bonnie_beer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Daniela Arias",
+              "athlete_id": "285494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol85/daniela_arias"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniela Arias",
+              "athlete_id": "285494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol85/daniela_arias"
+            },
+            {
+              "place": 2,
+              "athlete": "Celia Anderson",
+              "athlete_id": "285493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol84/celia_anderson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wislande Letang",
+              "athlete_id": "162280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8c/wislande_letang"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Celia Anderson",
+              "athlete_id": "285493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol84/celia_anderson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kirley Suenia Souza",
+              "athlete_id": "216067",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8a/kirley_suenia_souza"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicoll Montoya",
+              "athlete_id": "207046",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8e/nicoll_montoya"
+            },
+            {
+              "place": 3,
+              "athlete": "Soledad Cristiano",
+              "athlete_id": "242507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8b/soledad_cristiano"
+            },
+            {
+              "place": 4,
+              "athlete": "Wislande Letang",
+              "athlete_id": "162280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8c/wislande_letang"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniela Arias",
+              "athlete_id": "285494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol85/daniela_arias"
+            },
+            {
+              "place": 2,
+              "athlete": "Crystal Stretch",
+              "athlete_id": "178465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol88/crystal_stretch"
+            },
+            {
+              "place": 3,
+              "athlete": "Celia Anderson",
+              "athlete_id": "285493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol84/celia_anderson"
+            },
+            {
+              "place": 4,
+              "athlete": "Kirley Suenia Souza",
+              "athlete_id": "216067",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8a/kirley_suenia_souza"
+            },
+            {
+              "place": 5,
+              "athlete": "Soledad Cristiano",
+              "athlete_id": "242507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8b/soledad_cristiano"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicoll Montoya",
+              "athlete_id": "207046",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ol8e/nicoll_montoya"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Sherley Georges",
+              "athlete_id": "285502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ola0/sherley_georges"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daiana Jael Lichtenstein",
+              "athlete_id": "285504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ola4/daiana_jael_lichtenstein"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vlada Korshunova",
+              "athlete_id": "285505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ola5/vlada_korshunova"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sherley Georges",
+              "athlete_id": "285502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ola0/sherley_georges"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vlada Korshunova",
+              "athlete_id": "285505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ola5/vlada_korshunova"
+            },
+            {
+              "place": 2,
+              "athlete": "Sophia Pierro",
+              "athlete_id": "285503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ola3/sophia_pierro"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maianne Brito De Oliveira",
+              "athlete_id": "285506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/olad/maianne_brito_de_oliveira"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sherley Georges",
+              "athlete_id": "285502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ola0/sherley_georges"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elisabeth Weinstein",
+              "athlete_id": "263125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/olaa/elisabeth_weinstein"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sherley Georges",
+              "athlete_id": "285502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ola0/sherley_georges"
+            },
+            {
+              "place": 2,
+              "athlete": "Sophia Pierro",
+              "athlete_id": "285503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ola3/sophia_pierro"
+            },
+            {
+              "place": 3,
+              "athlete": "Daiana Jael Lichtenstein",
+              "athlete_id": "285504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ola4/daiana_jael_lichtenstein"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carlie Paquin",
+              "athlete_id": "11458",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/olaf/carlie_paquin"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kendall Kingdeski",
+              "athlete_id": "251274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ola8/kendall_kingdeski"
+            },
+            {
+              "place": 2,
+              "athlete": "Vlada Korshunova",
+              "athlete_id": "285505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ola5/vlada_korshunova"
+            },
+            {
+              "place": 3,
+              "athlete": "Elisabeth Weinstein",
+              "athlete_id": "263125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/olaa/elisabeth_weinstein"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sophia Pierro",
+              "athlete_id": "285503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_chzld_classic/ola3/sophia_pierro"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

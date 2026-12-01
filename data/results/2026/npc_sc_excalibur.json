@@ -1,0 +1,875 @@
+{
+  "id": "2026/npc_sc_excalibur",
+  "name": "NPC SC Excalibur",
+  "date": "2026-08-15",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Corey Smialek",
+              "athlete_id": "132462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78u/corey_smialek"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Coleman Chrzan",
+              "athlete_id": "159630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78x/coleman_chrzan"
+            },
+            {
+              "place": 2,
+              "athlete": "Andy Nguyen Gwen",
+              "athlete_id": "289840",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78y/andy_nguyen_gwen"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Corey Smialek",
+              "athlete_id": "132462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78u/corey_smialek"
+            },
+            {
+              "place": 2,
+              "athlete": "Dustin Walters",
+              "athlete_id": "141774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78v/dustin_walters"
+            },
+            {
+              "place": 3,
+              "athlete": "Lamont Beckwith",
+              "athlete_id": "53512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78w/lamont_beckwith"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sean Lewis",
+              "athlete_id": "35740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78l/sean_lewis"
+            },
+            {
+              "place": 2,
+              "athlete": "Richard Craig",
+              "athlete_id": "183780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78o/richard_craig"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charles Arena",
+              "athlete_id": "91188",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78s/charles_arena"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sean Lewis",
+              "athlete_id": "35740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78l/sean_lewis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Richard Craig",
+              "athlete_id": "183780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78o/richard_craig"
+            },
+            {
+              "place": 2,
+              "athlete": "Charles Arena",
+              "athlete_id": "91188",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78s/charles_arena"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sean Lewis",
+              "athlete_id": "35740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78l/sean_lewis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Orin Dennis",
+              "athlete_id": "71940",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78p/orin_dennis"
+            },
+            {
+              "place": 2,
+              "athlete": "Edward Dramberger",
+              "athlete_id": "289839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78q/edward_dramberger"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Orin Dennis",
+              "athlete_id": "71940",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78p/orin_dennis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Erin Parker",
+              "athlete_id": "289844",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79e/erin_parker"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erin Parker",
+              "athlete_id": "289844",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79e/erin_parker"
+            },
+            {
+              "place": 2,
+              "athlete": "Katie Lewis",
+              "athlete_id": "289845",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79f/katie_lewis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erin Parker",
+              "athlete_id": "289844",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79e/erin_parker"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Stewart",
+              "athlete_id": "97050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79h/amanda_stewart"
+            },
+            {
+              "place": 3,
+              "athlete": "Jill Fleming",
+              "athlete_id": "61306",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79i/jill_fleming"
+            },
+            {
+              "place": 4,
+              "athlete": "Katie Lewis",
+              "athlete_id": "289845",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79f/katie_lewis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jill Fleming",
+              "athlete_id": "61306",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79i/jill_fleming"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jill Fleming",
+              "athlete_id": "61306",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79i/jill_fleming"
+            },
+            {
+              "place": 2,
+              "athlete": "Katie Lewis",
+              "athlete_id": "289845",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79f/katie_lewis"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erin Parker",
+              "athlete_id": "289844",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79e/erin_parker"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Stewart",
+              "athlete_id": "97050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79h/amanda_stewart"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Micah Mallory",
+              "athlete_id": "282908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ai/micah_mallory"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrea Mcglocklin",
+              "athlete_id": "227123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7a7/andrea_mcglocklin"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Rahimi",
+              "athlete_id": "135483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7a5/jessica_rahimi"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fateema Thomas",
+              "athlete_id": "289851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7a9/fateema_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Rhylie Erdmann",
+              "athlete_id": "289852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ac/rhylie_erdmann"
+            },
+            {
+              "place": 3,
+              "athlete": "Eryn Brady",
+              "athlete_id": "289853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ad/eryn_brady"
+            },
+            {
+              "place": 4,
+              "athlete": "Michelle Pearl",
+              "athlete_id": "289854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ae/michelle_pearl"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fateema Thomas",
+              "athlete_id": "289851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7a9/fateema_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Rahimi",
+              "athlete_id": "135483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7a5/jessica_rahimi"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carmen Lout",
+              "athlete_id": "255792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7am/carmen_lout"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Berkley Ann Hicks",
+              "athlete_id": "287560",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7af/berkley_ann_hicks"
+            },
+            {
+              "place": 2,
+              "athlete": "Rhylie Erdmann",
+              "athlete_id": "289852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ac/rhylie_erdmann"
+            },
+            {
+              "place": 3,
+              "athlete": "Michelle Pearl",
+              "athlete_id": "289854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ae/michelle_pearl"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Micah Mallory",
+              "athlete_id": "282908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ai/micah_mallory"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrea Mcglocklin",
+              "athlete_id": "227123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7a7/andrea_mcglocklin"
+            },
+            {
+              "place": 3,
+              "athlete": "Emily Bansek",
+              "athlete_id": "289855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ak/emily_bansek"
+            },
+            {
+              "place": 4,
+              "athlete": "Fateema Thomas",
+              "athlete_id": "289851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7a9/fateema_thomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jacob Peoples",
+              "athlete_id": "289846",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79p/jacob_peoples"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacob Peoples",
+              "athlete_id": "289846",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79p/jacob_peoples"
+            },
+            {
+              "place": 2,
+              "athlete": "Izyk Ward",
+              "athlete_id": "289847",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79q/izyk_ward"
+            },
+            {
+              "place": 3,
+              "athlete": "Ernesto Lopez",
+              "athlete_id": "289848",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79r/ernesto_lopez"
+            },
+            {
+              "place": 4,
+              "athlete": "Brandon Johnson",
+              "athlete_id": "10437",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79s/brandon_johnson"
+            },
+            {
+              "place": 5,
+              "athlete": "Christopher Swindle",
+              "athlete_id": "289849",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79t/christopher_swindle"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aaron Evans",
+              "athlete_id": "244650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79u/aaron_evans"
+            },
+            {
+              "place": 2,
+              "athlete": "Kevin May",
+              "athlete_id": "83837",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79v/kevin_may"
+            },
+            {
+              "place": 3,
+              "athlete": "Brandon Johnson",
+              "athlete_id": "10437",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79s/brandon_johnson"
+            },
+            {
+              "place": 4,
+              "athlete": "Paul Melella Jr",
+              "athlete_id": "210282",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79x/paul_melella_jr"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paul Melella Jr",
+              "athlete_id": "210282",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79x/paul_melella_jr"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paul Melella Jr",
+              "athlete_id": "210282",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79x/paul_melella_jr"
+            },
+            {
+              "place": 2,
+              "athlete": "Ernesto Lopez",
+              "athlete_id": "289848",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79r/ernesto_lopez"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Swindle",
+              "athlete_id": "289849",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79t/christopher_swindle"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacob Peoples",
+              "athlete_id": "289846",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79p/jacob_peoples"
+            },
+            {
+              "place": 2,
+              "athlete": "Aaron Evans",
+              "athlete_id": "244650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79u/aaron_evans"
+            },
+            {
+              "place": 3,
+              "athlete": "Kevin May",
+              "athlete_id": "83837",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79v/kevin_may"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Trace Weatherford",
+              "athlete_id": "212044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79d/trace_weatherford"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Francisco Baila",
+              "athlete_id": "289842",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p797/francisco_baila"
+            },
+            {
+              "place": 2,
+              "athlete": "Brenden Glover",
+              "athlete_id": "289843",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p798/brenden_glover"
+            },
+            {
+              "place": 3,
+              "athlete": "Erik Adamson",
+              "athlete_id": "258061",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p799/erik_adamson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Richard Craig",
+              "athlete_id": "183780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78o/richard_craig"
+            },
+            {
+              "place": 2,
+              "athlete": "John Adkins",
+              "athlete_id": "215168",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p795/john_adkins"
+            },
+            {
+              "place": 3,
+              "athlete": "Marc Proctor",
+              "athlete_id": "289841",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p793/marc_proctor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sean Lewis",
+              "athlete_id": "35740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78l/sean_lewis"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sean Lewis",
+              "athlete_id": "35740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78l/sean_lewis"
+            },
+            {
+              "place": 2,
+              "athlete": "Richard Craig",
+              "athlete_id": "183780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78o/richard_craig"
+            },
+            {
+              "place": 3,
+              "athlete": "Marc Proctor",
+              "athlete_id": "289841",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p793/marc_proctor"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dustin Walters",
+              "athlete_id": "141774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p78v/dustin_walters"
+            },
+            {
+              "place": 2,
+              "athlete": "Francisco Baila",
+              "athlete_id": "289842",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p797/francisco_baila"
+            },
+            {
+              "place": 3,
+              "athlete": "Erik Adamson",
+              "athlete_id": "258061",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p799/erik_adamson"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trace Weatherford",
+              "athlete_id": "212044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p79d/trace_weatherford"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Rahimi",
+              "athlete_id": "135483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7a5/jessica_rahimi"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rebeca Spear",
+              "athlete_id": "289850",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7a6/rebeca_spear"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Maryna Diukareva",
+              "athlete_id": "280626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7at/maryna_diukareva"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaylee Raney",
+              "athlete_id": "289856",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7an/kaylee_raney"
+            },
+            {
+              "place": 2,
+              "athlete": "Yessica Sanchez",
+              "athlete_id": "289857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ao/yessica_sanchez"
+            },
+            {
+              "place": 3,
+              "athlete": "Andrea Pennington",
+              "athlete_id": "289858",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ap/andrea_pennington"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrea Pennington",
+              "athlete_id": "289858",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ap/andrea_pennington"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristy Schiano",
+              "athlete_id": "243249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ar/kristy_schiano"
+            },
+            {
+              "place": 3,
+              "athlete": "Nicole Hayes",
+              "athlete_id": "171839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7as/nicole_hayes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julia Hoffmann",
+              "athlete_id": "88066",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7az/julia_hoffmann"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristy Schiano",
+              "athlete_id": "243249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ar/kristy_schiano"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Juliette Pierce",
+              "athlete_id": "215171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7aw/juliette_pierce"
+            },
+            {
+              "place": 2,
+              "athlete": "Chaela Barnett",
+              "athlete_id": "289859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ax/chaela_barnett"
+            },
+            {
+              "place": 3,
+              "athlete": "Yessica Sanchez",
+              "athlete_id": "289857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ao/yessica_sanchez"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maryna Diukareva",
+              "athlete_id": "280626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7at/maryna_diukareva"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrea Pennington",
+              "athlete_id": "289858",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7ap/andrea_pennington"
+            },
+            {
+              "place": 3,
+              "athlete": "Nicole Hayes",
+              "athlete_id": "171839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_sc_excalibur/p7as/nicole_hayes"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

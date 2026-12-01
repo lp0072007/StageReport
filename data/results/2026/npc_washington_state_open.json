@@ -1,0 +1,1834 @@
+{
+  "id": "2026/npc_washington_state_open",
+  "name": "NPC Washington State Open",
+  "date": "2026-07-18",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nate Ensor",
+              "athlete_id": "89346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxy9/nate_ensor"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Neil Austin",
+              "athlete_id": "65648",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxym/neil_austin"
+            },
+            {
+              "place": 2,
+              "athlete": "James Ferguson",
+              "athlete_id": "144914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyj/james_ferguson"
+            },
+            {
+              "place": 3,
+              "athlete": "James Bailey",
+              "athlete_id": "288129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyf/james_bailey"
+            },
+            {
+              "place": 4,
+              "athlete": "Nathan Edwards",
+              "athlete_id": "124076",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyg/nathan_edwards"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samir Mujkanovic",
+              "athlete_id": "177105",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyq/samir_mujkanovic"
+            },
+            {
+              "place": 2,
+              "athlete": "Scott Forsyth",
+              "athlete_id": "155703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxye/scott_forsyth"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nate Ensor",
+              "athlete_id": "89346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxy9/nate_ensor"
+            },
+            {
+              "place": 2,
+              "athlete": "Danny Dorazio",
+              "athlete_id": "61895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxy8/danny_dorazio"
+            },
+            {
+              "place": 3,
+              "athlete": "Kevin Bunger",
+              "athlete_id": "171061",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyb/kevin_bunger"
+            },
+            {
+              "place": 4,
+              "athlete": "Merlin Hyland",
+              "athlete_id": "205761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyc/merlin_hyland"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zack Granly",
+              "athlete_id": "164615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyx/zack_granly"
+            },
+            {
+              "place": 2,
+              "athlete": "Valentin Mendoza",
+              "athlete_id": "154490",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyy/valentin_mendoza"
+            },
+            {
+              "place": 3,
+              "athlete": "Alex Wollin",
+              "athlete_id": "288130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxys/alex_wollin"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Wollin",
+              "athlete_id": "288130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxys/alex_wollin"
+            },
+            {
+              "place": 2,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Wollin",
+              "athlete_id": "288130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxys/alex_wollin"
+            },
+            {
+              "place": 2,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Ferguson",
+              "athlete_id": "144914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyj/james_ferguson"
+            },
+            {
+              "place": 2,
+              "athlete": "James Bailey",
+              "athlete_id": "288129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyf/james_bailey"
+            },
+            {
+              "place": 3,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nate Ensor",
+              "athlete_id": "89346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxy9/nate_ensor"
+            },
+            {
+              "place": 2,
+              "athlete": "Scott Forsyth",
+              "athlete_id": "155703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxye/scott_forsyth"
+            },
+            {
+              "place": 3,
+              "athlete": "James Bailey",
+              "athlete_id": "288129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyf/james_bailey"
+            },
+            {
+              "place": 4,
+              "athlete": "Nathan Edwards",
+              "athlete_id": "124076",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyg/nathan_edwards"
+            },
+            {
+              "place": 5,
+              "athlete": "Kevin Bunger",
+              "athlete_id": "171061",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyb/kevin_bunger"
+            },
+            {
+              "place": 6,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danny Dorazio",
+              "athlete_id": "61895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxy8/danny_dorazio"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rich Wetzel",
+              "athlete_id": "107845",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxy6/rich_wetzel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rich Wetzel",
+              "athlete_id": "107845",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxy6/rich_wetzel"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Mia Parra",
+              "athlete_id": "188865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1f/mia_parra"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jill Klages",
+              "athlete_id": "98044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy17/jill_klages"
+            },
+            {
+              "place": 2,
+              "athlete": "Kathy Dreiblatt",
+              "athlete_id": "7891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1e/kathy_dreiblatt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mia Parra",
+              "athlete_id": "188865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1f/mia_parra"
+            },
+            {
+              "place": 2,
+              "athlete": "Sheryl Bolin",
+              "athlete_id": "93659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1g/sheryl_bolin"
+            },
+            {
+              "place": 3,
+              "athlete": "Jill Klages",
+              "athlete_id": "98044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy17/jill_klages"
+            },
+            {
+              "place": 4,
+              "athlete": "Kathy Dreiblatt",
+              "athlete_id": "7891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1e/kathy_dreiblatt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jill Klages",
+              "athlete_id": "98044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy17/jill_klages"
+            },
+            {
+              "place": 2,
+              "athlete": "Kathy Dreiblatt",
+              "athlete_id": "7891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1e/kathy_dreiblatt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Machelle Amore",
+              "athlete_id": "148657",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1p/machelle_amore"
+            },
+            {
+              "place": 2,
+              "athlete": "Kathy Dreiblatt",
+              "athlete_id": "7891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1e/kathy_dreiblatt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sheryl Guyon",
+              "athlete_id": "154510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1n/sheryl_guyon"
+            },
+            {
+              "place": 2,
+              "athlete": "Kathy Dreiblatt",
+              "athlete_id": "7891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1e/kathy_dreiblatt"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mia Parra",
+              "athlete_id": "188865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1f/mia_parra"
+            },
+            {
+              "place": 2,
+              "athlete": "Sheryl Bolin",
+              "athlete_id": "93659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1g/sheryl_bolin"
+            },
+            {
+              "place": 3,
+              "athlete": "Kathy Dreiblatt",
+              "athlete_id": "7891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1e/kathy_dreiblatt"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Allea Ciarabellini",
+              "athlete_id": "131240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1l/allea_ciarabellini"
+            },
+            {
+              "place": 2,
+              "athlete": "Jill Klages",
+              "athlete_id": "98044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy17/jill_klages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Rylee Johnson",
+              "athlete_id": "246251",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2w/rylee_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danilynn Blackburn",
+              "athlete_id": "288146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2d/danilynn_blackburn"
+            },
+            {
+              "place": 2,
+              "athlete": "Nikki Fenton",
+              "athlete_id": "110833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2e/nikki_fenton"
+            },
+            {
+              "place": 3,
+              "athlete": "Saresa Whitwer",
+              "athlete_id": "220355",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2f/saresa_whitwer"
+            },
+            {
+              "place": 4,
+              "athlete": "Sky Garvey",
+              "athlete_id": "288140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy25/sky_garvey"
+            },
+            {
+              "place": 5,
+              "athlete": "Kristen Campbell",
+              "athlete_id": "8473",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2h/kristen_campbell"
+            },
+            {
+              "place": 6,
+              "athlete": "Tawnya Jacobson",
+              "athlete_id": "288137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1x/tawnya_jacobson"
+            },
+            {
+              "place": 7,
+              "athlete": "Joylyn Marsh",
+              "athlete_id": "288138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy23/joylyn_marsh"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Hurt",
+              "athlete_id": "288139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy24/madison_hurt"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alvina Ngo",
+              "athlete_id": "288143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy28/alvina_ngo"
+            },
+            {
+              "place": 2,
+              "athlete": "Ava Bearden",
+              "athlete_id": "288144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy29/ava_bearden"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Hurt",
+              "athlete_id": "288139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy24/madison_hurt"
+            },
+            {
+              "place": 2,
+              "athlete": "Sky Garvey",
+              "athlete_id": "288140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy25/sky_garvey"
+            },
+            {
+              "place": 3,
+              "athlete": "Alanis Torres",
+              "athlete_id": "288141",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy26/alanis_torres"
+            },
+            {
+              "place": 4,
+              "athlete": "Jasmine Vance",
+              "athlete_id": "288142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy27/jasmine_vance"
+            },
+            {
+              "place": 5,
+              "athlete": "Alvina Ngo",
+              "athlete_id": "288143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy28/alvina_ngo"
+            },
+            {
+              "place": 6,
+              "athlete": "Ava Bearden",
+              "athlete_id": "288144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy29/ava_bearden"
+            },
+            {
+              "place": 7,
+              "athlete": "Tawnya Jacobson",
+              "athlete_id": "288137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1x/tawnya_jacobson"
+            },
+            {
+              "place": 8,
+              "athlete": "Shelzy Juta",
+              "athlete_id": "288145",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2b/shelzy_juta"
+            },
+            {
+              "place": 9,
+              "athlete": "Joylyn Marsh",
+              "athlete_id": "288138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy23/joylyn_marsh"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danilynn Blackburn",
+              "athlete_id": "288146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2d/danilynn_blackburn"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristen Campbell",
+              "athlete_id": "8473",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2h/kristen_campbell"
+            },
+            {
+              "place": 3,
+              "athlete": "Joylyn Marsh",
+              "athlete_id": "288138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy23/joylyn_marsh"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danilynn Blackburn",
+              "athlete_id": "288146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2d/danilynn_blackburn"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephanie Miner",
+              "athlete_id": "131989",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1z/stephanie_miner"
+            },
+            {
+              "place": 3,
+              "athlete": "Nikki Fenton",
+              "athlete_id": "110833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2e/nikki_fenton"
+            },
+            {
+              "place": 4,
+              "athlete": "Saresa Whitwer",
+              "athlete_id": "220355",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2f/saresa_whitwer"
+            },
+            {
+              "place": 5,
+              "athlete": "Joylyn Marsh",
+              "athlete_id": "288138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy23/joylyn_marsh"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephanie Miner",
+              "athlete_id": "131989",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1z/stephanie_miner"
+            },
+            {
+              "place": 2,
+              "athlete": "Carrie Dorazio",
+              "athlete_id": "42555",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy20/carrie_dorazio"
+            },
+            {
+              "place": 3,
+              "athlete": "Madalene Aponte",
+              "athlete_id": "62015",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1w/madalene_aponte"
+            },
+            {
+              "place": 4,
+              "athlete": "Tawnya Jacobson",
+              "athlete_id": "288137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1x/tawnya_jacobson"
+            },
+            {
+              "place": 5,
+              "athlete": "Joylyn Marsh",
+              "athlete_id": "288138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy23/joylyn_marsh"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Janette Ronquillo",
+              "athlete_id": "199376",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1v/janette_ronquillo"
+            },
+            {
+              "place": 2,
+              "athlete": "Madalene Aponte",
+              "athlete_id": "62015",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1w/madalene_aponte"
+            },
+            {
+              "place": 3,
+              "athlete": "Tawnya Jacobson",
+              "athlete_id": "288137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1x/tawnya_jacobson"
+            },
+            {
+              "place": 4,
+              "athlete": "Helena Soomer Lincoln",
+              "athlete_id": "205796",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1y/helena_soomer_lincoln"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sheryl Guyon",
+              "athlete_id": "154510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1n/sheryl_guyon"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danilynn Blackburn",
+              "athlete_id": "288146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2d/danilynn_blackburn"
+            },
+            {
+              "place": 2,
+              "athlete": "Mika Carreon",
+              "athlete_id": "224043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2l/mika_carreon"
+            },
+            {
+              "place": 3,
+              "athlete": "Janette Ronquillo",
+              "athlete_id": "199376",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1v/janette_ronquillo"
+            },
+            {
+              "place": 4,
+              "athlete": "Sky Garvey",
+              "athlete_id": "288140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy25/sky_garvey"
+            },
+            {
+              "place": 5,
+              "athlete": "Alanis Torres",
+              "athlete_id": "288141",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy26/alanis_torres"
+            },
+            {
+              "place": 6,
+              "athlete": "Kristen Campbell",
+              "athlete_id": "8473",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2h/kristen_campbell"
+            },
+            {
+              "place": 7,
+              "athlete": "Joylyn Marsh",
+              "athlete_id": "288138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy23/joylyn_marsh"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rylee Johnson",
+              "athlete_id": "246251",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2w/rylee_johnson"
+            },
+            {
+              "place": 2,
+              "athlete": "Saresa Whitwer",
+              "athlete_id": "220355",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy2f/saresa_whitwer"
+            },
+            {
+              "place": 3,
+              "athlete": "Carrie Dorazio",
+              "athlete_id": "42555",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy20/carrie_dorazio"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Hurt",
+              "athlete_id": "288139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy24/madison_hurt"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephanie Miner",
+              "athlete_id": "131989",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1z/stephanie_miner"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alvina Ngo",
+              "athlete_id": "288143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy28/alvina_ngo"
+            },
+            {
+              "place": 2,
+              "athlete": "Ava Bearden",
+              "athlete_id": "288144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy29/ava_bearden"
+            },
+            {
+              "place": 3,
+              "athlete": "Helena Soomer Lincoln",
+              "athlete_id": "205796",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1y/helena_soomer_lincoln"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joylyn Marsh",
+              "athlete_id": "288138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy23/joylyn_marsh"
+            },
+            {
+              "place": 2,
+              "athlete": "Helena Soomer Lincoln",
+              "athlete_id": "205796",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy1y/helena_soomer_lincoln"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ava Bearden",
+              "athlete_id": "288144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy29/ava_bearden"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Zack Stewart",
+              "athlete_id": "117647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy0j/zack_stewart"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reuben Landon",
+              "athlete_id": "206971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy0y/reuben_landon"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Schroder",
+              "athlete_id": "286285",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy07/taylor_schroder"
+            },
+            {
+              "place": 2,
+              "athlete": "Sammy Shows",
+              "athlete_id": "280508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy08/sammy_shows"
+            },
+            {
+              "place": 3,
+              "athlete": "Wariso Koshe",
+              "athlete_id": "259764",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzt/wariso_koshe"
+            },
+            {
+              "place": 4,
+              "athlete": "Mark Mcgaffey",
+              "athlete_id": "288134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy03/mark_mcgaffey"
+            },
+            {
+              "place": 5,
+              "athlete": "Phil Leung",
+              "athlete_id": "288131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzb/phil_leung"
+            },
+            {
+              "place": 6,
+              "athlete": "Ilya Ivlev",
+              "athlete_id": "288132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzv/ilya_ivlev"
+            },
+            {
+              "place": 7,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joel Thomas",
+              "athlete_id": "602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzs/joel_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Mark Mcgaffey",
+              "athlete_id": "288134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy03/mark_mcgaffey"
+            },
+            {
+              "place": 3,
+              "athlete": "Phil Leung",
+              "athlete_id": "288131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzb/phil_leung"
+            },
+            {
+              "place": 4,
+              "athlete": "Ilya Ivlev",
+              "athlete_id": "288132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzv/ilya_ivlev"
+            },
+            {
+              "place": 5,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shaun Reynolds",
+              "athlete_id": "196768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxz4/shaun_reynolds"
+            },
+            {
+              "place": 2,
+              "athlete": "Eddie Sanchez",
+              "athlete_id": "277777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzz/eddie_sanchez"
+            },
+            {
+              "place": 3,
+              "athlete": "Johnny Frambo",
+              "athlete_id": "241308",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy00/johnny_frambo"
+            },
+            {
+              "place": 4,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joel Thomas",
+              "athlete_id": "602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzs/joel_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Wariso Koshe",
+              "athlete_id": "259764",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzt/wariso_koshe"
+            },
+            {
+              "place": 3,
+              "athlete": "Brent Santjer",
+              "athlete_id": "206972",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzu/brent_santjer"
+            },
+            {
+              "place": 4,
+              "athlete": "Ilya Ivlev",
+              "athlete_id": "288132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzv/ilya_ivlev"
+            },
+            {
+              "place": 5,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            },
+            {
+              "place": 6,
+              "athlete": "Jared Cruver",
+              "athlete_id": "288133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzx/jared_cruver"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Francisco Pons",
+              "athlete_id": "280509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzq/francisco_pons"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brent Santjer",
+              "athlete_id": "206972",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzu/brent_santjer"
+            },
+            {
+              "place": 2,
+              "athlete": "Francisco Pons",
+              "athlete_id": "280509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzq/francisco_pons"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Francisco Pons",
+              "athlete_id": "280509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzq/francisco_pons"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zack Granly",
+              "athlete_id": "164615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyx/zack_granly"
+            },
+            {
+              "place": 2,
+              "athlete": "Reuben Landon",
+              "athlete_id": "206971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy0y/reuben_landon"
+            },
+            {
+              "place": 3,
+              "athlete": "Brent Santjer",
+              "athlete_id": "206972",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzu/brent_santjer"
+            },
+            {
+              "place": 4,
+              "athlete": "Johnny Frambo",
+              "athlete_id": "241308",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy00/johnny_frambo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shaun Reynolds",
+              "athlete_id": "196768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxz4/shaun_reynolds"
+            },
+            {
+              "place": 2,
+              "athlete": "Sammy Shows",
+              "athlete_id": "280508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy08/sammy_shows"
+            },
+            {
+              "place": 3,
+              "athlete": "Eddie Sanchez",
+              "athlete_id": "277777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzz/eddie_sanchez"
+            },
+            {
+              "place": 4,
+              "athlete": "Wariso Koshe",
+              "athlete_id": "259764",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzt/wariso_koshe"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Arkadii Karpenko",
+              "athlete_id": "254697",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzn/arkadii_karpenko"
+            },
+            {
+              "place": 2,
+              "athlete": "Taylor Schroder",
+              "athlete_id": "286285",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy07/taylor_schroder"
+            },
+            {
+              "place": 3,
+              "athlete": "Rohit Nagar",
+              "athlete_id": "288135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy14/rohit_nagar"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zack Stewart",
+              "athlete_id": "117647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy0j/zack_stewart"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Henricksen",
+              "athlete_id": "233894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy0e/tyler_henricksen"
+            },
+            {
+              "place": 3,
+              "athlete": "Joel Thomas",
+              "athlete_id": "602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzs/joel_thomas"
+            },
+            {
+              "place": 4,
+              "athlete": "Phil Leung",
+              "athlete_id": "288131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzb/phil_leung"
+            },
+            {
+              "place": 5,
+              "athlete": "Mark Mcgaffey",
+              "athlete_id": "288134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy03/mark_mcgaffey"
+            },
+            {
+              "place": 6,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Henricksen",
+              "athlete_id": "233894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy0e/tyler_henricksen"
+            },
+            {
+              "place": 2,
+              "athlete": "Joel Thomas",
+              "athlete_id": "602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzs/joel_thomas"
+            },
+            {
+              "place": 3,
+              "athlete": "Mark Mcgaffey",
+              "athlete_id": "288134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy03/mark_mcgaffey"
+            },
+            {
+              "place": 4,
+              "athlete": "Johnny Frambo",
+              "athlete_id": "241308",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy00/johnny_frambo"
+            },
+            {
+              "place": 5,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Zack Granly",
+              "athlete_id": "164615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyx/zack_granly"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Wollin",
+              "athlete_id": "288130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxys/alex_wollin"
+            },
+            {
+              "place": 2,
+              "athlete": "Phil Leung",
+              "athlete_id": "288131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzb/phil_leung"
+            },
+            {
+              "place": 3,
+              "athlete": "Huy Frank Nguyen",
+              "athlete_id": "106485",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzi/huy_frank_nguyen"
+            },
+            {
+              "place": 4,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Wollin",
+              "athlete_id": "288130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxys/alex_wollin"
+            },
+            {
+              "place": 2,
+              "athlete": "Phil Leung",
+              "athlete_id": "288131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzb/phil_leung"
+            },
+            {
+              "place": 3,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shaun Reynolds",
+              "athlete_id": "196768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxz4/shaun_reynolds"
+            },
+            {
+              "place": 2,
+              "athlete": "James Bailey",
+              "athlete_id": "288129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyf/james_bailey"
+            },
+            {
+              "place": 3,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Bailey",
+              "athlete_id": "288129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyf/james_bailey"
+            },
+            {
+              "place": 2,
+              "athlete": "Valentin Mendoza",
+              "athlete_id": "154490",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyy/valentin_mendoza"
+            },
+            {
+              "place": 3,
+              "athlete": "Nathan Edwards",
+              "athlete_id": "124076",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyg/nathan_edwards"
+            },
+            {
+              "place": 4,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Francisco Pons",
+              "athlete_id": "280509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzq/francisco_pons"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Francisco Pons",
+              "athlete_id": "280509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzq/francisco_pons"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zack Granly",
+              "athlete_id": "164615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyx/zack_granly"
+            },
+            {
+              "place": 2,
+              "athlete": "Shaun Reynolds",
+              "athlete_id": "196768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxz4/shaun_reynolds"
+            },
+            {
+              "place": 3,
+              "athlete": "Arkadii Karpenko",
+              "athlete_id": "254697",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzn/arkadii_karpenko"
+            },
+            {
+              "place": 4,
+              "athlete": "Valentin Mendoza",
+              "athlete_id": "154490",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyy/valentin_mendoza"
+            },
+            {
+              "place": 5,
+              "athlete": "Huy Frank Nguyen",
+              "athlete_id": "106485",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzi/huy_frank_nguyen"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Bailey",
+              "athlete_id": "288129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyf/james_bailey"
+            },
+            {
+              "place": 2,
+              "athlete": "Nathan Edwards",
+              "athlete_id": "124076",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyg/nathan_edwards"
+            },
+            {
+              "place": 3,
+              "athlete": "Merlin Hyland",
+              "athlete_id": "205761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyc/merlin_hyland"
+            },
+            {
+              "place": 4,
+              "athlete": "Alex Wollin",
+              "athlete_id": "288130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxys/alex_wollin"
+            },
+            {
+              "place": 5,
+              "athlete": "Phil Leung",
+              "athlete_id": "288131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxzb/phil_leung"
+            },
+            {
+              "place": 6,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Derek Hansen",
+              "athlete_id": "124342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oxyi/derek_hansen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Harelson",
+              "athlete_id": "288136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy15/amy_harelson"
+            },
+            {
+              "place": 2,
+              "athlete": "Shawna Burnett",
+              "athlete_id": "171091",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy16/shawna_burnett"
+            },
+            {
+              "place": 3,
+              "athlete": "Jill Klages",
+              "athlete_id": "98044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy17/jill_klages"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Harelson",
+              "athlete_id": "288136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy15/amy_harelson"
+            },
+            {
+              "place": 2,
+              "athlete": "Jill Klages",
+              "athlete_id": "98044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy17/jill_klages"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Harelson",
+              "athlete_id": "288136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy15/amy_harelson"
+            },
+            {
+              "place": 2,
+              "athlete": "Shawna Burnett",
+              "athlete_id": "171091",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy16/shawna_burnett"
+            },
+            {
+              "place": 3,
+              "athlete": "Jill Klages",
+              "athlete_id": "98044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy17/jill_klages"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexis Peters",
+              "athlete_id": "42110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3f/alexis_peters"
+            },
+            {
+              "place": 2,
+              "athlete": "Tania Reyes Mills",
+              "athlete_id": "204470",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3d/tania_reyes_mills"
+            },
+            {
+              "place": 3,
+              "athlete": "Erika Oliva",
+              "athlete_id": "200834",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3h/erika_oliva"
+            },
+            {
+              "place": 4,
+              "athlete": "Whitney Meulink",
+              "athlete_id": "154519",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3i/whitney_meulink"
+            },
+            {
+              "place": 5,
+              "athlete": "Crystal Erickson",
+              "athlete_id": "104070",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3e/crystal_erickson"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tania Reyes Mills",
+              "athlete_id": "204470",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3d/tania_reyes_mills"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erika Oliva",
+              "athlete_id": "200834",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3h/erika_oliva"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tania Reyes Mills",
+              "athlete_id": "204470",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3d/tania_reyes_mills"
+            },
+            {
+              "place": 2,
+              "athlete": "Whitney Meulink",
+              "athlete_id": "154519",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3i/whitney_meulink"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tania Reyes Mills",
+              "athlete_id": "204470",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3d/tania_reyes_mills"
+            },
+            {
+              "place": 2,
+              "athlete": "Crystal Erickson",
+              "athlete_id": "104070",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3e/crystal_erickson"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Whitney Meulink",
+              "athlete_id": "154519",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3i/whitney_meulink"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rocio Cisneros Toscano",
+              "athlete_id": "273826",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy40/rocio_cisneros_toscano"
+            },
+            {
+              "place": 2,
+              "athlete": "Emma Herro",
+              "athlete_id": "126772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3u/emma_herro"
+            },
+            {
+              "place": 3,
+              "athlete": "Tiffanie Froese",
+              "athlete_id": "177862",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3q/tiffanie_froese"
+            },
+            {
+              "place": 4,
+              "athlete": "Jenn Clark",
+              "athlete_id": "266731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3r/jenn_clark"
+            },
+            {
+              "place": 5,
+              "athlete": "Annalisa Grice",
+              "athlete_id": "280528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3w/annalisa_grice"
+            },
+            {
+              "place": 6,
+              "athlete": "Christie Scoles",
+              "athlete_id": "283192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3p/christie_scoles"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emma Herro",
+              "athlete_id": "126772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3u/emma_herro"
+            },
+            {
+              "place": 2,
+              "athlete": "Tiffanie Froese",
+              "athlete_id": "177862",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3q/tiffanie_froese"
+            },
+            {
+              "place": 3,
+              "athlete": "Annalisa Grice",
+              "athlete_id": "280528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3w/annalisa_grice"
+            },
+            {
+              "place": 4,
+              "athlete": "Jenn Clark",
+              "athlete_id": "266731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3r/jenn_clark"
+            },
+            {
+              "place": 5,
+              "athlete": "Christie Scoles",
+              "athlete_id": "283192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3p/christie_scoles"
+            },
+            {
+              "place": 6,
+              "athlete": "Amanda Sanchez",
+              "athlete_id": "279961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3t/amanda_sanchez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tiffanie Froese",
+              "athlete_id": "177862",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3q/tiffanie_froese"
+            },
+            {
+              "place": 2,
+              "athlete": "Jenn Clark",
+              "athlete_id": "266731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3r/jenn_clark"
+            },
+            {
+              "place": 3,
+              "athlete": "Christie Scoles",
+              "athlete_id": "283192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3p/christie_scoles"
+            },
+            {
+              "place": 4,
+              "athlete": "Amanda Sanchez",
+              "athlete_id": "279961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3t/amanda_sanchez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christie Scoles",
+              "athlete_id": "283192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3p/christie_scoles"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Annalisa Grice",
+              "athlete_id": "280528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_washington_state_open/oy3w/annalisa_grice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

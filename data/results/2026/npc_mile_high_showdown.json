@@ -1,0 +1,1948 @@
+{
+  "id": "2026/npc_mile_high_showdown",
+  "name": "NPC Mile High Showdown",
+  "date": "2026-06-13",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Elwin Abarca",
+              "athlete_id": "167508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6n/elwin_abarca"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elwin Abarca",
+              "athlete_id": "167508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6n/elwin_abarca"
+            },
+            {
+              "place": 2,
+              "athlete": "Nick Salvino",
+              "athlete_id": "192143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6r/nick_salvino"
+            },
+            {
+              "place": 3,
+              "athlete": "William Wehner",
+              "athlete_id": "260949",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6s/william_wehner"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Akram Noah",
+              "athlete_id": "156943",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6t/akram_noah"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael LaPoint",
+              "athlete_id": "99141",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6u/michael_lapoint"
+            },
+            {
+              "place": 3,
+              "athlete": "Kyler Strohecker",
+              "athlete_id": "9660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6v/kyler_strohecker"
+            },
+            {
+              "place": 4,
+              "athlete": "Nate Yosten",
+              "athlete_id": "232677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6k/nate_yosten"
+            },
+            {
+              "place": 5,
+              "athlete": "Fred Miley",
+              "athlete_id": "177263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6p/fred_miley"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maxwell Barnett",
+              "athlete_id": "285189",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6j/maxwell_barnett"
+            },
+            {
+              "place": 2,
+              "athlete": "Ethan Jacob",
+              "athlete_id": "219116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6m/ethan_jacob"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maxwell Barnett",
+              "athlete_id": "285189",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6j/maxwell_barnett"
+            },
+            {
+              "place": 2,
+              "athlete": "Nate Yosten",
+              "athlete_id": "232677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6k/nate_yosten"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elwin Abarca",
+              "athlete_id": "167508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6n/elwin_abarca"
+            },
+            {
+              "place": 2,
+              "athlete": "Nate Yosten",
+              "athlete_id": "232677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6k/nate_yosten"
+            },
+            {
+              "place": 3,
+              "athlete": "Fred Miley",
+              "athlete_id": "177263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6p/fred_miley"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nate Yosten",
+              "athlete_id": "232677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6k/nate_yosten"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Eryn Calderon",
+              "athlete_id": "148254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj68/eryn_calderon"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizabeth Anderson",
+              "athlete_id": "225704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj62/elizabeth_anderson"
+            },
+            {
+              "place": 2,
+              "athlete": "Lynn Tomasek",
+              "athlete_id": "260942",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5z/lynn_tomasek"
+            },
+            {
+              "place": 3,
+              "athlete": "Magan Scuteri",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizabeth Anderson",
+              "athlete_id": "225704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj62/elizabeth_anderson"
+            },
+            {
+              "place": 2,
+              "athlete": "Kendyl Okin",
+              "athlete_id": "285186",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5y/kendyl_okin"
+            },
+            {
+              "place": 3,
+              "athlete": "Melba Robinson-Santa",
+              "athlete_id": "285188",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj64/melba_robinsonsanta"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashlee Uden",
+              "athlete_id": "247911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5v/ashlee_uden"
+            },
+            {
+              "place": 2,
+              "athlete": "Sara Romero",
+              "athlete_id": "285185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5x/sara_romero"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sara Romero",
+              "athlete_id": "285185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5x/sara_romero"
+            },
+            {
+              "place": 2,
+              "athlete": "Lynn Tomasek",
+              "athlete_id": "260942",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5z/lynn_tomasek"
+            },
+            {
+              "place": 3,
+              "athlete": "Magan Scuteri",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Bonnie Marchant",
+              "athlete_id": "285187",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj60/bonnie_marchant"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alaine Lubin",
+              "athlete_id": "150348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6a/alaine_lubin"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eryn Calderon",
+              "athlete_id": "148254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj68/eryn_calderon"
+            },
+            {
+              "place": 2,
+              "athlete": "Elizabeth Anderson",
+              "athlete_id": "225704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj62/elizabeth_anderson"
+            },
+            {
+              "place": 3,
+              "athlete": "Alaine Lubin",
+              "athlete_id": "150348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6a/alaine_lubin"
+            },
+            {
+              "place": 4,
+              "athlete": "Magan Scuteri",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashlee Uden",
+              "athlete_id": "247911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5v/ashlee_uden"
+            },
+            {
+              "place": 2,
+              "athlete": "Renee Cousins",
+              "athlete_id": "153180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5t/renee_cousins"
+            },
+            {
+              "place": 3,
+              "athlete": "Sara Romero",
+              "athlete_id": "285185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5x/sara_romero"
+            },
+            {
+              "place": 4,
+              "athlete": "Kendyl Okin",
+              "athlete_id": "285186",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5y/kendyl_okin"
+            },
+            {
+              "place": 5,
+              "athlete": "Lynn Tomasek",
+              "athlete_id": "260942",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5z/lynn_tomasek"
+            },
+            {
+              "place": 6,
+              "athlete": "Bonnie Marchant",
+              "athlete_id": "285187",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj60/bonnie_marchant"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kendyl Okin",
+              "athlete_id": "285186",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5y/kendyl_okin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Cassidy Murphy",
+              "athlete_id": "170977",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojby/cassidy_murphy"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leah Murphy",
+              "athlete_id": "278005",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojb8/leah_murphy"
+            },
+            {
+              "place": 2,
+              "athlete": "Veronica Reyes",
+              "athlete_id": "247941",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojaq/veronica_reyes"
+            },
+            {
+              "place": 3,
+              "athlete": "Bailey Fisher",
+              "athlete_id": "243896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojba/bailey_fisher"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Kelleher",
+              "athlete_id": "285215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojay/hannah_kelleher"
+            },
+            {
+              "place": 2,
+              "athlete": "Kassandra Koutantos",
+              "athlete_id": "79460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojan/kassandra_koutantos"
+            },
+            {
+              "place": 3,
+              "athlete": "Holly Gordon",
+              "athlete_id": "254754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojb2/holly_gordon"
+            },
+            {
+              "place": 4,
+              "athlete": "Megan Kindall",
+              "athlete_id": "263039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojap/megan_kindall"
+            },
+            {
+              "place": 5,
+              "athlete": "Rickie Young",
+              "athlete_id": "285214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojas/rickie_young"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shayna Kindschuh",
+              "athlete_id": "248093",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojbq/shayna_kindschuh"
+            },
+            {
+              "place": 2,
+              "athlete": "Kate Hiner",
+              "athlete_id": "285216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojbe/kate_hiner"
+            },
+            {
+              "place": 3,
+              "athlete": "Emmy Agustin",
+              "athlete_id": "285217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojbh/emmy_agustin"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Romaniuk",
+              "athlete_id": "274630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojaf/madison_romaniuk"
+            },
+            {
+              "place": 2,
+              "athlete": "Marissa Borjon",
+              "athlete_id": "285213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojag/marissa_borjon"
+            },
+            {
+              "place": 3,
+              "athlete": "Deven Robles",
+              "athlete_id": "274634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojah/deven_robles"
+            },
+            {
+              "place": 4,
+              "athlete": "Cassie Kehr",
+              "athlete_id": "232785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojai/cassie_kehr"
+            },
+            {
+              "place": 5,
+              "athlete": "Karisa Jensen",
+              "athlete_id": "257962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9z/karisa_jensen"
+            },
+            {
+              "place": 6,
+              "athlete": "Dawn Wright",
+              "athlete_id": "259525",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojak/dawn_wright"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Kelleher",
+              "athlete_id": "285215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojay/hannah_kelleher"
+            },
+            {
+              "place": 2,
+              "athlete": "Rickie Young",
+              "athlete_id": "285214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojas/rickie_young"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leah Murphy",
+              "athlete_id": "278005",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojb8/leah_murphy"
+            },
+            {
+              "place": 2,
+              "athlete": "Brittany Lamensdorf",
+              "athlete_id": "262997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojbd/brittany_lamensdorf"
+            },
+            {
+              "place": 3,
+              "athlete": "Kate Hiner",
+              "athlete_id": "285216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojbe/kate_hiner"
+            },
+            {
+              "place": 4,
+              "athlete": "Kassandra Koutantos",
+              "athlete_id": "79460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojan/kassandra_koutantos"
+            },
+            {
+              "place": 5,
+              "athlete": "Raquel Perez",
+              "athlete_id": "32619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojao/raquel_perez"
+            },
+            {
+              "place": 6,
+              "athlete": "Emmy Agustin",
+              "athlete_id": "285217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojbh/emmy_agustin"
+            },
+            {
+              "place": 7,
+              "athlete": "Megan Kindall",
+              "athlete_id": "263039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojap/megan_kindall"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taren Smith-Townsend",
+              "athlete_id": "141852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojau/taren_smithtownsend"
+            },
+            {
+              "place": 2,
+              "athlete": "Ramona Pittman",
+              "athlete_id": "241324",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojaw/ramona_pittman"
+            },
+            {
+              "place": 3,
+              "athlete": "Emmy Agustin",
+              "athlete_id": "285217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojbh/emmy_agustin"
+            },
+            {
+              "place": 4,
+              "athlete": "Dawn Wright",
+              "athlete_id": "259525",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojak/dawn_wright"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tiffany Reagan",
+              "athlete_id": "187872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojam/tiffany_reagan"
+            },
+            {
+              "place": 2,
+              "athlete": "Holly Gordon",
+              "athlete_id": "254754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojb2/holly_gordon"
+            },
+            {
+              "place": 3,
+              "athlete": "Dawn Wright",
+              "athlete_id": "259525",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojak/dawn_wright"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Holly Gordon",
+              "athlete_id": "254754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojb2/holly_gordon"
+            },
+            {
+              "place": 2,
+              "athlete": "Dawn Wright",
+              "athlete_id": "259525",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojak/dawn_wright"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauralee Beerman",
+              "athlete_id": "14942",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojc5/lauralee_beerman"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leah Murphy",
+              "athlete_id": "278005",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojb8/leah_murphy"
+            },
+            {
+              "place": 2,
+              "athlete": "Bailey Fisher",
+              "athlete_id": "243896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojba/bailey_fisher"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veronica Reyes",
+              "athlete_id": "247941",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojaq/veronica_reyes"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brianna Joy",
+              "athlete_id": "155207",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojb5/brianna_joy"
+            },
+            {
+              "place": 2,
+              "athlete": "Hannah Kelleher",
+              "athlete_id": "285215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojay/hannah_kelleher"
+            },
+            {
+              "place": 3,
+              "athlete": "Holly Gordon",
+              "athlete_id": "254754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojb2/holly_gordon"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brittany May",
+              "athlete_id": "77796",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojab/brittany_may"
+            },
+            {
+              "place": 2,
+              "athlete": "Tiffany Reagan",
+              "athlete_id": "187872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojam/tiffany_reagan"
+            },
+            {
+              "place": 3,
+              "athlete": "Kassandra Koutantos",
+              "athlete_id": "79460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojan/kassandra_koutantos"
+            },
+            {
+              "place": 4,
+              "athlete": "Raquel Perez",
+              "athlete_id": "32619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojao/raquel_perez"
+            },
+            {
+              "place": 5,
+              "athlete": "Megan Kindall",
+              "athlete_id": "263039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojap/megan_kindall"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kate Hiner",
+              "athlete_id": "285216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojbe/kate_hiner"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cassidy Murphy",
+              "athlete_id": "170977",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojby/cassidy_murphy"
+            },
+            {
+              "place": 2,
+              "athlete": "Anna Merrill",
+              "athlete_id": "116925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojbz/anna_merrill"
+            },
+            {
+              "place": 3,
+              "athlete": "Marissa Borjon",
+              "athlete_id": "285213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojag/marissa_borjon"
+            },
+            {
+              "place": 4,
+              "athlete": "Deven Robles",
+              "athlete_id": "274634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojah/deven_robles"
+            },
+            {
+              "place": 5,
+              "athlete": "Brittany Lamensdorf",
+              "athlete_id": "262997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojbd/brittany_lamensdorf"
+            },
+            {
+              "place": 6,
+              "athlete": "Shayna Kindschuh",
+              "athlete_id": "248093",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojbq/shayna_kindschuh"
+            },
+            {
+              "place": 7,
+              "athlete": "Kaylee Beekman",
+              "athlete_id": "280855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojc4/kaylee_beekman"
+            }
+          ]
+        },
+        {
+          "slug": "class-g",
+          "name": "class g",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Romaniuk",
+              "athlete_id": "274630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojaf/madison_romaniuk"
+            },
+            {
+              "place": 2,
+              "athlete": "Taren Smith-Townsend",
+              "athlete_id": "141852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojau/taren_smithtownsend"
+            },
+            {
+              "place": 3,
+              "athlete": "Haley Kilday",
+              "athlete_id": "158595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojav/haley_kilday"
+            },
+            {
+              "place": 4,
+              "athlete": "Ramona Pittman",
+              "athlete_id": "241324",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojaw/ramona_pittman"
+            },
+            {
+              "place": 5,
+              "athlete": "Cassie Kehr",
+              "athlete_id": "232785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojai/cassie_kehr"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veronica Reyes",
+              "athlete_id": "247941",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojaq/veronica_reyes"
+            },
+            {
+              "place": 2,
+              "athlete": "Madison Romaniuk",
+              "athlete_id": "274630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojaf/madison_romaniuk"
+            },
+            {
+              "place": 3,
+              "athlete": "Rickie Young",
+              "athlete_id": "285214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojas/rickie_young"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jacob Smyth",
+              "athlete_id": "205220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8w/jacob_smyth"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Thomas Olivera",
+              "athlete_id": "285201",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj86/thomas_olivera"
+            },
+            {
+              "place": 2,
+              "athlete": "Pablo Sisneros",
+              "athlete_id": "285202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj87/pablo_sisneros"
+            },
+            {
+              "place": 3,
+              "athlete": "Juan Galindo",
+              "athlete_id": "165613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj74/juan_galindo"
+            },
+            {
+              "place": 4,
+              "athlete": "Ron Lopez",
+              "athlete_id": "285204",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8a/ron_lopez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Thomas Olivera",
+              "athlete_id": "285201",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj86/thomas_olivera"
+            },
+            {
+              "place": 2,
+              "athlete": "Pablo Sisneros",
+              "athlete_id": "285202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj87/pablo_sisneros"
+            },
+            {
+              "place": 3,
+              "athlete": "Simon Arnold",
+              "athlete_id": "285203",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj88/simon_arnold"
+            },
+            {
+              "place": 4,
+              "athlete": "Tyler Paladini",
+              "athlete_id": "285192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj78/tyler_paladini"
+            },
+            {
+              "place": 5,
+              "athlete": "Ron Lopez",
+              "athlete_id": "285204",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8a/ron_lopez"
+            },
+            {
+              "place": 6,
+              "athlete": "Ron Koch",
+              "athlete_id": "285198",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7r/ron_koch"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Thomas Olivera",
+              "athlete_id": "285201",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj86/thomas_olivera"
+            },
+            {
+              "place": 2,
+              "athlete": "Brian Neubauer",
+              "athlete_id": "187851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8d/brian_neubauer"
+            },
+            {
+              "place": 3,
+              "athlete": "Steven Taylor",
+              "athlete_id": "190664",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8v/steven_taylor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Neubauer",
+              "athlete_id": "187851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8d/brian_neubauer"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Paladini",
+              "athlete_id": "285192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj78/tyler_paladini"
+            },
+            {
+              "place": 3,
+              "athlete": "Caleb Smeltzer",
+              "athlete_id": "285200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj84/caleb_smeltzer"
+            },
+            {
+              "place": 4,
+              "athlete": "Seungjun Kwon",
+              "athlete_id": "211317",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj85/seungjun_kwon"
+            },
+            {
+              "place": 5,
+              "athlete": "Ron Lopez",
+              "athlete_id": "285204",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8a/ron_lopez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Neubauer",
+              "athlete_id": "187851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8d/brian_neubauer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Chabot",
+              "athlete_id": "234210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8c/michael_chabot"
+            },
+            {
+              "place": 2,
+              "athlete": "Brian Neubauer",
+              "athlete_id": "187851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8d/brian_neubauer"
+            },
+            {
+              "place": 3,
+              "athlete": "Ron Koch",
+              "athlete_id": "285198",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7r/ron_koch"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jennings Smith",
+              "athlete_id": "263031",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8j/jennings_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Chabot",
+              "athlete_id": "234210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8c/michael_chabot"
+            },
+            {
+              "place": 3,
+              "athlete": "Juan Galindo",
+              "athlete_id": "165613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj74/juan_galindo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Neubauer",
+              "athlete_id": "187851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8d/brian_neubauer"
+            },
+            {
+              "place": 2,
+              "athlete": "Ron Lopez",
+              "athlete_id": "285204",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8a/ron_lopez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacob Smyth",
+              "athlete_id": "205220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8w/jacob_smyth"
+            },
+            {
+              "place": 2,
+              "athlete": "Thomas Olivera",
+              "athlete_id": "285201",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj86/thomas_olivera"
+            },
+            {
+              "place": 3,
+              "athlete": "Steven Taylor",
+              "athlete_id": "190664",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj8v/steven_taylor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Akram Noah",
+              "athlete_id": "156943",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6t/akram_noah"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ben Crane",
+              "athlete_id": "285190",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6z/ben_crane"
+            },
+            {
+              "place": 2,
+              "athlete": "Jade Peredo",
+              "athlete_id": "235960",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj77/jade_peredo"
+            },
+            {
+              "place": 3,
+              "athlete": "Payton Churchill",
+              "athlete_id": "285193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7b/payton_churchill"
+            },
+            {
+              "place": 4,
+              "athlete": "Juan Galindo",
+              "athlete_id": "165613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj74/juan_galindo"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hunter Barnes",
+              "athlete_id": "285199",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7x/hunter_barnes"
+            },
+            {
+              "place": 2,
+              "athlete": "Mitcheal Root",
+              "athlete_id": "219121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj79/mitcheal_root"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ben Crane",
+              "athlete_id": "285190",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6z/ben_crane"
+            },
+            {
+              "place": 2,
+              "athlete": "Maxwell Barnett",
+              "athlete_id": "285189",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6j/maxwell_barnett"
+            },
+            {
+              "place": 3,
+              "athlete": "Andrew Tirado",
+              "athlete_id": "285191",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj71/andrew_tirado"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Connor Jacobson",
+              "athlete_id": "167264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7f/connor_jacobson"
+            },
+            {
+              "place": 2,
+              "athlete": "Reed Erickson",
+              "athlete_id": "285194",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7g/reed_erickson"
+            },
+            {
+              "place": 3,
+              "athlete": "Greg Bird",
+              "athlete_id": "285195",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7h/greg_bird"
+            },
+            {
+              "place": 4,
+              "athlete": "Jacob Geiser",
+              "athlete_id": "285196",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7p/jacob_geiser"
+            },
+            {
+              "place": 5,
+              "athlete": "Nick Kiemel",
+              "athlete_id": "285197",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7q/nick_kiemel"
+            },
+            {
+              "place": 6,
+              "athlete": "Ron Koch",
+              "athlete_id": "285198",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7r/ron_koch"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mitcheal Root",
+              "athlete_id": "219121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj79/mitcheal_root"
+            },
+            {
+              "place": 2,
+              "athlete": "Reed Erickson",
+              "athlete_id": "285194",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7g/reed_erickson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Connor Jacobson",
+              "athlete_id": "167264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7f/connor_jacobson"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Paladini",
+              "athlete_id": "285192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj78/tyler_paladini"
+            },
+            {
+              "place": 3,
+              "athlete": "Caleb Smeltzer",
+              "athlete_id": "285200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj84/caleb_smeltzer"
+            },
+            {
+              "place": 4,
+              "athlete": "Seungjun Kwon",
+              "athlete_id": "211317",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj85/seungjun_kwon"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Greg Bird",
+              "athlete_id": "285195",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7h/greg_bird"
+            },
+            {
+              "place": 2,
+              "athlete": "Juan Galindo",
+              "athlete_id": "165613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj74/juan_galindo"
+            },
+            {
+              "place": 3,
+              "athlete": "Ron Koch",
+              "athlete_id": "285198",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7r/ron_koch"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ethan Jacob",
+              "athlete_id": "219116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6m/ethan_jacob"
+            },
+            {
+              "place": 2,
+              "athlete": "Maxwell Barnett",
+              "athlete_id": "285189",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6j/maxwell_barnett"
+            },
+            {
+              "place": 3,
+              "athlete": "Juan Galindo",
+              "athlete_id": "165613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj74/juan_galindo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Akram Noah",
+              "athlete_id": "156943",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6t/akram_noah"
+            },
+            {
+              "place": 2,
+              "athlete": "Ben Crane",
+              "athlete_id": "285190",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6z/ben_crane"
+            },
+            {
+              "place": 3,
+              "athlete": "Jade Peredo",
+              "athlete_id": "235960",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj77/jade_peredo"
+            },
+            {
+              "place": 4,
+              "athlete": "Tyler Paladini",
+              "athlete_id": "285192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj78/tyler_paladini"
+            },
+            {
+              "place": 5,
+              "athlete": "Mitcheal Root",
+              "athlete_id": "219121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj79/mitcheal_root"
+            },
+            {
+              "place": 6,
+              "athlete": "Andrew Tirado",
+              "athlete_id": "285191",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj71/andrew_tirado"
+            },
+            {
+              "place": 7,
+              "athlete": "Payton Churchill",
+              "athlete_id": "285193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7b/payton_churchill"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hunter Barnes",
+              "athlete_id": "285199",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7x/hunter_barnes"
+            },
+            {
+              "place": 2,
+              "athlete": "Nick Kiemel",
+              "athlete_id": "285197",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7q/nick_kiemel"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martin Kiefer",
+              "athlete_id": "170809",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7c/martin_kiefer"
+            },
+            {
+              "place": 2,
+              "athlete": "Kellen Harlow",
+              "athlete_id": "241573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7d/kellen_harlow"
+            },
+            {
+              "place": 3,
+              "athlete": "Nick Salvino",
+              "athlete_id": "192143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj6r/nick_salvino"
+            },
+            {
+              "place": 4,
+              "athlete": "Connor Jacobson",
+              "athlete_id": "167264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7f/connor_jacobson"
+            },
+            {
+              "place": 5,
+              "athlete": "Reed Erickson",
+              "athlete_id": "285194",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7g/reed_erickson"
+            },
+            {
+              "place": 6,
+              "athlete": "Greg Bird",
+              "athlete_id": "285195",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj7h/greg_bird"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jade Peredo",
+              "athlete_id": "235960",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj77/jade_peredo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nicole Bright",
+              "athlete_id": "285183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5r/nicole_bright"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Bright",
+              "athlete_id": "285183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5r/nicole_bright"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mariah Waltman",
+              "athlete_id": "285184",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5u/mariah_waltman"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Bright",
+              "athlete_id": "285183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5r/nicole_bright"
+            },
+            {
+              "place": 2,
+              "athlete": "Renee Cousins",
+              "athlete_id": "153180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj5t/renee_cousins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Robin Cook",
+              "athlete_id": "285210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9u/robin_cook"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robin Cook",
+              "athlete_id": "285210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9u/robin_cook"
+            },
+            {
+              "place": 2,
+              "athlete": "Amy Reyes",
+              "athlete_id": "173558",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9v/amy_reyes"
+            },
+            {
+              "place": 3,
+              "athlete": "Alyssa Galindo",
+              "athlete_id": "165637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9w/alyssa_galindo"
+            },
+            {
+              "place": 4,
+              "athlete": "Kaydra Walker",
+              "athlete_id": "285211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9x/kaydra_walker"
+            },
+            {
+              "place": 5,
+              "athlete": "Grace Stubstad",
+              "athlete_id": "284161",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9y/grace_stubstad"
+            },
+            {
+              "place": 6,
+              "athlete": "Karisa Jensen",
+              "athlete_id": "257962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9z/karisa_jensen"
+            },
+            {
+              "place": 7,
+              "athlete": "Courtney Medina",
+              "athlete_id": "221631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oja0/courtney_medina"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sonja Campbell",
+              "athlete_id": "231973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oja4/sonja_campbell"
+            },
+            {
+              "place": 2,
+              "athlete": "Alyssa Galindo",
+              "athlete_id": "165637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9w/alyssa_galindo"
+            },
+            {
+              "place": 3,
+              "athlete": "Nancy Bucci",
+              "athlete_id": "153179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oja8/nancy_bucci"
+            },
+            {
+              "place": 4,
+              "athlete": "Kambri Jones",
+              "athlete_id": "285212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oja9/kambri_jones"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Reyes",
+              "athlete_id": "173558",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9v/amy_reyes"
+            },
+            {
+              "place": 2,
+              "athlete": "Brittany May",
+              "athlete_id": "77796",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/ojab/brittany_may"
+            },
+            {
+              "place": 3,
+              "athlete": "Alyssa Galindo",
+              "athlete_id": "165637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9w/alyssa_galindo"
+            },
+            {
+              "place": 4,
+              "athlete": "Courtney Medina",
+              "athlete_id": "221631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oja0/courtney_medina"
+            },
+            {
+              "place": 5,
+              "athlete": "Nancy Bucci",
+              "athlete_id": "153179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oja8/nancy_bucci"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robin Cook",
+              "athlete_id": "285210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9u/robin_cook"
+            },
+            {
+              "place": 2,
+              "athlete": "Sabrina Benell",
+              "athlete_id": "170373",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oja2/sabrina_benell"
+            },
+            {
+              "place": 3,
+              "athlete": "Grace Stubstad",
+              "athlete_id": "284161",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9y/grace_stubstad"
+            },
+            {
+              "place": 4,
+              "athlete": "Sonja Campbell",
+              "athlete_id": "231973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oja4/sonja_campbell"
+            },
+            {
+              "place": 5,
+              "athlete": "Karisa Jensen",
+              "athlete_id": "257962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9z/karisa_jensen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Amy Ashby",
+              "athlete_id": "268748",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj94/amy_ashby"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Victoria Lopez",
+              "athlete_id": "150631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9e/victoria_lopez"
+            },
+            {
+              "place": 2,
+              "athlete": "Tiffany Kornier",
+              "athlete_id": "285208",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9f/tiffany_kornier"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Ashby",
+              "athlete_id": "268748",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj94/amy_ashby"
+            },
+            {
+              "place": 2,
+              "athlete": "Emma Mares",
+              "athlete_id": "285206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj91/emma_mares"
+            },
+            {
+              "place": 3,
+              "athlete": "Brooke Blessing",
+              "athlete_id": "257955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj96/brooke_blessing"
+            },
+            {
+              "place": 4,
+              "athlete": "Addison Cramer",
+              "athlete_id": "285205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj90/addison_cramer"
+            },
+            {
+              "place": 5,
+              "athlete": "Lisa Dawson",
+              "athlete_id": "285207",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj93/lisa_dawson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emma Mares",
+              "athlete_id": "285206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj91/emma_mares"
+            },
+            {
+              "place": 2,
+              "athlete": "Addison Cramer",
+              "athlete_id": "285205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj90/addison_cramer"
+            },
+            {
+              "place": 3,
+              "athlete": "Lisa Dawson",
+              "athlete_id": "285207",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj93/lisa_dawson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Ashby",
+              "athlete_id": "268748",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj94/amy_ashby"
+            },
+            {
+              "place": 2,
+              "athlete": "Victoria Lopez",
+              "athlete_id": "150631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9e/victoria_lopez"
+            },
+            {
+              "place": 3,
+              "athlete": "Tiffany Kornier",
+              "athlete_id": "285208",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9f/tiffany_kornier"
+            },
+            {
+              "place": 4,
+              "athlete": "Dana Davenport",
+              "athlete_id": "285209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9g/dana_davenport"
+            },
+            {
+              "place": 5,
+              "athlete": "Lisa Dawson",
+              "athlete_id": "285207",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj93/lisa_dawson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brooke Blessing",
+              "athlete_id": "257955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj96/brooke_blessing"
+            },
+            {
+              "place": 2,
+              "athlete": "Dana Davenport",
+              "athlete_id": "285209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9g/dana_davenport"
+            },
+            {
+              "place": 3,
+              "athlete": "Victoria Chana",
+              "athlete_id": "226966",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9a/victoria_chana"
+            },
+            {
+              "place": 4,
+              "athlete": "Ineke Garbacz",
+              "athlete_id": "251231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9b/ineke_garbacz"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Victoria Lopez",
+              "athlete_id": "150631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9e/victoria_lopez"
+            },
+            {
+              "place": 2,
+              "athlete": "Tiffany Kornier",
+              "athlete_id": "285208",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9f/tiffany_kornier"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Ashby",
+              "athlete_id": "268748",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj94/amy_ashby"
+            },
+            {
+              "place": 2,
+              "athlete": "Katie Meloche",
+              "athlete_id": "149323",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9j/katie_meloche"
+            },
+            {
+              "place": 3,
+              "athlete": "Emma Mares",
+              "athlete_id": "285206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj91/emma_mares"
+            },
+            {
+              "place": 4,
+              "athlete": "Brooke Blessing",
+              "athlete_id": "257955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj96/brooke_blessing"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Addison Cramer",
+              "athlete_id": "285205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj90/addison_cramer"
+            },
+            {
+              "place": 2,
+              "athlete": "Victoria Chana",
+              "athlete_id": "226966",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9a/victoria_chana"
+            },
+            {
+              "place": 3,
+              "athlete": "Ineke Garbacz",
+              "athlete_id": "251231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj9b/ineke_garbacz"
+            },
+            {
+              "place": 4,
+              "athlete": "Lisa Dawson",
+              "athlete_id": "285207",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj93/lisa_dawson"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Addison Cramer",
+              "athlete_id": "285205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_mile_high_showdown/oj90/addison_cramer"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1199 @@
+{
+  "id": "2026/npc_new_york_state_grand_prix",
+  "name": "NPC New York State Grand Prix",
+  "date": "2026-09-19",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kai Lavigne",
+              "athlete_id": "239454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdq/kai_lavigne"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sean Willey",
+              "athlete_id": "293719",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdv/sean_willey"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie Savino",
+              "athlete_id": "266768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdn/jamie_savino"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Norris",
+              "athlete_id": "274982",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdh/robert_norris"
+            },
+            {
+              "place": 3,
+              "athlete": "Barron Williams",
+              "athlete_id": "186776",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdp/barron_williams"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Wolfe",
+              "athlete_id": "33788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdx/robert_wolfe"
+            },
+            {
+              "place": 2,
+              "athlete": "Brian Tweer",
+              "athlete_id": "293718",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdl/brian_tweer"
+            },
+            {
+              "place": 3,
+              "athlete": "Zach Tyler",
+              "athlete_id": "266766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdz/zach_tyler"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kai Lavigne",
+              "athlete_id": "239454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdq/kai_lavigne"
+            },
+            {
+              "place": 2,
+              "athlete": "Christian Tornero",
+              "athlete_id": "180951",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdr/christian_tornero"
+            },
+            {
+              "place": 3,
+              "athlete": "Matt Carey",
+              "athlete_id": "8946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdj/matt_carey"
+            },
+            {
+              "place": 4,
+              "athlete": "Makinde Valdez",
+              "athlete_id": "266769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdt/makinde_valdez"
+            },
+            {
+              "place": 5,
+              "athlete": "Jonathon Fantauzzo",
+              "athlete_id": "197437",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdu/jonathon_fantauzzo"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kai Lavigne",
+              "athlete_id": "239454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdq/kai_lavigne"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sean Willey",
+              "athlete_id": "293719",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdv/sean_willey"
+            },
+            {
+              "place": 2,
+              "athlete": "Brian Tweer",
+              "athlete_id": "293718",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdl/brian_tweer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Tweer",
+              "athlete_id": "293718",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdl/brian_tweer"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Norris",
+              "athlete_id": "274982",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdh/robert_norris"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Carey",
+              "athlete_id": "8946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdj/matt_carey"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Norris",
+              "athlete_id": "274982",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdh/robert_norris"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Norris",
+              "athlete_id": "274982",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdh/robert_norris"
+            },
+            {
+              "place": 2,
+              "athlete": "Ron Ingraham",
+              "athlete_id": "113479",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdi/ron_ingraham"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martha Peralta",
+              "athlete_id": "166131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfy/martha_peralta"
+            },
+            {
+              "place": 2,
+              "athlete": "Suzanne Palanzo",
+              "athlete_id": "171347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfw/suzanne_palanzo"
+            },
+            {
+              "place": 3,
+              "athlete": "Sarah Vinci",
+              "athlete_id": "172160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfx/sarah_vinci"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heather Irber",
+              "athlete_id": "132815",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg1/heather_irber"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martha Peralta",
+              "athlete_id": "166131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfy/martha_peralta"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heather Irber",
+              "athlete_id": "132815",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg1/heather_irber"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Suzanne Palanzo",
+              "athlete_id": "171347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfw/suzanne_palanzo"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarah Vinci",
+              "athlete_id": "172160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfx/sarah_vinci"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Vanessa Pucineli",
+              "athlete_id": "228740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgy/vanessa_pucineli"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Clevenger",
+              "athlete_id": "281693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgr/katie_clevenger"
+            },
+            {
+              "place": 2,
+              "athlete": "Dina Amelina",
+              "athlete_id": "271931",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgo/dina_amelina"
+            },
+            {
+              "place": 3,
+              "athlete": "Felicia Kruithof",
+              "athlete_id": "293730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgp/felicia_kruithof"
+            },
+            {
+              "place": 4,
+              "athlete": "Samantha Halpa",
+              "athlete_id": "293731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgu/samantha_halpa"
+            },
+            {
+              "place": 5,
+              "athlete": "Kaitlin Collins",
+              "athlete_id": "293732",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgv/kaitlin_collins"
+            },
+            {
+              "place": 6,
+              "athlete": "Maria Lillibridge",
+              "athlete_id": "265886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgm/maria_lillibridge"
+            },
+            {
+              "place": 7,
+              "athlete": "Jennyfer Calderon",
+              "athlete_id": "177959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgx/jennyfer_calderon"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Felicia Kruithof",
+              "athlete_id": "293730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgp/felicia_kruithof"
+            },
+            {
+              "place": 2,
+              "athlete": "Samantha Halpa",
+              "athlete_id": "293731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgu/samantha_halpa"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaitlin Collins",
+              "athlete_id": "293732",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgv/kaitlin_collins"
+            },
+            {
+              "place": 4,
+              "athlete": "Jennyfer Calderon",
+              "athlete_id": "177959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgx/jennyfer_calderon"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dina Amelina",
+              "athlete_id": "271931",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgo/dina_amelina"
+            },
+            {
+              "place": 2,
+              "athlete": "Felicia Kruithof",
+              "athlete_id": "293730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgp/felicia_kruithof"
+            },
+            {
+              "place": 3,
+              "athlete": "Maria Lillibridge",
+              "athlete_id": "265886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgm/maria_lillibridge"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Lillibridge",
+              "athlete_id": "265886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgm/maria_lillibridge"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Lillibridge",
+              "athlete_id": "265886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgm/maria_lillibridge"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vanessa Pucineli",
+              "athlete_id": "228740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgy/vanessa_pucineli"
+            },
+            {
+              "place": 2,
+              "athlete": "Felicia Kruithof",
+              "athlete_id": "293730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgp/felicia_kruithof"
+            },
+            {
+              "place": 3,
+              "athlete": "Samantha Halpa",
+              "athlete_id": "293731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgu/samantha_halpa"
+            },
+            {
+              "place": 4,
+              "athlete": "Maria Lillibridge",
+              "athlete_id": "265886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgm/maria_lillibridge"
+            },
+            {
+              "place": 5,
+              "athlete": "Jennyfer Calderon",
+              "athlete_id": "177959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgx/jennyfer_calderon"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Clevenger",
+              "athlete_id": "281693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgr/katie_clevenger"
+            },
+            {
+              "place": 2,
+              "athlete": "Dina Amelina",
+              "athlete_id": "271931",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgo/dina_amelina"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaitlin Collins",
+              "athlete_id": "293732",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgv/kaitlin_collins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Osman Okuyan",
+              "athlete_id": "241873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfn/osman_okuyan"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erick Ramos",
+              "athlete_id": "114997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf0/erick_ramos"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicholas Lima",
+              "athlete_id": "245813",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf1/nicholas_lima"
+            },
+            {
+              "place": 3,
+              "athlete": "Frank Disimone",
+              "athlete_id": "269264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf2/frank_disimone"
+            },
+            {
+              "place": 4,
+              "athlete": "Kelsey Strayhorn",
+              "athlete_id": "293727",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf3/kelsey_strayhorn"
+            },
+            {
+              "place": 5,
+              "athlete": "Dylan Timmons",
+              "athlete_id": "293721",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppea/dylan_timmons"
+            },
+            {
+              "place": 6,
+              "athlete": "Ryan Hodson",
+              "athlete_id": "291422",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf5/ryan_hodson"
+            },
+            {
+              "place": 7,
+              "athlete": "Brandon Beauchemin",
+              "athlete_id": "266785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf6/brandon_beauchemin"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dylan Timmons",
+              "athlete_id": "293721",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppea/dylan_timmons"
+            },
+            {
+              "place": 2,
+              "athlete": "Daiki Igarashi",
+              "athlete_id": "293726",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppez/daiki_igarashi"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lavon Scarborough",
+              "athlete_id": "281668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfi/lavon_scarborough"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandon Beauchemin",
+              "athlete_id": "266785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf6/brandon_beauchemin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lavon Scarborough",
+              "athlete_id": "281668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfi/lavon_scarborough"
+            },
+            {
+              "place": 2,
+              "athlete": "Ryne Olsen",
+              "athlete_id": "258119",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfj/ryne_olsen"
+            },
+            {
+              "place": 3,
+              "athlete": "Brandon Beauchemin",
+              "athlete_id": "266785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf6/brandon_beauchemin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Banks",
+              "athlete_id": "288672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfe/michael_banks"
+            },
+            {
+              "place": 2,
+              "athlete": "Fred Borzumato",
+              "athlete_id": "53089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppff/fred_borzumato"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Banks",
+              "athlete_id": "288672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfe/michael_banks"
+            },
+            {
+              "place": 2,
+              "athlete": "Fred Borzumato",
+              "athlete_id": "53089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppff/fred_borzumato"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Osman Okuyan",
+              "athlete_id": "241873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfn/osman_okuyan"
+            },
+            {
+              "place": 2,
+              "athlete": "Carlos Perdomo",
+              "athlete_id": "168000",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfo/carlos_perdomo"
+            },
+            {
+              "place": 3,
+              "athlete": "Lavon Scarborough",
+              "athlete_id": "281668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfi/lavon_scarborough"
+            },
+            {
+              "place": 4,
+              "athlete": "Frank Disimone",
+              "athlete_id": "269264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf2/frank_disimone"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erick Ramos",
+              "athlete_id": "114997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf0/erick_ramos"
+            },
+            {
+              "place": 2,
+              "athlete": "Julian Guillen",
+              "athlete_id": "248879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf8/julian_guillen"
+            },
+            {
+              "place": 3,
+              "athlete": "Nicholas Lima",
+              "athlete_id": "245813",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf1/nicholas_lima"
+            },
+            {
+              "place": 4,
+              "athlete": "Renan Mendonca",
+              "athlete_id": "293725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppeu/renan_mendonca"
+            },
+            {
+              "place": 5,
+              "athlete": "Kelsey Strayhorn",
+              "athlete_id": "293727",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf3/kelsey_strayhorn"
+            },
+            {
+              "place": 6,
+              "athlete": "Ryan Hodson",
+              "athlete_id": "291422",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf5/ryan_hodson"
+            },
+            {
+              "place": 7,
+              "athlete": "Brandon Beauchemin",
+              "athlete_id": "266785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppf6/brandon_beauchemin"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dylan Timmons",
+              "athlete_id": "293721",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppea/dylan_timmons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kai Lavigne",
+              "athlete_id": "239454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdq/kai_lavigne"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kai Lavigne",
+              "athlete_id": "239454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdq/kai_lavigne"
+            },
+            {
+              "place": 2,
+              "athlete": "Caio Campos De Castro",
+              "athlete_id": "293722",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppec/caio_campos_de_castro"
+            },
+            {
+              "place": 3,
+              "athlete": "Tom Giglio",
+              "athlete_id": "53936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppe3/tom_giglio"
+            },
+            {
+              "place": 4,
+              "athlete": "Jonathon Izzo",
+              "athlete_id": "180087",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppee/jonathon_izzo"
+            },
+            {
+              "place": 5,
+              "athlete": "Dylan Timmons",
+              "athlete_id": "293721",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppea/dylan_timmons"
+            },
+            {
+              "place": 6,
+              "athlete": "Nicholas Graziano",
+              "athlete_id": "177212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppe7/nicholas_graziano"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caio Campos De Castro",
+              "athlete_id": "293722",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppec/caio_campos_de_castro"
+            },
+            {
+              "place": 2,
+              "athlete": "Tom Giglio",
+              "athlete_id": "53936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppe3/tom_giglio"
+            },
+            {
+              "place": 3,
+              "athlete": "Sean Doyle",
+              "athlete_id": "14997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppe6/sean_doyle"
+            },
+            {
+              "place": 4,
+              "athlete": "Aidan Kauffman",
+              "athlete_id": "293720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppe9/aidan_kauffman"
+            },
+            {
+              "place": 5,
+              "athlete": "Dylan Timmons",
+              "athlete_id": "293721",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppea/dylan_timmons"
+            },
+            {
+              "place": 6,
+              "athlete": "Austin Davies",
+              "athlete_id": "293724",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppes/austin_davies"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Steven Napolitano",
+              "athlete_id": "293723",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppei/steven_napolitano"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Carey",
+              "athlete_id": "8946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdj/matt_carey"
+            },
+            {
+              "place": 2,
+              "athlete": "Sean Doyle",
+              "athlete_id": "14997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppe6/sean_doyle"
+            },
+            {
+              "place": 3,
+              "athlete": "Nicholas Graziano",
+              "athlete_id": "177212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppe7/nicholas_graziano"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ron Ingraham",
+              "athlete_id": "113479",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdi/ron_ingraham"
+            },
+            {
+              "place": 2,
+              "athlete": "Tom Giglio",
+              "athlete_id": "53936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppe3/tom_giglio"
+            },
+            {
+              "place": 3,
+              "athlete": "Scott Homer",
+              "athlete_id": "266772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppe4/scott_homer"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kai Lavigne",
+              "athlete_id": "239454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdq/kai_lavigne"
+            },
+            {
+              "place": 2,
+              "athlete": "Steven Napolitano",
+              "athlete_id": "293723",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppei/steven_napolitano"
+            },
+            {
+              "place": 3,
+              "athlete": "Tom Giglio",
+              "athlete_id": "53936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppe3/tom_giglio"
+            },
+            {
+              "place": 4,
+              "athlete": "Aidan Kauffman",
+              "athlete_id": "293720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppe9/aidan_kauffman"
+            },
+            {
+              "place": 5,
+              "athlete": "Jonathon Izzo",
+              "athlete_id": "180087",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppee/jonathon_izzo"
+            },
+            {
+              "place": 6,
+              "athlete": "Dylan Timmons",
+              "athlete_id": "293721",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppea/dylan_timmons"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Renan Mendonca",
+              "athlete_id": "293725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppeu/renan_mendonca"
+            },
+            {
+              "place": 2,
+              "athlete": "Caio Campos De Castro",
+              "athlete_id": "293722",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppec/caio_campos_de_castro"
+            },
+            {
+              "place": 3,
+              "athlete": "Austin Davies",
+              "athlete_id": "293724",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppes/austin_davies"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kai Lavigne",
+              "athlete_id": "239454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppdq/kai_lavigne"
+            },
+            {
+              "place": 2,
+              "athlete": "Aidan Kauffman",
+              "athlete_id": "293720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppe9/aidan_kauffman"
+            },
+            {
+              "place": 3,
+              "athlete": "Dylan Timmons",
+              "athlete_id": "293721",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppea/dylan_timmons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Colon",
+              "athlete_id": "186804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg4/anna_colon"
+            },
+            {
+              "place": 2,
+              "athlete": "Tara Amico",
+              "athlete_id": "266792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg9/tara_amico"
+            },
+            {
+              "place": 3,
+              "athlete": "Candace Stone",
+              "athlete_id": "291423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg5/candace_stone"
+            },
+            {
+              "place": 4,
+              "athlete": "Navienne Dunkley",
+              "athlete_id": "252156",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg6/navienne_dunkley"
+            },
+            {
+              "place": 5,
+              "athlete": "Camila Soriano",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 6,
+              "athlete": "Katharine Hoina",
+              "athlete_id": "245826",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgd/katharine_hoina"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tara Amico",
+              "athlete_id": "266792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg9/tara_amico"
+            },
+            {
+              "place": 2,
+              "athlete": "Candace Stone",
+              "athlete_id": "291423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg5/candace_stone"
+            },
+            {
+              "place": 3,
+              "athlete": "Camila Soriano",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Katharine Hoina",
+              "athlete_id": "245826",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppgd/katharine_hoina"
+            },
+            {
+              "place": 5,
+              "athlete": "Danielle DeLong",
+              "athlete_id": "80529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg7/danielle_delong"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Camila Soriano",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Candace Stone",
+              "athlete_id": "291423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg5/candace_stone"
+            },
+            {
+              "place": 2,
+              "athlete": "Navienne Dunkley",
+              "athlete_id": "252156",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg6/navienne_dunkley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Colon",
+              "athlete_id": "186804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg4/anna_colon"
+            },
+            {
+              "place": 2,
+              "athlete": "Candace Stone",
+              "athlete_id": "291423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg5/candace_stone"
+            },
+            {
+              "place": 3,
+              "athlete": "Navienne Dunkley",
+              "athlete_id": "252156",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg6/navienne_dunkley"
+            },
+            {
+              "place": 4,
+              "athlete": "Danielle DeLong",
+              "athlete_id": "80529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppg7/danielle_delong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie De La Rosa",
+              "athlete_id": "258934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfr/jamie_de_la_rosa"
+            },
+            {
+              "place": 2,
+              "athlete": "Renee O'connor",
+              "athlete_id": "293728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfu/renee_oconnor"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Renee O'connor",
+              "athlete_id": "293728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfu/renee_oconnor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie De La Rosa",
+              "athlete_id": "258934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfr/jamie_de_la_rosa"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie De La Rosa",
+              "athlete_id": "258934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_york_state_grand_prix/ppfr/jamie_de_la_rosa"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

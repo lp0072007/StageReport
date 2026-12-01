@@ -1,0 +1,808 @@
+{
+  "id": "2026/npc_judgement_day",
+  "name": "NPC Judgement Day",
+  "date": "2026-03-21",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Steven Dearborn",
+              "athlete_id": "78911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notr/steven_dearborn"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luke Hickerson",
+              "athlete_id": "277725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notk/luke_hickerson"
+            },
+            {
+              "place": 2,
+              "athlete": "Matthew Swortwood",
+              "athlete_id": "273068",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noto/matthew_swortwood"
+            },
+            {
+              "place": 3,
+              "athlete": "Brandon Boyer",
+              "athlete_id": "277726",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notm/brandon_boyer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luke Hickerson",
+              "athlete_id": "277725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notk/luke_hickerson"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandon Boyer",
+              "athlete_id": "277726",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notm/brandon_boyer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luke Hickerson",
+              "athlete_id": "277725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notk/luke_hickerson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Swortwood",
+              "athlete_id": "273068",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noto/matthew_swortwood"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Steven Dearborn",
+              "athlete_id": "78911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notr/steven_dearborn"
+            },
+            {
+              "place": 2,
+              "athlete": "Kole Moriwaki",
+              "athlete_id": "247876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nots/kole_moriwaki"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Amber Young",
+              "athlete_id": "182174",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouh/amber_young"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stefanie Gibson",
+              "athlete_id": "125727",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noue/stefanie_gibson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sheryl Guyon",
+              "athlete_id": "154510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noug/sheryl_guyon"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stefanie Gibson",
+              "athlete_id": "125727",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noue/stefanie_gibson"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amber Young",
+              "athlete_id": "182174",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouh/amber_young"
+            },
+            {
+              "place": 2,
+              "athlete": "Sheryl Guyon",
+              "athlete_id": "154510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noug/sheryl_guyon"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amber Young",
+              "athlete_id": "182174",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouh/amber_young"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Alyssa Duerr",
+              "athlete_id": "250780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouy/alyssa_duerr"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alicia Vasquez",
+              "athlete_id": "277734",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouv/alicia_vasquez"
+            },
+            {
+              "place": 2,
+              "athlete": "Ambra Mavis",
+              "athlete_id": "277733",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouu/ambra_mavis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Scott",
+              "athlete_id": "277732",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nous/amanda_scott"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ambra Mavis",
+              "athlete_id": "277733",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouu/ambra_mavis"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Duerr",
+              "athlete_id": "250780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouy/alyssa_duerr"
+            },
+            {
+              "place": 2,
+              "athlete": "Alicia Vasquez",
+              "athlete_id": "277734",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouv/alicia_vasquez"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sheryl Guyon",
+              "athlete_id": "154510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noug/sheryl_guyon"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ambra Mavis",
+              "athlete_id": "277733",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouu/ambra_mavis"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Scott",
+              "athlete_id": "277732",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nous/amanda_scott"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Duerr",
+              "athlete_id": "250780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouy/alyssa_duerr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Myron Di Ramos",
+              "athlete_id": "247882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noua/myron_di_ramos"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sergio Cuellar",
+              "athlete_id": "277730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nou9/sergio_cuellar"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Myron Di Ramos",
+              "athlete_id": "247882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noua/myron_di_ramos"
+            },
+            {
+              "place": 2,
+              "athlete": "Sergio Cuellar",
+              "athlete_id": "277730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nou9/sergio_cuellar"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Riley Noon",
+              "athlete_id": "220171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nou3/riley_noon"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Custer-Jones",
+              "athlete_id": "172216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nou7/kyle_custerjones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Luke Hickerson",
+              "athlete_id": "277725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notk/luke_hickerson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luke Hickerson",
+              "athlete_id": "277725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notk/luke_hickerson"
+            },
+            {
+              "place": 2,
+              "athlete": "Gregory Anthony",
+              "athlete_id": "277727",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notv/gregory_anthony"
+            },
+            {
+              "place": 3,
+              "athlete": "Tobias Crowley",
+              "athlete_id": "277728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notw/tobias_crowley"
+            },
+            {
+              "place": 4,
+              "athlete": "David Kwasnik",
+              "athlete_id": "277729",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notx/david_kwasnik"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luke Hickerson",
+              "athlete_id": "277725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notk/luke_hickerson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Scott Bandy",
+              "athlete_id": "247880",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nou6/scott_bandy"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kole Moriwaki",
+              "athlete_id": "247876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nots/kole_moriwaki"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Riley Noon",
+              "athlete_id": "220171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nou3/riley_noon"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Trask",
+              "athlete_id": "251946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nou4/joseph_trask"
+            },
+            {
+              "place": 3,
+              "athlete": "Dawood Kakah Rash",
+              "athlete_id": "273072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nou5/dawood_kakah_rash"
+            },
+            {
+              "place": 4,
+              "athlete": "Scott Bandy",
+              "athlete_id": "247880",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nou6/scott_bandy"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luke Hickerson",
+              "athlete_id": "277725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notk/luke_hickerson"
+            },
+            {
+              "place": 2,
+              "athlete": "Gregory Anthony",
+              "athlete_id": "277727",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notv/gregory_anthony"
+            },
+            {
+              "place": 3,
+              "athlete": "Tobias Crowley",
+              "athlete_id": "277728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notw/tobias_crowley"
+            },
+            {
+              "place": 4,
+              "athlete": "David Kwasnik",
+              "athlete_id": "277729",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/notx/david_kwasnik"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Custer-Jones",
+              "athlete_id": "172216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nou7/kyle_custerjones"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizabeth Jordan",
+              "athlete_id": "277735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nov6/elizabeth_jordan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heidi Wacker",
+              "athlete_id": "19608",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nov4/heidi_wacker"
+            },
+            {
+              "place": 2,
+              "athlete": "Elizabeth Jordan",
+              "athlete_id": "277735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nov6/elizabeth_jordan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sheryl Guyon",
+              "athlete_id": "154510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noug/sheryl_guyon"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erin Young",
+              "athlete_id": "197768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouo/erin_young"
+            },
+            {
+              "place": 2,
+              "athlete": "Amber Young",
+              "athlete_id": "182174",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouh/amber_young"
+            },
+            {
+              "place": 3,
+              "athlete": "Heidi Wacker",
+              "athlete_id": "19608",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nov4/heidi_wacker"
+            },
+            {
+              "place": 4,
+              "athlete": "Sheryl Guyon",
+              "athlete_id": "154510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noug/sheryl_guyon"
+            },
+            {
+              "place": 5,
+              "athlete": "Elizabeth Jordan",
+              "athlete_id": "277735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nov6/elizabeth_jordan"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amber Young",
+              "athlete_id": "182174",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouh/amber_young"
+            },
+            {
+              "place": 2,
+              "athlete": "Elizabeth Jordan",
+              "athlete_id": "277735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nov6/elizabeth_jordan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Brianna Grossmann",
+              "athlete_id": "146955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noul/brianna_grossmann"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reilly Mccue",
+              "athlete_id": "277731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noun/reilly_mccue"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stefanie Gibson",
+              "athlete_id": "125727",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noue/stefanie_gibson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brianna Grossmann",
+              "athlete_id": "146955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noul/brianna_grossmann"
+            },
+            {
+              "place": 2,
+              "athlete": "Stefanie Gibson",
+              "athlete_id": "125727",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noue/stefanie_gibson"
+            },
+            {
+              "place": 3,
+              "athlete": "Reilly Mccue",
+              "athlete_id": "277731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noun/reilly_mccue"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erin Young",
+              "athlete_id": "197768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/nouo/erin_young"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reilly Mccue",
+              "athlete_id": "277731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/noun/reilly_mccue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jessica Parry",
+              "athlete_id": "247884",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/novc/jessica_parry"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sasha Jensen",
+              "athlete_id": "277736",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/novd/sasha_jensen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Parry",
+              "athlete_id": "247884",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/novc/jessica_parry"
+            },
+            {
+              "place": 2,
+              "athlete": "Sasha Jensen",
+              "athlete_id": "277736",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/novd/sasha_jensen"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Parry",
+              "athlete_id": "247884",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/novc/jessica_parry"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sasha Jensen",
+              "athlete_id": "277736",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_judgement_day/novd/sasha_jensen"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,995 @@
+{
+  "id": "2026/npc_west_coast_naturals_fitexpo_anaheim",
+  "name": "NPC West Coast Naturals FitExpo Anaheim",
+  "date": "2026-08-30",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Brandon Remington",
+              "athlete_id": "290452",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyr/brandon_remington"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniyal Zafaranchi",
+              "athlete_id": "277310",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyq/daniyal_zafaranchi"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Remington",
+              "athlete_id": "290452",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyr/brandon_remington"
+            },
+            {
+              "place": 2,
+              "athlete": "Mitchell Mangoba",
+              "athlete_id": "233135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgys/mitchell_mangoba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Shannan Parsons",
+              "athlete_id": "211820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0l/shannan_parsons"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zayneb Alkhafaji",
+              "athlete_id": "291628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0m/zayneb_alkhafaji"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zayneb Alkhafaji",
+              "athlete_id": "291628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0m/zayneb_alkhafaji"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zayneb Alkhafaji",
+              "athlete_id": "291628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0m/zayneb_alkhafaji"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shannan Parsons",
+              "athlete_id": "211820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0l/shannan_parsons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lyndy Raley",
+              "athlete_id": "291635",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph19/lyndy_raley"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lyndy Raley",
+              "athlete_id": "291635",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph19/lyndy_raley"
+            },
+            {
+              "place": 2,
+              "athlete": "Erin Flores",
+              "athlete_id": "291636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph1a/erin_flores"
+            },
+            {
+              "place": 3,
+              "athlete": "Kathleen Sengaloun-Homsab",
+              "athlete_id": "258047",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph1d/kathleen_sengalounhomsab"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lyndy Raley",
+              "athlete_id": "291635",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph19/lyndy_raley"
+            },
+            {
+              "place": 2,
+              "athlete": "Erin Flores",
+              "athlete_id": "291636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph1a/erin_flores"
+            },
+            {
+              "place": 3,
+              "athlete": "Sophia Nelson",
+              "athlete_id": "291637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph1b/sophia_nelson"
+            },
+            {
+              "place": 4,
+              "athlete": "Michelle Arjona",
+              "athlete_id": "291638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph1c/michelle_arjona"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathleen Sengaloun-Homsab",
+              "athlete_id": "258047",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph1d/kathleen_sengalounhomsab"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathleen Sengaloun-Homsab",
+              "athlete_id": "258047",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph1d/kathleen_sengalounhomsab"
+            },
+            {
+              "place": 2,
+              "athlete": "Sophia Nelson",
+              "athlete_id": "291637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph1b/sophia_nelson"
+            },
+            {
+              "place": 3,
+              "athlete": "Michelle Arjona",
+              "athlete_id": "291638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph1c/michelle_arjona"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lyndy Raley",
+              "athlete_id": "291635",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph19/lyndy_raley"
+            },
+            {
+              "place": 2,
+              "athlete": "Erin Flores",
+              "athlete_id": "291636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph1a/erin_flores"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Drevius Sizemore",
+              "athlete_id": "291578",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzo/drevius_sizemore"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Wang",
+              "athlete_id": "267535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph08/justin_wang"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Drevius Sizemore",
+              "athlete_id": "291578",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzo/drevius_sizemore"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrew Whatley",
+              "athlete_id": "228595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzu/andrew_whatley"
+            },
+            {
+              "place": 3,
+              "athlete": "Erik Yang",
+              "athlete_id": "291625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzr/erik_yang"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kevin Lara",
+              "athlete_id": "262775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph09/kevin_lara"
+            },
+            {
+              "place": 2,
+              "athlete": "Kevin Tran",
+              "athlete_id": "18150",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0a/kevin_tran"
+            },
+            {
+              "place": 3,
+              "athlete": "Johny Lee",
+              "athlete_id": "291627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph03/johny_lee"
+            },
+            {
+              "place": 4,
+              "athlete": "Justin Wang",
+              "athlete_id": "267535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph08/justin_wang"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Drevius Sizemore",
+              "athlete_id": "291578",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzo/drevius_sizemore"
+            },
+            {
+              "place": 2,
+              "athlete": "Keon Mills",
+              "athlete_id": "291623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzp/keon_mills"
+            },
+            {
+              "place": 3,
+              "athlete": "Nanchun Shi",
+              "athlete_id": "291624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzq/nanchun_shi"
+            },
+            {
+              "place": 4,
+              "athlete": "Erik Yang",
+              "athlete_id": "291625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzr/erik_yang"
+            },
+            {
+              "place": 5,
+              "athlete": "Bryce Barnett",
+              "athlete_id": "291626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzs/bryce_barnett"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charleston Hines",
+              "athlete_id": "228569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzy/charleston_hines"
+            },
+            {
+              "place": 2,
+              "athlete": "Adam Levins",
+              "athlete_id": "244711",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzz/adam_levins"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jianyi Zhang",
+              "athlete_id": "277546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph02/jianyi_zhang"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jianyi Zhang",
+              "athlete_id": "277546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph02/jianyi_zhang"
+            },
+            {
+              "place": 2,
+              "athlete": "Johny Lee",
+              "athlete_id": "291627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph03/johny_lee"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Patrick Traynor",
+              "athlete_id": "108735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0j/patrick_traynor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Patrick Traynor",
+              "athlete_id": "108735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0j/patrick_traynor"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Erives",
+              "athlete_id": "284506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz7/michael_erives"
+            },
+            {
+              "place": 2,
+              "athlete": "Justin Wang",
+              "athlete_id": "267535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph08/justin_wang"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kristopher Cecil",
+              "athlete_id": "250762",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0d/kristopher_cecil"
+            },
+            {
+              "place": 2,
+              "athlete": "Jiuqi Zhang",
+              "athlete_id": "250082",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0e/jiuqi_zhang"
+            },
+            {
+              "place": 3,
+              "athlete": "Kevin Lara",
+              "athlete_id": "262775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph09/kevin_lara"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erik Yang",
+              "athlete_id": "291625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzr/erik_yang"
+            },
+            {
+              "place": 2,
+              "athlete": "Jianyi Zhang",
+              "athlete_id": "277546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph02/jianyi_zhang"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Drevius Sizemore",
+              "athlete_id": "291578",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzo/drevius_sizemore"
+            },
+            {
+              "place": 2,
+              "athlete": "Keon Mills",
+              "athlete_id": "291623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzp/keon_mills"
+            },
+            {
+              "place": 3,
+              "athlete": "Charleston Hines",
+              "athlete_id": "228569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzy/charleston_hines"
+            },
+            {
+              "place": 4,
+              "athlete": "Adam Levins",
+              "athlete_id": "244711",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzz/adam_levins"
+            },
+            {
+              "place": 5,
+              "athlete": "Andrew Whatley",
+              "athlete_id": "228595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzu/andrew_whatley"
+            },
+            {
+              "place": 6,
+              "athlete": "Nanchun Shi",
+              "athlete_id": "291624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzq/nanchun_shi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Michael Erives",
+              "athlete_id": "284506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz7/michael_erives"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Phillip Luong",
+              "athlete_id": "233137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz9/phillip_luong"
+            },
+            {
+              "place": 2,
+              "athlete": "Jaxson Dreyer",
+              "athlete_id": "291615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz2/jaxson_dreyer"
+            },
+            {
+              "place": 3,
+              "athlete": "Paul Carrillo",
+              "athlete_id": "262759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzb/paul_carrillo"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Armand Dowlati",
+              "athlete_id": "272702",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz0/armand_dowlati"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jaxson Dreyer",
+              "athlete_id": "291615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz2/jaxson_dreyer"
+            },
+            {
+              "place": 2,
+              "athlete": "Blake Beardsley",
+              "athlete_id": "291614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz1/blake_beardsley"
+            },
+            {
+              "place": 3,
+              "athlete": "Mannix Cruz",
+              "athlete_id": "291616",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz4/mannix_cruz"
+            },
+            {
+              "place": 4,
+              "athlete": "Steven Marroquin",
+              "athlete_id": "291617",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz5/steven_marroquin"
+            },
+            {
+              "place": 5,
+              "athlete": "Francisco Pina",
+              "athlete_id": "291618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz6/francisco_pina"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Lockart",
+              "athlete_id": "291569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyt/christopher_lockart"
+            },
+            {
+              "place": 2,
+              "athlete": "Quentin Harty",
+              "athlete_id": "291612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyv/quentin_harty"
+            },
+            {
+              "place": 3,
+              "athlete": "Jordan Antunez",
+              "athlete_id": "291613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyx/jordan_antunez"
+            },
+            {
+              "place": 4,
+              "athlete": "Jimmy Paskell",
+              "athlete_id": "291621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzk/jimmy_paskell"
+            },
+            {
+              "place": 5,
+              "athlete": "Jahseed Grant",
+              "athlete_id": "291622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzl/jahseed_grant"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Hammer",
+              "athlete_id": "217763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyz/matt_hammer"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Erives",
+              "athlete_id": "284506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz7/michael_erives"
+            },
+            {
+              "place": 2,
+              "athlete": "Josue Sauceda",
+              "athlete_id": "291619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz8/josue_sauceda"
+            },
+            {
+              "place": 3,
+              "athlete": "Phillip Luong",
+              "athlete_id": "233137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz9/phillip_luong"
+            },
+            {
+              "place": 4,
+              "athlete": "Jaxson Dreyer",
+              "athlete_id": "291615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz2/jaxson_dreyer"
+            },
+            {
+              "place": 5,
+              "athlete": "Paul Carrillo",
+              "athlete_id": "262759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzb/paul_carrillo"
+            },
+            {
+              "place": 6,
+              "athlete": "Mannix Cruz",
+              "athlete_id": "291616",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz4/mannix_cruz"
+            },
+            {
+              "place": 7,
+              "athlete": "Rodrigo Vazquez",
+              "athlete_id": "291620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgzd/rodrigo_vazquez"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Quentin Harty",
+              "athlete_id": "291612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyv/quentin_harty"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Fields",
+              "athlete_id": "288303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyw/christopher_fields"
+            },
+            {
+              "place": 3,
+              "athlete": "Jordan Antunez",
+              "athlete_id": "291613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyx/jordan_antunez"
+            },
+            {
+              "place": 4,
+              "athlete": "Brandon Remington",
+              "athlete_id": "290452",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyr/brandon_remington"
+            },
+            {
+              "place": 5,
+              "athlete": "Matt Hammer",
+              "athlete_id": "217763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyz/matt_hammer"
+            },
+            {
+              "place": 6,
+              "athlete": "Armand Dowlati",
+              "athlete_id": "272702",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz0/armand_dowlati"
+            },
+            {
+              "place": 7,
+              "athlete": "Blake Beardsley",
+              "athlete_id": "291614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgz1/blake_beardsley"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Lockart",
+              "athlete_id": "291569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyt/christopher_lockart"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniyal Zafaranchi",
+              "athlete_id": "277310",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/pgyq/daniyal_zafaranchi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Phua Xiong",
+              "athlete_id": "260530",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph16/phua_xiong"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rosselin Martinez",
+              "athlete_id": "291633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph13/rosselin_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Angel To",
+              "athlete_id": "291634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph14/angel_to"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Phua Xiong",
+              "athlete_id": "260530",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph16/phua_xiong"
+            },
+            {
+              "place": 2,
+              "athlete": "Angel To",
+              "athlete_id": "291634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph14/angel_to"
+            },
+            {
+              "place": 3,
+              "athlete": "Kimberly Dorame",
+              "athlete_id": "139680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph18/kimberly_dorame"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rosselin Martinez",
+              "athlete_id": "291633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph13/rosselin_martinez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Hillary Peabody",
+              "athlete_id": "290441",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0p/hillary_peabody"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kate Oelkers",
+              "athlete_id": "291629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0r/kate_oelkers"
+            },
+            {
+              "place": 2,
+              "athlete": "Julissa Valadez",
+              "athlete_id": "291630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0s/julissa_valadez"
+            },
+            {
+              "place": 3,
+              "athlete": "Miranda Von Schmidt",
+              "athlete_id": "284573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0t/miranda_von_schmidt"
+            },
+            {
+              "place": 4,
+              "athlete": "Andrea Horrobin",
+              "athlete_id": "284557",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0q/andrea_horrobin"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dayna Abdel",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Julissa Valadez",
+              "athlete_id": "291630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0s/julissa_valadez"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristine Rodriguez",
+              "athlete_id": "291631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0y/kristine_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hillary Peabody",
+              "athlete_id": "290441",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0p/hillary_peabody"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrea Horrobin",
+              "athlete_id": "284557",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0q/andrea_horrobin"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hillary Peabody",
+              "athlete_id": "290441",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0p/hillary_peabody"
+            },
+            {
+              "place": 2,
+              "athlete": "Kate Oelkers",
+              "athlete_id": "291629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0r/kate_oelkers"
+            },
+            {
+              "place": 3,
+              "athlete": "Andrea Horrobin",
+              "athlete_id": "284557",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0q/andrea_horrobin"
+            },
+            {
+              "place": 4,
+              "athlete": "Kristine Rodriguez",
+              "athlete_id": "291631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0y/kristine_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julissa Valadez",
+              "athlete_id": "291630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_west_coast_naturals_fitexpo_anaheim/ph0s/julissa_valadez"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

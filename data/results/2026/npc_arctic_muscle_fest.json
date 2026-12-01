@@ -1,0 +1,689 @@
+{
+  "id": "2026/npc_arctic_muscle_fest",
+  "name": "NPC Arctic Muscle Fest",
+  "date": "2026-11-21",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "George Cooper",
+              "athlete_id": "172226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidc/george_cooper"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "George Cooper",
+              "athlete_id": "172226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidc/george_cooper"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Boyer",
+              "athlete_id": "277726",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qid9/brandon_boyer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Boyer",
+              "athlete_id": "277726",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qid9/brandon_boyer"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cheng Xiong",
+              "athlete_id": "162986",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidb/cheng_xiong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Melissa Lytwyn",
+              "athlete_id": "172222",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qief/melissa_lytwyn"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Quinn Jamieson",
+              "athlete_id": "300007",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiej/quinn_jamieson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ambra Mavis",
+              "athlete_id": "277733",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiee/ambra_mavis"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Quinn Jamieson",
+              "athlete_id": "300007",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiej/quinn_jamieson"
+            },
+            {
+              "place": 2,
+              "athlete": "Maci Mcgrath",
+              "athlete_id": "273079",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiei/maci_mcgrath"
+            },
+            {
+              "place": 3,
+              "athlete": "Oxana Bystrova",
+              "athlete_id": "175351",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiel/oxana_bystrova"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melissa Lytwyn",
+              "athlete_id": "172222",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qief/melissa_lytwyn"
+            },
+            {
+              "place": 2,
+              "athlete": "Mckinley Vesce",
+              "athlete_id": "268483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qieg/mckinley_vesce"
+            },
+            {
+              "place": 3,
+              "athlete": "Ambra Mavis",
+              "athlete_id": "277733",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiee/ambra_mavis"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mckinley Vesce",
+              "athlete_id": "268483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qieg/mckinley_vesce"
+            },
+            {
+              "place": 2,
+              "athlete": "Oxana Bystrova",
+              "athlete_id": "175351",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiel/oxana_bystrova"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maci Mcgrath",
+              "athlete_id": "273079",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiei/maci_mcgrath"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Al-B Balasi",
+              "athlete_id": "300002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidu/alb_balasi"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Richard Faumuina",
+              "athlete_id": "299998",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidh/richard_faumuina"
+            },
+            {
+              "place": 2,
+              "athlete": "Miles Dull",
+              "athlete_id": "300000",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidl/miles_dull"
+            },
+            {
+              "place": 3,
+              "athlete": "Landon Inglett",
+              "athlete_id": "299999",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidj/landon_inglett"
+            },
+            {
+              "place": 4,
+              "athlete": "James Wileman",
+              "athlete_id": "300001",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidn/james_wileman"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jj Bullecer",
+              "athlete_id": "251947",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidd/jj_bullecer"
+            },
+            {
+              "place": 2,
+              "athlete": "Myron Diramos",
+              "athlete_id": "299997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qide/myron_diramos"
+            },
+            {
+              "place": 3,
+              "athlete": "Cheng Xiong",
+              "athlete_id": "162986",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidb/cheng_xiong"
+            },
+            {
+              "place": 4,
+              "athlete": "Dillon Fleming",
+              "athlete_id": "255179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidg/dillon_fleming"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Al-B Balasi",
+              "athlete_id": "300002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidu/alb_balasi"
+            },
+            {
+              "place": 2,
+              "athlete": "Landon Inglett",
+              "athlete_id": "299999",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidj/landon_inglett"
+            },
+            {
+              "place": 3,
+              "athlete": "James Wileman",
+              "athlete_id": "300001",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidn/james_wileman"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Richard Faumuina",
+              "athlete_id": "299998",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidh/richard_faumuina"
+            },
+            {
+              "place": 2,
+              "athlete": "Kyle Custer-Jones",
+              "athlete_id": "172216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidp/kyle_custerjones"
+            },
+            {
+              "place": 3,
+              "athlete": "David Kwasnik",
+              "athlete_id": "277729",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidq/david_kwasnik"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Custer-Jones",
+              "athlete_id": "172216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidp/kyle_custerjones"
+            },
+            {
+              "place": 2,
+              "athlete": "Landon Inglett",
+              "athlete_id": "299999",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidj/landon_inglett"
+            },
+            {
+              "place": 3,
+              "athlete": "James Wileman",
+              "athlete_id": "300001",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidn/james_wileman"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Richard Faumuina",
+              "athlete_id": "299998",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidh/richard_faumuina"
+            },
+            {
+              "place": 2,
+              "athlete": "Juelz Gonzales-Scott",
+              "athlete_id": "273073",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidi/juelz_gonzalesscott"
+            },
+            {
+              "place": 3,
+              "athlete": "Landon Inglett",
+              "athlete_id": "299999",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidj/landon_inglett"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Cheng Xiong",
+              "athlete_id": "162986",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidb/cheng_xiong"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danilo Domingo",
+              "athlete_id": "300005",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qie9/danilo_domingo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Troy Higashi",
+              "athlete_id": "300006",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiec/troy_higashi"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Troy Higashi",
+              "athlete_id": "300006",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiec/troy_higashi"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cheng Xiong",
+              "athlete_id": "162986",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidb/cheng_xiong"
+            },
+            {
+              "place": 2,
+              "athlete": "Jj Bullecer",
+              "athlete_id": "251947",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidd/jj_bullecer"
+            },
+            {
+              "place": 3,
+              "athlete": "Dillon Fleming",
+              "athlete_id": "255179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidg/dillon_fleming"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dawood Kakah Rash",
+              "athlete_id": "273072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qie8/dawood_kakah_rash"
+            },
+            {
+              "place": 2,
+              "athlete": "Danilo Domingo",
+              "athlete_id": "300005",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qie9/danilo_domingo"
+            },
+            {
+              "place": 3,
+              "athlete": "Noah Heal",
+              "athlete_id": "251949",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qie3/noah_heal"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rylin Sanderson",
+              "athlete_id": "300003",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qie1/rylin_sanderson"
+            },
+            {
+              "place": 2,
+              "athlete": "Gregory Anthony",
+              "athlete_id": "277727",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qie6/gregory_anthony"
+            },
+            {
+              "place": 3,
+              "athlete": "David Kwasnik",
+              "athlete_id": "277729",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidq/david_kwasnik"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dillon Fleming",
+              "athlete_id": "255179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidg/dillon_fleming"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Juelz Gonzales-Scott",
+              "athlete_id": "273073",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qidi/juelz_gonzalesscott"
+            },
+            {
+              "place": 2,
+              "athlete": "Rylin Sanderson",
+              "athlete_id": "300003",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qie1/rylin_sanderson"
+            },
+            {
+              "place": 3,
+              "athlete": "Jaden Gottshall",
+              "athlete_id": "300004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qie2/jaden_gottshall"
+            },
+            {
+              "place": 4,
+              "athlete": "Noah Heal",
+              "athlete_id": "251949",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qie3/noah_heal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Keely Pliska",
+              "athlete_id": "300008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qier/keely_pliska"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Keely Pliska",
+              "athlete_id": "300008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qier/keely_pliska"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Keely Pliska",
+              "athlete_id": "300008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qier/keely_pliska"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maci Mcgrath",
+              "athlete_id": "273079",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiei/maci_mcgrath"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maci Mcgrath",
+              "athlete_id": "273079",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiei/maci_mcgrath"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kristin Bailey",
+              "athlete_id": "143299",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiew/kristin_bailey"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bonnie Mccain",
+              "athlete_id": "300009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiev/bonnie_mccain"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sasha Jensen",
+              "athlete_id": "277736",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qieu/sasha_jensen"
+            },
+            {
+              "place": 2,
+              "athlete": "Bonnie Mccain",
+              "athlete_id": "300009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiev/bonnie_mccain"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bri Barrickman",
+              "athlete_id": "298388",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qif0/bri_barrickman"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kristin Bailey",
+              "athlete_id": "143299",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiew/kristin_bailey"
+            },
+            {
+              "place": 2,
+              "athlete": "Sasha Jensen",
+              "athlete_id": "277736",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qieu/sasha_jensen"
+            },
+            {
+              "place": 3,
+              "athlete": "Bonnie Mccain",
+              "athlete_id": "300009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_arctic_muscle_fest/qiev/bonnie_mccain"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

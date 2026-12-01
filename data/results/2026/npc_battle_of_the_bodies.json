@@ -1,0 +1,1450 @@
+{
+  "id": "2026/npc_battle_of_the_bodies",
+  "name": "NPC Battle of the Bodies",
+  "date": "2026-04-25",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jowa Zamarripa",
+              "athlete_id": "220408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx58/jowa_zamarripa"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jowa Zamarripa",
+              "athlete_id": "220408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx58/jowa_zamarripa"
+            },
+            {
+              "place": 2,
+              "athlete": "Brad Pippin",
+              "athlete_id": "152449",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx4z/brad_pippin"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Colton Maslanka",
+              "athlete_id": "127726",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx51/colton_maslanka"
+            },
+            {
+              "place": 2,
+              "athlete": "Bryan Victorero",
+              "athlete_id": "257135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx4y/bryan_victorero"
+            },
+            {
+              "place": 3,
+              "athlete": "Gerald Olden",
+              "athlete_id": "265508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx4x/gerald_olden"
+            },
+            {
+              "place": 4,
+              "athlete": "Jeffrey Magee",
+              "athlete_id": "257134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx54/jeffrey_magee"
+            },
+            {
+              "place": 5,
+              "athlete": "Mark McGarrah",
+              "athlete_id": "139041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx55/mark_mcgarrah"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josh Stout",
+              "athlete_id": "101067",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5e/josh_stout"
+            }
+          ]
+        },
+        {
+          "slug": "novice-middleweight",
+          "name": "novice middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gerald Olden",
+              "athlete_id": "265508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx4x/gerald_olden"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brad Pippin",
+              "athlete_id": "152449",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx4z/brad_pippin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brad Pippin",
+              "athlete_id": "152449",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx4z/brad_pippin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryan Victorero",
+              "athlete_id": "257135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx4y/bryan_victorero"
+            },
+            {
+              "place": 2,
+              "athlete": "Brad Pippin",
+              "athlete_id": "152449",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx4z/brad_pippin"
+            },
+            {
+              "place": 3,
+              "athlete": "Gerald Olden",
+              "athlete_id": "265508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx4x/gerald_olden"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryan Victorero",
+              "athlete_id": "257135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx4y/bryan_victorero"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeffrey Magee",
+              "athlete_id": "257134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx54/jeffrey_magee"
+            },
+            {
+              "place": 2,
+              "athlete": "Mark McGarrah",
+              "athlete_id": "139041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx55/mark_mcgarrah"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aron Dimond",
+              "athlete_id": "280132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5d/aron_dimond"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tana Rich",
+              "athlete_id": "142167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6o/tana_rich"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tana Rich",
+              "athlete_id": "142167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6o/tana_rich"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tana Rich",
+              "athlete_id": "142167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6o/tana_rich"
+            },
+            {
+              "place": 2,
+              "athlete": "Louise Smith",
+              "athlete_id": "274226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6r/louise_smith"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Louise Smith",
+              "athlete_id": "274226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6r/louise_smith"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarah Minor",
+              "athlete_id": "211873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6t/sarah_minor"
+            }
+          ]
+        },
+        {
+          "slug": "figure",
+          "name": "figure",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tana Rich",
+              "athlete_id": "142167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6o/tana_rich"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarah Minor",
+              "athlete_id": "211873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6t/sarah_minor"
+            },
+            {
+              "place": 3,
+              "athlete": "Louise Smith",
+              "athlete_id": "274226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6r/louise_smith"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nikita Layson",
+              "athlete_id": "265524",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx87/nikita_layson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Viola O'connor",
+              "athlete_id": "280150",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7o/viola_oconnor"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaylie Dimond",
+              "athlete_id": "280143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7g/kaylie_dimond"
+            },
+            {
+              "place": 2,
+              "athlete": "Mercedes Lott",
+              "athlete_id": "280145",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7i/mercedes_lott"
+            },
+            {
+              "place": 3,
+              "athlete": "Talan Cly",
+              "athlete_id": "280146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7j/talan_cly"
+            },
+            {
+              "place": 4,
+              "athlete": "Morgan Williams",
+              "athlete_id": "87808",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7l/morgan_williams"
+            },
+            {
+              "place": 5,
+              "athlete": "Kathryn Hook",
+              "athlete_id": "130758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7u/kathryn_hook"
+            },
+            {
+              "place": 6,
+              "athlete": "Ellayna May",
+              "athlete_id": "280151",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7p/ellayna_may"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nikita Layson",
+              "athlete_id": "265524",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx87/nikita_layson"
+            },
+            {
+              "place": 2,
+              "athlete": "Mariah Crocker",
+              "athlete_id": "274243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx88/mariah_crocker"
+            },
+            {
+              "place": 3,
+              "athlete": "Dakota Harbour",
+              "athlete_id": "280148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7m/dakota_harbour"
+            },
+            {
+              "place": 4,
+              "athlete": "Josie Swafford",
+              "athlete_id": "280149",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7n/josie_swafford"
+            },
+            {
+              "place": 5,
+              "athlete": "Kaylon Sears",
+              "athlete_id": "280152",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8b/kaylon_sears"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaylie Dimond",
+              "athlete_id": "280143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7g/kaylie_dimond"
+            },
+            {
+              "place": 2,
+              "athlete": "Sierra Lease",
+              "athlete_id": "280144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7h/sierra_lease"
+            },
+            {
+              "place": 3,
+              "athlete": "Mercedes Lott",
+              "athlete_id": "280145",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7i/mercedes_lott"
+            },
+            {
+              "place": 4,
+              "athlete": "Talan Cly",
+              "athlete_id": "280146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7j/talan_cly"
+            },
+            {
+              "place": 5,
+              "athlete": "Rylee Forehand",
+              "athlete_id": "280147",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7k/rylee_forehand"
+            },
+            {
+              "place": 6,
+              "athlete": "Morgan Williams",
+              "athlete_id": "87808",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7l/morgan_williams"
+            },
+            {
+              "place": 7,
+              "athlete": "Dakota Harbour",
+              "athlete_id": "280148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7m/dakota_harbour"
+            },
+            {
+              "place": 8,
+              "athlete": "Josie Swafford",
+              "athlete_id": "280149",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7n/josie_swafford"
+            },
+            {
+              "place": 9,
+              "athlete": "Viola O'connor",
+              "athlete_id": "280150",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7o/viola_oconnor"
+            },
+            {
+              "place": 10,
+              "athlete": "Ellayna May",
+              "athlete_id": "280151",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7p/ellayna_may"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nikita Layson",
+              "athlete_id": "265524",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx87/nikita_layson"
+            },
+            {
+              "place": 2,
+              "athlete": "Trina Bohlender",
+              "athlete_id": "74677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx85/trina_bohlender"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trina Bohlender",
+              "athlete_id": "74677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx85/trina_bohlender"
+            },
+            {
+              "place": 2,
+              "athlete": "Viola O'connor",
+              "athlete_id": "280150",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7o/viola_oconnor"
+            },
+            {
+              "place": 3,
+              "athlete": "Ellayna May",
+              "athlete_id": "280151",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7p/ellayna_may"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trina Bohlender",
+              "athlete_id": "74677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx85/trina_bohlender"
+            },
+            {
+              "place": 2,
+              "athlete": "Viola O'connor",
+              "athlete_id": "280150",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7o/viola_oconnor"
+            },
+            {
+              "place": 3,
+              "athlete": "Ellayna May",
+              "athlete_id": "280151",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7p/ellayna_may"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ellayna May",
+              "athlete_id": "280151",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7p/ellayna_may"
+            },
+            {
+              "place": 2,
+              "athlete": "Sueanna Henderson",
+              "athlete_id": "213921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8m/sueanna_henderson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sierra Lease",
+              "athlete_id": "280144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7h/sierra_lease"
+            },
+            {
+              "place": 2,
+              "athlete": "Rylee Forehand",
+              "athlete_id": "280147",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7k/rylee_forehand"
+            },
+            {
+              "place": 3,
+              "athlete": "Trina Bohlender",
+              "athlete_id": "74677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx85/trina_bohlender"
+            },
+            {
+              "place": 4,
+              "athlete": "Viola O'connor",
+              "athlete_id": "280150",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7o/viola_oconnor"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaylie Dimond",
+              "athlete_id": "280143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7g/kaylie_dimond"
+            },
+            {
+              "place": 2,
+              "athlete": "Mercedes Lott",
+              "athlete_id": "280145",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7i/mercedes_lott"
+            },
+            {
+              "place": 3,
+              "athlete": "Talan Cly",
+              "athlete_id": "280146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7j/talan_cly"
+            },
+            {
+              "place": 4,
+              "athlete": "Morgan Williams",
+              "athlete_id": "87808",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7l/morgan_williams"
+            },
+            {
+              "place": 5,
+              "athlete": "Kathryn Hook",
+              "athlete_id": "130758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7u/kathryn_hook"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nikita Layson",
+              "athlete_id": "265524",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx87/nikita_layson"
+            },
+            {
+              "place": 2,
+              "athlete": "Mariah Crocker",
+              "athlete_id": "274243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx88/mariah_crocker"
+            },
+            {
+              "place": 3,
+              "athlete": "Dakota Harbour",
+              "athlete_id": "280148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7m/dakota_harbour"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Talan Cly",
+              "athlete_id": "280146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7j/talan_cly"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rylee Forehand",
+              "athlete_id": "280147",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx7k/rylee_forehand"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Justin Wesselhoft",
+              "athlete_id": "45633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5x/justin_wesselhoft"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gavin Sharpe",
+              "athlete_id": "226582",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5z/gavin_sharpe"
+            },
+            {
+              "place": 2,
+              "athlete": "Peyton Blalock",
+              "athlete_id": "280138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6g/peyton_blalock"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Steven Smith",
+              "athlete_id": "68334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6c/steven_smith"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jase Ellsworth",
+              "athlete_id": "280135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx61/jase_ellsworth"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Watkins",
+              "athlete_id": "22577",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx68/michael_watkins"
+            },
+            {
+              "place": 3,
+              "athlete": "Ty Nelson",
+              "athlete_id": "79666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx62/ty_nelson"
+            },
+            {
+              "place": 4,
+              "athlete": "Bryce Anderegg",
+              "athlete_id": "280137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx66/bryce_anderegg"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jase Ellsworth",
+              "athlete_id": "280135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx61/jase_ellsworth"
+            },
+            {
+              "place": 2,
+              "athlete": "Aj Higdon",
+              "athlete_id": "280136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx64/aj_higdon"
+            },
+            {
+              "place": 3,
+              "athlete": "Ty Nelson",
+              "athlete_id": "79666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx62/ty_nelson"
+            },
+            {
+              "place": 4,
+              "athlete": "Bryce Anderegg",
+              "athlete_id": "280137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx66/bryce_anderegg"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Steven Smith",
+              "athlete_id": "68334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6c/steven_smith"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Willie Hart",
+              "athlete_id": "144741",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6b/willie_hart"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Watkins",
+              "athlete_id": "22577",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx68/michael_watkins"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Linus Wilson",
+              "athlete_id": "254268",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6l/linus_wilson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephen Bashuk",
+              "athlete_id": "194487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6m/stephen_bashuk"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephen Bashuk",
+              "athlete_id": "194487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6m/stephen_bashuk"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Wesselhoft",
+              "athlete_id": "45633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5x/justin_wesselhoft"
+            },
+            {
+              "place": 2,
+              "athlete": "Aron Dimond",
+              "athlete_id": "280132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5d/aron_dimond"
+            },
+            {
+              "place": 3,
+              "athlete": "Gavin Sharpe",
+              "athlete_id": "226582",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5z/gavin_sharpe"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Willie Hart",
+              "athlete_id": "144741",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6b/willie_hart"
+            },
+            {
+              "place": 2,
+              "athlete": "Steven Smith",
+              "athlete_id": "68334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6c/steven_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Aj Higdon",
+              "athlete_id": "280136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx64/aj_higdon"
+            },
+            {
+              "place": 4,
+              "athlete": "Parker Rodriguez",
+              "athlete_id": "247989",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6e/parker_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Connor Thompson",
+              "athlete_id": "39531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5r/connor_thompson"
+            },
+            {
+              "place": 2,
+              "athlete": "Jase Ellsworth",
+              "athlete_id": "280135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx61/jase_ellsworth"
+            },
+            {
+              "place": 3,
+              "athlete": "Ty Nelson",
+              "athlete_id": "79666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx62/ty_nelson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jowa Zamarripa",
+              "athlete_id": "220408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx58/jowa_zamarripa"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aron Dimond",
+              "athlete_id": "280132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5d/aron_dimond"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brant Ramsey",
+              "athlete_id": "280134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5k/brant_ramsey"
+            },
+            {
+              "place": 2,
+              "athlete": "Raymond Bumpers",
+              "athlete_id": "252783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5l/raymond_bumpers"
+            },
+            {
+              "place": 3,
+              "athlete": "Levi Dunsmore",
+              "athlete_id": "257129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5m/levi_dunsmore"
+            },
+            {
+              "place": 4,
+              "athlete": "Jason Marcum",
+              "athlete_id": "208332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5n/jason_marcum"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aron Dimond",
+              "athlete_id": "280132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5d/aron_dimond"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tommy Horn",
+              "athlete_id": "136191",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5q/tommy_horn"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jason Marcum",
+              "athlete_id": "208332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5n/jason_marcum"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josh Stout",
+              "athlete_id": "101067",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5e/josh_stout"
+            },
+            {
+              "place": 2,
+              "athlete": "Logan Auld",
+              "athlete_id": "280133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5i/logan_auld"
+            },
+            {
+              "place": 3,
+              "athlete": "Aron Dimond",
+              "athlete_id": "280132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5d/aron_dimond"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brant Ramsey",
+              "athlete_id": "280134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5k/brant_ramsey"
+            },
+            {
+              "place": 2,
+              "athlete": "Raymond Bumpers",
+              "athlete_id": "252783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5l/raymond_bumpers"
+            },
+            {
+              "place": 3,
+              "athlete": "Tommy Horn",
+              "athlete_id": "136191",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5q/tommy_horn"
+            },
+            {
+              "place": 4,
+              "athlete": "Connor Thompson",
+              "athlete_id": "39531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5r/connor_thompson"
+            },
+            {
+              "place": 5,
+              "athlete": "Levi Dunsmore",
+              "athlete_id": "257129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5m/levi_dunsmore"
+            },
+            {
+              "place": 6,
+              "athlete": "Jason Marcum",
+              "athlete_id": "208332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx5n/jason_marcum"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jowa Zamarripa",
+              "athlete_id": "220408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx58/jowa_zamarripa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amber Hughes",
+              "athlete_id": "220431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6x/amber_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amber Hughes",
+              "athlete_id": "220431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6x/amber_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amber Hughes",
+              "athlete_id": "220431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx6x/amber_hughes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ryann Shannon",
+              "athlete_id": "226593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx74/ryann_shannon"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryann Shannon",
+              "athlete_id": "226593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx74/ryann_shannon"
+            },
+            {
+              "place": 2,
+              "athlete": "Cameron Hilliard",
+              "athlete_id": "280139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx70/cameron_hilliard"
+            },
+            {
+              "place": 3,
+              "athlete": "Monica Vargas",
+              "athlete_id": "21465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx76/monica_vargas"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cameron Hilliard",
+              "athlete_id": "280139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx70/cameron_hilliard"
+            },
+            {
+              "place": 2,
+              "athlete": "Cheyenne Wilson",
+              "athlete_id": "280140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx71/cheyenne_wilson"
+            },
+            {
+              "place": 3,
+              "athlete": "Megan Mondy",
+              "athlete_id": "280141",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx72/megan_mondy"
+            },
+            {
+              "place": 4,
+              "athlete": "Kailee Hughes",
+              "athlete_id": "280142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx73/kailee_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cheyenne Wilson",
+              "athlete_id": "280140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx71/cheyenne_wilson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monica Vargas",
+              "athlete_id": "21465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx76/monica_vargas"
+            },
+            {
+              "place": 2,
+              "athlete": "Kailee Hughes",
+              "athlete_id": "280142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx73/kailee_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Megan Mondy",
+              "athlete_id": "280141",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx72/megan_mondy"
+            },
+            {
+              "place": 2,
+              "athlete": "Kailee Hughes",
+              "athlete_id": "280142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx73/kailee_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryann Shannon",
+              "athlete_id": "226593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx74/ryann_shannon"
+            },
+            {
+              "place": 2,
+              "athlete": "Cameron Hilliard",
+              "athlete_id": "280139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx70/cameron_hilliard"
+            },
+            {
+              "place": 3,
+              "athlete": "Monica Vargas",
+              "athlete_id": "21465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx76/monica_vargas"
+            },
+            {
+              "place": 4,
+              "athlete": "Cheyenne Wilson",
+              "athlete_id": "280140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx71/cheyenne_wilson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Alisha Della Vecchio",
+              "athlete_id": "280153",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8q/alisha_della_vecchio"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alisha Della Vecchio",
+              "athlete_id": "280153",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8q/alisha_della_vecchio"
+            },
+            {
+              "place": 2,
+              "athlete": "Christine White",
+              "athlete_id": "40396",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8v/christine_white"
+            },
+            {
+              "place": 3,
+              "athlete": "Abby Lickteig",
+              "athlete_id": "229994",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8w/abby_lickteig"
+            },
+            {
+              "place": 4,
+              "athlete": "Taylor Hernandez",
+              "athlete_id": "280155",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8s/taylor_hernandez"
+            },
+            {
+              "place": 5,
+              "athlete": "Jodaisha Palmer",
+              "athlete_id": "280156",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8t/jodaisha_palmer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alisha Della Vecchio",
+              "athlete_id": "280153",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8q/alisha_della_vecchio"
+            },
+            {
+              "place": 2,
+              "athlete": "Katie Massey",
+              "athlete_id": "280154",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8r/katie_massey"
+            },
+            {
+              "place": 3,
+              "athlete": "Taylor Hernandez",
+              "athlete_id": "280155",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8s/taylor_hernandez"
+            },
+            {
+              "place": 4,
+              "athlete": "Jodaisha Palmer",
+              "athlete_id": "280156",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8t/jodaisha_palmer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Abby Lickteig",
+              "athlete_id": "229994",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8w/abby_lickteig"
+            },
+            {
+              "place": 2,
+              "athlete": "Jodaisha Palmer",
+              "athlete_id": "280156",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8t/jodaisha_palmer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christine White",
+              "athlete_id": "40396",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8v/christine_white"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alisha Della Vecchio",
+              "athlete_id": "280153",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8q/alisha_della_vecchio"
+            },
+            {
+              "place": 2,
+              "athlete": "Christine White",
+              "athlete_id": "40396",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8v/christine_white"
+            },
+            {
+              "place": 3,
+              "athlete": "Taylor Hernandez",
+              "athlete_id": "280155",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8s/taylor_hernandez"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Massey",
+              "athlete_id": "280154",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8r/katie_massey"
+            },
+            {
+              "place": 2,
+              "athlete": "Abby Lickteig",
+              "athlete_id": "229994",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8w/abby_lickteig"
+            },
+            {
+              "place": 3,
+              "athlete": "Jodaisha Palmer",
+              "athlete_id": "280156",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8t/jodaisha_palmer"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alisha Della Vecchio",
+              "athlete_id": "280153",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bodies/nx8q/alisha_della_vecchio"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

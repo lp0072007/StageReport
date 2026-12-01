@@ -1,0 +1,89 @@
+{
+  "id": "2026/npc_wings_of_strength_ms_international_classic",
+  "name": "NPC Wings of Strength Ms International Classic",
+  "date": "2026-08-22",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_wings_of_strength_ms_international_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner-earned-pro-card",
+          "name": "overall winner & earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Georgianna Rowland",
+              "athlete_id": "288882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wings_of_strength_ms_international_classic/pce5/georgianna_rowland"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Georgianna Rowland",
+              "athlete_id": "288882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wings_of_strength_ms_international_classic/pce5/georgianna_rowland"
+            },
+            {
+              "place": 2,
+              "athlete": "Katia Silva",
+              "athlete_id": "84157",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wings_of_strength_ms_international_classic/pce6/katia_silva"
+            },
+            {
+              "place": 3,
+              "athlete": "Beverly Kennedy Colman",
+              "athlete_id": "288883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wings_of_strength_ms_international_classic/pce7/beverly_kennedy_colman"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (heavyweight)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wings_of_strength_ms_international_classic/pce9/comparisons-women-heavyweight"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Deedee Ontai-Machado",
+              "athlete_id": "110685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wings_of_strength_ms_international_classic/pce3/deedee_ontaimachado"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (middleweight)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wings_of_strength_ms_international_classic/pce8/comparisons-women-middleweight"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carrie Ranisate",
+              "athlete_id": "14945",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wings_of_strength_ms_international_classic/pce4/carrie_ranisate"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

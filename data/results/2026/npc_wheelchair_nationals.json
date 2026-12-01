@@ -1,0 +1,106 @@
+{
+  "id": "2026/npc_wheelchair_nationals",
+  "name": "NPC Wheelchair Nationals",
+  "date": "2026-06-06",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_wheelchair_nationals",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "earned-pro-card",
+          "name": "earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Tyler Dunham",
+              "athlete_id": "231451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wheelchair_nationals/oeog/tyler_dunham"
+            }
+          ]
+        },
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Dunham",
+              "athlete_id": "231451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wheelchair_nationals/oeog/tyler_dunham"
+            },
+            {
+              "place": 2,
+              "athlete": "James Meza",
+              "athlete_id": "256523",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wheelchair_nationals/oeoh/james_meza"
+            },
+            {
+              "place": 3,
+              "athlete": "Malik Shaker",
+              "athlete_id": "283907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wheelchair_nationals/oeoi/malik_shaker"
+            },
+            {
+              "place": 4,
+              "athlete": "Dorian Taylor",
+              "athlete_id": "284202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wheelchair_nationals/oeof/dorian_taylor"
+            },
+            {
+              "place": 5,
+              "athlete": "Jaime Santaclara",
+              "athlete_id": "204431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wheelchair_nationals/oeok/jaime_santaclara"
+            },
+            {
+              "place": 6,
+              "athlete": "Chad Morgan",
+              "athlete_id": "138432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wheelchair_nationals/oeol/chad_morgan"
+            },
+            {
+              "place": 7,
+              "athlete": "Columbus Kennett",
+              "athlete_id": "108131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wheelchair_nationals/oeom/columbus_kennett"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dorian Taylor",
+              "athlete_id": "284202",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wheelchair_nationals/oeof/dorian_taylor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justyne Bennett",
+              "athlete_id": "284203",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wheelchair_nationals/oeon/justyne_bennett"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

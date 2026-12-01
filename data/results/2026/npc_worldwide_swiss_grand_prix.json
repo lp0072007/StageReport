@@ -1,0 +1,1353 @@
+{
+  "id": "2026/npc_worldwide_swiss_grand_prix",
+  "name": "NPC Worldwide Swiss Grand Prix",
+  "date": "2026-08-23",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Emile Agbezouke",
+              "athlete_id": "290633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxs/emile_agbezouke"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emile Agbezouke",
+              "athlete_id": "290633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxs/emile_agbezouke"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Cieplinski",
+              "athlete_id": "290632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxn/michael_cieplinski"
+            },
+            {
+              "place": 2,
+              "athlete": "Milad Huseini",
+              "athlete_id": "290616",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavx/milad_huseini"
+            },
+            {
+              "place": 3,
+              "athlete": "Ramon Ismani",
+              "athlete_id": "251753",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxp/ramon_ismani"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yannick Gross",
+              "athlete_id": "217737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paw9/yannick_gross"
+            },
+            {
+              "place": 2,
+              "athlete": "Janic Muller",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Yves Zwyssig",
+              "athlete_id": "290606",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pave/yves_zwyssig"
+            },
+            {
+              "place": 4,
+              "athlete": "Romain Scaglia-Chabot",
+              "athlete_id": "240514",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxj/romain_scagliachabot"
+            },
+            {
+              "place": 5,
+              "athlete": "Dominik Gessler",
+              "athlete_id": "290631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxk/dominik_gessler"
+            },
+            {
+              "place": 6,
+              "athlete": "Dylan Berger",
+              "athlete_id": "290617",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paw2/dylan_berger"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jonathan Zanchi",
+              "athlete_id": "290626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pax8/jonathan_zanchi"
+            },
+            {
+              "place": 2,
+              "athlete": "Mirco Koning",
+              "athlete_id": "290608",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavg/mirco_koning"
+            },
+            {
+              "place": 3,
+              "athlete": "Alija Kadic",
+              "athlete_id": "290627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxa/alija_kadic"
+            },
+            {
+              "place": 4,
+              "athlete": "Adrian Meier",
+              "athlete_id": "290628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxb/adrian_meier"
+            },
+            {
+              "place": 5,
+              "athlete": "Da Ra Sok Chun",
+              "athlete_id": "239481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavs/da_ra_sok_chun"
+            },
+            {
+              "place": 6,
+              "athlete": "Jean Atmani",
+              "athlete_id": "290629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxd/jean_atmani"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adrian Meier",
+              "athlete_id": "290628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxb/adrian_meier"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andreas Koch",
+              "athlete_id": "264528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paw7/andreas_koch"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alija Kadic",
+              "athlete_id": "290627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxa/alija_kadic"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carlos Emilio Martinez Konig",
+              "athlete_id": "290611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavj/carlos_emilio_martinez_konig"
+            },
+            {
+              "place": 2,
+              "athlete": "Delaja Blaser",
+              "athlete_id": "290614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavm/delaja_blaser"
+            },
+            {
+              "place": 3,
+              "athlete": "Alessio Bochicchio",
+              "athlete_id": "290621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawg/alessio_bochicchio"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carlos Emilio Martinez Konig",
+              "athlete_id": "290611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavj/carlos_emilio_martinez_konig"
+            },
+            {
+              "place": 2,
+              "athlete": "Patrick La Macchia",
+              "athlete_id": "290615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavo/patrick_la_macchia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Leonie Keller",
+              "athlete_id": "239503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawl/leonie_keller"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sophie Kaltenbacher",
+              "athlete_id": "290622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawk/sophie_kaltenbacher"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martina Carlucci",
+              "athlete_id": "264519",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawq/martina_carlucci"
+            },
+            {
+              "place": 2,
+              "athlete": "Joanne Paterno-Ritz",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Friedmann Isabelle",
+              "athlete_id": "222596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paww/friedmann_isabelle"
+            },
+            {
+              "place": 2,
+              "athlete": "Carmen Lombardi",
+              "athlete_id": "219357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauf/carmen_lombardi"
+            },
+            {
+              "place": 3,
+              "athlete": "Isabelle Hirt",
+              "athlete_id": "219358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawu/isabelle_hirt"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leonie Keller",
+              "athlete_id": "239503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawl/leonie_keller"
+            },
+            {
+              "place": 2,
+              "athlete": "Carmen Lombardi",
+              "athlete_id": "219357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauf/carmen_lombardi"
+            },
+            {
+              "place": 3,
+              "athlete": "Sophie Kaltenbacher",
+              "athlete_id": "290622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawk/sophie_kaltenbacher"
+            },
+            {
+              "place": 4,
+              "athlete": "Luzia Reinau",
+              "athlete_id": "219364",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawo/luzia_reinau"
+            },
+            {
+              "place": 5,
+              "athlete": "Myriam Scholer",
+              "athlete_id": "290623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawp/myriam_scholer"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nina Schlup",
+              "athlete_id": "239507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paue/nina_schlup"
+            },
+            {
+              "place": 2,
+              "athlete": "Iphigenie Schwery",
+              "athlete_id": "251746",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawj/iphigenie_schwery"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chelsea Meier",
+              "athlete_id": "239508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paws/chelsea_meier"
+            },
+            {
+              "place": 2,
+              "athlete": "Martina Carlucci",
+              "athlete_id": "264519",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawq/martina_carlucci"
+            },
+            {
+              "place": 3,
+              "athlete": "Isabelle Hirt",
+              "athlete_id": "219358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawu/isabelle_hirt"
+            },
+            {
+              "place": 4,
+              "athlete": "Joanne Paterno-Ritz",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Aline Schindler",
+              "athlete_id": "290638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pay5/aline_schindler"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aline Schindler",
+              "athlete_id": "290638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pay5/aline_schindler"
+            },
+            {
+              "place": 2,
+              "athlete": "Natalia Trgova",
+              "athlete_id": "290639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pay6/natalia_trgova"
+            },
+            {
+              "place": 3,
+              "athlete": "Agnes Pal",
+              "athlete_id": "290640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pay7/agnes_pal"
+            },
+            {
+              "place": 4,
+              "athlete": "Barbara Planzer",
+              "athlete_id": "290641",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pay8/barbara_planzer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Agnes Pal",
+              "athlete_id": "290640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pay7/agnes_pal"
+            },
+            {
+              "place": 2,
+              "athlete": "Veronika Prensilevich",
+              "athlete_id": "219336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paya/veronika_prensilevich"
+            },
+            {
+              "place": 3,
+              "athlete": "Tamara Esposito",
+              "athlete_id": "251759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/payb/tamara_esposito"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Barbara Planzer",
+              "athlete_id": "290641",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pay8/barbara_planzer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carla Cristina Pereira",
+              "athlete_id": "290643",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/payr/carla_cristina_pereira"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aline Schindler",
+              "athlete_id": "290638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pay5/aline_schindler"
+            },
+            {
+              "place": 2,
+              "athlete": "Anais Nicoulaz",
+              "athlete_id": "251757",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/payk/anais_nicoulaz"
+            },
+            {
+              "place": 3,
+              "athlete": "Katarina Langhart",
+              "athlete_id": "239491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/payl/katarina_langhart"
+            },
+            {
+              "place": 4,
+              "athlete": "Angela Cudde",
+              "athlete_id": "226254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paym/angela_cudde"
+            },
+            {
+              "place": 5,
+              "athlete": "Patricia Daiana Boia",
+              "athlete_id": "286390",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/payn/patricia_daiana_boia"
+            },
+            {
+              "place": 6,
+              "athlete": "Tamara Esposito",
+              "athlete_id": "251759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/payb/tamara_esposito"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marta Gavazzoni",
+              "athlete_id": "233549",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/payc/marta_gavazzoni"
+            },
+            {
+              "place": 2,
+              "athlete": "Natalia Trgova",
+              "athlete_id": "290639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pay6/natalia_trgova"
+            },
+            {
+              "place": 3,
+              "athlete": "Agnes Pal",
+              "athlete_id": "290640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pay7/agnes_pal"
+            },
+            {
+              "place": 4,
+              "athlete": "Virginia Konig",
+              "athlete_id": "290642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/payf/virginia_konig"
+            },
+            {
+              "place": 5,
+              "athlete": "Barbara Planzer",
+              "athlete_id": "290641",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pay8/barbara_planzer"
+            },
+            {
+              "place": 6,
+              "athlete": "Amandine Delalay",
+              "athlete_id": "189968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/payh/amandine_delalay"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veronika Prensilevich",
+              "athlete_id": "219336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paya/veronika_prensilevich"
+            },
+            {
+              "place": 2,
+              "athlete": "Ksenia Zyablova",
+              "athlete_id": "239496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/payq/ksenia_zyablova"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Attila Kiss",
+              "athlete_id": "219308",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paul/attila_kiss"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacques Hermann Okie",
+              "athlete_id": "290595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paui/jacques_hermann_okie"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephane Queloz",
+              "athlete_id": "290596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauj/stephane_queloz"
+            },
+            {
+              "place": 3,
+              "athlete": "Theo Salamanca",
+              "athlete_id": "290597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauk/theo_salamanca"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Attila Kiss",
+              "athlete_id": "219308",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paul/attila_kiss"
+            },
+            {
+              "place": 2,
+              "athlete": "Mohamed Fathi",
+              "athlete_id": "290600",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauz/mohamed_fathi"
+            },
+            {
+              "place": 3,
+              "athlete": "Frederic Morino",
+              "athlete_id": "189917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pav0/frederic_morino"
+            },
+            {
+              "place": 4,
+              "athlete": "Majed Rickenbach",
+              "athlete_id": "290601",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pav1/majed_rickenbach"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Attila Kiss",
+              "athlete_id": "219308",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paul/attila_kiss"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacques Hermann Okie",
+              "athlete_id": "290595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paui/jacques_hermann_okie"
+            },
+            {
+              "place": 3,
+              "athlete": "Ricchiuto Carlo",
+              "athlete_id": "290598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paun/ricchiuto_carlo"
+            },
+            {
+              "place": 4,
+              "athlete": "Andreas Kranzler",
+              "athlete_id": "290599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauo/andreas_kranzler"
+            },
+            {
+              "place": 5,
+              "athlete": "Salvatore Punturello",
+              "athlete_id": "189914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paup/salvatore_punturello"
+            },
+            {
+              "place": 6,
+              "athlete": "Monney Herve",
+              "athlete_id": "264488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauq/monney_herve"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Akhtar Moradi",
+              "athlete_id": "290602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pav5/akhtar_moradi"
+            },
+            {
+              "place": 2,
+              "athlete": "Thomas Huguenot",
+              "athlete_id": "290603",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pav6/thomas_huguenot"
+            },
+            {
+              "place": 3,
+              "athlete": "Frederic Morino",
+              "athlete_id": "189917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pav0/frederic_morino"
+            },
+            {
+              "place": 4,
+              "athlete": "Monney Herve",
+              "athlete_id": "264488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauq/monney_herve"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Attila Kiss",
+              "athlete_id": "219308",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paul/attila_kiss"
+            },
+            {
+              "place": 2,
+              "athlete": "Patrick Theiler",
+              "athlete_id": "203460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pav3/patrick_theiler"
+            },
+            {
+              "place": 3,
+              "athlete": "Mohamed Fathi",
+              "athlete_id": "290600",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauz/mohamed_fathi"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricchiuto Carlo",
+              "athlete_id": "290598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paun/ricchiuto_carlo"
+            },
+            {
+              "place": 2,
+              "athlete": "Sandro Wittwer",
+              "athlete_id": "203027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paus/sandro_wittwer"
+            },
+            {
+              "place": 3,
+              "athlete": "Stephane Queloz",
+              "athlete_id": "290596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauj/stephane_queloz"
+            },
+            {
+              "place": 4,
+              "athlete": "Andreas Kranzler",
+              "athlete_id": "290599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauo/andreas_kranzler"
+            },
+            {
+              "place": 5,
+              "athlete": "Theo Salamanca",
+              "athlete_id": "290597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauk/theo_salamanca"
+            },
+            {
+              "place": 6,
+              "athlete": "Cedric Clivaz",
+              "athlete_id": "169863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauw/cedric_clivaz"
+            },
+            {
+              "place": 7,
+              "athlete": "Salvatore Punturello",
+              "athlete_id": "189914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paup/salvatore_punturello"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Philipp Gehringer",
+              "athlete_id": "219328",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pav9/philipp_gehringer"
+            },
+            {
+              "place": 2,
+              "athlete": "Christian Silva Ramos",
+              "athlete_id": "205565",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pava/christian_silva_ramos"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaid Baghded",
+              "athlete_id": "290604",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavb/kaid_baghded"
+            },
+            {
+              "place": 4,
+              "athlete": "Kevin Hostetter",
+              "athlete_id": "165341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavc/kevin_hostetter"
+            },
+            {
+              "place": 5,
+              "athlete": "Benjamin Dudli",
+              "athlete_id": "290605",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavd/benjamin_dudli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Yannick Gross",
+              "athlete_id": "217737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paw9/yannick_gross"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yves Zwyssig",
+              "athlete_id": "290606",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pave/yves_zwyssig"
+            },
+            {
+              "place": 2,
+              "athlete": "Sheron Gaschen",
+              "athlete_id": "290607",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavf/sheron_gaschen"
+            },
+            {
+              "place": 3,
+              "athlete": "Mirco Koning",
+              "athlete_id": "290608",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavg/mirco_koning"
+            },
+            {
+              "place": 4,
+              "athlete": "Donat Ademi",
+              "athlete_id": "290609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavh/donat_ademi"
+            },
+            {
+              "place": 5,
+              "athlete": "Gregory Egli",
+              "athlete_id": "290610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavi/gregory_egli"
+            },
+            {
+              "place": 6,
+              "athlete": "Carlos Emilio Martinez Konig",
+              "athlete_id": "290611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavj/carlos_emilio_martinez_konig"
+            },
+            {
+              "place": 7,
+              "athlete": "Yasha Akar",
+              "athlete_id": "290612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavk/yasha_akar"
+            },
+            {
+              "place": 8,
+              "athlete": "Ozcan Kabalay",
+              "athlete_id": "290613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavl/ozcan_kabalay"
+            },
+            {
+              "place": 9,
+              "athlete": "Delaja Blaser",
+              "athlete_id": "290614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavm/delaja_blaser"
+            },
+            {
+              "place": 10,
+              "athlete": "Frederic Morino",
+              "athlete_id": "189917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pav0/frederic_morino"
+            },
+            {
+              "place": 11,
+              "athlete": "Patrick La Macchia",
+              "athlete_id": "290615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavo/patrick_la_macchia"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Giancarlo De Nisco",
+              "athlete_id": "239478",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawf/giancarlo_de_nisco"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andreas Koch",
+              "athlete_id": "264528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paw7/andreas_koch"
+            },
+            {
+              "place": 2,
+              "athlete": "Ozcan Kabalay",
+              "athlete_id": "290613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavl/ozcan_kabalay"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Damiano De Santis",
+              "athlete_id": "226224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavp/damiano_de_santis"
+            },
+            {
+              "place": 2,
+              "athlete": "Gregory Egli",
+              "athlete_id": "290610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavi/gregory_egli"
+            },
+            {
+              "place": 3,
+              "athlete": "Carlos Emilio Martinez Konig",
+              "athlete_id": "290611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavj/carlos_emilio_martinez_konig"
+            },
+            {
+              "place": 4,
+              "athlete": "Da Ra Sok Chun",
+              "athlete_id": "239481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavs/da_ra_sok_chun"
+            },
+            {
+              "place": 5,
+              "athlete": "Frederic Morino",
+              "athlete_id": "189917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pav0/frederic_morino"
+            },
+            {
+              "place": 6,
+              "athlete": "Patrick La Macchia",
+              "athlete_id": "290615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavo/patrick_la_macchia"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yannick Gross",
+              "athlete_id": "217737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paw9/yannick_gross"
+            },
+            {
+              "place": 2,
+              "athlete": "Philipp Niederegger",
+              "athlete_id": "290618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawa/philipp_niederegger"
+            },
+            {
+              "place": 3,
+              "athlete": "Mirco Koning",
+              "athlete_id": "290608",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavg/mirco_koning"
+            },
+            {
+              "place": 4,
+              "athlete": "Loic Benois",
+              "athlete_id": "290619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawc/loic_benois"
+            },
+            {
+              "place": 5,
+              "athlete": "Andrin Schuppisser",
+              "athlete_id": "290620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawd/andrin_schuppisser"
+            },
+            {
+              "place": 6,
+              "athlete": "Yannick Domedi",
+              "athlete_id": "189940",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawe/yannick_domedi"
+            },
+            {
+              "place": 7,
+              "athlete": "Giancarlo De Nisco",
+              "athlete_id": "239478",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawf/giancarlo_de_nisco"
+            },
+            {
+              "place": 8,
+              "athlete": "Alessio Bochicchio",
+              "athlete_id": "290621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawg/alessio_bochicchio"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yves Zwyssig",
+              "athlete_id": "290606",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pave/yves_zwyssig"
+            },
+            {
+              "place": 2,
+              "athlete": "Jon Arian Shkreli",
+              "athlete_id": "251734",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavw/jon_arian_shkreli"
+            },
+            {
+              "place": 3,
+              "athlete": "Milad Huseini",
+              "athlete_id": "290616",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavx/milad_huseini"
+            },
+            {
+              "place": 4,
+              "athlete": "Brian Ronchi",
+              "athlete_id": "110959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavy/brian_ronchi"
+            },
+            {
+              "place": 5,
+              "athlete": "Donat Ademi",
+              "athlete_id": "290609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavh/donat_ademi"
+            },
+            {
+              "place": 6,
+              "athlete": "Ozcan Kabalay",
+              "athlete_id": "290613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavl/ozcan_kabalay"
+            },
+            {
+              "place": 7,
+              "athlete": "Yasha Akar",
+              "athlete_id": "290612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavk/yasha_akar"
+            },
+            {
+              "place": 8,
+              "athlete": "Dylan Berger",
+              "athlete_id": "290617",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paw2/dylan_berger"
+            },
+            {
+              "place": 9,
+              "athlete": "Delaja Blaser",
+              "athlete_id": "290614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavm/delaja_blaser"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bence Papp",
+              "athlete_id": "190525",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paw4/bence_papp"
+            },
+            {
+              "place": 2,
+              "athlete": "Sheron Gaschen",
+              "athlete_id": "290607",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pavf/sheron_gaschen"
+            },
+            {
+              "place": 3,
+              "athlete": "Christian Gmeiner",
+              "athlete_id": "264514",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paw6/christian_gmeiner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Annika Schelkshorn",
+              "athlete_id": "290594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paud/annika_schelkshorn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nina Schlup",
+              "athlete_id": "239507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paue/nina_schlup"
+            },
+            {
+              "place": 2,
+              "athlete": "Carmen Lombardi",
+              "athlete_id": "219357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauf/carmen_lombardi"
+            },
+            {
+              "place": 3,
+              "athlete": "Annika Schelkshorn",
+              "athlete_id": "290594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paud/annika_schelkshorn"
+            },
+            {
+              "place": 4,
+              "athlete": "Valeria D'amico",
+              "athlete_id": "222125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pauh/valeria_damico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Coto Claudette",
+              "athlete_id": "290624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawz/coto_claudette"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pascale Bischofberger",
+              "athlete_id": "264526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pax0/pascale_bischofberger"
+            },
+            {
+              "place": 2,
+              "athlete": "Pavini Vaghela",
+              "athlete_id": "290625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pax1/pavini_vaghela"
+            },
+            {
+              "place": 3,
+              "athlete": "Coto Claudette",
+              "athlete_id": "290624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pawz/coto_claudette"
+            },
+            {
+              "place": 4,
+              "athlete": "Kitti Egri",
+              "athlete_id": "189954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pax3/kitti_egri"
+            },
+            {
+              "place": 5,
+              "athlete": "Jami Ventura",
+              "athlete_id": "264546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pax4/jami_ventura"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jacqueline Stiefken",
+              "athlete_id": "278415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxu/jacqueline_stiefken"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stefania Keller",
+              "athlete_id": "290634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxt/stefania_keller"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacqueline Stiefken",
+              "athlete_id": "278415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxu/jacqueline_stiefken"
+            },
+            {
+              "place": 2,
+              "athlete": "Azita Dastan",
+              "athlete_id": "290635",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxv/azita_dastan"
+            },
+            {
+              "place": 3,
+              "athlete": "Rossella Spiess",
+              "athlete_id": "239497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxw/rossella_spiess"
+            },
+            {
+              "place": 4,
+              "athlete": "Karin Kostolna",
+              "athlete_id": "290636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxx/karin_kostolna"
+            },
+            {
+              "place": 5,
+              "athlete": "Stefania Keller",
+              "athlete_id": "290634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxt/stefania_keller"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anar Munhjin",
+              "athlete_id": "290637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pay4/anar_munhjin"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacqueline Stiefken",
+              "athlete_id": "278415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxu/jacqueline_stiefken"
+            },
+            {
+              "place": 2,
+              "athlete": "Azita Dastan",
+              "athlete_id": "290635",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxv/azita_dastan"
+            },
+            {
+              "place": 3,
+              "athlete": "Oceane Luisier",
+              "athlete_id": "219346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/pay3/oceane_luisier"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rossella Spiess",
+              "athlete_id": "239497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxw/rossella_spiess"
+            },
+            {
+              "place": 2,
+              "athlete": "Stefania Keller",
+              "athlete_id": "290634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_swiss_grand_prix/paxt/stefania_keller"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

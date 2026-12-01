@@ -1,0 +1,1827 @@
+{
+  "id": "2026/npc_junior_usa",
+  "name": "NPC Junior USA",
+  "date": "2026-05-30",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Rod Harris",
+              "athlete_id": "99864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92n/rod_harris"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Derek Cundiff",
+              "athlete_id": "168758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92p/derek_cundiff"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rod Harris",
+              "athlete_id": "99864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92n/rod_harris"
+            },
+            {
+              "place": 2,
+              "athlete": "Manuel Del Valle",
+              "athlete_id": "252602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92o/manuel_del_valle"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (light heavyweight)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o96i/comparisons-men-light-heavyweight"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luc Bongiovanni",
+              "athlete_id": "281903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92l/luc_bongiovanni"
+            },
+            {
+              "place": 2,
+              "athlete": "Barry Elliott",
+              "athlete_id": "160799",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92m/barry_elliott"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (middleweight)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o96h/comparisons-men-middleweight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner-earned-pro-card",
+          "name": "overall winner & earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Chelsey Biggs",
+              "athlete_id": "240254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8v3/chelsey_biggs"
+            }
+          ]
+        },
+        {
+          "slug": "earned-pro-card",
+          "name": "earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Carmen Grange",
+              "athlete_id": "46804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8v5/carmen_grange"
+            },
+            {
+              "place": null,
+              "athlete": "Genesis Castillo",
+              "athlete_id": "200821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8ux/genesis_castillo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Genesis Castillo",
+              "athlete_id": "200821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8ux/genesis_castillo"
+            },
+            {
+              "place": 2,
+              "athlete": "Lacey Dauphine",
+              "athlete_id": "99723",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8uy/lacey_dauphine"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class b)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xx/comparisons-figure-class-b"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Harley Landers",
+              "athlete_id": "258176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8uz/harley_landers"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandy Cyterski",
+              "athlete_id": "170971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8v0/brandy_cyterski"
+            },
+            {
+              "place": 3,
+              "athlete": "Christina Moore",
+              "athlete_id": "24276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8v1/christina_moore"
+            },
+            {
+              "place": 4,
+              "athlete": "Roberta Gomes Zanon",
+              "athlete_id": "280081",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8v2/roberta_gomes_zanon"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class c)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xy/comparisons-figure-class-c"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rachel Cummins",
+              "athlete_id": "209638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8ut/rachel_cummins"
+            },
+            {
+              "place": 2,
+              "athlete": "Kayla Decker",
+              "athlete_id": "218667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8uu/kayla_decker"
+            },
+            {
+              "place": 3,
+              "athlete": "Alana Morris",
+              "athlete_id": "224520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8up/alana_morris"
+            },
+            {
+              "place": 4,
+              "athlete": "Destiny Kulka",
+              "athlete_id": "230499",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8uw/destiny_kulka"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class d)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xz/comparisons-figure-class-d"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chelsey Biggs",
+              "athlete_id": "240254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8v3/chelsey_biggs"
+            },
+            {
+              "place": 2,
+              "athlete": "Jenna Brown",
+              "athlete_id": "263395",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8v4/jenna_brown"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class e)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8y0/comparisons-figure-class-e"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carmen Grange",
+              "athlete_id": "46804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8v5/carmen_grange"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner-earned-pro-card",
+          "name": "overall winner & earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Trillium Gobellan",
+              "athlete_id": "281830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wg/trillium_gobellan"
+            }
+          ]
+        },
+        {
+          "slug": "earned-pro-card",
+          "name": "earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Daria Cline",
+              "athlete_id": "250775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vo/daria_cline"
+            },
+            {
+              "place": null,
+              "athlete": "Julie Pattison",
+              "athlete_id": "176207",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wb/julie_pattison"
+            },
+            {
+              "place": null,
+              "athlete": "Shelbie Corey",
+              "athlete_id": "220889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vi/shelbie_corey"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shelbie Corey",
+              "athlete_id": "220889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vi/shelbie_corey"
+            },
+            {
+              "place": 2,
+              "athlete": "Paige Reigle",
+              "athlete_id": "170975",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vj/paige_reigle"
+            },
+            {
+              "place": 3,
+              "athlete": "Gina Sturiano",
+              "athlete_id": "262612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vk/gina_sturiano"
+            },
+            {
+              "place": 4,
+              "athlete": "Kristel Cohen",
+              "athlete_id": "75372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vl/kristel_cohen"
+            },
+            {
+              "place": 5,
+              "athlete": "Hailey Harding",
+              "athlete_id": "227116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vm/hailey_harding"
+            },
+            {
+              "place": 6,
+              "athlete": "Leticia Elizondo",
+              "athlete_id": "281962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vn/leticia_elizondo"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class b)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8y3/comparisons-bikini-class-b"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daria Cline",
+              "athlete_id": "250775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vo/daria_cline"
+            },
+            {
+              "place": 2,
+              "athlete": "Ihona Beys",
+              "athlete_id": "233353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vp/ihona_beys"
+            },
+            {
+              "place": 3,
+              "athlete": "Nicole Lent",
+              "athlete_id": "222868",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vq/nicole_lent"
+            },
+            {
+              "place": 4,
+              "athlete": "Gabriela Beltran",
+              "athlete_id": "148134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vr/gabriela_beltran"
+            },
+            {
+              "place": 5,
+              "athlete": "Christal Dykes",
+              "athlete_id": "274326",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vs/christal_dykes"
+            },
+            {
+              "place": 6,
+              "athlete": "Kelsey Callahan",
+              "athlete_id": "253816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vt/kelsey_callahan"
+            },
+            {
+              "place": 7,
+              "athlete": "Rachel Allen",
+              "athlete_id": "187301",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vu/rachel_allen"
+            },
+            {
+              "place": 8,
+              "athlete": "Maddie Murray",
+              "athlete_id": "261650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vv/maddie_murray"
+            },
+            {
+              "place": 9,
+              "athlete": "Rachel Clark",
+              "athlete_id": "106976",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vw/rachel_clark"
+            },
+            {
+              "place": 10,
+              "athlete": "Samantha Lake",
+              "athlete_id": "74620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vx/samantha_lake"
+            },
+            {
+              "place": 11,
+              "athlete": "Kateryna Tkachenko",
+              "athlete_id": "27974",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vy/kateryna_tkachenko"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class c)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8y4/comparisons-bikini-class-c"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sofi Curkovic",
+              "athlete_id": "175250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vz/sofi_curkovic"
+            },
+            {
+              "place": 2,
+              "athlete": "Hailey Dragon",
+              "athlete_id": "174341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8w0/hailey_dragon"
+            },
+            {
+              "place": 3,
+              "athlete": "Heather Bertolero",
+              "athlete_id": "210309",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8w1/heather_bertolero"
+            },
+            {
+              "place": 4,
+              "athlete": "Alex Brown",
+              "athlete_id": "282959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8w2/alex_brown"
+            },
+            {
+              "place": 5,
+              "athlete": "Justina Conti",
+              "athlete_id": "252871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8w3/justina_conti"
+            },
+            {
+              "place": 6,
+              "athlete": "Nikki Fort",
+              "athlete_id": "277925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8w4/nikki_fort"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class d)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8y5/comparisons-bikini-class-d"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaylia Rhodes",
+              "athlete_id": "86121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8w5/kaylia_rhodes"
+            },
+            {
+              "place": 2,
+              "athlete": "Mallory Dougoud",
+              "athlete_id": "111306",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8w6/mallory_dougoud"
+            },
+            {
+              "place": 3,
+              "athlete": "Faith Patterson",
+              "athlete_id": "282952",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8w7/faith_patterson"
+            },
+            {
+              "place": 4,
+              "athlete": "Stephanie Doherty",
+              "athlete_id": "217334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8w8/stephanie_doherty"
+            },
+            {
+              "place": 5,
+              "athlete": "Hannah Ritter",
+              "athlete_id": "258618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8w9/hannah_ritter"
+            },
+            {
+              "place": 6,
+              "athlete": "Marissa Knoop",
+              "athlete_id": "217349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wa/marissa_knoop"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class e)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8y6/comparisons-bikini-class-e"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julie Pattison",
+              "athlete_id": "176207",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wb/julie_pattison"
+            },
+            {
+              "place": 2,
+              "athlete": "Courtney Ahdoot",
+              "athlete_id": "216346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wc/courtney_ahdoot"
+            },
+            {
+              "place": 3,
+              "athlete": "Jo Oakes",
+              "athlete_id": "280969",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wd/jo_oakes"
+            },
+            {
+              "place": 4,
+              "athlete": "Aimee Whalen",
+              "athlete_id": "248122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8we/aimee_whalen"
+            },
+            {
+              "place": 5,
+              "athlete": "Reanna Pinheiro",
+              "athlete_id": "281162",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wf/reanna_pinheiro"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class f)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8y7/comparisons-bikini-class-f"
+            }
+          ]
+        },
+        {
+          "slug": "class-g",
+          "name": "class g",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trillium Gobellan",
+              "athlete_id": "281830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wg/trillium_gobellan"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandy Prince",
+              "athlete_id": "194122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wh/brandy_prince"
+            },
+            {
+              "place": 3,
+              "athlete": "Kassandra Boucher",
+              "athlete_id": "282912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wi/kassandra_boucher"
+            },
+            {
+              "place": 4,
+              "athlete": "Katelynn Mejia",
+              "athlete_id": "214353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wj/katelynn_mejia"
+            },
+            {
+              "place": 5,
+              "athlete": "Nadia Chiaramonte",
+              "athlete_id": "76890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wk/nadia_chiaramonte"
+            },
+            {
+              "place": 6,
+              "athlete": "Sophia Milligan",
+              "athlete_id": "278336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wl/sophia_milligan"
+            },
+            {
+              "place": 7,
+              "athlete": "Jackie Gerovac",
+              "athlete_id": "278499",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wm/jackie_gerovac"
+            },
+            {
+              "place": 8,
+              "athlete": "Amanda Hutchinson",
+              "athlete_id": "80567",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wn/amanda_hutchinson"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class g)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8y8/comparisons-bikini-class-g"
+            }
+          ]
+        },
+        {
+          "slug": "class-h",
+          "name": "class h",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Morgan Cuellar",
+              "athlete_id": "230469",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wo/morgan_cuellar"
+            },
+            {
+              "place": 2,
+              "athlete": "Jocelyn Dansey",
+              "athlete_id": "178351",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wp/jocelyn_dansey"
+            },
+            {
+              "place": 3,
+              "athlete": "Melanie Corum",
+              "athlete_id": "263599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wq/melanie_corum"
+            },
+            {
+              "place": 4,
+              "athlete": "Elaine Lapidus",
+              "athlete_id": "153765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wr/elaine_lapidus"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class h)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8y9/comparisons-bikini-class-h"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner-earned-pro-card",
+          "name": "overall winner & earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Mohammad Samardzic",
+              "athlete_id": "128322",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o945/mohammad_samardzic"
+            }
+          ]
+        },
+        {
+          "slug": "earned-pro-card",
+          "name": "earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Justin Kitchen",
+              "athlete_id": "226758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o94g/justin_kitchen"
+            },
+            {
+              "place": null,
+              "athlete": "Miles Pines",
+              "athlete_id": "225406",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93t/miles_pines"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Miles Pines",
+              "athlete_id": "225406",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93t/miles_pines"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessie Flowers",
+              "athlete_id": "123790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93u/jessie_flowers"
+            },
+            {
+              "place": 3,
+              "athlete": "Marcos Licarly",
+              "athlete_id": "282965",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93v/marcos_licarly"
+            },
+            {
+              "place": 4,
+              "athlete": "Anthony Limcuando",
+              "athlete_id": "47077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93w/anthony_limcuando"
+            },
+            {
+              "place": 5,
+              "athlete": "Justin Greene",
+              "athlete_id": "218659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93x/justin_greene"
+            },
+            {
+              "place": 6,
+              "athlete": "Sayed Hashim Mosavi",
+              "athlete_id": "280510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93y/sayed_hashim_mosavi"
+            },
+            {
+              "place": 7,
+              "athlete": "Luc Bongiovanni",
+              "athlete_id": "281903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92l/luc_bongiovanni"
+            },
+            {
+              "place": 8,
+              "athlete": "Joseph Huertas",
+              "athlete_id": "170954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92v/joseph_huertas"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class a)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o96n/comparisons-mphysique-class-a"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Carver",
+              "athlete_id": "189477",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o941/david_carver"
+            },
+            {
+              "place": 2,
+              "athlete": "Chris Guzman",
+              "athlete_id": "51229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o942/chris_guzman"
+            },
+            {
+              "place": 3,
+              "athlete": "Tony Hodge",
+              "athlete_id": "156471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o943/tony_hodge"
+            },
+            {
+              "place": 4,
+              "athlete": "Pierce Steinruck",
+              "athlete_id": "93413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o944/pierce_steinruck"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class b)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o96o/comparisons-mphysique-class-b"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mohammad Samardzic",
+              "athlete_id": "128322",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o945/mohammad_samardzic"
+            },
+            {
+              "place": 2,
+              "athlete": "Lucas Martini",
+              "athlete_id": "71927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o946/lucas_martini"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class c)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o96p/comparisons-mphysique-class-c"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cole Sweetser",
+              "athlete_id": "136468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o947/cole_sweetser"
+            },
+            {
+              "place": 2,
+              "athlete": "Brett Brown",
+              "athlete_id": "101528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o948/brett_brown"
+            },
+            {
+              "place": 3,
+              "athlete": "Darran Moore",
+              "athlete_id": "118507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o949/darran_moore"
+            },
+            {
+              "place": 4,
+              "athlete": "Jason Johnson",
+              "athlete_id": "12104",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o94a/jason_johnson"
+            },
+            {
+              "place": 5,
+              "athlete": "Zack Stewart",
+              "athlete_id": "117647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o94b/zack_stewart"
+            },
+            {
+              "place": 6,
+              "athlete": "Anthony Delacruz",
+              "athlete_id": "103427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o94c/anthony_delacruz"
+            },
+            {
+              "place": 7,
+              "athlete": "David Romanski",
+              "athlete_id": "282966",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o94d/david_romanski"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class d)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o96r/comparisons-mphysique-class-d"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeffrey Ijor-Woodworth",
+              "athlete_id": "170395",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o94e/jeffrey_ijorwoodworth"
+            },
+            {
+              "place": 2,
+              "athlete": "Shawn Board",
+              "athlete_id": "81675",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o94f/shawn_board"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class e)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o96s/comparisons-mphysique-class-e"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Kitchen",
+              "athlete_id": "226758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o94g/justin_kitchen"
+            },
+            {
+              "place": 2,
+              "athlete": "Lincon Perez",
+              "athlete_id": "280032",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o94h/lincon_perez"
+            },
+            {
+              "place": 3,
+              "athlete": "Tremaine Grant",
+              "athlete_id": "230307",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o94i/tremaine_grant"
+            },
+            {
+              "place": 4,
+              "athlete": "Nyja Allen",
+              "athlete_id": "193195",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o94j/nyja_allen"
+            },
+            {
+              "place": 5,
+              "athlete": "Brock Moore",
+              "athlete_id": "188413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o94k/brock_moore"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class f)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o96t/comparisons-mphysique-class-f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner-earned-pro-card",
+          "name": "overall winner & earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jacob Hoekstra",
+              "athlete_id": "123540",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93a/jacob_hoekstra"
+            }
+          ]
+        },
+        {
+          "slug": "earned-pro-card",
+          "name": "earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Cameron Osbourne",
+              "athlete_id": "277390",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93o/cameron_osbourne"
+            },
+            {
+              "place": null,
+              "athlete": "Christian Reyna",
+              "athlete_id": "151072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92q/christian_reyna"
+            },
+            {
+              "place": null,
+              "athlete": "Jeremiah Sayers",
+              "athlete_id": "101717",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92z/jeremiah_sayers"
+            },
+            {
+              "place": null,
+              "athlete": "Josh Jefferson",
+              "athlete_id": "259749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93p/josh_jefferson"
+            },
+            {
+              "place": null,
+              "athlete": "Phillip Barrett",
+              "athlete_id": "89741",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93b/phillip_barrett"
+            },
+            {
+              "place": null,
+              "athlete": "Richard Rondeau",
+              "athlete_id": "183266",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o930/richard_rondeau"
+            },
+            {
+              "place": null,
+              "athlete": "Wesley Dang",
+              "athlete_id": "222355",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92r/wesley_dang"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christian Reyna",
+              "athlete_id": "151072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92q/christian_reyna"
+            },
+            {
+              "place": 2,
+              "athlete": "Wesley Dang",
+              "athlete_id": "222355",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92r/wesley_dang"
+            },
+            {
+              "place": 3,
+              "athlete": "Jacob Bailey",
+              "athlete_id": "196613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92s/jacob_bailey"
+            },
+            {
+              "place": 4,
+              "athlete": "Rod Hughson",
+              "athlete_id": "282962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92t/rod_hughson"
+            },
+            {
+              "place": 5,
+              "athlete": "Rod Harris",
+              "athlete_id": "99864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92n/rod_harris"
+            },
+            {
+              "place": 6,
+              "athlete": "Joseph Huertas",
+              "athlete_id": "170954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92v/joseph_huertas"
+            },
+            {
+              "place": 7,
+              "athlete": "Luc Bongiovanni",
+              "athlete_id": "281903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92l/luc_bongiovanni"
+            },
+            {
+              "place": 8,
+              "athlete": "Jose Martinez",
+              "athlete_id": "4488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92x/jose_martinez"
+            },
+            {
+              "place": 9,
+              "athlete": "Cortez Clinton",
+              "athlete_id": "86998",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92y/cortez_clinton"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class a)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o96j/comparisons-mcphysique-class-a"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeremiah Sayers",
+              "athlete_id": "101717",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92z/jeremiah_sayers"
+            },
+            {
+              "place": 2,
+              "athlete": "Richard Rondeau",
+              "athlete_id": "183266",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o930/richard_rondeau"
+            },
+            {
+              "place": 3,
+              "athlete": "Trey Quarles",
+              "athlete_id": "127605",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o931/trey_quarles"
+            },
+            {
+              "place": 4,
+              "athlete": "Emmanuel Perez",
+              "athlete_id": "141767",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o932/emmanuel_perez"
+            },
+            {
+              "place": 5,
+              "athlete": "Chris Hirata",
+              "athlete_id": "262597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o933/chris_hirata"
+            },
+            {
+              "place": 6,
+              "athlete": "Kyle Meredith",
+              "athlete_id": "67094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o934/kyle_meredith"
+            },
+            {
+              "place": 7,
+              "athlete": "Johnny Kim",
+              "athlete_id": "253081",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o935/johnny_kim"
+            },
+            {
+              "place": 8,
+              "athlete": "Christopher Stlouis",
+              "athlete_id": "282963",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o936/christopher_stlouis"
+            },
+            {
+              "place": 9,
+              "athlete": "Spencer Sherman",
+              "athlete_id": "277690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o937/spencer_sherman"
+            },
+            {
+              "place": 10,
+              "athlete": "Francisco Castaneda",
+              "athlete_id": "259550",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o938/francisco_castaneda"
+            },
+            {
+              "place": 11,
+              "athlete": "Manuel Del Valle",
+              "athlete_id": "252602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o92o/manuel_del_valle"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class b)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o96k/comparisons-mcphysique-class-b"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacob Hoekstra",
+              "athlete_id": "123540",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93a/jacob_hoekstra"
+            },
+            {
+              "place": 2,
+              "athlete": "Phillip Barrett",
+              "athlete_id": "89741",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93b/phillip_barrett"
+            },
+            {
+              "place": 3,
+              "athlete": "Alex Stewart",
+              "athlete_id": "152150",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93c/alex_stewart"
+            },
+            {
+              "place": 4,
+              "athlete": "Andre Haines",
+              "athlete_id": "278307",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93d/andre_haines"
+            },
+            {
+              "place": 5,
+              "athlete": "Wendell Wengerd",
+              "athlete_id": "167692",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93e/wendell_wengerd"
+            },
+            {
+              "place": 6,
+              "athlete": "Collin Abbott",
+              "athlete_id": "221172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93f/collin_abbott"
+            },
+            {
+              "place": 7,
+              "athlete": "German Hernandez",
+              "athlete_id": "272661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93g/german_hernandez"
+            },
+            {
+              "place": 8,
+              "athlete": "Divon Parker",
+              "athlete_id": "222482",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93h/divon_parker"
+            },
+            {
+              "place": 9,
+              "athlete": "Thomas Izzo",
+              "athlete_id": "264237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93i/thomas_izzo"
+            },
+            {
+              "place": 10,
+              "athlete": "Cameron Ward",
+              "athlete_id": "201996",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93j/cameron_ward"
+            },
+            {
+              "place": 11,
+              "athlete": "Max Hines",
+              "athlete_id": "263384",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93k/max_hines"
+            },
+            {
+              "place": 12,
+              "athlete": "Ryan Sullivan",
+              "athlete_id": "34933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93l/ryan_sullivan"
+            },
+            {
+              "place": 13,
+              "athlete": "Michael Bost",
+              "athlete_id": "251853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93m/michael_bost"
+            },
+            {
+              "place": 14,
+              "athlete": "Skyler Dicenso",
+              "athlete_id": "282964",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93n/skyler_dicenso"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class c)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o96l/comparisons-mcphysique-class-c"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cameron Osbourne",
+              "athlete_id": "277390",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93o/cameron_osbourne"
+            },
+            {
+              "place": 2,
+              "athlete": "Josh Jefferson",
+              "athlete_id": "259749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93p/josh_jefferson"
+            },
+            {
+              "place": 3,
+              "athlete": "Elvir Tatarevic",
+              "athlete_id": "258080",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93q/elvir_tatarevic"
+            },
+            {
+              "place": 4,
+              "athlete": "Roger Brodhead",
+              "athlete_id": "238004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93r/roger_brodhead"
+            },
+            {
+              "place": 5,
+              "athlete": "Adrien Moreau",
+              "athlete_id": "154344",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o93s/adrien_moreau"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class d)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o96m/comparisons-mcphysique-class-d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fitness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaylyn Taulton",
+              "athlete_id": "126447",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8um/kaylyn_taulton"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "earned-pro-card",
+          "name": "earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kristy Bigenho",
+              "athlete_id": "168820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8un/kristy_bigenho"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kristy Bigenho",
+              "athlete_id": "168820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8un/kristy_bigenho"
+            },
+            {
+              "place": 2,
+              "athlete": "Laura Fingerle",
+              "athlete_id": "157903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8uo/laura_fingerle"
+            },
+            {
+              "place": 3,
+              "athlete": "Alana Morris",
+              "athlete_id": "224520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8up/alana_morris"
+            },
+            {
+              "place": 4,
+              "athlete": "Justine Bishop",
+              "athlete_id": "159602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8uq/justine_bishop"
+            },
+            {
+              "place": 5,
+              "athlete": "Cynthia Ellsworth",
+              "athlete_id": "282894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8ur/cynthia_ellsworth"
+            },
+            {
+              "place": 6,
+              "athlete": "Brittany Rodriguez",
+              "athlete_id": "280185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8us/brittany_rodriguez"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class a)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xw/comparisons-wphysique-class-a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner-earned-pro-card",
+          "name": "overall winner & earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kaylee Gutierrez",
+              "athlete_id": "180019",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8v6/kaylee_gutierrez"
+            }
+          ]
+        },
+        {
+          "slug": "earned-pro-card",
+          "name": "earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Cassandra Weitze",
+              "athlete_id": "282956",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vc/cassandra_weitze"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaylee Gutierrez",
+              "athlete_id": "180019",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8v6/kaylee_gutierrez"
+            },
+            {
+              "place": 2,
+              "athlete": "Kathrina Cabalu",
+              "athlete_id": "250576",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8v7/kathrina_cabalu"
+            },
+            {
+              "place": 3,
+              "athlete": "Mariah Restivo",
+              "athlete_id": "282906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8v8/mariah_restivo"
+            },
+            {
+              "place": 4,
+              "athlete": "Anya Armbrust",
+              "athlete_id": "268820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8v9/anya_armbrust"
+            },
+            {
+              "place": 5,
+              "athlete": "Bruna Santos",
+              "athlete_id": "184977",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8va/bruna_santos"
+            },
+            {
+              "place": 6,
+              "athlete": "Robin Harper",
+              "athlete_id": "176422",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vb/robin_harper"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class a)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8y1/comparisons-wwellness-class-a"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cassandra Weitze",
+              "athlete_id": "282956",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vc/cassandra_weitze"
+            },
+            {
+              "place": 2,
+              "athlete": "Shenai Johnson",
+              "athlete_id": "77719",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vd/shenai_johnson"
+            },
+            {
+              "place": 3,
+              "athlete": "Ana Melissa Cardenas",
+              "athlete_id": "280661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8ve/ana_melissa_cardenas"
+            },
+            {
+              "place": 4,
+              "athlete": "Alaina Gillogly",
+              "athlete_id": "233643",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vf/alaina_gillogly"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class b)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8y2/comparisons-wwellness-class-b"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bailey Downing",
+              "athlete_id": "282865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vg/bailey_downing"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lina Degay",
+              "athlete_id": "132512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8vh/lina_degay"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner-earned-pro-card",
+          "name": "overall winner & earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Felicia Chang",
+              "athlete_id": "241034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8ws/felicia_chang"
+            }
+          ]
+        },
+        {
+          "slug": "earned-pro-card",
+          "name": "earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Celeste Gillispie",
+              "athlete_id": "146629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xa/celeste_gillispie"
+            },
+            {
+              "place": null,
+              "athlete": "Kayla Hirsch",
+              "athlete_id": "216319",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xn/kayla_hirsch"
+            },
+            {
+              "place": null,
+              "athlete": "Svetlana Fedkina",
+              "athlete_id": "175842",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8x0/svetlana_fedkina"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Felicia Chang",
+              "athlete_id": "241034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8ws/felicia_chang"
+            },
+            {
+              "place": 2,
+              "athlete": "Juliette Pierce",
+              "athlete_id": "215171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wt/juliette_pierce"
+            },
+            {
+              "place": 3,
+              "athlete": "Linsey Star Blackburn",
+              "athlete_id": "275880",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wu/linsey_star_blackburn"
+            },
+            {
+              "place": 4,
+              "athlete": "Caitlin Parvizi",
+              "athlete_id": "253006",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wv/caitlin_parvizi"
+            },
+            {
+              "place": 5,
+              "athlete": "Aubrey Petit",
+              "athlete_id": "257953",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8ww/aubrey_petit"
+            },
+            {
+              "place": 6,
+              "athlete": "Lauren De Guzman",
+              "athlete_id": "204195",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wx/lauren_de_guzman"
+            },
+            {
+              "place": 7,
+              "athlete": "Mallory Rosenstiel",
+              "athlete_id": "136226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wy/mallory_rosenstiel"
+            },
+            {
+              "place": 8,
+              "athlete": "Erin Benson",
+              "athlete_id": "162226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8wz/erin_benson"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class a)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8ya/comparisons-fitmodel-class-a"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Svetlana Fedkina",
+              "athlete_id": "175842",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8x0/svetlana_fedkina"
+            },
+            {
+              "place": 2,
+              "athlete": "Samantha Muredda",
+              "athlete_id": "177255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8x1/samantha_muredda"
+            },
+            {
+              "place": 3,
+              "athlete": "Mikayla Vellenga",
+              "athlete_id": "220686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8x2/mikayla_vellenga"
+            },
+            {
+              "place": 4,
+              "athlete": "Shea Clark",
+              "athlete_id": "255795",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8x3/shea_clark"
+            },
+            {
+              "place": 5,
+              "athlete": "Bruna O'connor",
+              "athlete_id": "197792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8x4/bruna_oconnor"
+            },
+            {
+              "place": 6,
+              "athlete": "Emily Nelson",
+              "athlete_id": "88954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8x5/emily_nelson"
+            },
+            {
+              "place": 7,
+              "athlete": "Huiwen Wang",
+              "athlete_id": "208149",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8x6/huiwen_wang"
+            },
+            {
+              "place": 8,
+              "athlete": "Kimberly Lindsey",
+              "athlete_id": "180551",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8x7/kimberly_lindsey"
+            },
+            {
+              "place": 9,
+              "athlete": "Mckenzie Cobb",
+              "athlete_id": "251210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8x8/mckenzie_cobb"
+            },
+            {
+              "place": 10,
+              "athlete": "Victoria Wright",
+              "athlete_id": "257728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8x9/victoria_wright"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class b)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8yb/comparisons-fitmodel-class-b"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Celeste Gillispie",
+              "athlete_id": "146629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xa/celeste_gillispie"
+            },
+            {
+              "place": 2,
+              "athlete": "Ivy Sherina Henry",
+              "athlete_id": "276675",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xb/ivy_sherina_henry"
+            },
+            {
+              "place": 3,
+              "athlete": "Elizaveta Logacheva",
+              "athlete_id": "192374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xc/elizaveta_logacheva"
+            },
+            {
+              "place": 4,
+              "athlete": "Citlalli Ruiz",
+              "athlete_id": "278481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xd/citlalli_ruiz"
+            },
+            {
+              "place": 5,
+              "athlete": "Claire Kinard",
+              "athlete_id": "278719",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xe/claire_kinard"
+            },
+            {
+              "place": 6,
+              "athlete": "Drew Velasco",
+              "athlete_id": "259476",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xf/drew_velasco"
+            },
+            {
+              "place": 7,
+              "athlete": "Shayla Hunt",
+              "athlete_id": "147643",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xg/shayla_hunt"
+            },
+            {
+              "place": 8,
+              "athlete": "Avrora Gunko",
+              "athlete_id": "106056",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xh/avrora_gunko"
+            },
+            {
+              "place": 9,
+              "athlete": "Karly Tolentino",
+              "athlete_id": "181077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xi/karly_tolentino"
+            },
+            {
+              "place": 10,
+              "athlete": "Allie Lee Dugger",
+              "athlete_id": "244622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xj/allie_lee_dugger"
+            },
+            {
+              "place": 11,
+              "athlete": "Sophy Macartney",
+              "athlete_id": "278709",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xk/sophy_macartney"
+            },
+            {
+              "place": 12,
+              "athlete": "Brooke Caperton",
+              "athlete_id": "142060",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xl/brooke_caperton"
+            },
+            {
+              "place": 13,
+              "athlete": "Cailyn Santiago",
+              "athlete_id": "264263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xm/cailyn_santiago"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class c)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8yc/comparisons-fitmodel-class-c"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kayla Hirsch",
+              "athlete_id": "216319",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xn/kayla_hirsch"
+            },
+            {
+              "place": 2,
+              "athlete": "Nana Meriwether",
+              "athlete_id": "277340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xo/nana_meriwether"
+            },
+            {
+              "place": 3,
+              "athlete": "Chandra Hillery",
+              "athlete_id": "282958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xp/chandra_hillery"
+            },
+            {
+              "place": 4,
+              "athlete": "Myroslava Ilkiv",
+              "athlete_id": "226889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xq/myroslava_ilkiv"
+            },
+            {
+              "place": 5,
+              "athlete": "Jennifer Roux",
+              "athlete_id": "263325",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xr/jennifer_roux"
+            },
+            {
+              "place": 6,
+              "athlete": "Eleonora Sira",
+              "athlete_id": "234670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xs/eleonora_sira"
+            },
+            {
+              "place": 7,
+              "athlete": "Candace Maestas",
+              "athlete_id": "254248",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xt/candace_maestas"
+            },
+            {
+              "place": 8,
+              "athlete": "Danielle Green",
+              "athlete_id": "157013",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xu/danielle_green"
+            },
+            {
+              "place": 9,
+              "athlete": "Rula Kibler",
+              "athlete_id": "253277",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8xv/rula_kibler"
+            },
+            {
+              "place": null,
+              "athlete": "Comparisons (class d)",
+              "athlete_id": "1",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_junior_usa/o8yd/comparisons-fitmodel-class-d"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

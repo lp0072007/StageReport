@@ -1,0 +1,802 @@
+{
+  "id": "2026/npc_detroit_championships",
+  "name": "NPC Detroit Championships",
+  "date": "2026-03-14",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kyle Dutkiewicz",
+              "athlete_id": "175496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noai/kyle_dutkiewicz"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samuel Shore",
+              "athlete_id": "106399",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noa8/samuel_shore"
+            },
+            {
+              "place": 2,
+              "athlete": "Alex Hopkins",
+              "athlete_id": "277584",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noa6/alex_hopkins"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Barnas",
+              "athlete_id": "277585",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaa/matthew_barnas"
+            },
+            {
+              "place": 2,
+              "athlete": "Sam Connolly",
+              "athlete_id": "189620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noac/sam_connolly"
+            },
+            {
+              "place": 3,
+              "athlete": "Brandon Henry",
+              "athlete_id": "97213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noa7/brandon_henry"
+            },
+            {
+              "place": 4,
+              "athlete": "Justice Bower",
+              "athlete_id": "277586",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noae/justice_bower"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Dutkiewicz",
+              "athlete_id": "175496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noai/kyle_dutkiewicz"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeremy Coder",
+              "athlete_id": "98786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaj/jeremy_coder"
+            },
+            {
+              "place": 3,
+              "athlete": "Blake Hamilton",
+              "athlete_id": "202671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noak/blake_hamilton"
+            },
+            {
+              "place": 4,
+              "athlete": "Avery Gay",
+              "athlete_id": "277587",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noal/avery_gay"
+            },
+            {
+              "place": 5,
+              "athlete": "Jake Wojciechowski",
+              "athlete_id": "277588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noam/jake_wojciechowski"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jesus Rosa",
+              "athlete_id": "107809",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaf/jesus_rosa"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Barnas",
+              "athlete_id": "277585",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaa/matthew_barnas"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Hopkins",
+              "athlete_id": "277584",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noa6/alex_hopkins"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandon Henry",
+              "athlete_id": "97213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noa7/brandon_henry"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jesus Rosa",
+              "athlete_id": "107809",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaf/jesus_rosa"
+            },
+            {
+              "place": 2,
+              "athlete": "Kevin Kaczmarek",
+              "athlete_id": "140247",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noag/kevin_kaczmarek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Liznell Barnhart",
+              "athlete_id": "202695",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobn/liznell_barnhart"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Liznell Barnhart",
+              "athlete_id": "202695",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobn/liznell_barnhart"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Victoria Ginac",
+              "athlete_id": "277595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobp/victoria_ginac"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nadia Chiaramonte",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Back",
+              "athlete_id": "227289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobx/amy_back"
+            },
+            {
+              "place": 2,
+              "athlete": "Rachel Pattinson",
+              "athlete_id": "270428",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobv/rachel_pattinson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elle Racosta",
+              "athlete_id": "277596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobs/elle_racosta"
+            },
+            {
+              "place": 2,
+              "athlete": "Ariana Cheatham",
+              "athlete_id": "277597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobt/ariana_cheatham"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kerry Seibold",
+              "athlete_id": "143653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobz/kerry_seibold"
+            },
+            {
+              "place": 2,
+              "athlete": "Amy Back",
+              "athlete_id": "227289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobx/amy_back"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kerry Seibold",
+              "athlete_id": "143653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobz/kerry_seibold"
+            },
+            {
+              "place": 2,
+              "athlete": "Amy Back",
+              "athlete_id": "227289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobx/amy_back"
+            },
+            {
+              "place": 3,
+              "athlete": "Meredith Stanley",
+              "athlete_id": "260318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noc3/meredith_stanley"
+            },
+            {
+              "place": 4,
+              "athlete": "Rachel Pattinson",
+              "athlete_id": "270428",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobv/rachel_pattinson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ariana Cheatham",
+              "athlete_id": "277597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobt/ariana_cheatham"
+            },
+            {
+              "place": 2,
+              "athlete": "Rachel Pattinson",
+              "athlete_id": "270428",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobv/rachel_pattinson"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kerry Seibold",
+              "athlete_id": "143653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobz/kerry_seibold"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nadia Chiaramonte",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Amy Back",
+              "athlete_id": "227289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobx/amy_back"
+            },
+            {
+              "place": 3,
+              "athlete": "Meredith Stanley",
+              "athlete_id": "260318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noc3/meredith_stanley"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elle Racosta",
+              "athlete_id": "277596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobs/elle_racosta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Emmanuel Ledesma",
+              "athlete_id": "167531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobi/emmanuel_ledesma"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emmanuel Ledesma",
+              "athlete_id": "167531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobi/emmanuel_ledesma"
+            },
+            {
+              "place": 2,
+              "athlete": "Tramear Taylor",
+              "athlete_id": "277593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobe/tramear_taylor"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Randall",
+              "athlete_id": "56951",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobd/brandon_randall"
+            },
+            {
+              "place": 2,
+              "athlete": "Tramear Taylor",
+              "athlete_id": "277593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobe/tramear_taylor"
+            },
+            {
+              "place": 3,
+              "athlete": "Jorian Longardner",
+              "athlete_id": "277594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobf/jorian_longardner"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emmanuel Ledesma",
+              "athlete_id": "167531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobi/emmanuel_ledesma"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandon Randall",
+              "athlete_id": "56951",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobd/brandon_randall"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tramear Taylor",
+              "athlete_id": "277593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobe/tramear_taylor"
+            },
+            {
+              "place": 2,
+              "athlete": "Jorian Longardner",
+              "athlete_id": "277594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobf/jorian_longardner"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Austin Haley",
+              "athlete_id": "149936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobm/austin_haley"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nikko Parrelly",
+              "athlete_id": "245926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaz/nikko_parrelly"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mitchell Sibilla",
+              "athlete_id": "277592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nob2/mitchell_sibilla"
+            },
+            {
+              "place": 2,
+              "athlete": "Drew Kingseed",
+              "athlete_id": "230477",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nob4/drew_kingseed"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cody Wyatt",
+              "athlete_id": "277589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noav/cody_wyatt"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Kuchka",
+              "athlete_id": "277590",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noax/jacob_kuchka"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tom Crowe",
+              "athlete_id": "113873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaq/tom_crowe"
+            },
+            {
+              "place": 2,
+              "athlete": "Cody Wyatt",
+              "athlete_id": "277589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noav/cody_wyatt"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniel Palermo",
+              "athlete_id": "50002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaw/daniel_palermo"
+            },
+            {
+              "place": 4,
+              "athlete": "Drew Kingseed",
+              "athlete_id": "230477",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nob4/drew_kingseed"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jesus Rosa",
+              "athlete_id": "107809",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaf/jesus_rosa"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeremy Coder",
+              "athlete_id": "98786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaj/jeremy_coder"
+            },
+            {
+              "place": 2,
+              "athlete": "Jesus Rosa",
+              "athlete_id": "107809",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaf/jesus_rosa"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nikko Parrelly",
+              "athlete_id": "245926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaz/nikko_parrelly"
+            },
+            {
+              "place": 2,
+              "athlete": "Jake Wojciechowski",
+              "athlete_id": "277588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noam/jake_wojciechowski"
+            },
+            {
+              "place": 3,
+              "athlete": "Joshua Hegg",
+              "athlete_id": "210335",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nob1/joshua_hegg"
+            },
+            {
+              "place": 4,
+              "athlete": "Mitchell Sibilla",
+              "athlete_id": "277592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nob2/mitchell_sibilla"
+            },
+            {
+              "place": 5,
+              "athlete": "Brandon Crabill",
+              "athlete_id": "210210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nob3/brandon_crabill"
+            },
+            {
+              "place": 6,
+              "athlete": "Drew Kingseed",
+              "athlete_id": "230477",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nob4/drew_kingseed"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tom Crowe",
+              "athlete_id": "113873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaq/tom_crowe"
+            },
+            {
+              "place": 2,
+              "athlete": "Blake Hamilton",
+              "athlete_id": "202671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noak/blake_hamilton"
+            },
+            {
+              "place": 3,
+              "athlete": "Joseph Toma",
+              "athlete_id": "96759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noas/joseph_toma"
+            },
+            {
+              "place": 4,
+              "athlete": "Justice Bower",
+              "athlete_id": "277586",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noae/justice_bower"
+            },
+            {
+              "place": 5,
+              "athlete": "Sean Field",
+              "athlete_id": "93520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noau/sean_field"
+            },
+            {
+              "place": 6,
+              "athlete": "Cody Wyatt",
+              "athlete_id": "277589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noav/cody_wyatt"
+            },
+            {
+              "place": 7,
+              "athlete": "Daniel Palermo",
+              "athlete_id": "50002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noaw/daniel_palermo"
+            },
+            {
+              "place": 8,
+              "athlete": "Jacob Kuchka",
+              "athlete_id": "277590",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noax/jacob_kuchka"
+            },
+            {
+              "place": 9,
+              "athlete": "James Dignan",
+              "athlete_id": "277591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noay/james_dignan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sandra Brinkey",
+              "athlete_id": "250791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noce/sandra_brinkey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashley Baroja",
+              "athlete_id": "150716",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobq/ashley_baroja"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashley Baroja",
+              "athlete_id": "150716",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nobq/ashley_baroja"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Ferlito",
+              "athlete_id": "173103",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noc9/jessica_ferlito"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stacey Kirven",
+              "athlete_id": "148236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nocc/stacey_kirven"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Marzouca",
+              "athlete_id": "233052",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noca/taylor_marzouca"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Ferlito",
+              "athlete_id": "173103",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/noc9/jessica_ferlito"
+            },
+            {
+              "place": 3,
+              "athlete": "Stacey Kirven",
+              "athlete_id": "148236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_detroit_championships/nocc/stacey_kirven"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

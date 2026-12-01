@@ -1,0 +1,1397 @@
+{
+  "id": "2026/npc_new_jersey_state_championships",
+  "name": "NPC New Jersey State Championships",
+  "date": "2026-08-15",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Keith Wildin",
+              "athlete_id": "45033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7ub/keith_wildin"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Keith Wildin",
+              "athlete_id": "45033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7ub/keith_wildin"
+            },
+            {
+              "place": 2,
+              "athlete": "Dmitriy Poltavskiy",
+              "athlete_id": "134025",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uc/dmitriy_poltavskiy"
+            },
+            {
+              "place": 3,
+              "athlete": "Sean Connally",
+              "athlete_id": "221921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u8/sean_connally"
+            },
+            {
+              "place": 4,
+              "athlete": "Aidan Naugle",
+              "athlete_id": "290018",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u5/aidan_naugle"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "William Lugardo",
+              "athlete_id": "73670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u2/william_lugardo"
+            },
+            {
+              "place": 2,
+              "athlete": "Anthony Napoli",
+              "athlete_id": "273947",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u3/anthony_napoli"
+            },
+            {
+              "place": 3,
+              "athlete": "Mike Geary",
+              "athlete_id": "271908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u1/mike_geary"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carlos Sousa",
+              "athlete_id": "58595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uf/carlos_sousa"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Levin",
+              "athlete_id": "8526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u7/jacob_levin"
+            },
+            {
+              "place": 3,
+              "athlete": "Jake Guevara",
+              "athlete_id": "290020",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uh/jake_guevara"
+            },
+            {
+              "place": 4,
+              "athlete": "Frank Walko",
+              "athlete_id": "290021",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7ui/frank_walko"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacob Levin",
+              "athlete_id": "8526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u7/jacob_levin"
+            },
+            {
+              "place": 2,
+              "athlete": "Sean Connally",
+              "athlete_id": "221921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u8/sean_connally"
+            },
+            {
+              "place": 3,
+              "athlete": "Aidan Naugle",
+              "athlete_id": "290018",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u5/aidan_naugle"
+            },
+            {
+              "place": 4,
+              "athlete": "Ezequiel Cruz",
+              "athlete_id": "290019",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u6/ezequiel_cruz"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aidan Naugle",
+              "athlete_id": "290018",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u5/aidan_naugle"
+            },
+            {
+              "place": 2,
+              "athlete": "Ezequiel Cruz",
+              "athlete_id": "290019",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u6/ezequiel_cruz"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mike Geary",
+              "athlete_id": "271908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u1/mike_geary"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph AmecAngelo",
+              "athlete_id": "29431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u0/joseph_amecangelo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Atkins",
+              "athlete_id": "53759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7tz/michael_atkins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Cindy Tuz-Giraldo",
+              "athlete_id": "290031",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7w4/cindy_tuzgiraldo"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Deluca",
+              "athlete_id": "191074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7w7/amanda_deluca"
+            },
+            {
+              "place": 2,
+              "athlete": "Celyna Custodio",
+              "athlete_id": "290033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7w9/celyna_custodio"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Celyna Custodio",
+              "athlete_id": "290033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7w9/celyna_custodio"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Deluca",
+              "athlete_id": "191074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7w7/amanda_deluca"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Natalia Meza",
+              "athlete_id": "239165",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7w3/natalia_meza"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cindy Tuz-Giraldo",
+              "athlete_id": "290031",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7w4/cindy_tuzgiraldo"
+            },
+            {
+              "place": 2,
+              "athlete": "Natalia Meza",
+              "athlete_id": "239165",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7w3/natalia_meza"
+            },
+            {
+              "place": 3,
+              "athlete": "Andrea Matellian",
+              "athlete_id": "290032",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7w6/andrea_matellian"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Deluca",
+              "athlete_id": "191074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7w7/amanda_deluca"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Celyna Custodio",
+              "athlete_id": "290033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7w9/celyna_custodio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nicolette Dibiase",
+              "athlete_id": "290037",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wx/nicolette_dibiase"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicolette Dibiase",
+              "athlete_id": "290037",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wx/nicolette_dibiase"
+            },
+            {
+              "place": 2,
+              "athlete": "Hannah Sieben",
+              "athlete_id": "290038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wy/hannah_sieben"
+            },
+            {
+              "place": 3,
+              "athlete": "Hannah Pumarejo",
+              "athlete_id": "290035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wu/hannah_pumarejo"
+            },
+            {
+              "place": 4,
+              "athlete": "Pearl Steinzor",
+              "athlete_id": "290039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7x0/pearl_steinzor"
+            },
+            {
+              "place": 5,
+              "athlete": "Felicia Maisuria",
+              "athlete_id": "290040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7x1/felicia_maisuria"
+            },
+            {
+              "place": 6,
+              "athlete": "Carolina Rosario",
+              "athlete_id": "290036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wv/carolina_rosario"
+            },
+            {
+              "place": 7,
+              "athlete": "Dawn Chillemi",
+              "athlete_id": "153740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7ws/dawn_chillemi"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dena Kolupaev",
+              "athlete_id": "258276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xi/dena_kolupaev"
+            },
+            {
+              "place": 2,
+              "athlete": "Avonelle Fahrenholz",
+              "athlete_id": "289598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xk/avonelle_fahrenholz"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicolette Dibiase",
+              "athlete_id": "290037",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wx/nicolette_dibiase"
+            },
+            {
+              "place": 2,
+              "athlete": "Hannah Sieben",
+              "athlete_id": "290038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wy/hannah_sieben"
+            },
+            {
+              "place": 3,
+              "athlete": "Hannah Pumarejo",
+              "athlete_id": "290035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wu/hannah_pumarejo"
+            },
+            {
+              "place": 4,
+              "athlete": "Pearl Steinzor",
+              "athlete_id": "290039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7x0/pearl_steinzor"
+            },
+            {
+              "place": 5,
+              "athlete": "Felicia Maisuria",
+              "athlete_id": "290040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7x1/felicia_maisuria"
+            },
+            {
+              "place": 6,
+              "athlete": "Carolina Rosario",
+              "athlete_id": "290036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wv/carolina_rosario"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katrice Mcnulty",
+              "athlete_id": "144625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wt/katrice_mcnulty"
+            },
+            {
+              "place": 2,
+              "athlete": "Hannah Pumarejo",
+              "athlete_id": "290035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wu/hannah_pumarejo"
+            },
+            {
+              "place": 3,
+              "athlete": "Carolina Rosario",
+              "athlete_id": "290036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wv/carolina_rosario"
+            },
+            {
+              "place": 4,
+              "athlete": "Dawn Chillemi",
+              "athlete_id": "153740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7ws/dawn_chillemi"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dawn Chillemi",
+              "athlete_id": "153740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7ws/dawn_chillemi"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Connie Lynn",
+              "athlete_id": "234637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wr/connie_lynn"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicolette Dibiase",
+              "athlete_id": "290037",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wx/nicolette_dibiase"
+            },
+            {
+              "place": 2,
+              "athlete": "Katrice Mcnulty",
+              "athlete_id": "144625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wt/katrice_mcnulty"
+            },
+            {
+              "place": 3,
+              "athlete": "Hannah Sieben",
+              "athlete_id": "290038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wy/hannah_sieben"
+            },
+            {
+              "place": 4,
+              "athlete": "Amanda Direnzo",
+              "athlete_id": "275022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7x7/amanda_direnzo"
+            },
+            {
+              "place": 5,
+              "athlete": "Hannah Pumarejo",
+              "athlete_id": "290035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wu/hannah_pumarejo"
+            },
+            {
+              "place": 6,
+              "athlete": "Pearl Steinzor",
+              "athlete_id": "290039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7x0/pearl_steinzor"
+            },
+            {
+              "place": 7,
+              "athlete": "Felicia Maisuria",
+              "athlete_id": "290040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7x1/felicia_maisuria"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rachel Silva",
+              "athlete_id": "238706",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xh/rachel_silva"
+            },
+            {
+              "place": 2,
+              "athlete": "Dena Kolupaev",
+              "athlete_id": "258276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xi/dena_kolupaev"
+            },
+            {
+              "place": 3,
+              "athlete": "Amanda Dolan",
+              "athlete_id": "234704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xj/amanda_dolan"
+            },
+            {
+              "place": 4,
+              "athlete": "Avonelle Fahrenholz",
+              "athlete_id": "289598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xk/avonelle_fahrenholz"
+            },
+            {
+              "place": 5,
+              "athlete": "Valerie Jara",
+              "athlete_id": "211101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xl/valerie_jara"
+            },
+            {
+              "place": 6,
+              "athlete": "Carolina Rosario",
+              "athlete_id": "290036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wv/carolina_rosario"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Avonelle Fahrenholz",
+              "athlete_id": "289598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xk/avonelle_fahrenholz"
+            },
+            {
+              "place": 2,
+              "athlete": "Valerie Jara",
+              "athlete_id": "211101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xl/valerie_jara"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Adham Mcguire",
+              "athlete_id": "265852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uw/adham_mcguire"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ahmed Sassi",
+              "athlete_id": "290027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vf/ahmed_sassi"
+            },
+            {
+              "place": 2,
+              "athlete": "Jesse Rosario",
+              "athlete_id": "281681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7v5/jesse_rosario"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lamart Williams",
+              "athlete_id": "97435",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vb/lamart_williams"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Simpkins",
+              "athlete_id": "290028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vk/robert_simpkins"
+            },
+            {
+              "place": 3,
+              "athlete": "Deandre White",
+              "athlete_id": "239163",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vv/deandre_white"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marcus Magliocco",
+              "athlete_id": "290030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vy/marcus_magliocco"
+            },
+            {
+              "place": 2,
+              "athlete": "Walter Wimbush",
+              "athlete_id": "290029",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vr/walter_wimbush"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dante Ruiz",
+              "athlete_id": "290026",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7v9/dante_ruiz"
+            },
+            {
+              "place": 2,
+              "athlete": "Brendan Hannun",
+              "athlete_id": "290024",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7ut/brendan_hannun"
+            },
+            {
+              "place": 3,
+              "athlete": "Ahmed Sassi",
+              "athlete_id": "290027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vf/ahmed_sassi"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-c",
+          "name": "true novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Simpkins",
+              "athlete_id": "290028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vk/robert_simpkins"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Avi Ahuja",
+              "athlete_id": "172491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vo/avi_ahuja"
+            },
+            {
+              "place": 2,
+              "athlete": "Ernest Curry",
+              "athlete_id": "62423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vi/ernest_curry"
+            },
+            {
+              "place": 3,
+              "athlete": "Mouayed Mohamed Abudwej",
+              "athlete_id": "134030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vj/mouayed_mohamed_abudwej"
+            },
+            {
+              "place": 4,
+              "athlete": "Walter Wimbush",
+              "athlete_id": "290029",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vr/walter_wimbush"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ernest Curry",
+              "athlete_id": "62423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vi/ernest_curry"
+            },
+            {
+              "place": 2,
+              "athlete": "Lamart Williams",
+              "athlete_id": "97435",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vb/lamart_williams"
+            },
+            {
+              "place": 3,
+              "athlete": "Robert Simpkins",
+              "athlete_id": "290028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vk/robert_simpkins"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph AmecAngelo",
+              "athlete_id": "29431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u0/joseph_amecangelo"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carlos Perdomo",
+              "athlete_id": "168000",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vw/carlos_perdomo"
+            },
+            {
+              "place": 2,
+              "athlete": "Avi Ahuja",
+              "athlete_id": "172491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vo/avi_ahuja"
+            },
+            {
+              "place": 3,
+              "athlete": "Marcus Magliocco",
+              "athlete_id": "290030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vy/marcus_magliocco"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luke Quigley",
+              "athlete_id": "290022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uk/luke_quigley"
+            },
+            {
+              "place": 2,
+              "athlete": "Joshua Nabbie",
+              "athlete_id": "289577",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uz/joshua_nabbie"
+            },
+            {
+              "place": 3,
+              "athlete": "Sergio Junior",
+              "athlete_id": "264654",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7v8/sergio_junior"
+            },
+            {
+              "place": 4,
+              "athlete": "Dante Ruiz",
+              "athlete_id": "290026",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7v9/dante_ruiz"
+            },
+            {
+              "place": 5,
+              "athlete": "Finnigan Cowan",
+              "athlete_id": "234684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7um/finnigan_cowan"
+            },
+            {
+              "place": 6,
+              "athlete": "Lamart Williams",
+              "athlete_id": "97435",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vb/lamart_williams"
+            },
+            {
+              "place": 7,
+              "athlete": "Dad Poquie",
+              "athlete_id": "230912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vc/dad_poquie"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adham Mcguire",
+              "athlete_id": "265852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uw/adham_mcguire"
+            },
+            {
+              "place": 2,
+              "athlete": "Othman Alhaddad",
+              "athlete_id": "194686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vh/othman_alhaddad"
+            },
+            {
+              "place": 3,
+              "athlete": "Ernest Curry",
+              "athlete_id": "62423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vi/ernest_curry"
+            },
+            {
+              "place": 4,
+              "athlete": "Mouayed Mohamed Abudwej",
+              "athlete_id": "134030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vj/mouayed_mohamed_abudwej"
+            },
+            {
+              "place": 5,
+              "athlete": "Robert Simpkins",
+              "athlete_id": "290028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7vk/robert_simpkins"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Finnigan Cowan",
+              "athlete_id": "234684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7um/finnigan_cowan"
+            },
+            {
+              "place": 2,
+              "athlete": "Jesse Rosario",
+              "athlete_id": "281681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7v5/jesse_rosario"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Luke Quigley",
+              "athlete_id": "290022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uk/luke_quigley"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Frank Walko",
+              "athlete_id": "290021",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7ui/frank_walko"
+            },
+            {
+              "place": 2,
+              "athlete": "George Miranda",
+              "athlete_id": "290023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7un/george_miranda"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Frank Walko",
+              "athlete_id": "290021",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7ui/frank_walko"
+            },
+            {
+              "place": 2,
+              "athlete": "George Miranda",
+              "athlete_id": "290023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7un/george_miranda"
+            },
+            {
+              "place": 3,
+              "athlete": "Brendan Hannun",
+              "athlete_id": "290024",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7ut/brendan_hannun"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "George Miranda",
+              "athlete_id": "290023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7un/george_miranda"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cesar Teran",
+              "athlete_id": "281664",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7up/cesar_teran"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph AmecAngelo",
+              "athlete_id": "29431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u0/joseph_amecangelo"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luke Quigley",
+              "athlete_id": "290022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uk/luke_quigley"
+            },
+            {
+              "place": 2,
+              "athlete": "Carlos Sousa",
+              "athlete_id": "58595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uf/carlos_sousa"
+            },
+            {
+              "place": 3,
+              "athlete": "Finnigan Cowan",
+              "athlete_id": "234684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7um/finnigan_cowan"
+            },
+            {
+              "place": 4,
+              "athlete": "George Miranda",
+              "athlete_id": "290023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7un/george_miranda"
+            },
+            {
+              "place": 5,
+              "athlete": "Jake Guevara",
+              "athlete_id": "290020",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uh/jake_guevara"
+            },
+            {
+              "place": 6,
+              "athlete": "Cesar Teran",
+              "athlete_id": "281664",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7up/cesar_teran"
+            },
+            {
+              "place": 7,
+              "athlete": "Joseph AmecAngelo",
+              "athlete_id": "29431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u0/joseph_amecangelo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adham Mcguire",
+              "athlete_id": "265852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uw/adham_mcguire"
+            },
+            {
+              "place": 2,
+              "athlete": "Anthony Napoli",
+              "athlete_id": "273947",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7u3/anthony_napoli"
+            },
+            {
+              "place": 3,
+              "athlete": "Blaze Mcdaniel",
+              "athlete_id": "290025",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uy/blaze_mcdaniel"
+            },
+            {
+              "place": 4,
+              "athlete": "Joshua Nabbie",
+              "athlete_id": "289577",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7uz/joshua_nabbie"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Finnigan Cowan",
+              "athlete_id": "234684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7um/finnigan_cowan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Maria Emilia Zamorano",
+              "athlete_id": "187792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wn/maria_emilia_zamorano"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Krystle Samuels",
+              "athlete_id": "290034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7we/krystle_samuels"
+            },
+            {
+              "place": 2,
+              "athlete": "Lindsey Rice",
+              "athlete_id": "100387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wg/lindsey_rice"
+            },
+            {
+              "place": 3,
+              "athlete": "Kimberly Couch",
+              "athlete_id": "214679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wd/kimberly_couch"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Krystle Samuels",
+              "athlete_id": "290034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7we/krystle_samuels"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lindsey Rice",
+              "athlete_id": "100387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wg/lindsey_rice"
+            },
+            {
+              "place": 2,
+              "athlete": "Kimberly Couch",
+              "athlete_id": "214679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wd/kimberly_couch"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Krystle Samuels",
+              "athlete_id": "290034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7we/krystle_samuels"
+            },
+            {
+              "place": 2,
+              "athlete": "Kimberly Couch",
+              "athlete_id": "214679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wd/kimberly_couch"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kimberly Couch",
+              "athlete_id": "214679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wd/kimberly_couch"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Emilia Zamorano",
+              "athlete_id": "187792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wn/maria_emilia_zamorano"
+            },
+            {
+              "place": 2,
+              "athlete": "Lindsey Rice",
+              "athlete_id": "100387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wg/lindsey_rice"
+            },
+            {
+              "place": 3,
+              "athlete": "Alexa Safar",
+              "athlete_id": "237775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wp/alexa_safar"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leticia Hubbard",
+              "athlete_id": "285798",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wq/leticia_hubbard"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kimberly Couch",
+              "athlete_id": "214679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7wd/kimberly_couch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexandra Anderson",
+              "athlete_id": "290042",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xs/alexandra_anderson"
+            },
+            {
+              "place": 2,
+              "athlete": "Ava Robustelli",
+              "athlete_id": "256143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xu/ava_robustelli"
+            },
+            {
+              "place": 3,
+              "athlete": "Izadora Braga",
+              "athlete_id": "290044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xz/izadora_braga"
+            },
+            {
+              "place": 4,
+              "athlete": "Emily Fung",
+              "athlete_id": "290043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xv/emily_fung"
+            },
+            {
+              "place": 5,
+              "athlete": "Natalie Xu",
+              "athlete_id": "258287",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7y1/natalie_xu"
+            },
+            {
+              "place": 6,
+              "athlete": "Alexis Sciortino",
+              "athlete_id": "290041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xr/alexis_sciortino"
+            },
+            {
+              "place": 7,
+              "athlete": "Emmalee Viola",
+              "athlete_id": "290045",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7y3/emmalee_viola"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ava Robustelli",
+              "athlete_id": "256143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xu/ava_robustelli"
+            },
+            {
+              "place": 2,
+              "athlete": "Emily Fung",
+              "athlete_id": "290043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xv/emily_fung"
+            },
+            {
+              "place": 3,
+              "athlete": "Alexis Sciortino",
+              "athlete_id": "290041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xr/alexis_sciortino"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexandra Anderson",
+              "athlete_id": "290042",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xs/alexandra_anderson"
+            },
+            {
+              "place": 2,
+              "athlete": "Izadora Braga",
+              "athlete_id": "290044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xz/izadora_braga"
+            },
+            {
+              "place": 3,
+              "athlete": "Emily Fung",
+              "athlete_id": "290043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xv/emily_fung"
+            },
+            {
+              "place": 4,
+              "athlete": "Emmalee Viola",
+              "athlete_id": "290045",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7y3/emmalee_viola"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexandra Anderson",
+              "athlete_id": "290042",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xs/alexandra_anderson"
+            },
+            {
+              "place": 2,
+              "athlete": "Alexis Sciortino",
+              "athlete_id": "290041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xr/alexis_sciortino"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexis Sciortino",
+              "athlete_id": "290041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xr/alexis_sciortino"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Izadora Braga",
+              "athlete_id": "290044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7xz/izadora_braga"
+            },
+            {
+              "place": 2,
+              "athlete": "Emmalee Viola",
+              "athlete_id": "290045",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_new_jersey_state_championships/p7y3/emmalee_viola"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

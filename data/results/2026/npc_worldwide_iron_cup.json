@@ -1,0 +1,815 @@
+{
+  "id": "2026/npc_worldwide_iron_cup",
+  "name": "NPC Worldwide Iron Cup",
+  "date": "2026-04-25",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Leonard Pentarakis",
+              "athlete_id": "226160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxue/leonard_pentarakis"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leonard Pentarakis",
+              "athlete_id": "226160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxue/leonard_pentarakis"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicolai Sauer",
+              "athlete_id": "195773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxuf/nicolai_sauer"
+            },
+            {
+              "place": 3,
+              "athlete": "Kevin Frank",
+              "athlete_id": "280316",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu1/kevin_frank"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pascal Pichl",
+              "athlete_id": "254394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxuk/pascal_pichl"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Igor Luzius",
+              "athlete_id": "251488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxui/igor_luzius"
+            },
+            {
+              "place": 2,
+              "athlete": "Darius Abendroth",
+              "athlete_id": "280318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu4/darius_abendroth"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pierre Sommer",
+              "athlete_id": "277830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu9/pierre_sommer"
+            },
+            {
+              "place": 2,
+              "athlete": "Justin Klitzke",
+              "athlete_id": "279067",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu2/justin_klitzke"
+            },
+            {
+              "place": 3,
+              "athlete": "Luca Langheinrich",
+              "athlete_id": "280317",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu3/luca_langheinrich"
+            },
+            {
+              "place": 4,
+              "athlete": "Andreas Jall",
+              "athlete_id": "214250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxuc/andreas_jall"
+            },
+            {
+              "place": 5,
+              "athlete": "Michail Kramer",
+              "athlete_id": "280315",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu0/michail_kramer"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kevin Frank",
+              "athlete_id": "280316",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu1/kevin_frank"
+            },
+            {
+              "place": 2,
+              "athlete": "Darius Abendroth",
+              "athlete_id": "280318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu4/darius_abendroth"
+            },
+            {
+              "place": 3,
+              "athlete": "Michail Kramer",
+              "athlete_id": "280315",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu0/michail_kramer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kevin Frank",
+              "athlete_id": "280316",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu1/kevin_frank"
+            },
+            {
+              "place": 2,
+              "athlete": "Justin Klitzke",
+              "athlete_id": "279067",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu2/justin_klitzke"
+            },
+            {
+              "place": 3,
+              "athlete": "Luca Langheinrich",
+              "athlete_id": "280317",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu3/luca_langheinrich"
+            },
+            {
+              "place": 4,
+              "athlete": "Darius Abendroth",
+              "athlete_id": "280318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu4/darius_abendroth"
+            },
+            {
+              "place": 5,
+              "athlete": "Michail Kramer",
+              "athlete_id": "280315",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu0/michail_kramer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Deinert",
+              "athlete_id": "188979",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxuh/daniel_deinert"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michail Kramer",
+              "athlete_id": "280315",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxu0/michail_kramer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Maria Vechtomova",
+              "athlete_id": "277807",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtm/maria_vechtomova"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Vechtomova",
+              "athlete_id": "277807",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtm/maria_vechtomova"
+            },
+            {
+              "place": 2,
+              "athlete": "Karina-Kristin Henze",
+              "athlete_id": "279069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtn/karinakristin_henze"
+            },
+            {
+              "place": 3,
+              "athlete": "Nadine Angermeier",
+              "athlete_id": "277806",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxto/nadine_angermeier"
+            },
+            {
+              "place": 4,
+              "athlete": "Helena Birkner",
+              "athlete_id": "279072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtp/helena_birkner"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Vechtomova",
+              "athlete_id": "277807",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtm/maria_vechtomova"
+            },
+            {
+              "place": 2,
+              "athlete": "Tanja Larcher",
+              "athlete_id": "279068",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtu/tanja_larcher"
+            },
+            {
+              "place": 3,
+              "athlete": "Caroline Gollan",
+              "athlete_id": "229823",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtv/caroline_gollan"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Vechtomova",
+              "athlete_id": "277807",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtm/maria_vechtomova"
+            },
+            {
+              "place": 2,
+              "athlete": "Nadine Angermeier",
+              "athlete_id": "277806",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxto/nadine_angermeier"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karina-Kristin Henze",
+              "athlete_id": "279069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtn/karinakristin_henze"
+            },
+            {
+              "place": 2,
+              "athlete": "Tanja Larcher",
+              "athlete_id": "279068",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtu/tanja_larcher"
+            },
+            {
+              "place": 3,
+              "athlete": "Caroline Gollan",
+              "athlete_id": "229823",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtv/caroline_gollan"
+            },
+            {
+              "place": 4,
+              "athlete": "Helena Birkner",
+              "athlete_id": "279072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtp/helena_birkner"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Helena Birkner",
+              "athlete_id": "279072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtp/helena_birkner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Julia Hilber",
+              "athlete_id": "280325",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvb/julia_hilber"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julia Hilber",
+              "athlete_id": "280325",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvb/julia_hilber"
+            },
+            {
+              "place": 2,
+              "athlete": "Sabine Jock",
+              "athlete_id": "280326",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvc/sabine_jock"
+            },
+            {
+              "place": 3,
+              "athlete": "Lydia Lorenz",
+              "athlete_id": "280327",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvd/lydia_lorenz"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ulrike Deutschmann",
+              "athlete_id": "253370",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxve/ulrike_deutschmann"
+            },
+            {
+              "place": 2,
+              "athlete": "Sabine Jock",
+              "athlete_id": "280326",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvc/sabine_jock"
+            },
+            {
+              "place": 3,
+              "athlete": "Anja Lutz",
+              "athlete_id": "277872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvg/anja_lutz"
+            },
+            {
+              "place": 4,
+              "athlete": "Aida Weber",
+              "athlete_id": "277875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvh/aida_weber"
+            },
+            {
+              "place": 5,
+              "athlete": "Lydia Lorenz",
+              "athlete_id": "280327",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvd/lydia_lorenz"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julia Hilber",
+              "athlete_id": "280325",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvb/julia_hilber"
+            },
+            {
+              "place": 2,
+              "athlete": "Ulrike Deutschmann",
+              "athlete_id": "253370",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxve/ulrike_deutschmann"
+            },
+            {
+              "place": 3,
+              "athlete": "Aida Weber",
+              "athlete_id": "277875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvh/aida_weber"
+            },
+            {
+              "place": 4,
+              "athlete": "Nastia Stasyk",
+              "athlete_id": "280328",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvo/nastia_stasyk"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anja Lutz",
+              "athlete_id": "277872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvg/anja_lutz"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sabine Jock",
+              "athlete_id": "280326",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvc/sabine_jock"
+            },
+            {
+              "place": 2,
+              "athlete": "Lydia Lorenz",
+              "athlete_id": "280327",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxvd/lydia_lorenz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Marc Neubauer",
+              "athlete_id": "244232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxv3/marc_neubauer"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Murdter",
+              "athlete_id": "280323",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxv1/michael_murdter"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Murdter",
+              "athlete_id": "280323",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxv1/michael_murdter"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marc Neubauer",
+              "athlete_id": "244232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxv3/marc_neubauer"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Murdter",
+              "athlete_id": "280323",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxv1/michael_murdter"
+            },
+            {
+              "place": 3,
+              "athlete": "Srboslav Lazic",
+              "athlete_id": "280324",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxv5/srboslav_lazic"
+            },
+            {
+              "place": 4,
+              "athlete": "Jerome Warren",
+              "athlete_id": "279038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxv6/jerome_warren"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Murdter",
+              "athlete_id": "280323",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxv1/michael_murdter"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marc Neubauer",
+              "athlete_id": "244232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxv3/marc_neubauer"
+            },
+            {
+              "place": 2,
+              "athlete": "Srboslav Lazic",
+              "athlete_id": "280324",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxv5/srboslav_lazic"
+            },
+            {
+              "place": 3,
+              "athlete": "Jerome Warren",
+              "athlete_id": "279038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxv6/jerome_warren"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominik Pogoda",
+              "athlete_id": "280321",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxuu/dominik_pogoda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kevin Herlyn",
+              "athlete_id": "278591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxuq/kevin_herlyn"
+            },
+            {
+              "place": 2,
+              "athlete": "Jannis Nordhold",
+              "athlete_id": "280320",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxus/jannis_nordhold"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kevin Herlyn",
+              "athlete_id": "278591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxuq/kevin_herlyn"
+            },
+            {
+              "place": 2,
+              "athlete": "Jannis Nordhold",
+              "athlete_id": "280320",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxus/jannis_nordhold"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Deinert",
+              "athlete_id": "188979",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxuh/daniel_deinert"
+            },
+            {
+              "place": 2,
+              "athlete": "Ihor Shkolniy",
+              "athlete_id": "280319",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxum/ihor_shkolniy"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Juri Breuer",
+              "athlete_id": "250657",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxun/juri_breuer"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Deinert",
+              "athlete_id": "188979",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxuh/daniel_deinert"
+            },
+            {
+              "place": 3,
+              "athlete": "Jan Teich",
+              "athlete_id": "215443",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxup/jan_teich"
+            },
+            {
+              "place": 4,
+              "athlete": "Kevin Herlyn",
+              "athlete_id": "278591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxuq/kevin_herlyn"
+            },
+            {
+              "place": 5,
+              "athlete": "Hadi Bdeir",
+              "athlete_id": "229105",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxur/hadi_bdeir"
+            },
+            {
+              "place": 6,
+              "athlete": "Jannis Nordhold",
+              "athlete_id": "280320",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxus/jannis_nordhold"
+            },
+            {
+              "place": 7,
+              "athlete": "Ihor Shkolniy",
+              "athlete_id": "280319",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxum/ihor_shkolniy"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominik Pogoda",
+              "athlete_id": "280321",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxuu/dominik_pogoda"
+            },
+            {
+              "place": 2,
+              "athlete": "Michele Petermann",
+              "athlete_id": "280322",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxuv/michele_petermann"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sara Lachnik",
+              "athlete_id": "226133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtl/sara_lachnik"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Celine Katschanow",
+              "athlete_id": "199394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtk/celine_katschanow"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katharina Quadnau",
+              "athlete_id": "278575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtf/katharina_quadnau"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Mendes",
+              "athlete_id": "279042",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtg/jennifer_mendes"
+            },
+            {
+              "place": 3,
+              "athlete": "Maria Alejandra Garcia Ocando",
+              "athlete_id": "279041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtd/maria_alejandra_garcia_ocando"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katharina Quadnau",
+              "athlete_id": "278575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtf/katharina_quadnau"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Mendes",
+              "athlete_id": "279042",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtg/jennifer_mendes"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Alejandra Garcia Ocando",
+              "athlete_id": "279041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtd/maria_alejandra_garcia_ocando"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Alejandra Garcia Ocando",
+              "athlete_id": "279041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_iron_cup/nxtd/maria_alejandra_garcia_ocando"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

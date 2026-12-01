@@ -1,0 +1,682 @@
+{
+  "id": "2026/npc_greater_puerto_rico_coqui_classic",
+  "name": "NPC Greater Puerto Rico Coqui Classic",
+  "date": "2026-04-18",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jonathan Arthur",
+              "athlete_id": "106768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvoi/jonathan_arthur"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jonathan Arthur",
+              "athlete_id": "106768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvoi/jonathan_arthur"
+            },
+            {
+              "place": 2,
+              "athlete": "Jaime Zambrana Rivera",
+              "athlete_id": "245555",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvoj/jaime_zambrana_rivera"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charlie Perez Rodriguez",
+              "athlete_id": "279828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvok/charlie_perez_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeffery Martinez Ortiz",
+              "athlete_id": "279827",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvoh/jeffery_martinez_ortiz"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charlie Perez Rodriguez",
+              "athlete_id": "279828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvok/charlie_perez_rodriguez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veronica Perez",
+              "athlete_id": "187157",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvos/veronica_perez"
+            }
+          ]
+        },
+        {
+          "slug": "ms-puerto-rico",
+          "name": "ms puerto rico",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veronica Perez",
+              "athlete_id": "187157",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvos/veronica_perez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Shalimar Rivera Rodriguez",
+              "athlete_id": "279835",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpn/shalimar_rivera_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Johanliz Mercado",
+              "athlete_id": "279834",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpm/johanliz_mercado"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shalimar Rivera Rodriguez",
+              "athlete_id": "279835",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpn/shalimar_rivera_rodriguez"
+            },
+            {
+              "place": 2,
+              "athlete": "Glenda Corujo",
+              "athlete_id": "279836",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpp/glenda_corujo"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shalimar Rivera Rodriguez",
+              "athlete_id": "279835",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpn/shalimar_rivera_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shalimar Rivera Rodriguez",
+              "athlete_id": "279835",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpn/shalimar_rivera_rodriguez"
+            },
+            {
+              "place": 2,
+              "athlete": "Maricelly Vazquez",
+              "athlete_id": "200759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpo/maricelly_vazquez"
+            },
+            {
+              "place": 3,
+              "athlete": "Mariela Candelario",
+              "athlete_id": "245592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpx/mariela_candelario"
+            },
+            {
+              "place": 4,
+              "athlete": "Glenda Corujo",
+              "athlete_id": "279836",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpp/glenda_corujo"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maricelly Vazquez",
+              "athlete_id": "200759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpo/maricelly_vazquez"
+            },
+            {
+              "place": 2,
+              "athlete": "Johanliz Mercado",
+              "athlete_id": "279834",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpm/johanliz_mercado"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mariela Candelario",
+              "athlete_id": "245592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpx/mariela_candelario"
+            },
+            {
+              "place": 2,
+              "athlete": "Glenda Corujo",
+              "athlete_id": "279836",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpp/glenda_corujo"
+            }
+          ]
+        },
+        {
+          "slug": "class-h",
+          "name": "class h",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shalimar Rivera Rodriguez",
+              "athlete_id": "279835",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpn/shalimar_rivera_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "ms-puerto-rico",
+          "name": "ms puerto rico",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shalimar Rivera Rodriguez",
+              "athlete_id": "279835",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpn/shalimar_rivera_rodriguez"
+            },
+            {
+              "place": 2,
+              "athlete": "Maricelly Vazquez",
+              "athlete_id": "200759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpo/maricelly_vazquez"
+            },
+            {
+              "place": 3,
+              "athlete": "Glenda Corujo",
+              "athlete_id": "279836",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpp/glenda_corujo"
+            },
+            {
+              "place": 4,
+              "athlete": "Johanliz Mercado",
+              "athlete_id": "279834",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpm/johanliz_mercado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Vhrisnuel Aponte",
+              "athlete_id": "226777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvox/vhrisnuel_aponte"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rafael Laborda Vazquez",
+              "athlete_id": "279832",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvp6/rafael_laborda_vazquez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vhrisnuel Aponte",
+              "athlete_id": "226777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvox/vhrisnuel_aponte"
+            },
+            {
+              "place": 2,
+              "athlete": "Francisco Gonzalez",
+              "athlete_id": "19060",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvp8/francisco_gonzalez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jian Acevedo Sanchez",
+              "athlete_id": "279831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvow/jian_acevedo_sanchez"
+            },
+            {
+              "place": 2,
+              "athlete": "Rafael Laborda Vazquez",
+              "athlete_id": "279832",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvp6/rafael_laborda_vazquez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Francisco Gonzalez",
+              "athlete_id": "19060",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvp8/francisco_gonzalez"
+            },
+            {
+              "place": 2,
+              "athlete": "Alexander Graulau",
+              "athlete_id": "279833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpf/alexander_graulau"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Edgardo Soto Rivera",
+              "athlete_id": "211320",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvph/edgardo_soto_rivera"
+            },
+            {
+              "place": 2,
+              "athlete": "Steven Ray Jr",
+              "athlete_id": "243279",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpb/steven_ray_jr"
+            },
+            {
+              "place": 3,
+              "athlete": "Alexander Graulau",
+              "athlete_id": "279833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpf/alexander_graulau"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Javier Santana",
+              "athlete_id": "59821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpg/javier_santana"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Edgardo Soto Rivera",
+              "athlete_id": "211320",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvph/edgardo_soto_rivera"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexander Graulau",
+              "athlete_id": "279833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpf/alexander_graulau"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vhrisnuel Aponte",
+              "athlete_id": "226777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvox/vhrisnuel_aponte"
+            },
+            {
+              "place": 2,
+              "athlete": "Francisco Gonzalez",
+              "athlete_id": "19060",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvp8/francisco_gonzalez"
+            },
+            {
+              "place": 3,
+              "athlete": "Steven Ray Jr",
+              "athlete_id": "243279",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvpb/steven_ray_jr"
+            }
+          ]
+        },
+        {
+          "slug": "mr-puerto-rico",
+          "name": "mr puerto rico",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rafael Laborda Vazquez",
+              "athlete_id": "279832",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvp6/rafael_laborda_vazquez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Vhrisnuel Aponte",
+              "athlete_id": "226777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvox/vhrisnuel_aponte"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vhrisnuel Aponte",
+              "athlete_id": "226777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvox/vhrisnuel_aponte"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jian Acevedo Sanchez",
+              "athlete_id": "279831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvow/jian_acevedo_sanchez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luis Montanez",
+              "athlete_id": "264224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvoz/luis_montanez"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charlie Perez Rodriguez",
+              "athlete_id": "279828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvok/charlie_perez_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vhrisnuel Aponte",
+              "athlete_id": "226777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvox/vhrisnuel_aponte"
+            },
+            {
+              "place": 2,
+              "athlete": "Luis Montanez",
+              "athlete_id": "264224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvoz/luis_montanez"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luis Montanez",
+              "athlete_id": "264224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvoz/luis_montanez"
+            }
+          ]
+        },
+        {
+          "slug": "mr-puerto-rico",
+          "name": "mr puerto rico",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charlie Perez Rodriguez",
+              "athlete_id": "279828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvok/charlie_perez_rodriguez"
+            },
+            {
+              "place": 2,
+              "athlete": "Luis Montanez",
+              "athlete_id": "264224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvoz/luis_montanez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yarianis Lozano",
+              "athlete_id": "279829",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvom/yarianis_lozano"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Biodelda Villamizar",
+              "athlete_id": "271863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvoo/biodelda_villamizar"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Biodelda Villamizar",
+              "athlete_id": "271863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvoo/biodelda_villamizar"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yarianis Lozano",
+              "athlete_id": "279829",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvom/yarianis_lozano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cristina Milein Soto",
+              "athlete_id": "279830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvoq/cristina_milein_soto"
+            }
+          ]
+        },
+        {
+          "slug": "ms-puerto-rico",
+          "name": "ms puerto rico",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cristina Milein Soto",
+              "athlete_id": "279830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvoq/cristina_milein_soto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Muns",
+              "athlete_id": "219685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvou/jessica_muns"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Muns",
+              "athlete_id": "219685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_greater_puerto_rico_coqui_classic/nvou/jessica_muns"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

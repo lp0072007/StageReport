@@ -1,0 +1,1414 @@
+{
+  "id": "2026/npc_houston_tournament_of_champions",
+  "name": "NPC Houston Tournament of Champions",
+  "date": "2026-03-21",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "William Stafford",
+              "athlete_id": "277617",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noeh/william_stafford"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "William Stafford",
+              "athlete_id": "277617",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noeh/william_stafford"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Waltz",
+              "athlete_id": "110325",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noei/tyler_waltz"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Antonio Gonzalez",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alvin Ballard",
+              "athlete_id": "252180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noee/alvin_ballard"
+            }
+          ]
+        },
+        {
+          "slug": "novice-middleweight",
+          "name": "novice middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alvin Ballard",
+              "athlete_id": "252180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noee/alvin_ballard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Beaty",
+              "athlete_id": "277630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogc/amanda_beaty"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erica Robinson",
+              "athlete_id": "22687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noge/erica_robinson"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Beaty",
+              "athlete_id": "277630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogc/amanda_beaty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Robbyn Imel",
+              "athlete_id": "252216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noie/robbyn_imel"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rashi Prakash",
+              "athlete_id": "277644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noi3/rashi_prakash"
+            },
+            {
+              "place": 2,
+              "athlete": "Channing Collette",
+              "athlete_id": "244304",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noi2/channing_collette"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robbyn Imel",
+              "athlete_id": "252216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noie/robbyn_imel"
+            }
+          ]
+        },
+        {
+          "slug": "novice-e",
+          "name": "novice e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Casey Lisenby",
+              "athlete_id": "277643",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noi0/casey_lisenby"
+            }
+          ]
+        },
+        {
+          "slug": "novice-g",
+          "name": "novice g",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vanessa Anderson",
+              "athlete_id": "30164",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohs/vanessa_anderson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Morgan Price",
+              "athlete_id": "277641",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohq/morgan_price"
+            },
+            {
+              "place": 2,
+              "athlete": "Jamie Hubbard",
+              "athlete_id": "277642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohr/jamie_hubbard"
+            },
+            {
+              "place": 3,
+              "athlete": "Vanessa Anderson",
+              "athlete_id": "30164",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohs/vanessa_anderson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Casey Lisenby",
+              "athlete_id": "277643",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noi0/casey_lisenby"
+            },
+            {
+              "place": 2,
+              "athlete": "Holly Schirard",
+              "athlete_id": "101111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohw/holly_schirard"
+            },
+            {
+              "place": 3,
+              "athlete": "Channing Collette",
+              "athlete_id": "244304",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noi2/channing_collette"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Holly Schirard",
+              "athlete_id": "101111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohw/holly_schirard"
+            },
+            {
+              "place": 2,
+              "athlete": "Karla Contreras",
+              "athlete_id": "215137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noi7/karla_contreras"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Holly Schirard",
+              "athlete_id": "101111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohw/holly_schirard"
+            },
+            {
+              "place": 2,
+              "athlete": "Jamie Hubbard",
+              "athlete_id": "277642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohr/jamie_hubbard"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vanessa Anderson",
+              "athlete_id": "30164",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohs/vanessa_anderson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rashi Prakash",
+              "athlete_id": "277644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noi3/rashi_prakash"
+            },
+            {
+              "place": 2,
+              "athlete": "Channing Collette",
+              "athlete_id": "244304",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noi2/channing_collette"
+            },
+            {
+              "place": 3,
+              "athlete": "Karla Contreras",
+              "athlete_id": "215137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noi7/karla_contreras"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robbyn Imel",
+              "athlete_id": "252216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noie/robbyn_imel"
+            },
+            {
+              "place": 2,
+              "athlete": "Emmanuelle Harrison",
+              "athlete_id": "270638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noig/emmanuelle_harrison"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Casey Lisenby",
+              "athlete_id": "277643",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noi0/casey_lisenby"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Holly Schirard",
+              "athlete_id": "101111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohw/holly_schirard"
+            }
+          ]
+        },
+        {
+          "slug": "class-g",
+          "name": "class g",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vanessa Anderson",
+              "athlete_id": "30164",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohs/vanessa_anderson"
+            }
+          ]
+        },
+        {
+          "slug": "class-h",
+          "name": "class h",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Morgan Price",
+              "athlete_id": "277641",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohq/morgan_price"
+            },
+            {
+              "place": 2,
+              "athlete": "Jamie Hubbard",
+              "athlete_id": "277642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohr/jamie_hubbard"
+            }
+          ]
+        },
+        {
+          "slug": "heroes",
+          "name": "heroes",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Holly Schirard",
+              "athlete_id": "101111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohw/holly_schirard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Dangelo Wilhite",
+              "athlete_id": "224144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofw/dangelo_wilhite"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alvin Ballard",
+              "athlete_id": "252180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noee/alvin_ballard"
+            },
+            {
+              "place": 2,
+              "athlete": "Alvaro Garcia",
+              "athlete_id": "271150",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nof4/alvaro_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Silva",
+              "athlete_id": "88176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofb/robert_silva"
+            },
+            {
+              "place": 2,
+              "athlete": "Christ Mola",
+              "athlete_id": "277623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofc/christ_mola"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Ellis",
+              "athlete_id": "277622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nof9/joseph_ellis"
+            }
+          ]
+        },
+        {
+          "slug": "novice-f",
+          "name": "novice f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trevor Broadway",
+              "athlete_id": "277619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noet/trevor_broadway"
+            },
+            {
+              "place": 2,
+              "athlete": "Garth Howard",
+              "athlete_id": "277627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofj/garth_howard"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hanh Pham",
+              "athlete_id": "277628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofm/hanh_pham"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Silva",
+              "athlete_id": "88176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofb/robert_silva"
+            },
+            {
+              "place": 2,
+              "athlete": "Christ Mola",
+              "athlete_id": "277623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofc/christ_mola"
+            },
+            {
+              "place": 3,
+              "athlete": "Tristian Jackson",
+              "athlete_id": "277624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofd/tristian_jackson"
+            },
+            {
+              "place": 4,
+              "athlete": "Trevor Broadway",
+              "athlete_id": "277619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noet/trevor_broadway"
+            },
+            {
+              "place": 5,
+              "athlete": "Joseph Ellis",
+              "athlete_id": "277622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nof9/joseph_ellis"
+            },
+            {
+              "place": 6,
+              "athlete": "Victor Eduardo Lara Rangel",
+              "athlete_id": "277625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofg/victor_eduardo_lara_rangel"
+            },
+            {
+              "place": 7,
+              "athlete": "Clifford Anderson",
+              "athlete_id": "277626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofh/clifford_anderson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ronel Narido",
+              "athlete_id": "132363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofn/ronel_narido"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeff McClung",
+              "athlete_id": "147358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofk/jeff_mcclung"
+            },
+            {
+              "place": 3,
+              "athlete": "Ross Grant",
+              "athlete_id": "181640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nof8/ross_grant"
+            },
+            {
+              "place": 4,
+              "athlete": "Clifford Anderson",
+              "athlete_id": "277626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofh/clifford_anderson"
+            },
+            {
+              "place": 5,
+              "athlete": "Alvaro Garcia",
+              "athlete_id": "271150",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nof4/alvaro_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ronel Narido",
+              "athlete_id": "132363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofn/ronel_narido"
+            },
+            {
+              "place": 2,
+              "athlete": "Stanley Dobbins",
+              "athlete_id": "215108",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofo/stanley_dobbins"
+            },
+            {
+              "place": 3,
+              "athlete": "Hanh Pham",
+              "athlete_id": "277628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofm/hanh_pham"
+            },
+            {
+              "place": 4,
+              "athlete": "Victor Eduardo Lara Rangel",
+              "athlete_id": "277625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofg/victor_eduardo_lara_rangel"
+            },
+            {
+              "place": 5,
+              "athlete": "Clifford Anderson",
+              "athlete_id": "277626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofh/clifford_anderson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ronel Narido",
+              "athlete_id": "132363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofn/ronel_narido"
+            },
+            {
+              "place": 2,
+              "athlete": "Hanh Pham",
+              "athlete_id": "277628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofm/hanh_pham"
+            },
+            {
+              "place": 3,
+              "athlete": "Garth Howard",
+              "athlete_id": "277627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofj/garth_howard"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Garth Howard",
+              "athlete_id": "277627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofj/garth_howard"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Deron Sams",
+              "athlete_id": "277629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noga/deron_sams"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alvin Ballard",
+              "athlete_id": "252180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noee/alvin_ballard"
+            },
+            {
+              "place": 2,
+              "athlete": "Bonthoeun Teng",
+              "athlete_id": "215117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nof6/bonthoeun_teng"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stanley Dobbins",
+              "athlete_id": "215108",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofo/stanley_dobbins"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dangelo Wilhite",
+              "athlete_id": "224144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofw/dangelo_wilhite"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Silva",
+              "athlete_id": "88176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofb/robert_silva"
+            },
+            {
+              "place": 3,
+              "athlete": "Christ Mola",
+              "athlete_id": "277623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofc/christ_mola"
+            },
+            {
+              "place": 4,
+              "athlete": "Ronel Narido",
+              "athlete_id": "132363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofn/ronel_narido"
+            },
+            {
+              "place": 5,
+              "athlete": "Tristian Jackson",
+              "athlete_id": "277624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofd/tristian_jackson"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Antonio Gonzalez",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Ross Grant",
+              "athlete_id": "181640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nof8/ross_grant"
+            },
+            {
+              "place": 3,
+              "athlete": "Joseph Ellis",
+              "athlete_id": "277622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nof9/joseph_ellis"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Waltz",
+              "athlete_id": "110325",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noei/tyler_waltz"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeff McClung",
+              "athlete_id": "147358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nofk/jeff_mcclung"
+            },
+            {
+              "place": 2,
+              "athlete": "Trevor Broadway",
+              "athlete_id": "277619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noet/trevor_broadway"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Tyler Waltz",
+              "athlete_id": "110325",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noei/tyler_waltz"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alvin Ballard",
+              "athlete_id": "252180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noee/alvin_ballard"
+            },
+            {
+              "place": 2,
+              "athlete": "Kevin Smith",
+              "athlete_id": "18078",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noek/kevin_smith"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Antonio Gonzalez",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Aaron Sluder",
+              "athlete_id": "277618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noeo/aaron_sluder"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trevor Broadway",
+              "athlete_id": "277619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noet/trevor_broadway"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kevin Smith",
+              "athlete_id": "18078",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noek/kevin_smith"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aaron Sluder",
+              "athlete_id": "277618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noeo/aaron_sluder"
+            },
+            {
+              "place": 2,
+              "athlete": "Trevor Broadway",
+              "athlete_id": "277619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noet/trevor_broadway"
+            },
+            {
+              "place": 3,
+              "athlete": "Zander Guckian",
+              "athlete_id": "277621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noev/zander_guckian"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aaron Sluder",
+              "athlete_id": "277618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noeo/aaron_sluder"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alvin Ballard",
+              "athlete_id": "252180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noee/alvin_ballard"
+            },
+            {
+              "place": 2,
+              "athlete": "Kevin Smith",
+              "athlete_id": "18078",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noek/kevin_smith"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Antonio Gonzalez",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Aaron Sluder",
+              "athlete_id": "277618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noeo/aaron_sluder"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Waltz",
+              "athlete_id": "110325",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noei/tyler_waltz"
+            },
+            {
+              "place": 2,
+              "athlete": "Alex Neale",
+              "athlete_id": "152220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noes/alex_neale"
+            },
+            {
+              "place": 3,
+              "athlete": "Trevor Broadway",
+              "athlete_id": "277619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noet/trevor_broadway"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zander Guckian",
+              "athlete_id": "277621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noev/zander_guckian"
+            },
+            {
+              "place": 2,
+              "athlete": "Adrian Hernandez",
+              "athlete_id": "37361",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noew/adrian_hernandez"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Herrera",
+              "athlete_id": "277620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noeu/brandon_herrera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leah Forringer",
+              "athlete_id": "258924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogb/leah_forringer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lina Degay",
+              "athlete_id": "132512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogi/lina_degay"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mica Ross",
+              "athlete_id": "277632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogg/mica_ross"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Air Aung",
+              "athlete_id": "277631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogf/air_aung"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mica Ross",
+              "athlete_id": "277632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogg/mica_ross"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashley Mcafee",
+              "athlete_id": "277633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogh/ashley_mcafee"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rosa Cofradia",
+              "athlete_id": "277634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogn/rosa_cofradia"
+            },
+            {
+              "place": 2,
+              "athlete": "Tracie Reyes",
+              "athlete_id": "101843",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogo/tracie_reyes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tracie Reyes",
+              "athlete_id": "101843",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogo/tracie_reyes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tracie Reyes",
+              "athlete_id": "101843",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogo/tracie_reyes"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rosa Cofradia",
+              "athlete_id": "277634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogn/rosa_cofradia"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lina Degay",
+              "athlete_id": "132512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogi/lina_degay"
+            },
+            {
+              "place": 2,
+              "athlete": "Mica Ross",
+              "athlete_id": "277632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogg/mica_ross"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashley Mcafee",
+              "athlete_id": "277633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogh/ashley_mcafee"
+            }
+          ]
+        },
+        {
+          "slug": "heroes",
+          "name": "heroes",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mica Ross",
+              "athlete_id": "277632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogg/mica_ross"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizaveta Logacheva",
+              "athlete_id": "192374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogz/elizaveta_logacheva"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashley Fox",
+              "athlete_id": "39413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noh7/ashley_fox"
+            },
+            {
+              "place": 3,
+              "athlete": "Agne Sustala",
+              "athlete_id": "277636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogt/agne_sustala"
+            },
+            {
+              "place": 4,
+              "athlete": "Ashlee Collins",
+              "athlete_id": "277640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noh1/ashlee_collins"
+            },
+            {
+              "place": 5,
+              "athlete": "Elizabeth Sheedy",
+              "athlete_id": "277637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogu/elizabeth_sheedy"
+            },
+            {
+              "place": 6,
+              "athlete": "Sheri Glenn",
+              "athlete_id": "218920",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohb/sheri_glenn"
+            },
+            {
+              "place": 7,
+              "athlete": "Zlata Neshtenko",
+              "athlete_id": "277635",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogs/zlata_neshtenko"
+            },
+            {
+              "place": 8,
+              "athlete": "Alana Eckhart",
+              "athlete_id": "205697",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohd/alana_eckhart"
+            },
+            {
+              "place": 9,
+              "athlete": "Tara Sielfleisch",
+              "athlete_id": "172279",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohe/tara_sielfleisch"
+            },
+            {
+              "place": 10,
+              "athlete": "Beverly Garrett",
+              "athlete_id": "266911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohf/beverly_garrett"
+            },
+            {
+              "place": 11,
+              "athlete": "Gloria Manavi",
+              "athlete_id": "277638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogx/gloria_manavi"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizaveta Logacheva",
+              "athlete_id": "192374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogz/elizaveta_logacheva"
+            },
+            {
+              "place": 2,
+              "athlete": "Agne Sustala",
+              "athlete_id": "277636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogt/agne_sustala"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashlee Collins",
+              "athlete_id": "277640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noh1/ashlee_collins"
+            },
+            {
+              "place": 4,
+              "athlete": "Elizabeth Sheedy",
+              "athlete_id": "277637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogu/elizabeth_sheedy"
+            },
+            {
+              "place": 5,
+              "athlete": "Zlata Neshtenko",
+              "athlete_id": "277635",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogs/zlata_neshtenko"
+            },
+            {
+              "place": 6,
+              "athlete": "Gloria Manavi",
+              "athlete_id": "277638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogx/gloria_manavi"
+            },
+            {
+              "place": 7,
+              "athlete": "Heidi Swanson",
+              "athlete_id": "277639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogy/heidi_swanson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Agne Sustala",
+              "athlete_id": "277636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogt/agne_sustala"
+            },
+            {
+              "place": 2,
+              "athlete": "Elizabeth Sheedy",
+              "athlete_id": "277637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogu/elizabeth_sheedy"
+            },
+            {
+              "place": 3,
+              "athlete": "Zlata Neshtenko",
+              "athlete_id": "277635",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogs/zlata_neshtenko"
+            },
+            {
+              "place": 4,
+              "athlete": "Chase Williams",
+              "athlete_id": "96750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogw/chase_williams"
+            },
+            {
+              "place": 5,
+              "athlete": "Gloria Manavi",
+              "athlete_id": "277638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogx/gloria_manavi"
+            },
+            {
+              "place": 6,
+              "athlete": "Heidi Swanson",
+              "athlete_id": "277639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogy/heidi_swanson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Agne Sustala",
+              "athlete_id": "277636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogt/agne_sustala"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashlee Collins",
+              "athlete_id": "277640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noh1/ashlee_collins"
+            },
+            {
+              "place": 3,
+              "athlete": "Alana Eckhart",
+              "athlete_id": "205697",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohd/alana_eckhart"
+            },
+            {
+              "place": 4,
+              "athlete": "Heidi Swanson",
+              "athlete_id": "277639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogy/heidi_swanson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashlee Collins",
+              "athlete_id": "277640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/noh1/ashlee_collins"
+            },
+            {
+              "place": 2,
+              "athlete": "Sheri Glenn",
+              "athlete_id": "218920",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohb/sheri_glenn"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lupita Smith",
+              "athlete_id": "32696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohn/lupita_smith"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Beverly Garrett",
+              "athlete_id": "266911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohf/beverly_garrett"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lupita Smith",
+              "athlete_id": "32696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nohn/lupita_smith"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zlata Neshtenko",
+              "athlete_id": "277635",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_houston_tournament_of_champions/nogs/zlata_neshtenko"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

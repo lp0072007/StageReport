@@ -1,0 +1,2356 @@
+{
+  "id": "2026/npc_indy_supershow",
+  "name": "NPC Indy Supershow",
+  "date": "2026-06-27",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Quincy Richey",
+              "athlete_id": "120591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on10/quincy_richey"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Quincy Richey",
+              "athlete_id": "120591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on10/quincy_richey"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Crisp",
+              "athlete_id": "17349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on11/tyler_crisp"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Hancock",
+              "athlete_id": "176468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0d/brandon_hancock"
+            },
+            {
+              "place": 2,
+              "athlete": "Clayton Streeter",
+              "athlete_id": "281863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0e/clayton_streeter"
+            },
+            {
+              "place": 3,
+              "athlete": "Tierre Edwards",
+              "athlete_id": "284988",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0a/tierre_edwards"
+            },
+            {
+              "place": 4,
+              "athlete": "Jaden Williams",
+              "athlete_id": "285851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0g/jaden_williams"
+            },
+            {
+              "place": 5,
+              "athlete": "Christopher Saylor",
+              "athlete_id": "257023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0h/christopher_saylor"
+            },
+            {
+              "place": 6,
+              "athlete": "Joe Robinson",
+              "athlete_id": "54919",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0b/joe_robinson"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "William Lewis",
+              "athlete_id": "262703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0k/william_lewis"
+            },
+            {
+              "place": 2,
+              "athlete": "Anthony Opatrny",
+              "athlete_id": "23094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0l/anthony_opatrny"
+            },
+            {
+              "place": 3,
+              "athlete": "David Weigand",
+              "athlete_id": "254076",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0j/david_weigand"
+            },
+            {
+              "place": 4,
+              "athlete": "David Muenich",
+              "athlete_id": "55742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0n/david_muenich"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tierre Edwards",
+              "athlete_id": "284988",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0a/tierre_edwards"
+            },
+            {
+              "place": 2,
+              "athlete": "Joe Robinson",
+              "athlete_id": "54919",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0b/joe_robinson"
+            },
+            {
+              "place": 3,
+              "athlete": "Rolando Delgado",
+              "athlete_id": "285850",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0c/rolando_delgado"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anthony Opatrny",
+              "athlete_id": "23094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0l/anthony_opatrny"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Hancock",
+              "athlete_id": "176468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0d/brandon_hancock"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vincenzo Bove",
+              "athlete_id": "222549",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0s/vincenzo_bove"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Becker",
+              "athlete_id": "80556",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0q/daniel_becker"
+            },
+            {
+              "place": 3,
+              "athlete": "Patrick Mount",
+              "athlete_id": "84691",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0u/patrick_mount"
+            },
+            {
+              "place": 4,
+              "athlete": "Adam Weidel",
+              "athlete_id": "32409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0v/adam_weidel"
+            },
+            {
+              "place": 5,
+              "athlete": "Chris Rankin Rankin",
+              "athlete_id": "285852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0w/chris_rankin_rankin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Blinstrup",
+              "athlete_id": "181113",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0p/brian_blinstrup"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Becker",
+              "athlete_id": "80556",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0q/daniel_becker"
+            },
+            {
+              "place": 3,
+              "athlete": "Dan Rahman",
+              "athlete_id": "118555",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0r/dan_rahman"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Scott Bohnet",
+              "athlete_id": "4522",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0o/scott_bohnet"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Weigand",
+              "athlete_id": "254076",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0j/david_weigand"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Omar Espinoza",
+              "athlete_id": "135287",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0z/omar_espinoza"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Karmon Miller",
+              "athlete_id": "234577",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3f/karmon_miller"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jayme Lauri",
+              "athlete_id": "234578",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3j/jayme_lauri"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexa Epler",
+              "athlete_id": "118671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3o/alexa_epler"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniele Coverdale",
+              "athlete_id": "63611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3v/daniele_coverdale"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karmon Miller",
+              "athlete_id": "234577",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3f/karmon_miller"
+            },
+            {
+              "place": 2,
+              "athlete": "Kari Lancaster",
+              "athlete_id": "285865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3g/kari_lancaster"
+            },
+            {
+              "place": 3,
+              "athlete": "Keneese Mcnamer",
+              "athlete_id": "192004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3d/keneese_mcnamer"
+            },
+            {
+              "place": 4,
+              "athlete": "Melissa Woods",
+              "athlete_id": "71050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3i/melissa_woods"
+            },
+            {
+              "place": 5,
+              "athlete": "Jayme Lauri",
+              "athlete_id": "234578",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3j/jayme_lauri"
+            },
+            {
+              "place": 6,
+              "athlete": "Josephine Bent",
+              "athlete_id": "204670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3k/josephine_bent"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Keneese Mcnamer",
+              "athlete_id": "192004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3d/keneese_mcnamer"
+            },
+            {
+              "place": 2,
+              "athlete": "Krista Smith",
+              "athlete_id": "14930",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3e/krista_smith"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marah Trautman",
+              "athlete_id": "202694",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3t/marah_trautman"
+            },
+            {
+              "place": 2,
+              "athlete": "Jayme Lauri",
+              "athlete_id": "234578",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3j/jayme_lauri"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melissa Woods",
+              "athlete_id": "71050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3i/melissa_woods"
+            },
+            {
+              "place": 2,
+              "athlete": "Josephine Bent",
+              "athlete_id": "204670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3k/josephine_bent"
+            },
+            {
+              "place": 3,
+              "athlete": "Krista Smith",
+              "athlete_id": "14930",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3e/krista_smith"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniele Coverdale",
+              "athlete_id": "63611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3v/daniele_coverdale"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karmon Miller",
+              "athlete_id": "234577",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3f/karmon_miller"
+            },
+            {
+              "place": 2,
+              "athlete": "Kari Lancaster",
+              "athlete_id": "285865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3g/kari_lancaster"
+            },
+            {
+              "place": 3,
+              "athlete": "Keneese Mcnamer",
+              "athlete_id": "192004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3d/keneese_mcnamer"
+            },
+            {
+              "place": 4,
+              "athlete": "Alexa Epler",
+              "athlete_id": "118671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3o/alexa_epler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ranessa Tumbeiro",
+              "athlete_id": "210246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5g/ranessa_tumbeiro"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline Ayala",
+              "athlete_id": "285871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5d/caroline_ayala"
+            },
+            {
+              "place": 2,
+              "athlete": "Ranessa Tumbeiro",
+              "athlete_id": "210246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5g/ranessa_tumbeiro"
+            },
+            {
+              "place": 3,
+              "athlete": "Letisha Schaefer",
+              "athlete_id": "285872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5e/letisha_schaefer"
+            },
+            {
+              "place": 4,
+              "athlete": "Allyson Cady",
+              "athlete_id": "251442",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5i/allyson_cady"
+            },
+            {
+              "place": 5,
+              "athlete": "Addie Jackson",
+              "athlete_id": "285002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5j/addie_jackson"
+            },
+            {
+              "place": 6,
+              "athlete": "Mackenzie Jones",
+              "athlete_id": "285873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5k/mackenzie_jones"
+            },
+            {
+              "place": 7,
+              "athlete": "Jennifer Schnable",
+              "athlete_id": "259432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5l/jennifer_schnable"
+            },
+            {
+              "place": 8,
+              "athlete": "Hope Mcquade",
+              "athlete_id": "262689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5m/hope_mcquade"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Liz Brasket",
+              "athlete_id": "285875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on64/liz_brasket"
+            },
+            {
+              "place": 2,
+              "athlete": "Melissa Hardy",
+              "athlete_id": "183839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on68/melissa_hardy"
+            },
+            {
+              "place": 3,
+              "athlete": "Paige Nordlof",
+              "athlete_id": "234570",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on69/paige_nordlof"
+            },
+            {
+              "place": 4,
+              "athlete": "Marisela Gallegos",
+              "athlete_id": "192028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6a/marisela_gallegos"
+            },
+            {
+              "place": 5,
+              "athlete": "Devon Jim",
+              "athlete_id": "284716",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6b/devon_jim"
+            },
+            {
+              "place": 6,
+              "athlete": "Ashley Spilker",
+              "athlete_id": "119408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6c/ashley_spilker"
+            },
+            {
+              "place": 7,
+              "athlete": "Stephany Oropeza",
+              "athlete_id": "259435",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6d/stephany_oropeza"
+            },
+            {
+              "place": 8,
+              "athlete": "Danielle Attar",
+              "athlete_id": "178676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6e/danielle_attar"
+            },
+            {
+              "place": 9,
+              "athlete": "Madelyn Sallot",
+              "athlete_id": "285876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on65/madelyn_sallot"
+            },
+            {
+              "place": 10,
+              "athlete": "Clarissa Russell",
+              "athlete_id": "285008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on66/clarissa_russell"
+            },
+            {
+              "place": 11,
+              "athlete": "Tiffany Heisler",
+              "athlete_id": "262994",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6h/tiffany_heisler"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline Ayala",
+              "athlete_id": "285871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5d/caroline_ayala"
+            },
+            {
+              "place": 2,
+              "athlete": "Letisha Schaefer",
+              "athlete_id": "285872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5e/letisha_schaefer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Liz Brasket",
+              "athlete_id": "285875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on64/liz_brasket"
+            },
+            {
+              "place": 2,
+              "athlete": "Madelyn Sallot",
+              "athlete_id": "285876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on65/madelyn_sallot"
+            },
+            {
+              "place": 3,
+              "athlete": "Clarissa Russell",
+              "athlete_id": "285008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on66/clarissa_russell"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Crissy Izquierdo",
+              "athlete_id": "239611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5n/crissy_izquierdo"
+            },
+            {
+              "place": 2,
+              "athlete": "Bianca Goodwin",
+              "athlete_id": "100610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5x/bianca_goodwin"
+            },
+            {
+              "place": 3,
+              "athlete": "Seattle Stout",
+              "athlete_id": "262849",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7a/seattle_stout"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessie James",
+              "athlete_id": "231766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7b/jessie_james"
+            },
+            {
+              "place": 2,
+              "athlete": "Lindsey Henry",
+              "athlete_id": "259470",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6j/lindsey_henry"
+            },
+            {
+              "place": 3,
+              "athlete": "Lauren Yancey",
+              "athlete_id": "238739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6k/lauren_yancey"
+            },
+            {
+              "place": 4,
+              "athlete": "Jessica Bush",
+              "athlete_id": "110273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7e/jessica_bush"
+            },
+            {
+              "place": 5,
+              "athlete": "Heather Jobe-Simmons",
+              "athlete_id": "183401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7f/heather_jobesimmons"
+            },
+            {
+              "place": 6,
+              "athlete": "Marisela Gallegos",
+              "athlete_id": "192028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6a/marisela_gallegos"
+            },
+            {
+              "place": 7,
+              "athlete": "Stephanie Mitch",
+              "athlete_id": "65082",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6n/stephanie_mitch"
+            },
+            {
+              "place": 8,
+              "athlete": "Taylor Wiley",
+              "athlete_id": "245670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7g/taylor_wiley"
+            },
+            {
+              "place": 9,
+              "athlete": "Tiffany Heisler",
+              "athlete_id": "262994",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6h/tiffany_heisler"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-a",
+          "name": "masters 40+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bianca Goodwin",
+              "athlete_id": "100610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5x/bianca_goodwin"
+            },
+            {
+              "place": 2,
+              "athlete": "Angela Pluth",
+              "athlete_id": "230078",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5u/angela_pluth"
+            },
+            {
+              "place": 3,
+              "athlete": "Mackenzie Jones",
+              "athlete_id": "285873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5k/mackenzie_jones"
+            },
+            {
+              "place": 4,
+              "athlete": "Jennifer Schnable",
+              "athlete_id": "259432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5l/jennifer_schnable"
+            },
+            {
+              "place": 5,
+              "athlete": "Summer Gentille",
+              "athlete_id": "164086",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6w/summer_gentille"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-b",
+          "name": "masters 40+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessie James",
+              "athlete_id": "231766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7b/jessie_james"
+            },
+            {
+              "place": 2,
+              "athlete": "Bianca Metzger",
+              "athlete_id": "209624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5r/bianca_metzger"
+            },
+            {
+              "place": 3,
+              "athlete": "Lauren Yancey",
+              "athlete_id": "238739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6k/lauren_yancey"
+            },
+            {
+              "place": 4,
+              "athlete": "Jessica Bush",
+              "athlete_id": "110273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7e/jessica_bush"
+            },
+            {
+              "place": 5,
+              "athlete": "Heather Jobe-Simmons",
+              "athlete_id": "183401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7f/heather_jobesimmons"
+            },
+            {
+              "place": 6,
+              "athlete": "Taylor Wiley",
+              "athlete_id": "245670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7g/taylor_wiley"
+            },
+            {
+              "place": 7,
+              "athlete": "Tara Williams",
+              "athlete_id": "85679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6q/tara_williams"
+            },
+            {
+              "place": 8,
+              "athlete": "Staci Roth",
+              "athlete_id": "228150",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7i/staci_roth"
+            },
+            {
+              "place": 9,
+              "athlete": "Tiffany Heisler",
+              "athlete_id": "262994",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6h/tiffany_heisler"
+            },
+            {
+              "place": 10,
+              "athlete": "Tiffany Cole",
+              "athlete_id": "285878",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7k/tiffany_cole"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50-a",
+          "name": "masters 50+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Therese Elder",
+              "athlete_id": "209623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on73/therese_elder"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50-b",
+          "name": "masters 50+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hazel Gutierrez",
+              "athlete_id": "285877",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on75/hazel_gutierrez"
+            },
+            {
+              "place": 2,
+              "athlete": "Liz Nyquist",
+              "athlete_id": "196659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on76/liz_nyquist"
+            },
+            {
+              "place": 3,
+              "athlete": "Dorothy Miranda",
+              "athlete_id": "202085",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on77/dorothy_miranda"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Deanne Phillips",
+              "athlete_id": "179436",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on72/deanne_phillips"
+            },
+            {
+              "place": 2,
+              "athlete": "Therese Elder",
+              "athlete_id": "209623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on73/therese_elder"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jennifer Schnable",
+              "athlete_id": "259432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5l/jennifer_schnable"
+            },
+            {
+              "place": 2,
+              "athlete": "Summer Gentille",
+              "athlete_id": "164086",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6w/summer_gentille"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ranessa Tumbeiro",
+              "athlete_id": "210246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5g/ranessa_tumbeiro"
+            },
+            {
+              "place": 2,
+              "athlete": "Bianca Goodwin",
+              "athlete_id": "100610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5x/bianca_goodwin"
+            },
+            {
+              "place": 3,
+              "athlete": "Letisha Schaefer",
+              "athlete_id": "285872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5e/letisha_schaefer"
+            },
+            {
+              "place": 4,
+              "athlete": "Seabrina Thibideau",
+              "athlete_id": "262688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5z/seabrina_thibideau"
+            },
+            {
+              "place": 5,
+              "athlete": "Allyson Cady",
+              "athlete_id": "251442",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5i/allyson_cady"
+            },
+            {
+              "place": 6,
+              "athlete": "Cameron Jones",
+              "athlete_id": "132710",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on61/cameron_jones"
+            },
+            {
+              "place": 7,
+              "athlete": "Jennifer Schnable",
+              "athlete_id": "259432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5l/jennifer_schnable"
+            },
+            {
+              "place": 8,
+              "athlete": "Mia Mcginnis",
+              "athlete_id": "250529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on63/mia_mcginnis"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Crissy Izquierdo",
+              "athlete_id": "239611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5n/crissy_izquierdo"
+            },
+            {
+              "place": 2,
+              "athlete": "Mckenzie Hamilton",
+              "athlete_id": "259430",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5o/mckenzie_hamilton"
+            },
+            {
+              "place": 3,
+              "athlete": "Caroline Ayala",
+              "athlete_id": "285871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5d/caroline_ayala"
+            },
+            {
+              "place": 4,
+              "athlete": "Kara Schwenn",
+              "athlete_id": "244491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5q/kara_schwenn"
+            },
+            {
+              "place": 5,
+              "athlete": "Bianca Metzger",
+              "athlete_id": "209624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5r/bianca_metzger"
+            },
+            {
+              "place": 6,
+              "athlete": "Jessica Lowman",
+              "athlete_id": "285874",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5s/jessica_lowman"
+            },
+            {
+              "place": 7,
+              "athlete": "Addie Jackson",
+              "athlete_id": "285002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5j/addie_jackson"
+            },
+            {
+              "place": 8,
+              "athlete": "Angela Pluth",
+              "athlete_id": "230078",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5u/angela_pluth"
+            },
+            {
+              "place": 9,
+              "athlete": "Hope Mcquade",
+              "athlete_id": "262689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5m/hope_mcquade"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessie James",
+              "athlete_id": "231766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7b/jessie_james"
+            },
+            {
+              "place": 2,
+              "athlete": "Melissa Hardy",
+              "athlete_id": "183839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on68/melissa_hardy"
+            },
+            {
+              "place": 3,
+              "athlete": "Leiasia Franklin",
+              "athlete_id": "262690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7w/leiasia_franklin"
+            },
+            {
+              "place": 4,
+              "athlete": "Heather Jobe-Simmons",
+              "athlete_id": "183401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7f/heather_jobesimmons"
+            },
+            {
+              "place": 5,
+              "athlete": "Marisela Gallegos",
+              "athlete_id": "192028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6a/marisela_gallegos"
+            },
+            {
+              "place": 6,
+              "athlete": "Ashley Spilker",
+              "athlete_id": "119408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6c/ashley_spilker"
+            },
+            {
+              "place": 7,
+              "athlete": "Kristin Luck",
+              "athlete_id": "251431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on80/kristin_luck"
+            },
+            {
+              "place": 8,
+              "athlete": "Taylor Wiley",
+              "athlete_id": "245670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on7g/taylor_wiley"
+            },
+            {
+              "place": 9,
+              "athlete": "Danielle Attar",
+              "athlete_id": "178676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6e/danielle_attar"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Liz Brasket",
+              "athlete_id": "285875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on64/liz_brasket"
+            },
+            {
+              "place": 2,
+              "athlete": "Lindsey Henry",
+              "athlete_id": "259470",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6j/lindsey_henry"
+            },
+            {
+              "place": 3,
+              "athlete": "Lauren Yancey",
+              "athlete_id": "238739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6k/lauren_yancey"
+            },
+            {
+              "place": 4,
+              "athlete": "Paige Nordlof",
+              "athlete_id": "234570",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on69/paige_nordlof"
+            },
+            {
+              "place": 5,
+              "athlete": "Rachel Wengerd",
+              "athlete_id": "247908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6m/rachel_wengerd"
+            },
+            {
+              "place": 6,
+              "athlete": "Stephanie Mitch",
+              "athlete_id": "65082",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6n/stephanie_mitch"
+            },
+            {
+              "place": 7,
+              "athlete": "Devon Jim",
+              "athlete_id": "284716",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6b/devon_jim"
+            },
+            {
+              "place": 8,
+              "athlete": "Stephany Oropeza",
+              "athlete_id": "259435",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6d/stephany_oropeza"
+            },
+            {
+              "place": 9,
+              "athlete": "Tara Williams",
+              "athlete_id": "85679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6q/tara_williams"
+            },
+            {
+              "place": 10,
+              "athlete": "Madelyn Sallot",
+              "athlete_id": "285876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on65/madelyn_sallot"
+            },
+            {
+              "place": 11,
+              "athlete": "Clarissa Russell",
+              "athlete_id": "285008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on66/clarissa_russell"
+            },
+            {
+              "place": 12,
+              "athlete": "Angela Taylor",
+              "athlete_id": "157301",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6t/angela_taylor"
+            },
+            {
+              "place": 13,
+              "athlete": "Tiffany Heisler",
+              "athlete_id": "262994",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on6h/tiffany_heisler"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Marquest Douglass",
+              "athlete_id": "275627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on39/marquest_douglass"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paris Washington",
+              "athlete_id": "285864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2x/paris_washington"
+            },
+            {
+              "place": 2,
+              "athlete": "Alexander Cooke",
+              "athlete_id": "81822",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2w/alexander_cooke"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Greg Sico",
+              "athlete_id": "196630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on37/greg_sico"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandin Frazier",
+              "athlete_id": "285022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2q/brandin_frazier"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paris Washington",
+              "athlete_id": "285864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2x/paris_washington"
+            },
+            {
+              "place": 2,
+              "athlete": "Leonardo Manzo",
+              "athlete_id": "284230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on32/leonardo_manzo"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandin Frazier",
+              "athlete_id": "285022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2q/brandin_frazier"
+            },
+            {
+              "place": 2,
+              "athlete": "Wiley Paxton",
+              "athlete_id": "285863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2r/wiley_paxton"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Martin",
+              "athlete_id": "13507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2o/michael_martin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Callin Temperly",
+              "athlete_id": "230072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2t/callin_temperly"
+            },
+            {
+              "place": 2,
+              "athlete": "Leonardo Manzo",
+              "athlete_id": "284230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on32/leonardo_manzo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ray Depaoli",
+              "athlete_id": "177024",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1k/ray_depaoli"
+            },
+            {
+              "place": 2,
+              "athlete": "Bigjer Wagner",
+              "athlete_id": "271918",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2n/bigjer_wagner"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Martin",
+              "athlete_id": "13507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2o/michael_martin"
+            },
+            {
+              "place": 4,
+              "athlete": "Chris Rankin Rankin",
+              "athlete_id": "285852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0w/chris_rankin_rankin"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexander Cooke",
+              "athlete_id": "81822",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2w/alexander_cooke"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paris Washington",
+              "athlete_id": "285864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2x/paris_washington"
+            },
+            {
+              "place": 2,
+              "athlete": "Leonardo Manzo",
+              "athlete_id": "284230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on32/leonardo_manzo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Payton",
+              "athlete_id": "52725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2z/james_payton"
+            },
+            {
+              "place": 2,
+              "athlete": "Alexander Cooke",
+              "athlete_id": "81822",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2w/alexander_cooke"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Callin Temperly",
+              "athlete_id": "230072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2t/callin_temperly"
+            },
+            {
+              "place": 2,
+              "athlete": "Charles Dixon",
+              "athlete_id": "5146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2u/charles_dixon"
+            },
+            {
+              "place": 3,
+              "athlete": "Tony Jehn",
+              "athlete_id": "285858",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1t/tony_jehn"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marquest Douglass",
+              "athlete_id": "275627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on39/marquest_douglass"
+            },
+            {
+              "place": 2,
+              "athlete": "Yuxuan Jiang",
+              "athlete_id": "250562",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3a/yuxuan_jiang"
+            },
+            {
+              "place": 3,
+              "athlete": "Greg Sico",
+              "athlete_id": "196630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on37/greg_sico"
+            },
+            {
+              "place": 4,
+              "athlete": "Brandin Frazier",
+              "athlete_id": "285022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on2q/brandin_frazier"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Austin Moone",
+              "athlete_id": "148179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on15/austin_moone"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Bohnenkamp",
+              "athlete_id": "257980",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1q/tyler_bohnenkamp"
+            },
+            {
+              "place": 2,
+              "athlete": "Bastiaan Thibideau",
+              "athlete_id": "262704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1r/bastiaan_thibideau"
+            },
+            {
+              "place": 3,
+              "athlete": "Alex Lopez",
+              "athlete_id": "42374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1v/alex_lopez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaden Barr",
+              "athlete_id": "285857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1s/kaden_barr"
+            },
+            {
+              "place": 2,
+              "athlete": "Tony Jehn",
+              "athlete_id": "285858",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1t/tony_jehn"
+            },
+            {
+              "place": 3,
+              "athlete": "Nolan Sindelar",
+              "athlete_id": "285856",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1e/nolan_sindelar"
+            },
+            {
+              "place": 4,
+              "athlete": "Josh Tipis",
+              "athlete_id": "285859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1u/josh_tipis"
+            },
+            {
+              "place": 5,
+              "athlete": "Thomas Keen",
+              "athlete_id": "285862",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on25/thomas_keen"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Donald Gibson",
+              "athlete_id": "285860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1x/donald_gibson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grant Kissel",
+              "athlete_id": "285855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1c/grant_kissel"
+            },
+            {
+              "place": 2,
+              "athlete": "Nolan Sindelar",
+              "athlete_id": "285856",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1e/nolan_sindelar"
+            },
+            {
+              "place": 3,
+              "athlete": "Josh Tipis",
+              "athlete_id": "285859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1u/josh_tipis"
+            },
+            {
+              "place": 4,
+              "athlete": "Thomas Keen",
+              "athlete_id": "285862",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on25/thomas_keen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mitch Hardin",
+              "athlete_id": "242448",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on16/mitch_hardin"
+            },
+            {
+              "place": 2,
+              "athlete": "Roy Repine Jr",
+              "athlete_id": "285861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1y/roy_repine_jr"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tim Mielke",
+              "athlete_id": "285853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on17/tim_mielke"
+            },
+            {
+              "place": 2,
+              "athlete": "Gary Squires",
+              "athlete_id": "285854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on18/gary_squires"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Saylor",
+              "athlete_id": "257023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0h/christopher_saylor"
+            },
+            {
+              "place": 4,
+              "athlete": "Grant Kissel",
+              "athlete_id": "285855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1c/grant_kissel"
+            },
+            {
+              "place": 5,
+              "athlete": "Donald Gibson",
+              "athlete_id": "285860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1x/donald_gibson"
+            },
+            {
+              "place": 6,
+              "athlete": "Thomas Keen",
+              "athlete_id": "285862",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on25/thomas_keen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vincenzo Bove",
+              "athlete_id": "222549",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0s/vincenzo_bove"
+            },
+            {
+              "place": 2,
+              "athlete": "Paul Mattox",
+              "athlete_id": "140243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1b/paul_mattox"
+            },
+            {
+              "place": 3,
+              "athlete": "Brian Blinstrup",
+              "athlete_id": "181113",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0p/brian_blinstrup"
+            },
+            {
+              "place": 4,
+              "athlete": "David Muenich",
+              "athlete_id": "55742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0n/david_muenich"
+            },
+            {
+              "place": 5,
+              "athlete": "Ray Depaoli",
+              "athlete_id": "177024",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1k/ray_depaoli"
+            },
+            {
+              "place": 6,
+              "athlete": "Matthew Arndt",
+              "athlete_id": "177827",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1l/matthew_arndt"
+            },
+            {
+              "place": 7,
+              "athlete": "Chris Rankin Rankin",
+              "athlete_id": "285852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0w/chris_rankin_rankin"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Bohnenkamp",
+              "athlete_id": "257980",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1q/tyler_bohnenkamp"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "William Lewis",
+              "athlete_id": "262703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0k/william_lewis"
+            },
+            {
+              "place": 2,
+              "athlete": "David Weigand",
+              "athlete_id": "254076",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0j/david_weigand"
+            },
+            {
+              "place": 3,
+              "athlete": "Omar Espinoza",
+              "athlete_id": "135287",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0z/omar_espinoza"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Smith",
+              "athlete_id": "42198",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1n/joshua_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Clayton Streeter",
+              "athlete_id": "281863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0e/clayton_streeter"
+            },
+            {
+              "place": 3,
+              "athlete": "Jaden Williams",
+              "athlete_id": "285851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0g/jaden_williams"
+            },
+            {
+              "place": 4,
+              "athlete": "Tyler Bohnenkamp",
+              "athlete_id": "257980",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1q/tyler_bohnenkamp"
+            },
+            {
+              "place": 5,
+              "athlete": "Bastiaan Thibideau",
+              "athlete_id": "262704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1r/bastiaan_thibideau"
+            },
+            {
+              "place": 6,
+              "athlete": "Kaden Barr",
+              "athlete_id": "285857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1s/kaden_barr"
+            },
+            {
+              "place": 7,
+              "athlete": "Tony Jehn",
+              "athlete_id": "285858",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1t/tony_jehn"
+            },
+            {
+              "place": 8,
+              "athlete": "Josh Tipis",
+              "athlete_id": "285859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1u/josh_tipis"
+            },
+            {
+              "place": 9,
+              "athlete": "Alex Lopez",
+              "athlete_id": "42374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1v/alex_lopez"
+            },
+            {
+              "place": 10,
+              "athlete": "David Muenich",
+              "athlete_id": "55742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0n/david_muenich"
+            },
+            {
+              "place": 11,
+              "athlete": "Donald Gibson",
+              "athlete_id": "285860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1x/donald_gibson"
+            },
+            {
+              "place": 12,
+              "athlete": "Roy Repine Jr",
+              "athlete_id": "285861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1y/roy_repine_jr"
+            },
+            {
+              "place": 13,
+              "athlete": "Matthew Arndt",
+              "athlete_id": "177827",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1l/matthew_arndt"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Austin Moone",
+              "athlete_id": "148179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on15/austin_moone"
+            },
+            {
+              "place": 2,
+              "athlete": "Mitch Hardin",
+              "athlete_id": "242448",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on16/mitch_hardin"
+            },
+            {
+              "place": 3,
+              "athlete": "Tim Mielke",
+              "athlete_id": "285853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on17/tim_mielke"
+            },
+            {
+              "place": 4,
+              "athlete": "Gary Squires",
+              "athlete_id": "285854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on18/gary_squires"
+            },
+            {
+              "place": 5,
+              "athlete": "Christopher Saylor",
+              "athlete_id": "257023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0h/christopher_saylor"
+            },
+            {
+              "place": 6,
+              "athlete": "Mike Beckerman",
+              "athlete_id": "151174",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1a/mike_beckerman"
+            },
+            {
+              "place": 7,
+              "athlete": "Paul Mattox",
+              "athlete_id": "140243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1b/paul_mattox"
+            },
+            {
+              "place": 8,
+              "athlete": "Grant Kissel",
+              "athlete_id": "285855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1c/grant_kissel"
+            },
+            {
+              "place": 9,
+              "athlete": "Daniel Becker",
+              "athlete_id": "80556",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0q/daniel_becker"
+            },
+            {
+              "place": 10,
+              "athlete": "Nolan Sindelar",
+              "athlete_id": "285856",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on1e/nolan_sindelar"
+            },
+            {
+              "place": 11,
+              "athlete": "Rolando Delgado",
+              "athlete_id": "285850",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on0c/rolando_delgado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sandy Downey",
+              "athlete_id": "285866",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3y/sandy_downey"
+            },
+            {
+              "place": 2,
+              "athlete": "Karmon Miller",
+              "athlete_id": "234577",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3f/karmon_miller"
+            },
+            {
+              "place": 3,
+              "athlete": "Alicia Hardin",
+              "athlete_id": "223751",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on40/alicia_hardin"
+            },
+            {
+              "place": 4,
+              "athlete": "Diana Painter",
+              "athlete_id": "8072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on41/diana_painter"
+            },
+            {
+              "place": 5,
+              "athlete": "Daniele Coverdale",
+              "athlete_id": "63611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3v/daniele_coverdale"
+            },
+            {
+              "place": 6,
+              "athlete": "Alexandra Sherman",
+              "athlete_id": "277666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on43/alexandra_sherman"
+            },
+            {
+              "place": 7,
+              "athlete": "Meia Stockdale",
+              "athlete_id": "285027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on44/meia_stockdale"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sandy Downey",
+              "athlete_id": "285866",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3y/sandy_downey"
+            },
+            {
+              "place": 2,
+              "athlete": "Karmon Miller",
+              "athlete_id": "234577",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3f/karmon_miller"
+            },
+            {
+              "place": 3,
+              "athlete": "Alicia Hardin",
+              "athlete_id": "223751",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on40/alicia_hardin"
+            },
+            {
+              "place": 4,
+              "athlete": "Diana Painter",
+              "athlete_id": "8072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on41/diana_painter"
+            },
+            {
+              "place": 5,
+              "athlete": "Daniele Coverdale",
+              "athlete_id": "63611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on3v/daniele_coverdale"
+            },
+            {
+              "place": 6,
+              "athlete": "Alexandra Sherman",
+              "athlete_id": "277666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on43/alexandra_sherman"
+            },
+            {
+              "place": 7,
+              "athlete": "Meia Stockdale",
+              "athlete_id": "285027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on44/meia_stockdale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Gabrielle Santinoceto",
+              "athlete_id": "142500",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on8h/gabrielle_santinoceto"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Payton Hinkle",
+              "athlete_id": "285879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on84/payton_hinkle"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashly Montenegro",
+              "athlete_id": "259443",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on8a/ashly_montenegro"
+            },
+            {
+              "place": 3,
+              "athlete": "Jill Dixon",
+              "athlete_id": "262684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on8b/jill_dixon"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Lowman",
+              "athlete_id": "285874",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5s/jessica_lowman"
+            },
+            {
+              "place": 2,
+              "athlete": "Diamond Burns",
+              "athlete_id": "285016",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on86/diamond_burns"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Lowman",
+              "athlete_id": "285874",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5s/jessica_lowman"
+            },
+            {
+              "place": 2,
+              "athlete": "Payton Hinkle",
+              "athlete_id": "285879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on84/payton_hinkle"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tiffany Marsh",
+              "athlete_id": "177806",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on8f/tiffany_marsh"
+            },
+            {
+              "place": 2,
+              "athlete": "Jill Dixon",
+              "athlete_id": "262684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on8b/jill_dixon"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Lowman",
+              "athlete_id": "285874",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on5s/jessica_lowman"
+            },
+            {
+              "place": 2,
+              "athlete": "Amber Neuroth",
+              "athlete_id": "254791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on88/amber_neuroth"
+            },
+            {
+              "place": 3,
+              "athlete": "Payton Hinkle",
+              "athlete_id": "285879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on84/payton_hinkle"
+            },
+            {
+              "place": 4,
+              "athlete": "Ashly Montenegro",
+              "athlete_id": "259443",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on8a/ashly_montenegro"
+            },
+            {
+              "place": 5,
+              "athlete": "Jill Dixon",
+              "athlete_id": "262684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on8b/jill_dixon"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gabrielle Santinoceto",
+              "athlete_id": "142500",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on8h/gabrielle_santinoceto"
+            },
+            {
+              "place": 2,
+              "athlete": "Diamond Burns",
+              "athlete_id": "285016",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on86/diamond_burns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Faith Liston",
+              "athlete_id": "285870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4u/faith_liston"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grace Weida",
+              "athlete_id": "285867",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4c/grace_weida"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandy Daffron",
+              "athlete_id": "203985",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4h/brandy_daffron"
+            },
+            {
+              "place": 3,
+              "athlete": "Destiny Lalaguna",
+              "athlete_id": "285868",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4d/destiny_lalaguna"
+            },
+            {
+              "place": 4,
+              "athlete": "Heather Lee",
+              "athlete_id": "134840",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4e/heather_lee"
+            },
+            {
+              "place": 5,
+              "athlete": "Ellicia Holland",
+              "athlete_id": "259425",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4j/ellicia_holland"
+            },
+            {
+              "place": 6,
+              "athlete": "Karen Hiatt",
+              "athlete_id": "204668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4k/karen_hiatt"
+            },
+            {
+              "place": 7,
+              "athlete": "Jacqueline Pospisal",
+              "athlete_id": "284724",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4s/jacqueline_pospisal"
+            },
+            {
+              "place": 8,
+              "athlete": "Kendra Simon",
+              "athlete_id": "285869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4f/kendra_simon"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grace Weida",
+              "athlete_id": "285867",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4c/grace_weida"
+            },
+            {
+              "place": 2,
+              "athlete": "Destiny Lalaguna",
+              "athlete_id": "285868",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4d/destiny_lalaguna"
+            },
+            {
+              "place": 3,
+              "athlete": "Heather Lee",
+              "athlete_id": "134840",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4e/heather_lee"
+            },
+            {
+              "place": 4,
+              "athlete": "Kendra Simon",
+              "athlete_id": "285869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4f/kendra_simon"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dalila Kutschera",
+              "athlete_id": "254140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4g/dalila_kutschera"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacqueline Pospisal",
+              "athlete_id": "284724",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4s/jacqueline_pospisal"
+            },
+            {
+              "place": 3,
+              "athlete": "Kendra Simon",
+              "athlete_id": "285869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4f/kendra_simon"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dalila Kutschera",
+              "athlete_id": "254140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4g/dalila_kutschera"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandy Daffron",
+              "athlete_id": "203985",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4h/brandy_daffron"
+            },
+            {
+              "place": 3,
+              "athlete": "Heather Lee",
+              "athlete_id": "134840",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4e/heather_lee"
+            },
+            {
+              "place": 4,
+              "athlete": "Ellicia Holland",
+              "athlete_id": "259425",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4j/ellicia_holland"
+            },
+            {
+              "place": 5,
+              "athlete": "Karen Hiatt",
+              "athlete_id": "204668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4k/karen_hiatt"
+            },
+            {
+              "place": 6,
+              "athlete": "Kendra Simon",
+              "athlete_id": "285869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4f/kendra_simon"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darcy Plunkett",
+              "athlete_id": "262697",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on50/darcy_plunkett"
+            },
+            {
+              "place": 2,
+              "athlete": "Karen Hiatt",
+              "athlete_id": "204668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4k/karen_hiatt"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grace Weida",
+              "athlete_id": "285867",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4c/grace_weida"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandy Daffron",
+              "athlete_id": "203985",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4h/brandy_daffron"
+            },
+            {
+              "place": 3,
+              "athlete": "Destiny Lalaguna",
+              "athlete_id": "285868",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4d/destiny_lalaguna"
+            },
+            {
+              "place": 4,
+              "athlete": "Ellicia Holland",
+              "athlete_id": "259425",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4j/ellicia_holland"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Faith Liston",
+              "athlete_id": "285870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4u/faith_liston"
+            },
+            {
+              "place": 2,
+              "athlete": "Dalila Kutschera",
+              "athlete_id": "254140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4g/dalila_kutschera"
+            },
+            {
+              "place": 3,
+              "athlete": "Avisha Patel",
+              "athlete_id": "181812",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4w/avisha_patel"
+            },
+            {
+              "place": 4,
+              "athlete": "Jordyn Favre",
+              "athlete_id": "229581",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4x/jordyn_favre"
+            },
+            {
+              "place": 5,
+              "athlete": "Marissa Trezza",
+              "athlete_id": "230888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4y/marissa_trezza"
+            },
+            {
+              "place": 6,
+              "athlete": "Heather Lee",
+              "athlete_id": "134840",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4e/heather_lee"
+            },
+            {
+              "place": 7,
+              "athlete": "Darcy Plunkett",
+              "athlete_id": "262697",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on50/darcy_plunkett"
+            },
+            {
+              "place": 8,
+              "athlete": "Karen Hiatt",
+              "athlete_id": "204668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4k/karen_hiatt"
+            },
+            {
+              "place": 9,
+              "athlete": "Jacqueline Pospisal",
+              "athlete_id": "284724",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4s/jacqueline_pospisal"
+            },
+            {
+              "place": 10,
+              "athlete": "Kendra Simon",
+              "athlete_id": "285869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_indy_supershow/on4f/kendra_simon"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

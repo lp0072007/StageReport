@@ -1,0 +1,2637 @@
+{
+  "id": "2026/npc_kentucky_cup",
+  "name": "NPC Kentucky Cup",
+  "date": "2026-05-30",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "James Strauss",
+              "athlete_id": "227983",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeow/james_strauss"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Strauss",
+              "athlete_id": "227983",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeow/james_strauss"
+            },
+            {
+              "place": 2,
+              "athlete": "Blake Price",
+              "athlete_id": "284208",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeox/blake_price"
+            },
+            {
+              "place": 3,
+              "athlete": "Norman Staples",
+              "athlete_id": "284204",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeop/norman_staples"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chris Kauffman",
+              "athlete_id": "173142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepk/chris_kauffman"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Peyton Stone",
+              "athlete_id": "284209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoz/peyton_stone"
+            },
+            {
+              "place": 2,
+              "athlete": "Juan Gomez",
+              "athlete_id": "89337",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oep0/juan_gomez"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Saylor",
+              "athlete_id": "257023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oep9/christopher_saylor"
+            },
+            {
+              "place": 4,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoo/preston_parris"
+            },
+            {
+              "place": 5,
+              "athlete": "Chase Yeakey",
+              "athlete_id": "284210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepb/chase_yeakey"
+            },
+            {
+              "place": 6,
+              "athlete": "Andrew Garcia",
+              "athlete_id": "62483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepc/andrew_garcia"
+            },
+            {
+              "place": 7,
+              "athlete": "Ryan Van Daniker",
+              "athlete_id": "284206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeot/ryan_van_daniker"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chase Yeakey",
+              "athlete_id": "284210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepb/chase_yeakey"
+            },
+            {
+              "place": 2,
+              "athlete": "Brent Brothers",
+              "athlete_id": "58825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeor/brent_brothers"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-heavyweight",
+          "name": "true novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Garcia",
+              "athlete_id": "62483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepc/andrew_garcia"
+            },
+            {
+              "place": 2,
+              "athlete": "Steve Rau",
+              "athlete_id": "284205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoq/steve_rau"
+            },
+            {
+              "place": 3,
+              "athlete": "Beau Downs",
+              "athlete_id": "284211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepg/beau_downs"
+            },
+            {
+              "place": 4,
+              "athlete": "Brian Martin",
+              "athlete_id": "284207",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeov/brian_martin"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Arael Gonzalez",
+              "athlete_id": "201243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oep6/arael_gonzalez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoo/preston_parris"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrew Garcia",
+              "athlete_id": "62483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepc/andrew_garcia"
+            },
+            {
+              "place": 3,
+              "athlete": "Chris Kauffman",
+              "athlete_id": "173142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepk/chris_kauffman"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Peyton Stone",
+              "athlete_id": "284209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoz/peyton_stone"
+            },
+            {
+              "place": 2,
+              "athlete": "Steve Rau",
+              "athlete_id": "284205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoq/steve_rau"
+            },
+            {
+              "place": 3,
+              "athlete": "Brent Brothers",
+              "athlete_id": "58825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeor/brent_brothers"
+            },
+            {
+              "place": 4,
+              "athlete": "Arael Gonzalez",
+              "athlete_id": "201243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oep6/arael_gonzalez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Steve Rau",
+              "athlete_id": "284205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoq/steve_rau"
+            },
+            {
+              "place": 2,
+              "athlete": "Brent Brothers",
+              "athlete_id": "58825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeor/brent_brothers"
+            },
+            {
+              "place": 3,
+              "athlete": "Norman Staples",
+              "athlete_id": "284204",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeop/norman_staples"
+            },
+            {
+              "place": 4,
+              "athlete": "Ryan Van Daniker",
+              "athlete_id": "284206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeot/ryan_van_daniker"
+            },
+            {
+              "place": 5,
+              "athlete": "Nathan Nichols",
+              "athlete_id": "159367",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeou/nathan_nichols"
+            },
+            {
+              "place": 6,
+              "athlete": "Brian Martin",
+              "athlete_id": "284207",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeov/brian_martin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "William Byrnes",
+              "athlete_id": "210128",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepl/william_byrnes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "William Byrnes",
+              "athlete_id": "210128",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepl/william_byrnes"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoo/preston_parris"
+            },
+            {
+              "place": 2,
+              "athlete": "Norman Staples",
+              "athlete_id": "284204",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeop/norman_staples"
+            }
+          ]
+        },
+        {
+          "slug": "mr-louisville",
+          "name": "mr louisville",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Peyton Stone",
+              "athlete_id": "284209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoz/peyton_stone"
+            },
+            {
+              "place": 2,
+              "athlete": "Juan Gomez",
+              "athlete_id": "89337",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oep0/juan_gomez"
+            },
+            {
+              "place": 3,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoo/preston_parris"
+            },
+            {
+              "place": 4,
+              "athlete": "Norman Staples",
+              "athlete_id": "284204",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeop/norman_staples"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kayjay Pasterczyk",
+              "athlete_id": "284240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeua/kayjay_pasterczyk"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaitlin Salkeld",
+              "athlete_id": "284235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetj/kaitlin_salkeld"
+            },
+            {
+              "place": 2,
+              "athlete": "Christina Frame",
+              "athlete_id": "284234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oet8/christina_frame"
+            },
+            {
+              "place": 3,
+              "athlete": "Natalie Nichols",
+              "athlete_id": "126750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oett/natalie_nichols"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stacie Hanks",
+              "athlete_id": "284236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetp/stacie_hanks"
+            },
+            {
+              "place": 2,
+              "athlete": "Kelly A Silk",
+              "athlete_id": "284237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetq/kelly_a_silk"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaitlin Salkeld",
+              "athlete_id": "284235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetj/kaitlin_salkeld"
+            },
+            {
+              "place": 2,
+              "athlete": "Christina Frame",
+              "athlete_id": "284234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oet8/christina_frame"
+            },
+            {
+              "place": 3,
+              "athlete": "Danielle DaCruz Leal",
+              "athlete_id": "132824",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetl/danielle_dacruz_leal"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stacie Hanks",
+              "athlete_id": "284236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetp/stacie_hanks"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tiffany Poole",
+              "athlete_id": "226770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeu5/tiffany_poole"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Almazan",
+              "athlete_id": "236624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oety/jessica_almazan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shannon Burns",
+              "athlete_id": "27172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetd/shannon_burns"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Bizzell",
+              "athlete_id": "284238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetv/jennifer_bizzell"
+            },
+            {
+              "place": 3,
+              "athlete": "Brooke Ruedel",
+              "athlete_id": "284239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetw/brooke_ruedel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lilla Cook",
+              "athlete_id": "225418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetb/lilla_cook"
+            },
+            {
+              "place": 2,
+              "athlete": "Anne Keeler",
+              "athlete_id": "104509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeta/anne_keeler"
+            },
+            {
+              "place": 3,
+              "athlete": "Christina Frame",
+              "athlete_id": "284234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oet8/christina_frame"
+            },
+            {
+              "place": 4,
+              "athlete": "Stacie Hanks",
+              "athlete_id": "284236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetp/stacie_hanks"
+            },
+            {
+              "place": 5,
+              "athlete": "Kelly A Silk",
+              "athlete_id": "284237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetq/kelly_a_silk"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danielle DaCruz Leal",
+              "athlete_id": "132824",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetl/danielle_dacruz_leal"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kayjay Pasterczyk",
+              "athlete_id": "284240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeua/kayjay_pasterczyk"
+            },
+            {
+              "place": 2,
+              "athlete": "Tiffany Poole",
+              "athlete_id": "226770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeu5/tiffany_poole"
+            },
+            {
+              "place": 3,
+              "athlete": "Jennifer Bizzell",
+              "athlete_id": "284238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetv/jennifer_bizzell"
+            },
+            {
+              "place": 4,
+              "athlete": "Brooke Ruedel",
+              "athlete_id": "284239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetw/brooke_ruedel"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Natalie Nichols",
+              "athlete_id": "126750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oett/natalie_nichols"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lilla Cook",
+              "athlete_id": "225418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetb/lilla_cook"
+            },
+            {
+              "place": 2,
+              "athlete": "Stacie Hanks",
+              "athlete_id": "284236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetp/stacie_hanks"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shannon Burns",
+              "athlete_id": "27172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetd/shannon_burns"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Almazan",
+              "athlete_id": "236624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oety/jessica_almazan"
+            },
+            {
+              "place": 3,
+              "athlete": "Kelly A Silk",
+              "athlete_id": "284237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetq/kelly_a_silk"
+            }
+          ]
+        },
+        {
+          "slug": "ms-louisville",
+          "name": "ms louisville",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tiffany Poole",
+              "athlete_id": "226770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeu5/tiffany_poole"
+            },
+            {
+              "place": 2,
+              "athlete": "Lilla Cook",
+              "athlete_id": "225418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetb/lilla_cook"
+            },
+            {
+              "place": 3,
+              "athlete": "Brooke Ruedel",
+              "athlete_id": "284239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetw/brooke_ruedel"
+            },
+            {
+              "place": 4,
+              "athlete": "Stacie Hanks",
+              "athlete_id": "284236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetp/stacie_hanks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Payton Anderson",
+              "athlete_id": "255291",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevx/payton_anderson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sydney Olivea",
+              "athlete_id": "282787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeve/sydney_olivea"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessi Allen",
+              "athlete_id": "284244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oev8/jessi_allen"
+            },
+            {
+              "place": 3,
+              "athlete": "Megan Richmond",
+              "athlete_id": "49020",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oev9/megan_richmond"
+            },
+            {
+              "place": 4,
+              "athlete": "Abby Beyerle",
+              "athlete_id": "284245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeva/abby_beyerle"
+            },
+            {
+              "place": 5,
+              "athlete": "Nat Campbell",
+              "athlete_id": "281888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevi/nat_campbell"
+            },
+            {
+              "place": 6,
+              "athlete": "Irish Saling",
+              "athlete_id": "281821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevj/irish_saling"
+            },
+            {
+              "place": 7,
+              "athlete": "Morgan Thompson",
+              "athlete_id": "284248",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevd/morgan_thompson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Van Daniker",
+              "athlete_id": "284251",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewe/hannah_van_daniker"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrea Bolin",
+              "athlete_id": "242462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oew7/andrea_bolin"
+            },
+            {
+              "place": 3,
+              "athlete": "Lauren Pelley",
+              "athlete_id": "257050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewr/lauren_pelley"
+            },
+            {
+              "place": 4,
+              "athlete": "Emily Henry",
+              "athlete_id": "155538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oew8/emily_henry"
+            },
+            {
+              "place": 5,
+              "athlete": "Emma Clark",
+              "athlete_id": "284252",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewf/emma_clark"
+            },
+            {
+              "place": 6,
+              "athlete": "Jessica Gries",
+              "athlete_id": "281890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewo/jessica_gries"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessi Allen",
+              "athlete_id": "284244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oev8/jessi_allen"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Richmond",
+              "athlete_id": "49020",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oev9/megan_richmond"
+            },
+            {
+              "place": 3,
+              "athlete": "Abby Beyerle",
+              "athlete_id": "284245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeva/abby_beyerle"
+            },
+            {
+              "place": 4,
+              "athlete": "Taylor Nieding",
+              "athlete_id": "284246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevb/taylor_nieding"
+            },
+            {
+              "place": 5,
+              "athlete": "Melissa Bowman",
+              "athlete_id": "284247",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevc/melissa_bowman"
+            },
+            {
+              "place": 6,
+              "athlete": "Morgan Thompson",
+              "athlete_id": "284248",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevd/morgan_thompson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Van Daniker",
+              "athlete_id": "284251",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewe/hannah_van_daniker"
+            },
+            {
+              "place": 2,
+              "athlete": "Emma Clark",
+              "athlete_id": "284252",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewf/emma_clark"
+            },
+            {
+              "place": 3,
+              "athlete": "Stacy Allen",
+              "athlete_id": "284249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevr/stacy_allen"
+            },
+            {
+              "place": 4,
+              "athlete": "Amee Crossfield",
+              "athlete_id": "284250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewd/amee_crossfield"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Abby Beyerle",
+              "athlete_id": "284245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeva/abby_beyerle"
+            },
+            {
+              "place": 2,
+              "athlete": "Nat Campbell",
+              "athlete_id": "281888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevi/nat_campbell"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caitlin Glisson",
+              "athlete_id": "281887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewv/caitlin_glisson"
+            },
+            {
+              "place": 2,
+              "athlete": "Chantal Andrews",
+              "athlete_id": "226766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeww/chantal_andrews"
+            },
+            {
+              "place": 3,
+              "athlete": "Lauren Pelley",
+              "athlete_id": "257050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewr/lauren_pelley"
+            },
+            {
+              "place": 4,
+              "athlete": "Emily Henry",
+              "athlete_id": "155538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oew8/emily_henry"
+            },
+            {
+              "place": 5,
+              "athlete": "Paula Anderson",
+              "athlete_id": "16109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oew9/paula_anderson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandie Smith",
+              "athlete_id": "77855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevy/brandie_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Stacy Allen",
+              "athlete_id": "284249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevr/stacy_allen"
+            },
+            {
+              "place": 3,
+              "athlete": "Andrea Bolin",
+              "athlete_id": "242462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oew7/andrea_bolin"
+            },
+            {
+              "place": 4,
+              "athlete": "Emily Henry",
+              "athlete_id": "155538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oew8/emily_henry"
+            },
+            {
+              "place": 5,
+              "athlete": "Paula Anderson",
+              "athlete_id": "16109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oew9/paula_anderson"
+            },
+            {
+              "place": 6,
+              "athlete": "Melissa Bowman",
+              "athlete_id": "284247",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevc/melissa_bowman"
+            },
+            {
+              "place": 7,
+              "athlete": "Samantha Tomes",
+              "athlete_id": "255289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewb/samantha_tomes"
+            },
+            {
+              "place": 8,
+              "athlete": "Brandi Sasore",
+              "athlete_id": "277676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewc/brandi_sasore"
+            },
+            {
+              "place": 9,
+              "athlete": "Amee Crossfield",
+              "athlete_id": "284250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewd/amee_crossfield"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melissa Bowman",
+              "athlete_id": "284247",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevc/melissa_bowman"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Payton Anderson",
+              "athlete_id": "255291",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevx/payton_anderson"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandie Smith",
+              "athlete_id": "77855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevy/brandie_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Abby Beyerle",
+              "athlete_id": "284245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeva/abby_beyerle"
+            },
+            {
+              "place": 4,
+              "athlete": "Taylor Nieding",
+              "athlete_id": "284246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevb/taylor_nieding"
+            },
+            {
+              "place": 5,
+              "athlete": "Melissa Bowman",
+              "athlete_id": "284247",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevc/melissa_bowman"
+            },
+            {
+              "place": 6,
+              "athlete": "Morgan Thompson",
+              "athlete_id": "284248",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevd/morgan_thompson"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sydney Olivea",
+              "athlete_id": "282787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeve/sydney_olivea"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessi Allen",
+              "athlete_id": "284244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oev8/jessi_allen"
+            },
+            {
+              "place": 3,
+              "athlete": "Anna Grunick",
+              "athlete_id": "251448",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevn/anna_grunick"
+            },
+            {
+              "place": 4,
+              "athlete": "Megan Richmond",
+              "athlete_id": "49020",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oev9/megan_richmond"
+            },
+            {
+              "place": 5,
+              "athlete": "Irish Saling",
+              "athlete_id": "281821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevj/irish_saling"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Britne Johnson",
+              "athlete_id": "86761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewi/britne_johnson"
+            },
+            {
+              "place": 2,
+              "athlete": "Hannah Van Daniker",
+              "athlete_id": "284251",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewe/hannah_van_daniker"
+            },
+            {
+              "place": 3,
+              "athlete": "Stacy Allen",
+              "athlete_id": "284249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevr/stacy_allen"
+            },
+            {
+              "place": 4,
+              "athlete": "Andrea Bolin",
+              "athlete_id": "242462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oew7/andrea_bolin"
+            },
+            {
+              "place": 5,
+              "athlete": "Emily Henry",
+              "athlete_id": "155538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oew8/emily_henry"
+            },
+            {
+              "place": 6,
+              "athlete": "Nat Campbell",
+              "athlete_id": "281888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevi/nat_campbell"
+            },
+            {
+              "place": 7,
+              "athlete": "Jessica Gries",
+              "athlete_id": "281890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewo/jessica_gries"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caitlin Glisson",
+              "athlete_id": "281887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewv/caitlin_glisson"
+            },
+            {
+              "place": 2,
+              "athlete": "Chantal Andrews",
+              "athlete_id": "226766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeww/chantal_andrews"
+            },
+            {
+              "place": 3,
+              "athlete": "Lauren Pelley",
+              "athlete_id": "257050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewr/lauren_pelley"
+            },
+            {
+              "place": 4,
+              "athlete": "Emma Clark",
+              "athlete_id": "284252",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewf/emma_clark"
+            },
+            {
+              "place": 5,
+              "athlete": "Samantha Tomes",
+              "athlete_id": "255289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewb/samantha_tomes"
+            },
+            {
+              "place": 6,
+              "athlete": "Amee Crossfield",
+              "athlete_id": "284250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewd/amee_crossfield"
+            }
+          ]
+        },
+        {
+          "slug": "ms-louisville",
+          "name": "ms louisville",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessi Allen",
+              "athlete_id": "284244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oev8/jessi_allen"
+            },
+            {
+              "place": 2,
+              "athlete": "Stacy Allen",
+              "athlete_id": "284249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevr/stacy_allen"
+            },
+            {
+              "place": 3,
+              "athlete": "Abby Beyerle",
+              "athlete_id": "284245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeva/abby_beyerle"
+            },
+            {
+              "place": 4,
+              "athlete": "Nat Campbell",
+              "athlete_id": "281888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevi/nat_campbell"
+            },
+            {
+              "place": 5,
+              "athlete": "Irish Saling",
+              "athlete_id": "281821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevj/irish_saling"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sydney Olivea",
+              "athlete_id": "282787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeve/sydney_olivea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Joshua Glisson",
+              "athlete_id": "230067",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerm/joshua_glisson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Philip Gray",
+              "athlete_id": "257030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerb/philip_gray"
+            },
+            {
+              "place": 2,
+              "athlete": "Leonardo Manzo",
+              "athlete_id": "284230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oesl/leonardo_manzo"
+            },
+            {
+              "place": 3,
+              "athlete": "Narciso Placido Machuca",
+              "athlete_id": "284231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oesm/narciso_placido_machuca"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Max Shapiro",
+              "athlete_id": "234657",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oers/max_shapiro"
+            },
+            {
+              "place": 2,
+              "athlete": "Bryce Daniels",
+              "athlete_id": "281877",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oert/bryce_daniels"
+            },
+            {
+              "place": 3,
+              "athlete": "William Fulkerson",
+              "athlete_id": "281879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeru/william_fulkerson"
+            },
+            {
+              "place": 4,
+              "athlete": "Donavan Bryant",
+              "athlete_id": "238914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerv/donavan_bryant"
+            },
+            {
+              "place": 5,
+              "athlete": "Brandon Saling",
+              "athlete_id": "150529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerw/brandon_saling"
+            },
+            {
+              "place": 6,
+              "athlete": "Zachary Casper",
+              "athlete_id": "284228",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeri/zachary_casper"
+            },
+            {
+              "place": 7,
+              "athlete": "Rockland Thompson",
+              "athlete_id": "284229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerj/rockland_thompson"
+            },
+            {
+              "place": 8,
+              "athlete": "Joshua Evans",
+              "athlete_id": "178322",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerl/joshua_evans"
+            },
+            {
+              "place": 9,
+              "athlete": "Tyler Truex",
+              "athlete_id": "247895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeq1/tyler_truex"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Keane",
+              "athlete_id": "284232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oesq/joshua_keane"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rafique Wilson",
+              "athlete_id": "284226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerf/rafique_wilson"
+            },
+            {
+              "place": 2,
+              "athlete": "Courtney Jackson",
+              "athlete_id": "284227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerg/courtney_jackson"
+            },
+            {
+              "place": 3,
+              "athlete": "Joshua Haas",
+              "athlete_id": "83250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepw/joshua_haas"
+            },
+            {
+              "place": 4,
+              "athlete": "Zachary Casper",
+              "athlete_id": "284228",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeri/zachary_casper"
+            },
+            {
+              "place": 5,
+              "athlete": "Rockland Thompson",
+              "athlete_id": "284229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerj/rockland_thompson"
+            },
+            {
+              "place": 6,
+              "athlete": "Angelo Broso",
+              "athlete_id": "214200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerk/angelo_broso"
+            },
+            {
+              "place": 7,
+              "athlete": "Joshua Evans",
+              "athlete_id": "178322",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerl/joshua_evans"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jonn Grochowalski",
+              "athlete_id": "236628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oesp/jonn_grochowalski"
+            },
+            {
+              "place": 2,
+              "athlete": "Leonardo Manzo",
+              "athlete_id": "284230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oesl/leonardo_manzo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Glisson",
+              "athlete_id": "230067",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerm/joshua_glisson"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Raglin",
+              "athlete_id": "183536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oern/michael_raglin"
+            },
+            {
+              "place": 3,
+              "athlete": "Darby Crabtree",
+              "athlete_id": "257031",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oero/darby_crabtree"
+            },
+            {
+              "place": 4,
+              "athlete": "Joshua Haas",
+              "athlete_id": "83250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepw/joshua_haas"
+            },
+            {
+              "place": 5,
+              "athlete": "Angelo Broso",
+              "athlete_id": "214200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerk/angelo_broso"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jason Bastin",
+              "athlete_id": "254068",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeso/jason_bastin"
+            },
+            {
+              "place": 2,
+              "athlete": "Jonn Grochowalski",
+              "athlete_id": "236628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oesp/jonn_grochowalski"
+            },
+            {
+              "place": 3,
+              "athlete": "William Fulkerson",
+              "athlete_id": "281879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeru/william_fulkerson"
+            },
+            {
+              "place": 4,
+              "athlete": "Justin Alexander",
+              "athlete_id": "196335",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oesv/justin_alexander"
+            },
+            {
+              "place": 5,
+              "athlete": "Courtney Jackson",
+              "athlete_id": "284227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerg/courtney_jackson"
+            },
+            {
+              "place": 6,
+              "athlete": "Zachary Casper",
+              "athlete_id": "284228",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeri/zachary_casper"
+            },
+            {
+              "place": 7,
+              "athlete": "Arael Gonzalez",
+              "athlete_id": "201243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oep6/arael_gonzalez"
+            },
+            {
+              "place": 8,
+              "athlete": "Angelo Broso",
+              "athlete_id": "214200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerk/angelo_broso"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Philip Gray",
+              "athlete_id": "257030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerb/philip_gray"
+            },
+            {
+              "place": 2,
+              "athlete": "Nathan Nichols",
+              "athlete_id": "159367",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeou/nathan_nichols"
+            },
+            {
+              "place": 3,
+              "athlete": "Brad Baird",
+              "athlete_id": "133276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerd/brad_baird"
+            },
+            {
+              "place": 4,
+              "athlete": "Robert Isherwood",
+              "athlete_id": "263144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oere/robert_isherwood"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brad Baird",
+              "athlete_id": "133276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerd/brad_baird"
+            },
+            {
+              "place": 2,
+              "athlete": "Garth Fout",
+              "athlete_id": "280942",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oet2/garth_fout"
+            },
+            {
+              "place": 3,
+              "athlete": "Raymond Allen",
+              "athlete_id": "284233",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oet3/raymond_allen"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Truex",
+              "athlete_id": "247895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeq1/tyler_truex"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leonardo Manzo",
+              "athlete_id": "284230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oesl/leonardo_manzo"
+            },
+            {
+              "place": 2,
+              "athlete": "Narciso Placido Machuca",
+              "athlete_id": "284231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oesm/narciso_placido_machuca"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Philip Gray",
+              "athlete_id": "257030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerb/philip_gray"
+            },
+            {
+              "place": 2,
+              "athlete": "Jason Bastin",
+              "athlete_id": "254068",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeso/jason_bastin"
+            },
+            {
+              "place": 3,
+              "athlete": "Jonn Grochowalski",
+              "athlete_id": "236628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oesp/jonn_grochowalski"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Max Shapiro",
+              "athlete_id": "234657",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oers/max_shapiro"
+            },
+            {
+              "place": 2,
+              "athlete": "Benny Alexander",
+              "athlete_id": "73359",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oes8/benny_alexander"
+            },
+            {
+              "place": 3,
+              "athlete": "Bryce Daniels",
+              "athlete_id": "281877",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oert/bryce_daniels"
+            },
+            {
+              "place": 4,
+              "athlete": "Michael Raglin",
+              "athlete_id": "183536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oern/michael_raglin"
+            },
+            {
+              "place": 5,
+              "athlete": "Donavan Bryant",
+              "athlete_id": "238914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerv/donavan_bryant"
+            },
+            {
+              "place": 6,
+              "athlete": "Darby Crabtree",
+              "athlete_id": "257031",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oero/darby_crabtree"
+            },
+            {
+              "place": 7,
+              "athlete": "Brad Baird",
+              "athlete_id": "133276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerd/brad_baird"
+            },
+            {
+              "place": 8,
+              "athlete": "Angelo Broso",
+              "athlete_id": "214200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerk/angelo_broso"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Glisson",
+              "athlete_id": "230067",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerm/joshua_glisson"
+            },
+            {
+              "place": 2,
+              "athlete": "William Fulkerson",
+              "athlete_id": "281879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeru/william_fulkerson"
+            },
+            {
+              "place": 3,
+              "athlete": "Brandon Saling",
+              "athlete_id": "150529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerw/brandon_saling"
+            },
+            {
+              "place": 4,
+              "athlete": "Saige Vaughn",
+              "athlete_id": "197240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oes4/saige_vaughn"
+            },
+            {
+              "place": 5,
+              "athlete": "Rockland Thompson",
+              "athlete_id": "284229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerj/rockland_thompson"
+            },
+            {
+              "place": 6,
+              "athlete": "Tyler Truex",
+              "athlete_id": "247895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeq1/tyler_truex"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Saige Vaughn",
+              "athlete_id": "197240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oes4/saige_vaughn"
+            }
+          ]
+        },
+        {
+          "slug": "mr-louisville",
+          "name": "mr louisville",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Philip Gray",
+              "athlete_id": "257030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerb/philip_gray"
+            },
+            {
+              "place": 2,
+              "athlete": "Bryce Daniels",
+              "athlete_id": "281877",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oert/bryce_daniels"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Raglin",
+              "athlete_id": "183536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oern/michael_raglin"
+            },
+            {
+              "place": 4,
+              "athlete": "Brandon Saling",
+              "athlete_id": "150529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oerw/brandon_saling"
+            },
+            {
+              "place": 5,
+              "athlete": "Saige Vaughn",
+              "athlete_id": "197240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oes4/saige_vaughn"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Keane",
+              "athlete_id": "284232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oesq/joshua_keane"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jose Zubizarreta",
+              "athlete_id": "284222",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqh/jose_zubizarreta"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gavin Brown",
+              "athlete_id": "284220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqd/gavin_brown"
+            },
+            {
+              "place": 2,
+              "athlete": "Leo Aguilar",
+              "athlete_id": "140186",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oer1/leo_aguilar"
+            },
+            {
+              "place": 3,
+              "athlete": "Taylor Adams",
+              "athlete_id": "277652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqf/taylor_adams"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carson French",
+              "athlete_id": "284212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepr/carson_french"
+            },
+            {
+              "place": 2,
+              "athlete": "Beau Downs",
+              "athlete_id": "284211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepg/beau_downs"
+            },
+            {
+              "place": 3,
+              "athlete": "Landon Lyons",
+              "athlete_id": "284216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepz/landon_lyons"
+            },
+            {
+              "place": 4,
+              "athlete": "Patrick Lambert",
+              "athlete_id": "183435",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeq5/patrick_lambert"
+            },
+            {
+              "place": 5,
+              "athlete": "Timothy O'keefe",
+              "athlete_id": "284218",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeq6/timothy_okeefe"
+            },
+            {
+              "place": 6,
+              "athlete": "Tyler Truex",
+              "athlete_id": "247895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeq1/tyler_truex"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nick Anania",
+              "athlete_id": "284219",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqc/nick_anania"
+            },
+            {
+              "place": 2,
+              "athlete": "Gavin Brown",
+              "athlete_id": "284220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqd/gavin_brown"
+            },
+            {
+              "place": 3,
+              "athlete": "Jalen Boyd",
+              "athlete_id": "284225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oer5/jalen_boyd"
+            },
+            {
+              "place": 4,
+              "athlete": "Noah Cortes",
+              "athlete_id": "284221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqg/noah_cortes"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carson French",
+              "athlete_id": "284212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepr/carson_french"
+            },
+            {
+              "place": 2,
+              "athlete": "Merrick Ramsey",
+              "athlete_id": "284213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeps/merrick_ramsey"
+            },
+            {
+              "place": 3,
+              "athlete": "Chris Hornback",
+              "athlete_id": "284214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oept/chris_hornback"
+            },
+            {
+              "place": 4,
+              "athlete": "Chase Yeakey",
+              "athlete_id": "284210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepb/chase_yeakey"
+            },
+            {
+              "place": 5,
+              "athlete": "Beau Downs",
+              "athlete_id": "284211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepg/beau_downs"
+            },
+            {
+              "place": 6,
+              "athlete": "Joshua Haas",
+              "athlete_id": "83250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepw/joshua_haas"
+            },
+            {
+              "place": 7,
+              "athlete": "Jordan Mcdonough",
+              "athlete_id": "284215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepx/jordan_mcdonough"
+            },
+            {
+              "place": 8,
+              "athlete": "Daniel Sanders",
+              "athlete_id": "81885",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepy/daniel_sanders"
+            },
+            {
+              "place": 9,
+              "athlete": "Landon Lyons",
+              "athlete_id": "284216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepz/landon_lyons"
+            },
+            {
+              "place": 10,
+              "athlete": "Bo Morse",
+              "athlete_id": "284217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeq0/bo_morse"
+            },
+            {
+              "place": 11,
+              "athlete": "Tyler Truex",
+              "athlete_id": "247895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeq1/tyler_truex"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoo/preston_parris"
+            },
+            {
+              "place": 2,
+              "athlete": "Nick Anania",
+              "athlete_id": "284219",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqc/nick_anania"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Haas",
+              "athlete_id": "83250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepw/joshua_haas"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Sanders",
+              "athlete_id": "81885",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepy/daniel_sanders"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Saylor",
+              "athlete_id": "257023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oep9/christopher_saylor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nathan Nichols",
+              "athlete_id": "159367",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeou/nathan_nichols"
+            },
+            {
+              "place": 2,
+              "athlete": "Douglas Best",
+              "athlete_id": "284223",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqp/douglas_best"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Nisbet",
+              "athlete_id": "284224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqq/michael_nisbet"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoo/preston_parris"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Truex",
+              "athlete_id": "247895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeq1/tyler_truex"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leo Aguilar",
+              "athlete_id": "140186",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oer1/leo_aguilar"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Merrick Ramsey",
+              "athlete_id": "284213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeps/merrick_ramsey"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Hatfield",
+              "athlete_id": "99957",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeq9/jacob_hatfield"
+            },
+            {
+              "place": 3,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoo/preston_parris"
+            },
+            {
+              "place": 4,
+              "athlete": "Chase Yeakey",
+              "athlete_id": "284210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepb/chase_yeakey"
+            },
+            {
+              "place": 5,
+              "athlete": "Nick Anania",
+              "athlete_id": "284219",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqc/nick_anania"
+            },
+            {
+              "place": 6,
+              "athlete": "Gavin Brown",
+              "athlete_id": "284220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqd/gavin_brown"
+            },
+            {
+              "place": 7,
+              "athlete": "Landon Lyons",
+              "athlete_id": "284216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepz/landon_lyons"
+            },
+            {
+              "place": 8,
+              "athlete": "Taylor Adams",
+              "athlete_id": "277652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqf/taylor_adams"
+            },
+            {
+              "place": 9,
+              "athlete": "Noah Cortes",
+              "athlete_id": "284221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqg/noah_cortes"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jose Zubizarreta",
+              "athlete_id": "284222",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqh/jose_zubizarreta"
+            },
+            {
+              "place": 2,
+              "athlete": "Carson French",
+              "athlete_id": "284212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepr/carson_french"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Saylor",
+              "athlete_id": "257023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oep9/christopher_saylor"
+            },
+            {
+              "place": 4,
+              "athlete": "Chris Hornback",
+              "athlete_id": "284214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oept/chris_hornback"
+            },
+            {
+              "place": 5,
+              "athlete": "Beau Downs",
+              "athlete_id": "284211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oepg/beau_downs"
+            },
+            {
+              "place": 6,
+              "athlete": "Patrick Lambert",
+              "athlete_id": "183435",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeq5/patrick_lambert"
+            },
+            {
+              "place": 7,
+              "athlete": "Tyler Truex",
+              "athlete_id": "247895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeq1/tyler_truex"
+            }
+          ]
+        },
+        {
+          "slug": "first-responder",
+          "name": "first responder",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Timothy O'keefe",
+              "athlete_id": "284218",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeq6/timothy_okeefe"
+            }
+          ]
+        },
+        {
+          "slug": "mr-louisville",
+          "name": "mr louisville",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jose Zubizarreta",
+              "athlete_id": "284222",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqh/jose_zubizarreta"
+            },
+            {
+              "place": 2,
+              "athlete": "Preston Parris",
+              "athlete_id": "281857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeoo/preston_parris"
+            },
+            {
+              "place": 3,
+              "athlete": "Chris Hornback",
+              "athlete_id": "284214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oept/chris_hornback"
+            },
+            {
+              "place": 4,
+              "athlete": "Taylor Adams",
+              "athlete_id": "277652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeqf/taylor_adams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jill Furlough",
+              "athlete_id": "245158",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetc/jill_furlough"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jill Furlough",
+              "athlete_id": "245158",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetc/jill_furlough"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shannon Burns",
+              "athlete_id": "27172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetd/shannon_burns"
+            },
+            {
+              "place": 2,
+              "athlete": "Lilla Cook",
+              "athlete_id": "225418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetb/lilla_cook"
+            },
+            {
+              "place": 3,
+              "athlete": "Jill Furlough",
+              "athlete_id": "245158",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetc/jill_furlough"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christina Frame",
+              "athlete_id": "284234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oet8/christina_frame"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christina Frame",
+              "athlete_id": "284234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oet8/christina_frame"
+            },
+            {
+              "place": 2,
+              "athlete": "Anne Keeler",
+              "athlete_id": "104509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeta/anne_keeler"
+            },
+            {
+              "place": 3,
+              "athlete": "Lilla Cook",
+              "athlete_id": "225418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetb/lilla_cook"
+            },
+            {
+              "place": 4,
+              "athlete": "Jill Furlough",
+              "athlete_id": "245158",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetc/jill_furlough"
+            }
+          ]
+        },
+        {
+          "slug": "ms-louisville",
+          "name": "ms louisville",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shannon Burns",
+              "athlete_id": "27172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetd/shannon_burns"
+            },
+            {
+              "place": 2,
+              "athlete": "Lilla Cook",
+              "athlete_id": "225418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetb/lilla_cook"
+            },
+            {
+              "place": 3,
+              "athlete": "Jill Furlough",
+              "athlete_id": "245158",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oetc/jill_furlough"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Payton Anderson",
+              "athlete_id": "255291",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevx/payton_anderson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Payton Anderson",
+              "athlete_id": "255291",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevx/payton_anderson"
+            },
+            {
+              "place": 2,
+              "athlete": "Latonya Ward",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandi Sasore",
+              "athlete_id": "277676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewc/brandi_sasore"
+            },
+            {
+              "place": 2,
+              "athlete": "Ebonesha Cooper",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-a",
+          "name": "masters 40+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Latonya Ward",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Aimee Stone",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-b",
+          "name": "masters 40+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandi Sasore",
+              "athlete_id": "277676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewc/brandi_sasore"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Payton Anderson",
+              "athlete_id": "255291",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oevx/payton_anderson"
+            },
+            {
+              "place": 2,
+              "athlete": "Shelby Tomita",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Latonya Ward",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Aimee Stone",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandi Sasore",
+              "athlete_id": "277676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oewc/brandi_sasore"
+            },
+            {
+              "place": 2,
+              "athlete": "Ebonesha Cooper",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "ms-louisville",
+          "name": "ms louisville",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ebonesha Cooper",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Shelby Tomita",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Latonya Ward",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Aimee Stone",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Amanda Besharah",
+              "athlete_id": "281898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeul/amanda_besharah"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Besharah",
+              "athlete_id": "281898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeul/amanda_besharah"
+            },
+            {
+              "place": 2,
+              "athlete": "Caroline Gernert",
+              "athlete_id": "284241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuj/caroline_gernert"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline Gernert",
+              "athlete_id": "284241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuj/caroline_gernert"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Dease",
+              "athlete_id": "284242",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuk/amanda_dease"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Besharah",
+              "athlete_id": "281898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeul/amanda_besharah"
+            },
+            {
+              "place": 2,
+              "athlete": "Caroline Gernert",
+              "athlete_id": "284241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuj/caroline_gernert"
+            },
+            {
+              "place": 3,
+              "athlete": "Cecilia Izaurieta",
+              "athlete_id": "106746",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeun/cecilia_izaurieta"
+            },
+            {
+              "place": 4,
+              "athlete": "Amanda Dease",
+              "athlete_id": "284242",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuk/amanda_dease"
+            },
+            {
+              "place": 5,
+              "athlete": "Leiann Huff",
+              "athlete_id": "250525",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeup/leiann_huff"
+            },
+            {
+              "place": 6,
+              "athlete": "Sarah Proctor",
+              "athlete_id": "280982",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuq/sarah_proctor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cecilia Izaurieta",
+              "athlete_id": "106746",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeun/cecilia_izaurieta"
+            },
+            {
+              "place": 2,
+              "athlete": "Wendy Zollman",
+              "athlete_id": "284243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuw/wendy_zollman"
+            },
+            {
+              "place": 3,
+              "athlete": "Amanda Dease",
+              "athlete_id": "284242",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuk/amanda_dease"
+            },
+            {
+              "place": 4,
+              "athlete": "Sarah Proctor",
+              "athlete_id": "280982",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuq/sarah_proctor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cecilia Izaurieta",
+              "athlete_id": "106746",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeun/cecilia_izaurieta"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Besharah",
+              "athlete_id": "281898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeul/amanda_besharah"
+            },
+            {
+              "place": 2,
+              "athlete": "Wendy Zollman",
+              "athlete_id": "284243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuw/wendy_zollman"
+            },
+            {
+              "place": 3,
+              "athlete": "Amanda Dease",
+              "athlete_id": "284242",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuk/amanda_dease"
+            },
+            {
+              "place": 4,
+              "athlete": "Leiann Huff",
+              "athlete_id": "250525",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeup/leiann_huff"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline Gernert",
+              "athlete_id": "284241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuj/caroline_gernert"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarah Proctor",
+              "athlete_id": "280982",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuq/sarah_proctor"
+            }
+          ]
+        },
+        {
+          "slug": "ms-louisville",
+          "name": "ms louisville",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline Gernert",
+              "athlete_id": "284241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuj/caroline_gernert"
+            },
+            {
+              "place": 2,
+              "athlete": "Wendy Zollman",
+              "athlete_id": "284243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuw/wendy_zollman"
+            },
+            {
+              "place": 3,
+              "athlete": "Leiann Huff",
+              "athlete_id": "250525",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeup/leiann_huff"
+            },
+            {
+              "place": 4,
+              "athlete": "Sarah Proctor",
+              "athlete_id": "280982",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_kentucky_cup/oeuq/sarah_proctor"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

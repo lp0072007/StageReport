@@ -1,0 +1,1366 @@
+{
+  "id": "2026/npc_natural_dc_championships",
+  "name": "NPC Natural DC Championships",
+  "date": "2026-06-06",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Marshall Johnson",
+              "athlete_id": "284330",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2q/marshall_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marshall Johnson",
+              "athlete_id": "284330",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2q/marshall_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wooseok Choi",
+              "athlete_id": "134613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2o/wooseok_choi"
+            },
+            {
+              "place": 2,
+              "athlete": "Jake Maly",
+              "athlete_id": "284329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2p/jake_maly"
+            }
+          ]
+        },
+        {
+          "slug": "bantamweight",
+          "name": "bantamweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Orlando Figueroa-Sanchez",
+              "athlete_id": "253008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2n/orlando_figueroasanchez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Alexis Wilson",
+              "athlete_id": "178698",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4p/alexis_wilson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Teri Vinyard",
+              "athlete_id": "127672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4l/teri_vinyard"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexis Wilson",
+              "athlete_id": "178698",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4p/alexis_wilson"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Asa Wilson",
+              "athlete_id": "222455",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4n/asa_wilson"
+            }
+          ]
+        },
+        {
+          "slug": "first-responder",
+          "name": "first responder",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Asa Wilson",
+              "athlete_id": "222455",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4n/asa_wilson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Georgia Mason",
+              "athlete_id": "284358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5n/georgia_mason"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Celiena Bady",
+              "athlete_id": "284353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5b/celiena_bady"
+            },
+            {
+              "place": 2,
+              "athlete": "Briana Schassberger",
+              "athlete_id": "261725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5f/briana_schassberger"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isabele Rall",
+              "athlete_id": "284361",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5q/isabele_rall"
+            },
+            {
+              "place": 2,
+              "athlete": "Kyra Jackson",
+              "athlete_id": "284362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5r/kyra_jackson"
+            },
+            {
+              "place": 3,
+              "athlete": "Melissa Luehrs",
+              "athlete_id": "257469",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5w/melissa_luehrs"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Celiena Bady",
+              "athlete_id": "284353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5b/celiena_bady"
+            },
+            {
+              "place": 2,
+              "athlete": "Isabel Ward",
+              "athlete_id": "284354",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5c/isabel_ward"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaycee Corsini",
+              "athlete_id": "284355",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5d/kaycee_corsini"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Georgia Mason",
+              "athlete_id": "284358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5n/georgia_mason"
+            },
+            {
+              "place": 2,
+              "athlete": "Katherine Martin",
+              "athlete_id": "284359",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5o/katherine_martin"
+            },
+            {
+              "place": 3,
+              "athlete": "Estella Colquett",
+              "athlete_id": "284360",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5p/estella_colquett"
+            },
+            {
+              "place": 4,
+              "athlete": "Isabele Rall",
+              "athlete_id": "284361",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5q/isabele_rall"
+            },
+            {
+              "place": 5,
+              "athlete": "Kyra Jackson",
+              "athlete_id": "284362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5r/kyra_jackson"
+            },
+            {
+              "place": 6,
+              "athlete": "Kimbia Rey",
+              "athlete_id": "284363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5s/kimbia_rey"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizabeth Beranich",
+              "athlete_id": "253681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of6e/elizabeth_beranich"
+            },
+            {
+              "place": 2,
+              "athlete": "Briana Schassberger",
+              "athlete_id": "261725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5f/briana_schassberger"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Veety",
+              "athlete_id": "263160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5t/laura_veety"
+            },
+            {
+              "place": 2,
+              "athlete": "Chanel Mercurius",
+              "athlete_id": "284364",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5y/chanel_mercurius"
+            },
+            {
+              "place": 3,
+              "athlete": "Kyra Jackson",
+              "athlete_id": "284362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5r/kyra_jackson"
+            },
+            {
+              "place": 4,
+              "athlete": "Melissa Luehrs",
+              "athlete_id": "257469",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5w/melissa_luehrs"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tiffany Wooten",
+              "athlete_id": "147616",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of69/tiffany_wooten"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashley West",
+              "athlete_id": "284357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5k/ashley_west"
+            },
+            {
+              "place": 3,
+              "athlete": "Briana Schassberger",
+              "athlete_id": "261725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5f/briana_schassberger"
+            },
+            {
+              "place": 4,
+              "athlete": "Kimbia Rey",
+              "athlete_id": "284363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5s/kimbia_rey"
+            },
+            {
+              "place": 5,
+              "athlete": "Melissa Luehrs",
+              "athlete_id": "257469",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5w/melissa_luehrs"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kimbia Rey",
+              "athlete_id": "284363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5s/kimbia_rey"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bianca Ignacio",
+              "athlete_id": "284356",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5j/bianca_ignacio"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashley West",
+              "athlete_id": "284357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5k/ashley_west"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaycee Corsini",
+              "athlete_id": "284355",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5d/kaycee_corsini"
+            },
+            {
+              "place": 4,
+              "athlete": "Briana Schassberger",
+              "athlete_id": "261725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5f/briana_schassberger"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Celiena Bady",
+              "athlete_id": "284353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5b/celiena_bady"
+            },
+            {
+              "place": 2,
+              "athlete": "Oyuntugs Cuello",
+              "athlete_id": "236575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5h/oyuntugs_cuello"
+            },
+            {
+              "place": 3,
+              "athlete": "Isabel Ward",
+              "athlete_id": "284354",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5c/isabel_ward"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Veety",
+              "athlete_id": "263160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5t/laura_veety"
+            },
+            {
+              "place": 2,
+              "athlete": "Estella Colquett",
+              "athlete_id": "284360",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5p/estella_colquett"
+            },
+            {
+              "place": 3,
+              "athlete": "Isabele Rall",
+              "athlete_id": "284361",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5q/isabele_rall"
+            },
+            {
+              "place": 4,
+              "athlete": "Melissa Luehrs",
+              "athlete_id": "257469",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5w/melissa_luehrs"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Georgia Mason",
+              "athlete_id": "284358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5n/georgia_mason"
+            },
+            {
+              "place": 2,
+              "athlete": "Katherine Martin",
+              "athlete_id": "284359",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5o/katherine_martin"
+            },
+            {
+              "place": 3,
+              "athlete": "Chanel Mercurius",
+              "athlete_id": "284364",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5y/chanel_mercurius"
+            },
+            {
+              "place": 4,
+              "athlete": "Kyra Jackson",
+              "athlete_id": "284362",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of5r/kyra_jackson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Xavier Thompson",
+              "athlete_id": "236961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4e/xavier_thompson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brayden Wolfe",
+              "athlete_id": "284344",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3z/brayden_wolfe"
+            },
+            {
+              "place": 2,
+              "athlete": "Xavier Lemay",
+              "athlete_id": "284345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of40/xavier_lemay"
+            },
+            {
+              "place": 3,
+              "athlete": "James Spagnoli",
+              "athlete_id": "280685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of41/james_spagnoli"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anye Mbah",
+              "athlete_id": "259833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3s/anye_mbah"
+            },
+            {
+              "place": 2,
+              "athlete": "Lavente Woodson",
+              "athlete_id": "284342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3r/lavente_woodson"
+            },
+            {
+              "place": 3,
+              "athlete": "Richard Glasscock",
+              "athlete_id": "284338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3f/richard_glasscock"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emmanuel Yeboah",
+              "athlete_id": "284343",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3y/emmanuel_yeboah"
+            },
+            {
+              "place": 2,
+              "athlete": "Brayden Wolfe",
+              "athlete_id": "284344",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3z/brayden_wolfe"
+            },
+            {
+              "place": 3,
+              "athlete": "Xavier Lemay",
+              "athlete_id": "284345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of40/xavier_lemay"
+            },
+            {
+              "place": 4,
+              "athlete": "James Spagnoli",
+              "athlete_id": "280685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of41/james_spagnoli"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ngoc Nguyen",
+              "athlete_id": "242036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3a/ngoc_nguyen"
+            },
+            {
+              "place": 2,
+              "athlete": "Mac Jeffrey",
+              "athlete_id": "284340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3p/mac_jeffrey"
+            },
+            {
+              "place": 3,
+              "athlete": "Victor Bernard",
+              "athlete_id": "284341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3q/victor_bernard"
+            },
+            {
+              "place": 4,
+              "athlete": "Lavente Woodson",
+              "athlete_id": "284342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3r/lavente_woodson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chrisson Aristilde",
+              "athlete_id": "149096",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of48/chrisson_aristilde"
+            },
+            {
+              "place": 2,
+              "athlete": "Emmanuel Yeboah",
+              "athlete_id": "284343",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3y/emmanuel_yeboah"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mac Jeffrey",
+              "athlete_id": "284340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3p/mac_jeffrey"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Burkhart",
+              "athlete_id": "248297",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3v/alex_burkhart"
+            },
+            {
+              "place": 2,
+              "athlete": "James Spagnoli",
+              "athlete_id": "280685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of41/james_spagnoli"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Victor Bernard",
+              "athlete_id": "284341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3q/victor_bernard"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mac Jeffrey",
+              "athlete_id": "284340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3p/mac_jeffrey"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chrisson Aristilde",
+              "athlete_id": "149096",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of48/chrisson_aristilde"
+            },
+            {
+              "place": 2,
+              "athlete": "Emmanuel Yeboah",
+              "athlete_id": "284343",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3y/emmanuel_yeboah"
+            },
+            {
+              "place": 3,
+              "athlete": "Brayden Wolfe",
+              "athlete_id": "284344",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3z/brayden_wolfe"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Xavier Thompson",
+              "athlete_id": "236961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4e/xavier_thompson"
+            },
+            {
+              "place": 2,
+              "athlete": "Anye Mbah",
+              "athlete_id": "259833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3s/anye_mbah"
+            },
+            {
+              "place": 3,
+              "athlete": "Victor Bernard",
+              "athlete_id": "284341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3q/victor_bernard"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Burkhart",
+              "athlete_id": "248297",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3v/alex_burkhart"
+            },
+            {
+              "place": 2,
+              "athlete": "Lavente Woodson",
+              "athlete_id": "284342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3r/lavente_woodson"
+            },
+            {
+              "place": 3,
+              "athlete": "Richard Glasscock",
+              "athlete_id": "284338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3f/richard_glasscock"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Xavier Lemay",
+              "athlete_id": "284345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of40/xavier_lemay"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Earl Mosely",
+              "athlete_id": "212491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2t/earl_mosely"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nico Lopez",
+              "athlete_id": "284333",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2x/nico_lopez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nathan Capitano",
+              "athlete_id": "284336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of36/nathan_capitano"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Gallamoza",
+              "athlete_id": "284332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2u/tyler_gallamoza"
+            },
+            {
+              "place": 3,
+              "athlete": "Kevin Shannon",
+              "athlete_id": "79053",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of39/kevin_shannon"
+            },
+            {
+              "place": 4,
+              "athlete": "Gabriel Cooper",
+              "athlete_id": "104351",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3e/gabriel_cooper"
+            },
+            {
+              "place": 5,
+              "athlete": "Richard Glasscock",
+              "athlete_id": "284338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3f/richard_glasscock"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nick Maglio",
+              "athlete_id": "284331",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2s/nick_maglio"
+            },
+            {
+              "place": 2,
+              "athlete": "Jake Maly",
+              "athlete_id": "284329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2p/jake_maly"
+            },
+            {
+              "place": 3,
+              "athlete": "Nico Lopez",
+              "athlete_id": "284333",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2x/nico_lopez"
+            },
+            {
+              "place": 4,
+              "athlete": "Jose Eliazas Chavez",
+              "athlete_id": "284334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of31/jose_eliazas_chavez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Valentino Pryor",
+              "athlete_id": "284335",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of35/valentino_pryor"
+            },
+            {
+              "place": 2,
+              "athlete": "Nathan Capitano",
+              "athlete_id": "284336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of36/nathan_capitano"
+            },
+            {
+              "place": 3,
+              "athlete": "John Mccargo",
+              "athlete_id": "284337",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of37/john_mccargo"
+            },
+            {
+              "place": 4,
+              "athlete": "Tyler Gallamoza",
+              "athlete_id": "284332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2u/tyler_gallamoza"
+            },
+            {
+              "place": 5,
+              "athlete": "Kevin Shannon",
+              "athlete_id": "79053",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of39/kevin_shannon"
+            },
+            {
+              "place": 6,
+              "athlete": "Ngoc Nguyen",
+              "athlete_id": "242036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3a/ngoc_nguyen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Earl Mosely",
+              "athlete_id": "212491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2t/earl_mosely"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Demazhae Fullwood",
+              "athlete_id": "284339",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3m/demazhae_fullwood"
+            },
+            {
+              "place": 2,
+              "athlete": "Gabriel Cooper",
+              "athlete_id": "104351",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3e/gabriel_cooper"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Orlando Figueroa-Sanchez",
+              "athlete_id": "253008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2n/orlando_figueroasanchez"
+            },
+            {
+              "place": 2,
+              "athlete": "Nick Maglio",
+              "athlete_id": "284331",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2s/nick_maglio"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Earl Mosely",
+              "athlete_id": "212491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2t/earl_mosely"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Gallamoza",
+              "athlete_id": "284332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2u/tyler_gallamoza"
+            },
+            {
+              "place": 3,
+              "athlete": "Wooseok Choi",
+              "athlete_id": "134613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2o/wooseok_choi"
+            },
+            {
+              "place": 4,
+              "athlete": "Jake Maly",
+              "athlete_id": "284329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2p/jake_maly"
+            },
+            {
+              "place": 5,
+              "athlete": "Nico Lopez",
+              "athlete_id": "284333",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2x/nico_lopez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Valentino Pryor",
+              "athlete_id": "284335",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of35/valentino_pryor"
+            },
+            {
+              "place": 2,
+              "athlete": "Nathan Capitano",
+              "athlete_id": "284336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of36/nathan_capitano"
+            },
+            {
+              "place": 3,
+              "athlete": "John Mccargo",
+              "athlete_id": "284337",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of37/john_mccargo"
+            },
+            {
+              "place": 4,
+              "athlete": "Kevin Shannon",
+              "athlete_id": "79053",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of39/kevin_shannon"
+            },
+            {
+              "place": 5,
+              "athlete": "Richard Glasscock",
+              "athlete_id": "284338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of3f/richard_glasscock"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nick Maglio",
+              "athlete_id": "284331",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of2s/nick_maglio"
+            },
+            {
+              "place": 2,
+              "athlete": "Jose Eliazas Chavez",
+              "athlete_id": "284334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of31/jose_eliazas_chavez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelina Herring",
+              "athlete_id": "284346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4j/angelina_herring"
+            },
+            {
+              "place": 2,
+              "athlete": "Teri Vinyard",
+              "athlete_id": "127672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4l/teri_vinyard"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelina Herring",
+              "athlete_id": "284346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4j/angelina_herring"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lauren Tiberi",
+              "athlete_id": "284365",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of6h/lauren_tiberi"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauren Tiberi",
+              "athlete_id": "284365",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of6h/lauren_tiberi"
+            },
+            {
+              "place": 2,
+              "athlete": "Maison Callaway",
+              "athlete_id": "284366",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of6j/maison_callaway"
+            },
+            {
+              "place": 3,
+              "athlete": "Brianna Kanabrocki",
+              "athlete_id": "245824",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of6k/brianna_kanabrocki"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauren Tiberi",
+              "athlete_id": "284365",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of6h/lauren_tiberi"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karina Bonitto",
+              "athlete_id": "213158",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of6g/karina_bonitto"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Riley Juarez",
+              "athlete_id": "233382",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of6o/riley_juarez"
+            },
+            {
+              "place": 2,
+              "athlete": "Crystal Sonier",
+              "athlete_id": "222402",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of6p/crystal_sonier"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauren Tiberi",
+              "athlete_id": "284365",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of6h/lauren_tiberi"
+            },
+            {
+              "place": 2,
+              "athlete": "Karina Bonitto",
+              "athlete_id": "213158",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of6g/karina_bonitto"
+            },
+            {
+              "place": 3,
+              "athlete": "Maison Callaway",
+              "athlete_id": "284366",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of6j/maison_callaway"
+            },
+            {
+              "place": 4,
+              "athlete": "Brianna Kanabrocki",
+              "athlete_id": "245824",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of6k/brianna_kanabrocki"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kiara Martinez",
+              "athlete_id": "284349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4t/kiara_martinez"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kiara Martinez",
+              "athlete_id": "284349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4t/kiara_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Madison Silva",
+              "athlete_id": "284347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4q/madison_silva"
+            },
+            {
+              "place": 3,
+              "athlete": "Alexys Esfandiari",
+              "athlete_id": "284352",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4z/alexys_esfandiari"
+            },
+            {
+              "place": 4,
+              "athlete": "Sarah Thacker",
+              "athlete_id": "284348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4r/sarah_thacker"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Silva",
+              "athlete_id": "284347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4q/madison_silva"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarah Thacker",
+              "athlete_id": "284348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4r/sarah_thacker"
+            },
+            {
+              "place": 3,
+              "athlete": "Amanda Beasley",
+              "athlete_id": "274758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4s/amanda_beasley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kiara Martinez",
+              "athlete_id": "284349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4t/kiara_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Angela Klaus",
+              "athlete_id": "284350",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4v/angela_klaus"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angela Klaus",
+              "athlete_id": "284350",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4v/angela_klaus"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Beasley",
+              "athlete_id": "274758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4s/amanda_beasley"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kiara Martinez",
+              "athlete_id": "284349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4t/kiara_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Beasley",
+              "athlete_id": "274758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4s/amanda_beasley"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kiara Martinez",
+              "athlete_id": "284349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4t/kiara_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Angela Klaus",
+              "athlete_id": "284350",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4v/angela_klaus"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Silva",
+              "athlete_id": "284347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4q/madison_silva"
+            },
+            {
+              "place": 2,
+              "athlete": "Rebecca Rebar",
+              "athlete_id": "284351",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4y/rebecca_rebar"
+            },
+            {
+              "place": 3,
+              "athlete": "Alexys Esfandiari",
+              "athlete_id": "284352",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4z/alexys_esfandiari"
+            },
+            {
+              "place": 4,
+              "athlete": "Sarah Thacker",
+              "athlete_id": "284348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4r/sarah_thacker"
+            },
+            {
+              "place": 5,
+              "athlete": "Amanda Beasley",
+              "athlete_id": "274758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4s/amanda_beasley"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Silva",
+              "athlete_id": "284347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_dc_championships/of4q/madison_silva"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1725 @@
+{
+  "id": "2026/npc_battle_of_the_bend",
+  "name": "NPC Battle of the Bend",
+  "date": "2026-09-26",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jacob Gamble",
+              "athlete_id": "17493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou7/jacob_gamble"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ross Lawrence",
+              "athlete_id": "293573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pouy/ross_lawrence"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Coblentz",
+              "athlete_id": "115240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poue/ryan_coblentz"
+            },
+            {
+              "place": 2,
+              "athlete": "Josue Nieves",
+              "athlete_id": "293570",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pouf/josue_nieves"
+            },
+            {
+              "place": 3,
+              "athlete": "Dennis Schoon",
+              "athlete_id": "293566",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou6/dennis_schoon"
+            },
+            {
+              "place": 4,
+              "athlete": "Chandler Ankney",
+              "athlete_id": "93860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poud/chandler_ankney"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-heavyweight",
+          "name": "masters 35+ heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josue Nieves",
+              "athlete_id": "293570",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pouf/josue_nieves"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacob Gamble",
+              "athlete_id": "17493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou7/jacob_gamble"
+            },
+            {
+              "place": 2,
+              "athlete": "Jamison Braun",
+              "athlete_id": "103521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou5/jamison_braun"
+            },
+            {
+              "place": 3,
+              "athlete": "Arthur Petitt",
+              "athlete_id": "293567",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou9/arthur_petitt"
+            },
+            {
+              "place": 4,
+              "athlete": "Joel Daniels",
+              "athlete_id": "293568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poua/joel_daniels"
+            },
+            {
+              "place": 5,
+              "athlete": "Anthony Cantasano",
+              "athlete_id": "293569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poub/anthony_cantasano"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Kunkle",
+              "athlete_id": "293571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poun/joshua_kunkle"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dennis Schoon",
+              "athlete_id": "293566",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou6/dennis_schoon"
+            },
+            {
+              "place": 2,
+              "athlete": "Chandler Ankney",
+              "athlete_id": "93860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poud/chandler_ankney"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-heavyweight",
+          "name": "true novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ross Lawrence",
+              "athlete_id": "293573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pouy/ross_lawrence"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Arthur Petitt",
+              "athlete_id": "293567",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou9/arthur_petitt"
+            },
+            {
+              "place": 2,
+              "athlete": "Joel Daniels",
+              "athlete_id": "293568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poua/joel_daniels"
+            },
+            {
+              "place": 3,
+              "athlete": "Joshua Kunkle",
+              "athlete_id": "293571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poun/joshua_kunkle"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-lightweight",
+          "name": "true novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anthony Garcia",
+              "athlete_id": "73930",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pouk/anthony_garcia"
+            },
+            {
+              "place": 2,
+              "athlete": "Arthur Petitt",
+              "athlete_id": "293567",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou9/arthur_petitt"
+            },
+            {
+              "place": 3,
+              "athlete": "Joel Daniels",
+              "athlete_id": "293568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poua/joel_daniels"
+            },
+            {
+              "place": 4,
+              "athlete": "Joshua Kunkle",
+              "athlete_id": "293571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poun/joshua_kunkle"
+            },
+            {
+              "place": 5,
+              "athlete": "Nolan Martin",
+              "athlete_id": "293572",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pouo/nolan_martin"
+            }
+          ]
+        },
+        {
+          "slug": "bantamweight",
+          "name": "bantamweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Pritchett",
+              "athlete_id": "272811",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pov0/tyler_pritchett"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeremy Lecoque",
+              "athlete_id": "29305",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poui/jeremy_lecoque"
+            },
+            {
+              "place": 2,
+              "athlete": "Arthur Petitt",
+              "athlete_id": "293567",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou9/arthur_petitt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamison Braun",
+              "athlete_id": "103521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou5/jamison_braun"
+            },
+            {
+              "place": 2,
+              "athlete": "Dennis Schoon",
+              "athlete_id": "293566",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou6/dennis_schoon"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nolan Martin",
+              "athlete_id": "293572",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pouo/nolan_martin"
+            }
+          ]
+        },
+        {
+          "slug": "mr-south-bend",
+          "name": "mr south bend",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Coblentz",
+              "athlete_id": "115240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poue/ryan_coblentz"
+            },
+            {
+              "place": 2,
+              "athlete": "Joel Daniels",
+              "athlete_id": "293568",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poua/joel_daniels"
+            },
+            {
+              "place": 3,
+              "athlete": "Chandler Ankney",
+              "athlete_id": "93860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poud/chandler_ankney"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Katherine Dean",
+              "athlete_id": "251465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pows/katherine_dean"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samantha Honchell",
+              "athlete_id": "285012",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox6/samantha_honchell"
+            },
+            {
+              "place": 2,
+              "athlete": "Bernadette Komenda",
+              "athlete_id": "173680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox5/bernadette_komenda"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trisha Thibodeau",
+              "athlete_id": "293585",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox1/trisha_thibodeau"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samantha Honchell",
+              "athlete_id": "285012",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox6/samantha_honchell"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trisha Thibodeau",
+              "athlete_id": "293585",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox1/trisha_thibodeau"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarah Jimieson",
+              "athlete_id": "187415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxf/sarah_jimieson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cassandra Masino",
+              "athlete_id": "293586",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox3/cassandra_masino"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trisha Thibodeau",
+              "athlete_id": "293585",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox1/trisha_thibodeau"
+            },
+            {
+              "place": 2,
+              "athlete": "Tefany Bleuel",
+              "athlete_id": "293587",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxb/tefany_bleuel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bernadette Komenda",
+              "athlete_id": "173680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox5/bernadette_komenda"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samantha Honchell",
+              "athlete_id": "285012",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox6/samantha_honchell"
+            },
+            {
+              "place": 2,
+              "athlete": "Bernadette Komenda",
+              "athlete_id": "173680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox5/bernadette_komenda"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarah Jimieson",
+              "athlete_id": "187415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxf/sarah_jimieson"
+            },
+            {
+              "place": 2,
+              "athlete": "Tefany Bleuel",
+              "athlete_id": "293587",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxb/tefany_bleuel"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trisha Thibodeau",
+              "athlete_id": "293585",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox1/trisha_thibodeau"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katherine Dean",
+              "athlete_id": "251465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pows/katherine_dean"
+            },
+            {
+              "place": 2,
+              "athlete": "Cassandra Masino",
+              "athlete_id": "293586",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox3/cassandra_masino"
+            },
+            {
+              "place": 3,
+              "athlete": "Rosalie Rayne",
+              "athlete_id": "252698",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox4/rosalie_rayne"
+            }
+          ]
+        },
+        {
+          "slug": "ms-south-bend",
+          "name": "ms south bend",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katherine Dean",
+              "athlete_id": "251465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pows/katherine_dean"
+            },
+            {
+              "place": 2,
+              "athlete": "Trisha Thibodeau",
+              "athlete_id": "293585",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox1/trisha_thibodeau"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Destiny Raine Smith",
+              "athlete_id": "293588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxk/destiny_raine_smith"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Destiny Raine Smith",
+              "athlete_id": "293588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxk/destiny_raine_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Samantha Honchell",
+              "athlete_id": "285012",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox6/samantha_honchell"
+            },
+            {
+              "place": 3,
+              "athlete": "Carmen Maddocks",
+              "athlete_id": "289612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxo/carmen_maddocks"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elyse Frame",
+              "athlete_id": "293593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poy6/elyse_frame"
+            },
+            {
+              "place": 2,
+              "athlete": "Meghan Ruane",
+              "athlete_id": "293589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxv/meghan_ruane"
+            },
+            {
+              "place": 3,
+              "athlete": "Mica Allen",
+              "athlete_id": "293590",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxw/mica_allen"
+            },
+            {
+              "place": 4,
+              "athlete": "Lyndee Warner",
+              "athlete_id": "246961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxz/lyndee_warner"
+            },
+            {
+              "place": 5,
+              "athlete": "Yesenia Aguilar",
+              "athlete_id": "285009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxq/yesenia_aguilar"
+            },
+            {
+              "place": 6,
+              "athlete": "Kara Slayback",
+              "athlete_id": "255287",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxr/kara_slayback"
+            },
+            {
+              "place": 7,
+              "athlete": "Mikaela Gleeson",
+              "athlete_id": "293592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poy3/mikaela_gleeson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Destiny Raine Smith",
+              "athlete_id": "293588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxk/destiny_raine_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Samantha Honchell",
+              "athlete_id": "285012",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox6/samantha_honchell"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elyse Frame",
+              "athlete_id": "293593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poy6/elyse_frame"
+            },
+            {
+              "place": 2,
+              "athlete": "Meghan Ruane",
+              "athlete_id": "293589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxv/meghan_ruane"
+            },
+            {
+              "place": 3,
+              "athlete": "Mica Allen",
+              "athlete_id": "293590",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxw/mica_allen"
+            },
+            {
+              "place": 4,
+              "athlete": "Valerie Sojka",
+              "athlete_id": "293591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxy/valerie_sojka"
+            },
+            {
+              "place": 5,
+              "athlete": "Mikaela Gleeson",
+              "athlete_id": "293592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poy3/mikaela_gleeson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carmen Maddocks",
+              "athlete_id": "289612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxo/carmen_maddocks"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elyse Frame",
+              "athlete_id": "293593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poy6/elyse_frame"
+            },
+            {
+              "place": 2,
+              "athlete": "Lyndee Warner",
+              "athlete_id": "246961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxz/lyndee_warner"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tamera Wright",
+              "athlete_id": "151633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poy1/tamera_wright"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tamera Wright",
+              "athlete_id": "151633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poy1/tamera_wright"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Destiny Raine Smith",
+              "athlete_id": "293588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxk/destiny_raine_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Samantha Honchell",
+              "athlete_id": "285012",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox6/samantha_honchell"
+            },
+            {
+              "place": 3,
+              "athlete": "Carmen Maddocks",
+              "athlete_id": "289612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxo/carmen_maddocks"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mikaela Gleeson",
+              "athlete_id": "293592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poy3/mikaela_gleeson"
+            },
+            {
+              "place": 2,
+              "athlete": "Tamera Wright",
+              "athlete_id": "151633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poy1/tamera_wright"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yesenia Aguilar",
+              "athlete_id": "285009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxq/yesenia_aguilar"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Meghan Ruane",
+              "athlete_id": "293589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxv/meghan_ruane"
+            },
+            {
+              "place": 2,
+              "athlete": "Mica Allen",
+              "athlete_id": "293590",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxw/mica_allen"
+            },
+            {
+              "place": 3,
+              "athlete": "Rosalie Rayne",
+              "athlete_id": "252698",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox4/rosalie_rayne"
+            },
+            {
+              "place": 4,
+              "athlete": "Valerie Sojka",
+              "athlete_id": "293591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxy/valerie_sojka"
+            },
+            {
+              "place": 5,
+              "athlete": "Lyndee Warner",
+              "athlete_id": "246961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxz/lyndee_warner"
+            },
+            {
+              "place": 6,
+              "athlete": "Kara Slayback",
+              "athlete_id": "255287",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxr/kara_slayback"
+            }
+          ]
+        },
+        {
+          "slug": "ms-south-bend",
+          "name": "ms south bend",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samantha Honchell",
+              "athlete_id": "285012",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox6/samantha_honchell"
+            },
+            {
+              "place": 2,
+              "athlete": "Yesenia Aguilar",
+              "athlete_id": "285009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxq/yesenia_aguilar"
+            },
+            {
+              "place": 3,
+              "athlete": "Kara Slayback",
+              "athlete_id": "255287",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxr/kara_slayback"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Christopher Johnson",
+              "athlete_id": "18103",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powl/christopher_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Manny Rivera",
+              "athlete_id": "39704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powk/manny_rivera"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Tom",
+              "athlete_id": "217357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powd/andrew_tom"
+            },
+            {
+              "place": 2,
+              "athlete": "Trevor Kendall",
+              "athlete_id": "288011",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powh/trevor_kendall"
+            },
+            {
+              "place": 3,
+              "athlete": "Alan Patino",
+              "athlete_id": "204002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pow9/alan_patino"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Peter Rininger",
+              "athlete_id": "293583",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powf/peter_rininger"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alan Patino",
+              "athlete_id": "204002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pow9/alan_patino"
+            },
+            {
+              "place": 2,
+              "athlete": "Irenee Shema",
+              "athlete_id": "293582",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povr/irenee_shema"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Tom",
+              "athlete_id": "217357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powd/andrew_tom"
+            },
+            {
+              "place": 2,
+              "athlete": "Peter Rininger",
+              "athlete_id": "293583",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powf/peter_rininger"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Tom",
+              "athlete_id": "217357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powd/andrew_tom"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Young",
+              "athlete_id": "14836",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powb/john_young"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Johnson",
+              "athlete_id": "18103",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powl/christopher_johnson"
+            },
+            {
+              "place": 2,
+              "athlete": "Manny Rivera",
+              "athlete_id": "39704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powk/manny_rivera"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trevor Kendall",
+              "athlete_id": "288011",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powh/trevor_kendall"
+            }
+          ]
+        },
+        {
+          "slug": "first-responder",
+          "name": "first responder",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Young",
+              "athlete_id": "14836",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powb/john_young"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jacob Gamble",
+              "athlete_id": "17493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou7/jacob_gamble"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Kunkle",
+              "athlete_id": "293571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poun/joshua_kunkle"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bastian Gunderson",
+              "athlete_id": "293580",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povn/bastian_gunderson"
+            },
+            {
+              "place": 2,
+              "athlete": "Shawn Perdue",
+              "athlete_id": "293581",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povo/shawn_perdue"
+            },
+            {
+              "place": 3,
+              "athlete": "Xavier Hudgins",
+              "athlete_id": "275624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povw/xavier_hudgins"
+            },
+            {
+              "place": 4,
+              "athlete": "Chandler Ankney",
+              "athlete_id": "93860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poud/chandler_ankney"
+            },
+            {
+              "place": 5,
+              "athlete": "John Dushane",
+              "athlete_id": "281872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pov3/john_dushane"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Storey",
+              "athlete_id": "293575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pov6/james_storey"
+            },
+            {
+              "place": 2,
+              "athlete": "Anthony Garcia",
+              "athlete_id": "73930",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pouk/anthony_garcia"
+            },
+            {
+              "place": 3,
+              "athlete": "Eric Forrest",
+              "athlete_id": "128348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pov1/eric_forrest"
+            },
+            {
+              "place": 4,
+              "athlete": "Joshua Kunkle",
+              "athlete_id": "293571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poun/joshua_kunkle"
+            },
+            {
+              "place": 5,
+              "athlete": "Rafael Garcilazo",
+              "athlete_id": "293577",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pova/rafael_garcilazo"
+            },
+            {
+              "place": 6,
+              "athlete": "Xavier Chavez",
+              "athlete_id": "293579",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povk/xavier_chavez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ross Lawrence",
+              "athlete_id": "293573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pouy/ross_lawrence"
+            },
+            {
+              "place": 2,
+              "athlete": "Bastian Gunderson",
+              "athlete_id": "293580",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povn/bastian_gunderson"
+            },
+            {
+              "place": 3,
+              "athlete": "Shawn Perdue",
+              "athlete_id": "293581",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povo/shawn_perdue"
+            },
+            {
+              "place": 4,
+              "athlete": "Hrithik Basu",
+              "athlete_id": "293578",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povd/hrithik_basu"
+            },
+            {
+              "place": 5,
+              "athlete": "Austin Jennings",
+              "athlete_id": "215667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povq/austin_jennings"
+            },
+            {
+              "place": 6,
+              "athlete": "Irenee Shema",
+              "athlete_id": "293582",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povr/irenee_shema"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josue Nieves",
+              "athlete_id": "293570",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pouf/josue_nieves"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Forrest",
+              "athlete_id": "128348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pov1/eric_forrest"
+            },
+            {
+              "place": 2,
+              "athlete": "Jamison Braun",
+              "athlete_id": "103521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou5/jamison_braun"
+            },
+            {
+              "place": 3,
+              "athlete": "John Dushane",
+              "athlete_id": "281872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pov3/john_dushane"
+            },
+            {
+              "place": 4,
+              "athlete": "Todd Jenkins",
+              "athlete_id": "293574",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pov4/todd_jenkins"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reginald Williams",
+              "athlete_id": "28800",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povv/reginald_williams"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacob Gamble",
+              "athlete_id": "17493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou7/jacob_gamble"
+            },
+            {
+              "place": 2,
+              "athlete": "James Storey",
+              "athlete_id": "293575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pov6/james_storey"
+            },
+            {
+              "place": 3,
+              "athlete": "Jamison Braun",
+              "athlete_id": "103521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pou5/jamison_braun"
+            },
+            {
+              "place": 4,
+              "athlete": "Joshua Kunkle",
+              "athlete_id": "293571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poun/joshua_kunkle"
+            },
+            {
+              "place": 5,
+              "athlete": "Jacob Handshoe",
+              "athlete_id": "293576",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pov9/jacob_handshoe"
+            },
+            {
+              "place": 6,
+              "athlete": "Rafael Garcilazo",
+              "athlete_id": "293577",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pova/rafael_garcilazo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josue Nieves",
+              "athlete_id": "293570",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pouf/josue_nieves"
+            },
+            {
+              "place": 2,
+              "athlete": "Hrithik Basu",
+              "athlete_id": "293578",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povd/hrithik_basu"
+            },
+            {
+              "place": 3,
+              "athlete": "John Dushane",
+              "athlete_id": "281872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pov3/john_dushane"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ross Lawrence",
+              "athlete_id": "293573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pouy/ross_lawrence"
+            },
+            {
+              "place": 2,
+              "athlete": "Bastian Gunderson",
+              "athlete_id": "293580",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povn/bastian_gunderson"
+            },
+            {
+              "place": 3,
+              "athlete": "Eric Gansemer",
+              "athlete_id": "149486",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povu/eric_gansemer"
+            },
+            {
+              "place": 4,
+              "athlete": "Reginald Williams",
+              "athlete_id": "28800",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povv/reginald_williams"
+            },
+            {
+              "place": 5,
+              "athlete": "Xavier Hudgins",
+              "athlete_id": "275624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povw/xavier_hudgins"
+            },
+            {
+              "place": 6,
+              "athlete": "Austin Jennings",
+              "athlete_id": "215667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povq/austin_jennings"
+            },
+            {
+              "place": 7,
+              "athlete": "Chandler Ankney",
+              "athlete_id": "93860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poud/chandler_ankney"
+            }
+          ]
+        },
+        {
+          "slug": "first-responder",
+          "name": "first responder",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Xavier Hudgins",
+              "athlete_id": "275624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povw/xavier_hudgins"
+            }
+          ]
+        },
+        {
+          "slug": "mr-south-bend",
+          "name": "mr south bend",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bastian Gunderson",
+              "athlete_id": "293580",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/povn/bastian_gunderson"
+            },
+            {
+              "place": 2,
+              "athlete": "Chandler Ankney",
+              "athlete_id": "93860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poud/chandler_ankney"
+            },
+            {
+              "place": 3,
+              "athlete": "John Dushane",
+              "athlete_id": "281872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pov3/john_dushane"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mary Rose",
+              "athlete_id": "24022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powo/mary_rose"
+            },
+            {
+              "place": 2,
+              "athlete": "Laura Heyne",
+              "athlete_id": "118138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powq/laura_heyne"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Heyne",
+              "athlete_id": "118138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powq/laura_heyne"
+            }
+          ]
+        },
+        {
+          "slug": "first-responder",
+          "name": "first responder",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mary Rose",
+              "athlete_id": "24022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powo/mary_rose"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katherine Dean",
+              "athlete_id": "251465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pows/katherine_dean"
+            },
+            {
+              "place": 2,
+              "athlete": "Mary Rose",
+              "athlete_id": "24022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powo/mary_rose"
+            },
+            {
+              "place": 3,
+              "athlete": "Laura Heyne",
+              "athlete_id": "118138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powq/laura_heyne"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bridget Stjohn",
+              "athlete_id": "293584",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powu/bridget_stjohn"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Heyne",
+              "athlete_id": "118138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powq/laura_heyne"
+            }
+          ]
+        },
+        {
+          "slug": "ms-south-bend",
+          "name": "ms south bend",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katherine Dean",
+              "athlete_id": "251465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pows/katherine_dean"
+            },
+            {
+              "place": 2,
+              "athlete": "Mary Rose",
+              "athlete_id": "24022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powo/mary_rose"
+            },
+            {
+              "place": 3,
+              "athlete": "Bridget Stjohn",
+              "athlete_id": "293584",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/powu/bridget_stjohn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Rosalie Rayne",
+              "athlete_id": "252698",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox4/rosalie_rayne"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chantel Urquiza",
+              "athlete_id": "293595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyo/chantel_urquiza"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lilly Thorn",
+              "athlete_id": "293594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyn/lilly_thorn"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lilly Thorn",
+              "athlete_id": "293594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyn/lilly_thorn"
+            },
+            {
+              "place": 2,
+              "athlete": "Chantel Urquiza",
+              "athlete_id": "293595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyo/chantel_urquiza"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-a",
+          "name": "masters 40+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tefany Bleuel",
+              "athlete_id": "293587",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxb/tefany_bleuel"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tefany Bleuel",
+              "athlete_id": "293587",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poxb/tefany_bleuel"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rosalie Rayne",
+              "athlete_id": "252698",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/pox4/rosalie_rayne"
+            },
+            {
+              "place": 2,
+              "athlete": "Lilly Thorn",
+              "athlete_id": "293594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyn/lilly_thorn"
+            },
+            {
+              "place": 3,
+              "athlete": "Chantel Urquiza",
+              "athlete_id": "293595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyo/chantel_urquiza"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jordan Mason",
+              "athlete_id": "149958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyv/jordan_mason"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Mason",
+              "athlete_id": "149958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyv/jordan_mason"
+            },
+            {
+              "place": 2,
+              "athlete": "Rachael Halprin",
+              "athlete_id": "225409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyw/rachael_halprin"
+            },
+            {
+              "place": 3,
+              "athlete": "Kim Robinson",
+              "athlete_id": "293596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyu/kim_robinson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Janessa Rivera",
+              "athlete_id": "293597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poz4/janessa_rivera"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Mason",
+              "athlete_id": "149958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyv/jordan_mason"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kim Robinson",
+              "athlete_id": "293596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyu/kim_robinson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rachael Halprin",
+              "athlete_id": "225409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyw/rachael_halprin"
+            },
+            {
+              "place": 2,
+              "athlete": "Janessa Rivera",
+              "athlete_id": "293597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poz4/janessa_rivera"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Mason",
+              "athlete_id": "149958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyv/jordan_mason"
+            },
+            {
+              "place": 2,
+              "athlete": "Kim Robinson",
+              "athlete_id": "293596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyu/kim_robinson"
+            }
+          ]
+        },
+        {
+          "slug": "ms-south-bend",
+          "name": "ms south bend",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Mason",
+              "athlete_id": "149958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyv/jordan_mason"
+            },
+            {
+              "place": 2,
+              "athlete": "Rachael Halprin",
+              "athlete_id": "225409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyw/rachael_halprin"
+            },
+            {
+              "place": 3,
+              "athlete": "Kim Robinson",
+              "athlete_id": "293596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_battle_of_the_bend/poyu/kim_robinson"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

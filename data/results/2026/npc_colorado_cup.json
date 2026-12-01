@@ -1,0 +1,2242 @@
+{
+  "id": "2026/npc_colorado_cup",
+  "name": "NPC Colorado Cup",
+  "date": "2026-08-08",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Trevor Upcraft",
+              "athlete_id": "188459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4me/trevor_upcraft"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kenneth Freeman",
+              "athlete_id": "177837",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mh/kenneth_freeman"
+            },
+            {
+              "place": 2,
+              "athlete": "David Blakely",
+              "athlete_id": "116859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mi/david_blakely"
+            },
+            {
+              "place": 3,
+              "athlete": "Marvin Mays",
+              "athlete_id": "206444",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m6/marvin_mays"
+            },
+            {
+              "place": 4,
+              "athlete": "Nathaniel Dirkes",
+              "athlete_id": "238777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mc/nathaniel_dirkes"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trevor Upcraft",
+              "athlete_id": "188459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4me/trevor_upcraft"
+            },
+            {
+              "place": 2,
+              "athlete": "Tanner Aenk",
+              "athlete_id": "289380",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m3/tanner_aenk"
+            },
+            {
+              "place": 3,
+              "athlete": "Sebastian Damico",
+              "athlete_id": "274581",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4md/sebastian_damico"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Emmett",
+              "athlete_id": "79613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ml/taylor_emmett"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jim Perez",
+              "athlete_id": "8707",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m7/jim_perez"
+            },
+            {
+              "place": 2,
+              "athlete": "Jared Guthrie",
+              "athlete_id": "251245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m5/jared_guthrie"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nathaniel Dirkes",
+              "athlete_id": "238777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mc/nathaniel_dirkes"
+            },
+            {
+              "place": 2,
+              "athlete": "Sebastian Damico",
+              "athlete_id": "274581",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4md/sebastian_damico"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jared Guthrie",
+              "athlete_id": "251245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m5/jared_guthrie"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tanner Aenk",
+              "athlete_id": "289380",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m3/tanner_aenk"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Sandoval",
+              "athlete_id": "289381",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m4/jacob_sandoval"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Emmett",
+              "athlete_id": "79613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ml/taylor_emmett"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kenneth Freeman",
+              "athlete_id": "177837",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mh/kenneth_freeman"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marvin Mays",
+              "athlete_id": "206444",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m6/marvin_mays"
+            },
+            {
+              "place": 2,
+              "athlete": "Jim Perez",
+              "athlete_id": "8707",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m7/jim_perez"
+            },
+            {
+              "place": 3,
+              "athlete": "Jared Guthrie",
+              "athlete_id": "251245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m5/jared_guthrie"
+            },
+            {
+              "place": 4,
+              "athlete": "Tony Debelak",
+              "athlete_id": "103371",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m9/tony_debelak"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tony Debelak",
+              "athlete_id": "103371",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m9/tony_debelak"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashish Huffaker",
+              "athlete_id": "207197",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mp/ashish_huffaker"
+            },
+            {
+              "place": 2,
+              "athlete": "Matthew Prusz",
+              "athlete_id": "289382",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mq/matthew_prusz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Gina Martinez",
+              "athlete_id": "72405",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lz/gina_martinez"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Rodriguez",
+              "athlete_id": "273008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ls/katie_rodriguez"
+            },
+            {
+              "place": 2,
+              "athlete": "Tara Ziegelbein",
+              "athlete_id": "289377",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4li/tara_ziegelbein"
+            },
+            {
+              "place": 3,
+              "athlete": "Laci Button",
+              "athlete_id": "289378",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lq/laci_button"
+            },
+            {
+              "place": 4,
+              "athlete": "Brianna Freeman",
+              "athlete_id": "289379",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lr/brianna_freeman"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tara Ziegelbein",
+              "athlete_id": "289377",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4li/tara_ziegelbein"
+            },
+            {
+              "place": 2,
+              "athlete": "Laci Button",
+              "athlete_id": "289378",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lq/laci_button"
+            },
+            {
+              "place": 3,
+              "athlete": "Brianna Freeman",
+              "athlete_id": "289379",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lr/brianna_freeman"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gina Martinez",
+              "athlete_id": "72405",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lz/gina_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Laci Button",
+              "athlete_id": "289378",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lq/laci_button"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gina Martinez",
+              "athlete_id": "72405",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lz/gina_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Laci Button",
+              "athlete_id": "289378",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lq/laci_button"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Rodriguez",
+              "athlete_id": "273008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ls/katie_rodriguez"
+            },
+            {
+              "place": 2,
+              "athlete": "Tara Ziegelbein",
+              "athlete_id": "289377",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4li/tara_ziegelbein"
+            },
+            {
+              "place": 3,
+              "athlete": "Brianna Freeman",
+              "athlete_id": "289379",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lr/brianna_freeman"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Morgan Shepherd",
+              "athlete_id": "254457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s8/morgan_shepherd"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Franco",
+              "athlete_id": "289416",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ro/kelly_franco"
+            },
+            {
+              "place": 2,
+              "athlete": "Kacy Dungan",
+              "athlete_id": "289417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rp/kacy_dungan"
+            },
+            {
+              "place": 3,
+              "athlete": "Schuyler Otani",
+              "athlete_id": "289418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rq/schuyler_otani"
+            },
+            {
+              "place": 4,
+              "athlete": "Mykenzie Mcelhaney",
+              "athlete_id": "289419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rr/mykenzie_mcelhaney"
+            },
+            {
+              "place": 5,
+              "athlete": "Alyssa Moore",
+              "athlete_id": "282194",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rx/alyssa_moore"
+            },
+            {
+              "place": 6,
+              "athlete": "Taylar Oden",
+              "athlete_id": "289420",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rs/taylar_oden"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bonnie Hoffman",
+              "athlete_id": "289424",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sk/bonnie_hoffman"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristen Larkin",
+              "athlete_id": "158604",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sl/kristen_larkin"
+            },
+            {
+              "place": 3,
+              "athlete": "Jenn Eager",
+              "athlete_id": "289422",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s9/jenn_eager"
+            },
+            {
+              "place": 4,
+              "athlete": "Emmy Agustin",
+              "athlete_id": "285217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sn/emmy_agustin"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Morgan Shepherd",
+              "athlete_id": "254457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s8/morgan_shepherd"
+            },
+            {
+              "place": 2,
+              "athlete": "Juliana Junyanid",
+              "athlete_id": "242171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sd/juliana_junyanid"
+            },
+            {
+              "place": 3,
+              "athlete": "Tiffany Clark",
+              "athlete_id": "111271",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4se/tiffany_clark"
+            },
+            {
+              "place": 4,
+              "athlete": "Kaitlin Scharmann",
+              "athlete_id": "208821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sf/kaitlin_scharmann"
+            },
+            {
+              "place": 5,
+              "athlete": "Elizabeth Cervantes-Vanderlugt",
+              "athlete_id": "289421",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s0/elizabeth_cervantesvanderlugt"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Franco",
+              "athlete_id": "289416",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ro/kelly_franco"
+            },
+            {
+              "place": 2,
+              "athlete": "Kacy Dungan",
+              "athlete_id": "289417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rp/kacy_dungan"
+            },
+            {
+              "place": 3,
+              "athlete": "Schuyler Otani",
+              "athlete_id": "289418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rq/schuyler_otani"
+            },
+            {
+              "place": 4,
+              "athlete": "Mykenzie Mcelhaney",
+              "athlete_id": "289419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rr/mykenzie_mcelhaney"
+            },
+            {
+              "place": 5,
+              "athlete": "Taylar Oden",
+              "athlete_id": "289420",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rs/taylar_oden"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Morgan Shepherd",
+              "athlete_id": "254457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s8/morgan_shepherd"
+            },
+            {
+              "place": 2,
+              "athlete": "Jenn Eager",
+              "athlete_id": "289422",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s9/jenn_eager"
+            },
+            {
+              "place": 3,
+              "athlete": "Elizabeth Cervantes-Vanderlugt",
+              "athlete_id": "289421",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s0/elizabeth_cervantesvanderlugt"
+            },
+            {
+              "place": 4,
+              "athlete": "Kaitlyn Jones",
+              "athlete_id": "289423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sb/kaitlyn_jones"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bonnie Hoffman",
+              "athlete_id": "289424",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sk/bonnie_hoffman"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristen Larkin",
+              "athlete_id": "158604",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sl/kristen_larkin"
+            },
+            {
+              "place": 3,
+              "athlete": "Tiffany Clark",
+              "athlete_id": "111271",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4se/tiffany_clark"
+            },
+            {
+              "place": 4,
+              "athlete": "Kaitlin Scharmann",
+              "athlete_id": "208821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sf/kaitlin_scharmann"
+            },
+            {
+              "place": 5,
+              "athlete": "Jenn Eager",
+              "athlete_id": "289422",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s9/jenn_eager"
+            },
+            {
+              "place": 6,
+              "athlete": "Emmy Agustin",
+              "athlete_id": "285217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sn/emmy_agustin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Hanquist",
+              "athlete_id": "88958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s2/amanda_hanquist"
+            },
+            {
+              "place": 2,
+              "athlete": "Tiffany Clark",
+              "athlete_id": "111271",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4se/tiffany_clark"
+            },
+            {
+              "place": 3,
+              "athlete": "Emmy Agustin",
+              "athlete_id": "285217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sn/emmy_agustin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tiffany Clark",
+              "athlete_id": "111271",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4se/tiffany_clark"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Schuyler Otani",
+              "athlete_id": "289418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rq/schuyler_otani"
+            },
+            {
+              "place": 2,
+              "athlete": "Alyssa Moore",
+              "athlete_id": "282194",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rx/alyssa_moore"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Franco",
+              "athlete_id": "289416",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ro/kelly_franco"
+            },
+            {
+              "place": 2,
+              "athlete": "Mykenzie Mcelhaney",
+              "athlete_id": "289419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rr/mykenzie_mcelhaney"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kacy Dungan",
+              "athlete_id": "289417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rp/kacy_dungan"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Hanquist",
+              "athlete_id": "88958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s2/amanda_hanquist"
+            },
+            {
+              "place": 3,
+              "athlete": "Taylar Oden",
+              "athlete_id": "289420",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rs/taylar_oden"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bonnie Hoffman",
+              "athlete_id": "289424",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sk/bonnie_hoffman"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristen Larkin",
+              "athlete_id": "158604",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sl/kristen_larkin"
+            },
+            {
+              "place": 3,
+              "athlete": "Jenn Eager",
+              "athlete_id": "289422",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s9/jenn_eager"
+            },
+            {
+              "place": 4,
+              "athlete": "Emmy Agustin",
+              "athlete_id": "285217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sn/emmy_agustin"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tiffany Clark",
+              "athlete_id": "111271",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4se/tiffany_clark"
+            },
+            {
+              "place": 2,
+              "athlete": "Kaitlin Scharmann",
+              "athlete_id": "208821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sf/kaitlin_scharmann"
+            },
+            {
+              "place": 3,
+              "athlete": "Elizabeth Cervantes-Vanderlugt",
+              "athlete_id": "289421",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s0/elizabeth_cervantesvanderlugt"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Morgan Shepherd",
+              "athlete_id": "254457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s8/morgan_shepherd"
+            },
+            {
+              "place": 2,
+              "athlete": "Juliana Junyanid",
+              "athlete_id": "242171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sd/juliana_junyanid"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaitlyn Jones",
+              "athlete_id": "289423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sb/kaitlyn_jones"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bonnie Hoffman",
+              "athlete_id": "289424",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4sk/bonnie_hoffman"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kacy Dungan",
+              "athlete_id": "289417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4rp/kacy_dungan"
+            },
+            {
+              "place": 2,
+              "athlete": "Elizabeth Cervantes-Vanderlugt",
+              "athlete_id": "289421",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4s0/elizabeth_cervantesvanderlugt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Christopher Porter",
+              "athlete_id": "263014",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4p2/christopher_porter"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Brottman",
+              "athlete_id": "289400",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4op/andrew_brottman"
+            },
+            {
+              "place": 2,
+              "athlete": "Jerry Oleary",
+              "athlete_id": "263022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mx/jerry_oleary"
+            },
+            {
+              "place": 3,
+              "athlete": "Chad Guizzetti",
+              "athlete_id": "289403",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ov/chad_guizzetti"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Porter",
+              "athlete_id": "263014",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4p2/christopher_porter"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrew Herrera",
+              "athlete_id": "74852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4oy/andrew_herrera"
+            },
+            {
+              "place": 3,
+              "athlete": "Zach Cochran",
+              "athlete_id": "289398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4om/zach_cochran"
+            },
+            {
+              "place": 4,
+              "athlete": "Nello Masullo",
+              "athlete_id": "289391",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ng/nello_masullo"
+            },
+            {
+              "place": 5,
+              "athlete": "Lukas Schneider",
+              "athlete_id": "289402",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ou/lukas_schneider"
+            },
+            {
+              "place": 6,
+              "athlete": "John Flauding",
+              "athlete_id": "289401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4os/john_flauding"
+            },
+            {
+              "place": 7,
+              "athlete": "Joe Mueller",
+              "athlete_id": "289397",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ol/joe_mueller"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zach Cochran",
+              "athlete_id": "289398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4om/zach_cochran"
+            },
+            {
+              "place": 2,
+              "athlete": "Caleb Alini",
+              "athlete_id": "289399",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4on/caleb_alini"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Libonati",
+              "athlete_id": "289388",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n9/tyler_libonati"
+            },
+            {
+              "place": 4,
+              "athlete": "Andrew Brottman",
+              "athlete_id": "289400",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4op/andrew_brottman"
+            },
+            {
+              "place": 5,
+              "athlete": "Jorge Gonzalez",
+              "athlete_id": "16619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4oq/jorge_gonzalez"
+            },
+            {
+              "place": 6,
+              "athlete": "Daniel Castillo",
+              "athlete_id": "81690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4or/daniel_castillo"
+            },
+            {
+              "place": 7,
+              "athlete": "John Flauding",
+              "athlete_id": "289401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4os/john_flauding"
+            },
+            {
+              "place": 8,
+              "athlete": "Joe Mueller",
+              "athlete_id": "289397",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ol/joe_mueller"
+            },
+            {
+              "place": 9,
+              "athlete": "Lukas Schneider",
+              "athlete_id": "289402",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ou/lukas_schneider"
+            },
+            {
+              "place": 10,
+              "athlete": "Chad Guizzetti",
+              "athlete_id": "289403",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ov/chad_guizzetti"
+            },
+            {
+              "place": 11,
+              "athlete": "Reece Gilbert",
+              "athlete_id": "289404",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ow/reece_gilbert"
+            },
+            {
+              "place": 12,
+              "athlete": "Bradley Petrie",
+              "athlete_id": "289405",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ox/bradley_petrie"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Herrera",
+              "athlete_id": "74852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4oy/andrew_herrera"
+            },
+            {
+              "place": 2,
+              "athlete": "Jakob Giang",
+              "athlete_id": "235828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4pa/jakob_giang"
+            },
+            {
+              "place": 3,
+              "athlete": "Nello Masullo",
+              "athlete_id": "289391",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ng/nello_masullo"
+            },
+            {
+              "place": 4,
+              "athlete": "Caleb Alini",
+              "athlete_id": "289399",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4on/caleb_alini"
+            },
+            {
+              "place": 5,
+              "athlete": "Chad Mcavin",
+              "athlete_id": "280837",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4pd/chad_mcavin"
+            },
+            {
+              "place": 6,
+              "athlete": "Daniel Castillo",
+              "athlete_id": "81690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4or/daniel_castillo"
+            },
+            {
+              "place": 7,
+              "athlete": "Chad Guizzetti",
+              "athlete_id": "289403",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ov/chad_guizzetti"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jorge Gonzalez",
+              "athlete_id": "16619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4oq/jorge_gonzalez"
+            },
+            {
+              "place": 2,
+              "athlete": "Chad Mcavin",
+              "athlete_id": "280837",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4pd/chad_mcavin"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniel Castillo",
+              "athlete_id": "81690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4or/daniel_castillo"
+            },
+            {
+              "place": 4,
+              "athlete": "Lukas Schneider",
+              "athlete_id": "289402",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ou/lukas_schneider"
+            },
+            {
+              "place": 5,
+              "athlete": "Chad Guizzetti",
+              "athlete_id": "289403",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ov/chad_guizzetti"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jorge Gonzalez",
+              "athlete_id": "16619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4oq/jorge_gonzalez"
+            },
+            {
+              "place": 2,
+              "athlete": "Chad Mcavin",
+              "athlete_id": "280837",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4pd/chad_mcavin"
+            },
+            {
+              "place": 3,
+              "athlete": "John Flauding",
+              "athlete_id": "289401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4os/john_flauding"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jakob Giang",
+              "athlete_id": "235828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4pa/jakob_giang"
+            },
+            {
+              "place": 2,
+              "athlete": "Jerry Oleary",
+              "athlete_id": "263022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mx/jerry_oleary"
+            },
+            {
+              "place": 3,
+              "athlete": "Jorge Gonzalez",
+              "athlete_id": "16619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4oq/jorge_gonzalez"
+            },
+            {
+              "place": 4,
+              "athlete": "Daniel Castillo",
+              "athlete_id": "81690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4or/daniel_castillo"
+            },
+            {
+              "place": 5,
+              "athlete": "Chad Guizzetti",
+              "athlete_id": "289403",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ov/chad_guizzetti"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caleb Alini",
+              "athlete_id": "289399",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4on/caleb_alini"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrew Brottman",
+              "athlete_id": "289400",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4op/andrew_brottman"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Herrera",
+              "athlete_id": "74852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4oy/andrew_herrera"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Libonati",
+              "athlete_id": "289388",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n9/tyler_libonati"
+            },
+            {
+              "place": 3,
+              "athlete": "Lukas Schneider",
+              "athlete_id": "289402",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ou/lukas_schneider"
+            },
+            {
+              "place": 4,
+              "athlete": "John Flauding",
+              "athlete_id": "289401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4os/john_flauding"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Porter",
+              "athlete_id": "263014",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4p2/christopher_porter"
+            },
+            {
+              "place": 2,
+              "athlete": "Nello Masullo",
+              "athlete_id": "289391",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ng/nello_masullo"
+            },
+            {
+              "place": 3,
+              "athlete": "Chad Mcavin",
+              "athlete_id": "280837",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4pd/chad_mcavin"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leopoldo Hernandez",
+              "athlete_id": "289392",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nh/leopoldo_hernandez"
+            },
+            {
+              "place": 2,
+              "athlete": "Joe Mueller",
+              "athlete_id": "289397",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ol/joe_mueller"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zach Cochran",
+              "athlete_id": "289398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4om/zach_cochran"
+            },
+            {
+              "place": 2,
+              "athlete": "JERRAM CATHEY",
+              "athlete_id": "140682",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4pz/jerram_cathey"
+            },
+            {
+              "place": 3,
+              "athlete": "Steven Strand",
+              "athlete_id": "272494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q0/steven_strand"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Taylor Emmett",
+              "athlete_id": "79613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ml/taylor_emmett"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trevor Powers",
+              "athlete_id": "289386",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n5/trevor_powers"
+            },
+            {
+              "place": 2,
+              "athlete": "Jerry Oleary",
+              "athlete_id": "263022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mx/jerry_oleary"
+            },
+            {
+              "place": 3,
+              "athlete": "Jade Peredo",
+              "athlete_id": "235960",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n7/jade_peredo"
+            },
+            {
+              "place": 4,
+              "athlete": "Myles French",
+              "athlete_id": "289387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n8/myles_french"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Swaney",
+              "athlete_id": "178002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nc/joshua_swaney"
+            },
+            {
+              "place": 2,
+              "athlete": "Vann Schield",
+              "athlete_id": "289390",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nd/vann_schield"
+            },
+            {
+              "place": 3,
+              "athlete": "Patrick Brown",
+              "athlete_id": "57839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ne/patrick_brown"
+            },
+            {
+              "place": 4,
+              "athlete": "Nello Masullo",
+              "athlete_id": "289391",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ng/nello_masullo"
+            },
+            {
+              "place": 5,
+              "athlete": "Leopoldo Hernandez",
+              "athlete_id": "289392",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nh/leopoldo_hernandez"
+            },
+            {
+              "place": 6,
+              "athlete": "Jonathan Rada",
+              "athlete_id": "289385",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n2/jonathan_rada"
+            },
+            {
+              "place": 7,
+              "athlete": "Jevin Frazer-Wrobeh",
+              "athlete_id": "289393",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nj/jevin_frazerwrobeh"
+            },
+            {
+              "place": 8,
+              "athlete": "Dean Dreckman",
+              "athlete_id": "263018",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n3/dean_dreckman"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trevor Powers",
+              "athlete_id": "289386",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n5/trevor_powers"
+            },
+            {
+              "place": 2,
+              "athlete": "Silvano Archuleta",
+              "athlete_id": "289383",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mv/silvano_archuleta"
+            },
+            {
+              "place": 3,
+              "athlete": "Vann Schield",
+              "athlete_id": "289390",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nd/vann_schield"
+            },
+            {
+              "place": 4,
+              "athlete": "Patrick Brown",
+              "athlete_id": "57839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ne/patrick_brown"
+            },
+            {
+              "place": 5,
+              "athlete": "Nello Masullo",
+              "athlete_id": "289391",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ng/nello_masullo"
+            },
+            {
+              "place": 6,
+              "athlete": "Connor Jones",
+              "athlete_id": "289384",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n1/connor_jones"
+            },
+            {
+              "place": 7,
+              "athlete": "Leopoldo Hernandez",
+              "athlete_id": "289392",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nh/leopoldo_hernandez"
+            },
+            {
+              "place": 8,
+              "athlete": "Myles French",
+              "athlete_id": "289387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n8/myles_french"
+            },
+            {
+              "place": 9,
+              "athlete": "Tyler Libonati",
+              "athlete_id": "289388",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n9/tyler_libonati"
+            },
+            {
+              "place": 10,
+              "athlete": "Nate Willey",
+              "athlete_id": "289394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nt/nate_willey"
+            },
+            {
+              "place": 11,
+              "athlete": "Taylor Sanchez",
+              "athlete_id": "289389",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4na/taylor_sanchez"
+            },
+            {
+              "place": 12,
+              "athlete": "Braydon Nutley",
+              "athlete_id": "289395",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nv/braydon_nutley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Swaney",
+              "athlete_id": "178002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nc/joshua_swaney"
+            },
+            {
+              "place": 2,
+              "athlete": "David Courtland",
+              "athlete_id": "221609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nf/david_courtland"
+            },
+            {
+              "place": 3,
+              "athlete": "Nello Masullo",
+              "athlete_id": "289391",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ng/nello_masullo"
+            },
+            {
+              "place": 4,
+              "athlete": "Taylor Sanchez",
+              "athlete_id": "289389",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4na/taylor_sanchez"
+            },
+            {
+              "place": 5,
+              "athlete": "Dean Dreckman",
+              "athlete_id": "263018",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n3/dean_dreckman"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tony Debelak",
+              "athlete_id": "103371",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m9/tony_debelak"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shawn Hanquist",
+              "athlete_id": "88945",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mr/shawn_hanquist"
+            },
+            {
+              "place": 2,
+              "athlete": "Sandy Cochran",
+              "athlete_id": "93182",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ms/sandy_cochran"
+            },
+            {
+              "place": 3,
+              "athlete": "Jared Guthrie",
+              "athlete_id": "251245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m5/jared_guthrie"
+            },
+            {
+              "place": 4,
+              "athlete": "Tony Debelak",
+              "athlete_id": "103371",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m9/tony_debelak"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Silvano Archuleta",
+              "athlete_id": "289383",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mv/silvano_archuleta"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashish Huffaker",
+              "athlete_id": "207197",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mp/ashish_huffaker"
+            },
+            {
+              "place": 3,
+              "athlete": "Jerry Oleary",
+              "athlete_id": "263022",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mx/jerry_oleary"
+            },
+            {
+              "place": 4,
+              "athlete": "Jared Guthrie",
+              "athlete_id": "251245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m5/jared_guthrie"
+            },
+            {
+              "place": 5,
+              "athlete": "Matthew Prusz",
+              "athlete_id": "289382",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mq/matthew_prusz"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Emmett",
+              "athlete_id": "79613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ml/taylor_emmett"
+            },
+            {
+              "place": 2,
+              "athlete": "Trevor Powers",
+              "athlete_id": "289386",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n5/trevor_powers"
+            },
+            {
+              "place": 3,
+              "athlete": "Shawn Hanquist",
+              "athlete_id": "88945",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mr/shawn_hanquist"
+            },
+            {
+              "place": 4,
+              "athlete": "Jade Peredo",
+              "athlete_id": "235960",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n7/jade_peredo"
+            },
+            {
+              "place": 5,
+              "athlete": "Myles French",
+              "athlete_id": "289387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n8/myles_french"
+            },
+            {
+              "place": 6,
+              "athlete": "Tyler Libonati",
+              "athlete_id": "289388",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n9/tyler_libonati"
+            },
+            {
+              "place": 7,
+              "athlete": "Taylor Sanchez",
+              "athlete_id": "289389",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4na/taylor_sanchez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Swaney",
+              "athlete_id": "178002",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nc/joshua_swaney"
+            },
+            {
+              "place": 2,
+              "athlete": "Vann Schield",
+              "athlete_id": "289390",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nd/vann_schield"
+            },
+            {
+              "place": 3,
+              "athlete": "Patrick Brown",
+              "athlete_id": "57839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ne/patrick_brown"
+            },
+            {
+              "place": 4,
+              "athlete": "David Courtland",
+              "athlete_id": "221609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nf/david_courtland"
+            },
+            {
+              "place": 5,
+              "athlete": "Nello Masullo",
+              "athlete_id": "289391",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ng/nello_masullo"
+            },
+            {
+              "place": 6,
+              "athlete": "Leopoldo Hernandez",
+              "athlete_id": "289392",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nh/leopoldo_hernandez"
+            },
+            {
+              "place": 7,
+              "athlete": "Tony Debelak",
+              "athlete_id": "103371",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4m9/tony_debelak"
+            },
+            {
+              "place": 8,
+              "athlete": "Jevin Frazer-Wrobeh",
+              "athlete_id": "289393",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nj/jevin_frazerwrobeh"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nathaniel Dirkes",
+              "athlete_id": "238777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4mc/nathaniel_dirkes"
+            },
+            {
+              "place": 2,
+              "athlete": "Connor Jones",
+              "athlete_id": "289384",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n1/connor_jones"
+            },
+            {
+              "place": 3,
+              "athlete": "Jonathan Rada",
+              "athlete_id": "289385",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n2/jonathan_rada"
+            },
+            {
+              "place": 4,
+              "athlete": "Dean Dreckman",
+              "athlete_id": "263018",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n3/dean_dreckman"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Patrick Brown",
+              "athlete_id": "57839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ne/patrick_brown"
+            },
+            {
+              "place": 2,
+              "athlete": "Jade Peredo",
+              "athlete_id": "235960",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n7/jade_peredo"
+            },
+            {
+              "place": 3,
+              "athlete": "Leopoldo Hernandez",
+              "athlete_id": "289392",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nh/leopoldo_hernandez"
+            },
+            {
+              "place": 4,
+              "athlete": "Nate Willey",
+              "athlete_id": "289394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4nt/nate_willey"
+            },
+            {
+              "place": 5,
+              "athlete": "Dean Dreckman",
+              "athlete_id": "263018",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n3/dean_dreckman"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Myles French",
+              "athlete_id": "289387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4n8/myles_french"
+            },
+            {
+              "place": 2,
+              "athlete": "Trey Caldwell",
+              "athlete_id": "289396",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4oe/trey_caldwell"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Felicia St Cyr",
+              "athlete_id": "234269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lj/felicia_st_cyr"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Felicia St Cyr",
+              "athlete_id": "234269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lj/felicia_st_cyr"
+            },
+            {
+              "place": 2,
+              "athlete": "Tara Ziegelbein",
+              "athlete_id": "289377",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4li/tara_ziegelbein"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tara Ziegelbein",
+              "athlete_id": "289377",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4li/tara_ziegelbein"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monique Lindsay",
+              "athlete_id": "247913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lm/monique_lindsay"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Felicia St Cyr",
+              "athlete_id": "234269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lj/felicia_st_cyr"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tara Ziegelbein",
+              "athlete_id": "289377",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4li/tara_ziegelbein"
+            },
+            {
+              "place": 2,
+              "athlete": "Monique Lindsay",
+              "athlete_id": "247913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4lm/monique_lindsay"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Courtney Kamen",
+              "athlete_id": "219126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q6/courtney_kamen"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rachel Johnson",
+              "athlete_id": "55221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q4/rachel_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Courtney Kamen",
+              "athlete_id": "219126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q6/courtney_kamen"
+            },
+            {
+              "place": 2,
+              "athlete": "Rachel Johnson",
+              "athlete_id": "55221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q4/rachel_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rachel Johnson",
+              "athlete_id": "55221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q4/rachel_johnson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Anna Kellond",
+              "athlete_id": "289406",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q8/anna_kellond"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Kellond",
+              "athlete_id": "289406",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q8/anna_kellond"
+            },
+            {
+              "place": 2,
+              "athlete": "Karelly Camacho",
+              "athlete_id": "238804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qg/karelly_camacho"
+            },
+            {
+              "place": 3,
+              "athlete": "Heather Talbot",
+              "athlete_id": "247951",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qh/heather_talbot"
+            },
+            {
+              "place": 4,
+              "athlete": "Peri Heft",
+              "athlete_id": "289407",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q9/peri_heft"
+            },
+            {
+              "place": 5,
+              "athlete": "Nadia Fields",
+              "athlete_id": "289413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qj/nadia_fields"
+            },
+            {
+              "place": 6,
+              "athlete": "Dakota Saunders",
+              "athlete_id": "277997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qk/dakota_saunders"
+            },
+            {
+              "place": 7,
+              "athlete": "Camryn Hutton",
+              "athlete_id": "260613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ql/camryn_hutton"
+            },
+            {
+              "place": 8,
+              "athlete": "Jewely Stephens",
+              "athlete_id": "289408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qa/jewely_stephens"
+            },
+            {
+              "place": 9,
+              "athlete": "Katie Tran",
+              "athlete_id": "289414",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qn/katie_tran"
+            },
+            {
+              "place": 10,
+              "athlete": "Alley Vander Vegt",
+              "athlete_id": "289415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qo/alley_vander_vegt"
+            },
+            {
+              "place": 11,
+              "athlete": "Natalie Alderete",
+              "athlete_id": "289409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qb/natalie_alderete"
+            },
+            {
+              "place": 12,
+              "athlete": "Candice Moore",
+              "athlete_id": "289036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qq/candice_moore"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Kellond",
+              "athlete_id": "289406",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q8/anna_kellond"
+            },
+            {
+              "place": 2,
+              "athlete": "Peri Heft",
+              "athlete_id": "289407",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q9/peri_heft"
+            },
+            {
+              "place": 3,
+              "athlete": "Jewely Stephens",
+              "athlete_id": "289408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qa/jewely_stephens"
+            },
+            {
+              "place": 4,
+              "athlete": "Natalie Alderete",
+              "athlete_id": "289409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qb/natalie_alderete"
+            },
+            {
+              "place": 5,
+              "athlete": "Rachel Trujillo-Myers",
+              "athlete_id": "289410",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qc/rachel_trujillomyers"
+            },
+            {
+              "place": 6,
+              "athlete": "Fallon Swan Henry",
+              "athlete_id": "289411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qd/fallon_swan_henry"
+            },
+            {
+              "place": 7,
+              "athlete": "Kaitlyn Sudolnik",
+              "athlete_id": "289412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qe/kaitlyn_sudolnik"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heather Talbot",
+              "athlete_id": "247951",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qh/heather_talbot"
+            },
+            {
+              "place": 2,
+              "athlete": "Peri Heft",
+              "athlete_id": "289407",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q9/peri_heft"
+            },
+            {
+              "place": 3,
+              "athlete": "Jewely Stephens",
+              "athlete_id": "289408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qa/jewely_stephens"
+            },
+            {
+              "place": 4,
+              "athlete": "Alley Vander Vegt",
+              "athlete_id": "289415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qo/alley_vander_vegt"
+            },
+            {
+              "place": 5,
+              "athlete": "Dana Davenport",
+              "athlete_id": "285209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4r3/dana_davenport"
+            },
+            {
+              "place": 6,
+              "athlete": "Fallon Swan Henry",
+              "athlete_id": "289411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qd/fallon_swan_henry"
+            },
+            {
+              "place": 7,
+              "athlete": "Candice Moore",
+              "athlete_id": "289036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qq/candice_moore"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heather Talbot",
+              "athlete_id": "247951",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qh/heather_talbot"
+            },
+            {
+              "place": 2,
+              "athlete": "Dana Davenport",
+              "athlete_id": "285209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4r3/dana_davenport"
+            },
+            {
+              "place": 3,
+              "athlete": "Julia Buck",
+              "athlete_id": "127791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qx/julia_buck"
+            },
+            {
+              "place": 4,
+              "athlete": "Rachel Trujillo-Myers",
+              "athlete_id": "289410",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qc/rachel_trujillomyers"
+            },
+            {
+              "place": 5,
+              "athlete": "Candice Moore",
+              "athlete_id": "289036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qq/candice_moore"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Kellond",
+              "athlete_id": "289406",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q8/anna_kellond"
+            },
+            {
+              "place": 2,
+              "athlete": "Karelly Camacho",
+              "athlete_id": "238804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qg/karelly_camacho"
+            },
+            {
+              "place": 3,
+              "athlete": "Vanessa Arambula",
+              "athlete_id": "268739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qt/vanessa_arambula"
+            },
+            {
+              "place": 4,
+              "athlete": "Dakota Saunders",
+              "athlete_id": "277997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qk/dakota_saunders"
+            },
+            {
+              "place": 5,
+              "athlete": "Katie Tran",
+              "athlete_id": "289414",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qn/katie_tran"
+            },
+            {
+              "place": 6,
+              "athlete": "Natalie Alderete",
+              "athlete_id": "289409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qb/natalie_alderete"
+            },
+            {
+              "place": 7,
+              "athlete": "Julia Buck",
+              "athlete_id": "127791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qx/julia_buck"
+            },
+            {
+              "place": 8,
+              "athlete": "Candice Moore",
+              "athlete_id": "289036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qq/candice_moore"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heather Talbot",
+              "athlete_id": "247951",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qh/heather_talbot"
+            },
+            {
+              "place": 2,
+              "athlete": "Peri Heft",
+              "athlete_id": "289407",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q9/peri_heft"
+            },
+            {
+              "place": 3,
+              "athlete": "Jewely Stephens",
+              "athlete_id": "289408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qa/jewely_stephens"
+            },
+            {
+              "place": 4,
+              "athlete": "Camryn Hutton",
+              "athlete_id": "260613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4ql/camryn_hutton"
+            },
+            {
+              "place": 5,
+              "athlete": "Nadia Fields",
+              "athlete_id": "289413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qj/nadia_fields"
+            },
+            {
+              "place": 6,
+              "athlete": "Alley Vander Vegt",
+              "athlete_id": "289415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qo/alley_vander_vegt"
+            },
+            {
+              "place": 7,
+              "athlete": "Dana Davenport",
+              "athlete_id": "285209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4r3/dana_davenport"
+            },
+            {
+              "place": 8,
+              "athlete": "Fallon Swan Henry",
+              "athlete_id": "289411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qd/fallon_swan_henry"
+            },
+            {
+              "place": 9,
+              "athlete": "Rachel Trujillo-Myers",
+              "athlete_id": "289410",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qc/rachel_trujillomyers"
+            },
+            {
+              "place": 10,
+              "athlete": "Kaitlyn Sudolnik",
+              "athlete_id": "289412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qe/kaitlyn_sudolnik"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fallon Swan Henry",
+              "athlete_id": "289411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qd/fallon_swan_henry"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Kellond",
+              "athlete_id": "289406",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4q8/anna_kellond"
+            },
+            {
+              "place": 2,
+              "athlete": "Katie Tran",
+              "athlete_id": "289414",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_colorado_cup/p4qn/katie_tran"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

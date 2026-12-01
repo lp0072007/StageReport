@@ -1,0 +1,2392 @@
+{
+  "id": "2026/npc_natural_grand_prix_extreme",
+  "name": "NPC Natural Grand Prix Extreme",
+  "date": "2026-10-25",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Zachary Hughes",
+              "athlete_id": "296866",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ug/zachary_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zachary Hughes",
+              "athlete_id": "296866",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ug/zachary_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elliot Jones",
+              "athlete_id": "296867",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ul/elliot_jones"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zachary Hughes",
+              "athlete_id": "296866",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ug/zachary_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "bantamweight",
+          "name": "bantamweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ethan Stark",
+              "athlete_id": "270879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2um/ethan_stark"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sihon Crutcher",
+              "athlete_id": "256660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ui/sihon_crutcher"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sihon Crutcher",
+              "athlete_id": "256660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ui/sihon_crutcher"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Coach John Jenkins",
+              "athlete_id": "199924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2uk/coach_john_jenkins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nicole Berube",
+              "athlete_id": "127383",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xt/nicole_berube"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Riane Hughes",
+              "athlete_id": "296888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xo/riane_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Riane Hughes",
+              "athlete_id": "296888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xo/riane_hughes"
+            },
+            {
+              "place": 2,
+              "athlete": "Christan Coleman",
+              "athlete_id": "296889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xp/christan_coleman"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Riane Hughes",
+              "athlete_id": "296888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xo/riane_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Keyarta Hernandez",
+              "athlete_id": "244883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xe/keyarta_hernandez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Dipasquale",
+              "athlete_id": "270900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xv/lisa_dipasquale"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Dipasquale",
+              "athlete_id": "270900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xv/lisa_dipasquale"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Dipasquale",
+              "athlete_id": "270900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xv/lisa_dipasquale"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Berube",
+              "athlete_id": "127383",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xt/nicole_berube"
+            },
+            {
+              "place": 2,
+              "athlete": "Riane Hughes",
+              "athlete_id": "296888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xo/riane_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christan Coleman",
+              "athlete_id": "296889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xp/christan_coleman"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Keyarta Hernandez",
+              "athlete_id": "244883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xe/keyarta_hernandez"
+            },
+            {
+              "place": 2,
+              "athlete": "Leah Heinzelmann",
+              "athlete_id": "287766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xn/leah_heinzelmann"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nikki Jackovich",
+              "athlete_id": "295974",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z4/nikki_jackovich"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kate Riederich",
+              "athlete_id": "296915",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q306/kate_riederich"
+            },
+            {
+              "place": 2,
+              "athlete": "Emily Oswald",
+              "athlete_id": "213167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zf/emily_oswald"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nikki Jackovich",
+              "athlete_id": "295974",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z4/nikki_jackovich"
+            },
+            {
+              "place": 2,
+              "athlete": "Gianna Cuttitta",
+              "athlete_id": "243714",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z5/gianna_cuttitta"
+            },
+            {
+              "place": 3,
+              "athlete": "Uma Desir",
+              "athlete_id": "269683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z6/uma_desir"
+            },
+            {
+              "place": 4,
+              "athlete": "Amber Early",
+              "athlete_id": "296902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z7/amber_early"
+            },
+            {
+              "place": 5,
+              "athlete": "Rebeccah Gracia",
+              "athlete_id": "296903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z8/rebeccah_gracia"
+            },
+            {
+              "place": 6,
+              "athlete": "Madison Tinsley",
+              "athlete_id": "296904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z9/madison_tinsley"
+            },
+            {
+              "place": 7,
+              "athlete": "Ana Sofia Campa",
+              "athlete_id": "296905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2za/ana_sofia_campa"
+            },
+            {
+              "place": 8,
+              "athlete": "Nancy Kim",
+              "athlete_id": "13336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z3/nancy_kim"
+            },
+            {
+              "place": 9,
+              "athlete": "Kassandra Soto",
+              "athlete_id": "296906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zc/kassandra_soto"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Raquel Battiest",
+              "athlete_id": "296899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yx/raquel_battiest"
+            },
+            {
+              "place": 2,
+              "athlete": "Mckenna Mitchell",
+              "athlete_id": "296900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yy/mckenna_mitchell"
+            },
+            {
+              "place": 3,
+              "athlete": "Brittany Baierlein",
+              "athlete_id": "275084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yz/brittany_baierlein"
+            },
+            {
+              "place": 4,
+              "athlete": "Savannah Flanigan",
+              "athlete_id": "296907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zg/savannah_flanigan"
+            },
+            {
+              "place": 5,
+              "athlete": "Michelle Pogue",
+              "athlete_id": "296912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zx/michelle_pogue"
+            },
+            {
+              "place": 6,
+              "athlete": "Kelly Kozma",
+              "athlete_id": "262983",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q305/kelly_kozma"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bre'lynn Lombard",
+              "athlete_id": "296917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q30k/brelynn_lombard"
+            },
+            {
+              "place": 2,
+              "athlete": "Karine Ionesco",
+              "athlete_id": "296910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zt/karine_ionesco"
+            },
+            {
+              "place": 3,
+              "athlete": "Victoria Regnaert",
+              "athlete_id": "296911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zw/victoria_regnaert"
+            },
+            {
+              "place": 4,
+              "athlete": "Fey Israelson",
+              "athlete_id": "296913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zy/fey_israelson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kate Riederich",
+              "athlete_id": "296915",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q306/kate_riederich"
+            },
+            {
+              "place": 2,
+              "athlete": "Amber Early",
+              "athlete_id": "296902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z7/amber_early"
+            },
+            {
+              "place": 3,
+              "athlete": "Rebeccah Gracia",
+              "athlete_id": "296903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z8/rebeccah_gracia"
+            },
+            {
+              "place": 4,
+              "athlete": "Douglyana Morillo",
+              "athlete_id": "296893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y7/douglyana_morillo"
+            },
+            {
+              "place": 5,
+              "athlete": "Madison Tinsley",
+              "athlete_id": "296904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z9/madison_tinsley"
+            },
+            {
+              "place": 6,
+              "athlete": "Ana Sofia Campa",
+              "athlete_id": "296905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2za/ana_sofia_campa"
+            },
+            {
+              "place": 7,
+              "athlete": "Kassandra Soto",
+              "athlete_id": "296906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zc/kassandra_soto"
+            },
+            {
+              "place": 8,
+              "athlete": "Ivana Struve",
+              "athlete_id": "296908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zh/ivana_struve"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karine Ionesco",
+              "athlete_id": "296910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zt/karine_ionesco"
+            },
+            {
+              "place": 2,
+              "athlete": "Mckenna Mitchell",
+              "athlete_id": "296900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yy/mckenna_mitchell"
+            },
+            {
+              "place": 3,
+              "athlete": "Savannah Flanigan",
+              "athlete_id": "296907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zg/savannah_flanigan"
+            },
+            {
+              "place": 4,
+              "athlete": "Victoria Regnaert",
+              "athlete_id": "296911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zw/victoria_regnaert"
+            },
+            {
+              "place": 5,
+              "athlete": "Michelle Pogue",
+              "athlete_id": "296912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zx/michelle_pogue"
+            },
+            {
+              "place": 6,
+              "athlete": "Fey Israelson",
+              "athlete_id": "296913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zy/fey_israelson"
+            },
+            {
+              "place": 7,
+              "athlete": "Gina Kugler",
+              "athlete_id": "296914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zz/gina_kugler"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Uma Desir",
+              "athlete_id": "269683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z6/uma_desir"
+            },
+            {
+              "place": 2,
+              "athlete": "Quanesia Hood",
+              "athlete_id": "278717",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q30s/quanesia_hood"
+            },
+            {
+              "place": 3,
+              "athlete": "Brittany Baierlein",
+              "athlete_id": "275084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yz/brittany_baierlein"
+            },
+            {
+              "place": 4,
+              "athlete": "Karine Ionesco",
+              "athlete_id": "296910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zt/karine_ionesco"
+            },
+            {
+              "place": 5,
+              "athlete": "Kelly Kozma",
+              "athlete_id": "262983",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q305/kelly_kozma"
+            },
+            {
+              "place": 6,
+              "athlete": "Stephanie Lopez Ruiz",
+              "athlete_id": "271858",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q30w/stephanie_lopez_ruiz"
+            },
+            {
+              "place": 7,
+              "athlete": "Nancy Kim",
+              "athlete_id": "13336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z3/nancy_kim"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brittany Baierlein",
+              "athlete_id": "275084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yz/brittany_baierlein"
+            },
+            {
+              "place": 2,
+              "athlete": "Karine Ionesco",
+              "athlete_id": "296910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zt/karine_ionesco"
+            },
+            {
+              "place": 3,
+              "athlete": "Jennifer Bourgeois",
+              "athlete_id": "296909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zq/jennifer_bourgeois"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gina Kugler",
+              "athlete_id": "296914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zz/gina_kugler"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Bourgeois",
+              "athlete_id": "296909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zq/jennifer_bourgeois"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michelle Pogue",
+              "athlete_id": "296912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zx/michelle_pogue"
+            },
+            {
+              "place": 2,
+              "athlete": "Gina Kugler",
+              "athlete_id": "296914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zz/gina_kugler"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kate Riederich",
+              "athlete_id": "296915",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q306/kate_riederich"
+            },
+            {
+              "place": 2,
+              "athlete": "Laura Faith Sablivar",
+              "athlete_id": "296916",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q30j/laura_faith_sablivar"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caleigh Coyne",
+              "athlete_id": "187189",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q308/caleigh_coyne"
+            },
+            {
+              "place": 2,
+              "athlete": "Emily Oswald",
+              "athlete_id": "213167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zf/emily_oswald"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nikki Jackovich",
+              "athlete_id": "295974",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z4/nikki_jackovich"
+            },
+            {
+              "place": 2,
+              "athlete": "Ainsleigh Albert",
+              "athlete_id": "261331",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zj/ainsleigh_albert"
+            },
+            {
+              "place": 3,
+              "athlete": "Gianna Cuttitta",
+              "athlete_id": "243714",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z5/gianna_cuttitta"
+            },
+            {
+              "place": 4,
+              "athlete": "Uma Desir",
+              "athlete_id": "269683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z6/uma_desir"
+            },
+            {
+              "place": 5,
+              "athlete": "Amber Early",
+              "athlete_id": "296902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z7/amber_early"
+            },
+            {
+              "place": 6,
+              "athlete": "Rebeccah Gracia",
+              "athlete_id": "296903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z8/rebeccah_gracia"
+            },
+            {
+              "place": 7,
+              "athlete": "Madison Tinsley",
+              "athlete_id": "296904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z9/madison_tinsley"
+            },
+            {
+              "place": 8,
+              "athlete": "Ana Sofia Campa",
+              "athlete_id": "296905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2za/ana_sofia_campa"
+            },
+            {
+              "place": 9,
+              "athlete": "Jennifer Bourgeois",
+              "athlete_id": "296909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zq/jennifer_bourgeois"
+            },
+            {
+              "place": 10,
+              "athlete": "Samantha Dion",
+              "athlete_id": "257275",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zr/samantha_dion"
+            },
+            {
+              "place": 11,
+              "athlete": "Kassandra Soto",
+              "athlete_id": "296906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zc/kassandra_soto"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Raquel Battiest",
+              "athlete_id": "296899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yx/raquel_battiest"
+            },
+            {
+              "place": 2,
+              "athlete": "Mckenna Mitchell",
+              "athlete_id": "296900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yy/mckenna_mitchell"
+            },
+            {
+              "place": 3,
+              "athlete": "Brittany Baierlein",
+              "athlete_id": "275084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yz/brittany_baierlein"
+            },
+            {
+              "place": 4,
+              "athlete": "Ingrid Zelaya",
+              "athlete_id": "296892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y1/ingrid_zelaya"
+            },
+            {
+              "place": 5,
+              "athlete": "Madison Lemond",
+              "athlete_id": "263091",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y4/madison_lemond"
+            },
+            {
+              "place": 6,
+              "athlete": "Marley Geroski",
+              "athlete_id": "296901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z2/marley_geroski"
+            },
+            {
+              "place": 7,
+              "athlete": "Nancy Kim",
+              "athlete_id": "13336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z3/nancy_kim"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samantha Generoso",
+              "athlete_id": "296918",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q310/samantha_generoso"
+            },
+            {
+              "place": 2,
+              "athlete": "Quanesia Hood",
+              "athlete_id": "278717",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q30s/quanesia_hood"
+            },
+            {
+              "place": 3,
+              "athlete": "Bre'lynn Lombard",
+              "athlete_id": "296917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q30k/brelynn_lombard"
+            },
+            {
+              "place": 4,
+              "athlete": "Victoria Regnaert",
+              "athlete_id": "296911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zw/victoria_regnaert"
+            },
+            {
+              "place": 5,
+              "athlete": "Michelle Pogue",
+              "athlete_id": "296912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zx/michelle_pogue"
+            },
+            {
+              "place": 6,
+              "athlete": "Fey Israelson",
+              "athlete_id": "296913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zy/fey_israelson"
+            },
+            {
+              "place": 7,
+              "athlete": "Kelly Kozma",
+              "athlete_id": "262983",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q305/kelly_kozma"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Saulina",
+              "athlete_id": "282673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q30y/anna_saulina"
+            },
+            {
+              "place": 2,
+              "athlete": "Karine Ionesco",
+              "athlete_id": "296910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zt/karine_ionesco"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gianna Cuttitta",
+              "athlete_id": "243714",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2z5/gianna_cuttitta"
+            },
+            {
+              "place": 2,
+              "athlete": "Mckenna Mitchell",
+              "athlete_id": "296900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yy/mckenna_mitchell"
+            },
+            {
+              "place": 3,
+              "athlete": "Emily Oswald",
+              "athlete_id": "213167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zf/emily_oswald"
+            },
+            {
+              "place": 4,
+              "athlete": "Savannah Flanigan",
+              "athlete_id": "296907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zg/savannah_flanigan"
+            },
+            {
+              "place": 5,
+              "athlete": "Ivana Struve",
+              "athlete_id": "296908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2zh/ivana_struve"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Frantz Pascal",
+              "athlete_id": "294145",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2w8/frantz_pascal"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Beauduy",
+              "athlete_id": "270889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2uu/robert_beauduy"
+            },
+            {
+              "place": 2,
+              "athlete": "Dominick Fleming",
+              "athlete_id": "225435",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vt/dominick_fleming"
+            },
+            {
+              "place": 3,
+              "athlete": "Ramses Ismael",
+              "athlete_id": "296878",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vu/ramses_ismael"
+            },
+            {
+              "place": 4,
+              "athlete": "Roberto Navarro",
+              "athlete_id": "137737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v6/roberto_navarro"
+            },
+            {
+              "place": 5,
+              "athlete": "Zach Molloy",
+              "athlete_id": "296879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vw/zach_molloy"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Frantz Pascal",
+              "athlete_id": "294145",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2w8/frantz_pascal"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyree Madison",
+              "athlete_id": "274154",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wk/tyree_madison"
+            },
+            {
+              "place": 3,
+              "athlete": "Troy Graham",
+              "athlete_id": "48724",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wb/troy_graham"
+            },
+            {
+              "place": 4,
+              "athlete": "Cortlan Watson",
+              "athlete_id": "296880",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wc/cortlan_watson"
+            },
+            {
+              "place": 5,
+              "athlete": "Brody Schatte",
+              "athlete_id": "296881",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2we/brody_schatte"
+            },
+            {
+              "place": 6,
+              "athlete": "Anthony Russell",
+              "athlete_id": "288955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wg/anthony_russell"
+            },
+            {
+              "place": 7,
+              "athlete": "Eric Carlson",
+              "athlete_id": "29573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wh/eric_carlson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tuan Do",
+              "athlete_id": "296872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v4/tuan_do"
+            },
+            {
+              "place": 2,
+              "athlete": "Ramses Ismael",
+              "athlete_id": "296878",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vu/ramses_ismael"
+            },
+            {
+              "place": 3,
+              "athlete": "Roberto Navarro",
+              "athlete_id": "137737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v6/roberto_navarro"
+            },
+            {
+              "place": 4,
+              "athlete": "Zach Molloy",
+              "athlete_id": "296879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vw/zach_molloy"
+            },
+            {
+              "place": 5,
+              "athlete": "Jonathan Castro",
+              "athlete_id": "291861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2w5/jonathan_castro"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cortlan Watson",
+              "athlete_id": "296880",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wc/cortlan_watson"
+            },
+            {
+              "place": 2,
+              "athlete": "Nathan Spare",
+              "athlete_id": "236681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wd/nathan_spare"
+            },
+            {
+              "place": 3,
+              "athlete": "Brody Schatte",
+              "athlete_id": "296881",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2we/brody_schatte"
+            },
+            {
+              "place": 4,
+              "athlete": "Markenson Seide",
+              "athlete_id": "296883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wr/markenson_seide"
+            },
+            {
+              "place": 5,
+              "athlete": "Andres Marrero",
+              "athlete_id": "296884",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ws/andres_marrero"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominick Fleming",
+              "athlete_id": "225435",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vt/dominick_fleming"
+            },
+            {
+              "place": 2,
+              "athlete": "Troy Graham",
+              "athlete_id": "48724",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wb/troy_graham"
+            },
+            {
+              "place": 3,
+              "athlete": "Nathan Spare",
+              "athlete_id": "236681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wd/nathan_spare"
+            },
+            {
+              "place": 4,
+              "athlete": "Eric Carlson",
+              "athlete_id": "29573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wh/eric_carlson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Clinton Murray",
+              "athlete_id": "12431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wa/clinton_murray"
+            },
+            {
+              "place": 2,
+              "athlete": "Bradley Wright",
+              "athlete_id": "250984",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wm/bradley_wright"
+            },
+            {
+              "place": 3,
+              "athlete": "Eric Carlson",
+              "athlete_id": "29573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wh/eric_carlson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ramses Ismael",
+              "athlete_id": "296878",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vu/ramses_ismael"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Wojciechowski",
+              "athlete_id": "248140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wf/john_wojciechowski"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominick Fleming",
+              "athlete_id": "225435",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vt/dominick_fleming"
+            },
+            {
+              "place": 2,
+              "athlete": "Roberto Navarro",
+              "athlete_id": "137737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v6/roberto_navarro"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Beauduy",
+              "athlete_id": "270889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2uu/robert_beauduy"
+            },
+            {
+              "place": 2,
+              "athlete": "Tuan Do",
+              "athlete_id": "296872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v4/tuan_do"
+            },
+            {
+              "place": 3,
+              "athlete": "Ramses Ismael",
+              "athlete_id": "296878",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vu/ramses_ismael"
+            },
+            {
+              "place": 4,
+              "athlete": "Zach Molloy",
+              "athlete_id": "296879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vw/zach_molloy"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Freddie Williams",
+              "athlete_id": "129312",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wi/freddie_williams"
+            },
+            {
+              "place": 2,
+              "athlete": "Rodney Reagans",
+              "athlete_id": "228529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wj/rodney_reagans"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyree Madison",
+              "athlete_id": "274154",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wk/tyree_madison"
+            },
+            {
+              "place": 4,
+              "athlete": "Dontgevous St Rose",
+              "athlete_id": "296882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wl/dontgevous_st_rose"
+            },
+            {
+              "place": 5,
+              "athlete": "Bradley Wright",
+              "athlete_id": "250984",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wm/bradley_wright"
+            },
+            {
+              "place": 6,
+              "athlete": "Dylan Dansby",
+              "athlete_id": "248131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2uz/dylan_dansby"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Frantz Pascal",
+              "athlete_id": "294145",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2w8/frantz_pascal"
+            },
+            {
+              "place": 2,
+              "athlete": "Cassy Cherilus",
+              "athlete_id": "138050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vo/cassy_cherilus"
+            },
+            {
+              "place": 3,
+              "athlete": "Clinton Murray",
+              "athlete_id": "12431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wa/clinton_murray"
+            },
+            {
+              "place": 4,
+              "athlete": "Troy Graham",
+              "athlete_id": "48724",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wb/troy_graham"
+            },
+            {
+              "place": 5,
+              "athlete": "Cortlan Watson",
+              "athlete_id": "296880",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wc/cortlan_watson"
+            },
+            {
+              "place": 6,
+              "athlete": "Nathan Spare",
+              "athlete_id": "236681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wd/nathan_spare"
+            },
+            {
+              "place": 7,
+              "athlete": "Brody Schatte",
+              "athlete_id": "296881",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2we/brody_schatte"
+            },
+            {
+              "place": 8,
+              "athlete": "John Wojciechowski",
+              "athlete_id": "248140",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wf/john_wojciechowski"
+            },
+            {
+              "place": 9,
+              "athlete": "Anthony Russell",
+              "athlete_id": "288955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wg/anthony_russell"
+            },
+            {
+              "place": 10,
+              "athlete": "Eric Carlson",
+              "athlete_id": "29573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wh/eric_carlson"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brody Schatte",
+              "athlete_id": "296881",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2we/brody_schatte"
+            },
+            {
+              "place": 2,
+              "athlete": "Markenson Seide",
+              "athlete_id": "296883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2wr/markenson_seide"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Trayvon Jackson",
+              "athlete_id": "296871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v2/trayvon_jackson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martino Martin",
+              "athlete_id": "296869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ut/martino_martin"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Beauduy",
+              "athlete_id": "270889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2uu/robert_beauduy"
+            },
+            {
+              "place": 3,
+              "athlete": "Brandon Crone",
+              "athlete_id": "296875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vc/brandon_crone"
+            },
+            {
+              "place": 4,
+              "athlete": "Roberto Navarro",
+              "athlete_id": "137737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v6/roberto_navarro"
+            },
+            {
+              "place": 5,
+              "athlete": "Matthew Clem",
+              "athlete_id": "246023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2uy/matthew_clem"
+            },
+            {
+              "place": 6,
+              "athlete": "Jarron Koretz",
+              "athlete_id": "296873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v8/jarron_koretz"
+            },
+            {
+              "place": 7,
+              "athlete": "Brian Delgado",
+              "athlete_id": "253760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v0/brian_delgado"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lukas Griffitt",
+              "athlete_id": "296868",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2up/lukas_griffitt"
+            },
+            {
+              "place": 2,
+              "athlete": "Anthony Marcocci",
+              "athlete_id": "202716",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ur/anthony_marcocci"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trayvon Jackson",
+              "athlete_id": "296871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v2/trayvon_jackson"
+            },
+            {
+              "place": 2,
+              "athlete": "Martino Martin",
+              "athlete_id": "296869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ut/martino_martin"
+            },
+            {
+              "place": 3,
+              "athlete": "Tuan Do",
+              "athlete_id": "296872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v4/tuan_do"
+            },
+            {
+              "place": 4,
+              "athlete": "Robert Beauduy",
+              "athlete_id": "270889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2uu/robert_beauduy"
+            },
+            {
+              "place": 5,
+              "athlete": "Roberto Navarro",
+              "athlete_id": "137737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v6/roberto_navarro"
+            },
+            {
+              "place": 6,
+              "athlete": "Luis Ricardo",
+              "athlete_id": "296870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ux/luis_ricardo"
+            },
+            {
+              "place": 7,
+              "athlete": "Jarron Koretz",
+              "athlete_id": "296873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v8/jarron_koretz"
+            },
+            {
+              "place": 8,
+              "athlete": "Zachary Gorlin",
+              "athlete_id": "296874",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v9/zachary_gorlin"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Denley Etienne",
+              "athlete_id": "296877",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vr/denley_etienne"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sihon Crutcher",
+              "athlete_id": "256660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ui/sihon_crutcher"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sihon Crutcher",
+              "athlete_id": "256660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ui/sihon_crutcher"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trayvon Jackson",
+              "athlete_id": "296871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v2/trayvon_jackson"
+            },
+            {
+              "place": 2,
+              "athlete": "Tuan Do",
+              "athlete_id": "296872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v4/tuan_do"
+            },
+            {
+              "place": 3,
+              "athlete": "Mark Winn",
+              "athlete_id": "296876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vj/mark_winn"
+            },
+            {
+              "place": 4,
+              "athlete": "Brandon Crone",
+              "athlete_id": "296875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vc/brandon_crone"
+            },
+            {
+              "place": 5,
+              "athlete": "Roberto Navarro",
+              "athlete_id": "137737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v6/roberto_navarro"
+            },
+            {
+              "place": 6,
+              "athlete": "Jarron Koretz",
+              "athlete_id": "296873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v8/jarron_koretz"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martino Martin",
+              "athlete_id": "296869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ut/martino_martin"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Beauduy",
+              "athlete_id": "270889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2uu/robert_beauduy"
+            },
+            {
+              "place": 3,
+              "athlete": "Chauncey Graham",
+              "athlete_id": "157343",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2uv/chauncey_graham"
+            },
+            {
+              "place": 4,
+              "athlete": "Ethan Stark",
+              "athlete_id": "270879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2um/ethan_stark"
+            },
+            {
+              "place": 5,
+              "athlete": "Luis Ricardo",
+              "athlete_id": "296870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ux/luis_ricardo"
+            },
+            {
+              "place": 6,
+              "athlete": "Matthew Clem",
+              "athlete_id": "246023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2uy/matthew_clem"
+            },
+            {
+              "place": 7,
+              "athlete": "Dylan Dansby",
+              "athlete_id": "248131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2uz/dylan_dansby"
+            },
+            {
+              "place": 8,
+              "athlete": "Brian Delgado",
+              "athlete_id": "253760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v0/brian_delgado"
+            },
+            {
+              "place": 9,
+              "athlete": "Patrick Lucero",
+              "athlete_id": "132319",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2v1/patrick_lucero"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lukas Griffitt",
+              "athlete_id": "296868",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2up/lukas_griffitt"
+            },
+            {
+              "place": 2,
+              "athlete": "Elliot Jones",
+              "athlete_id": "296867",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ul/elliot_jones"
+            },
+            {
+              "place": 3,
+              "athlete": "Anthony Marcocci",
+              "athlete_id": "202716",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ur/anthony_marcocci"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Clayton Bishop",
+              "athlete_id": "109196",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vn/clayton_bishop"
+            },
+            {
+              "place": 2,
+              "athlete": "Cassy Cherilus",
+              "athlete_id": "138050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2vo/cassy_cherilus"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ethan Stark",
+              "athlete_id": "270879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2um/ethan_stark"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Keyarta Hernandez",
+              "athlete_id": "244883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xe/keyarta_hernandez"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacqueline Manzo",
+              "athlete_id": "296885",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xb/jacqueline_manzo"
+            },
+            {
+              "place": 3,
+              "athlete": "Isabella Fallon",
+              "athlete_id": "296886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xc/isabella_fallon"
+            },
+            {
+              "place": 4,
+              "athlete": "Anna Luberda",
+              "athlete_id": "288956",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xh/anna_luberda"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacqueline Manzo",
+              "athlete_id": "296885",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xb/jacqueline_manzo"
+            },
+            {
+              "place": 2,
+              "athlete": "Anna Luberda",
+              "athlete_id": "288956",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xh/anna_luberda"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacqueline Manzo",
+              "athlete_id": "296885",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xb/jacqueline_manzo"
+            },
+            {
+              "place": 2,
+              "athlete": "Isabella Fallon",
+              "athlete_id": "296886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xc/isabella_fallon"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josefina Monasterio",
+              "athlete_id": "13644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xk/josefina_monasterio"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isabella Fallon",
+              "athlete_id": "296886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xc/isabella_fallon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ingrid Zelaya",
+              "athlete_id": "296892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y1/ingrid_zelaya"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Georgette Carballeda",
+              "athlete_id": "296895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y9/georgette_carballeda"
+            },
+            {
+              "place": 2,
+              "athlete": "Yaralith Gallegos",
+              "athlete_id": "296896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ya/yaralith_gallegos"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hanna Finke",
+              "athlete_id": "288034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y3/hanna_finke"
+            },
+            {
+              "place": 2,
+              "athlete": "Ayonna Tolbert",
+              "athlete_id": "296890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xy/ayonna_tolbert"
+            },
+            {
+              "place": 3,
+              "athlete": "Yvelaine Alexandre",
+              "athlete_id": "296891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y0/yvelaine_alexandre"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Douglyana Morillo",
+              "athlete_id": "296893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y7/douglyana_morillo"
+            },
+            {
+              "place": 2,
+              "athlete": "Flavia Ribeiro Da Silva",
+              "athlete_id": "296894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y8/flavia_ribeiro_da_silva"
+            },
+            {
+              "place": 3,
+              "athlete": "Georgette Carballeda",
+              "athlete_id": "296895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y9/georgette_carballeda"
+            },
+            {
+              "place": 4,
+              "athlete": "Yaralith Gallegos",
+              "athlete_id": "296896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ya/yaralith_gallegos"
+            },
+            {
+              "place": 5,
+              "athlete": "Natasha Cato",
+              "athlete_id": "296897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yb/natasha_cato"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ayonna Tolbert",
+              "athlete_id": "296890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xy/ayonna_tolbert"
+            },
+            {
+              "place": 2,
+              "athlete": "Christan Coleman",
+              "athlete_id": "296889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xp/christan_coleman"
+            },
+            {
+              "place": 3,
+              "athlete": "Yvelaine Alexandre",
+              "athlete_id": "296891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y0/yvelaine_alexandre"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alicia Bufford",
+              "athlete_id": "270902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yk/alicia_bufford"
+            },
+            {
+              "place": 2,
+              "athlete": "Ayonna Tolbert",
+              "athlete_id": "296890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xy/ayonna_tolbert"
+            },
+            {
+              "place": 3,
+              "athlete": "Cristina Otero",
+              "athlete_id": "270912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ym/cristina_otero"
+            },
+            {
+              "place": 4,
+              "athlete": "Natasha Cato",
+              "athlete_id": "296897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yb/natasha_cato"
+            },
+            {
+              "place": 5,
+              "athlete": "Yvelaine Alexandre",
+              "athlete_id": "296891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y0/yvelaine_alexandre"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Flavia Ribeiro Da Silva",
+              "athlete_id": "296894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y8/flavia_ribeiro_da_silva"
+            },
+            {
+              "place": 2,
+              "athlete": "Natasha Cato",
+              "athlete_id": "296897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yb/natasha_cato"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hailey Galvin",
+              "athlete_id": "296898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ye/hailey_galvin"
+            },
+            {
+              "place": 2,
+              "athlete": "Georgette Carballeda",
+              "athlete_id": "296895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y9/georgette_carballeda"
+            },
+            {
+              "place": 3,
+              "athlete": "Yaralith Gallegos",
+              "athlete_id": "296896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ya/yaralith_gallegos"
+            },
+            {
+              "place": 4,
+              "athlete": "Natasha Cato",
+              "athlete_id": "296897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yb/natasha_cato"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kristin Townsend",
+              "athlete_id": "251869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yp/kristin_townsend"
+            },
+            {
+              "place": 2,
+              "athlete": "Alicia Bufford",
+              "athlete_id": "270902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2yk/alicia_bufford"
+            },
+            {
+              "place": 3,
+              "athlete": "Flavia Ribeiro Da Silva",
+              "athlete_id": "296894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y8/flavia_ribeiro_da_silva"
+            },
+            {
+              "place": 4,
+              "athlete": "Cristina Otero",
+              "athlete_id": "270912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2ym/cristina_otero"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ingrid Zelaya",
+              "athlete_id": "296892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y1/ingrid_zelaya"
+            },
+            {
+              "place": 2,
+              "athlete": "Sydney Felicia Harris",
+              "athlete_id": "270901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y2/sydney_felicia_harris"
+            },
+            {
+              "place": 3,
+              "athlete": "Hanna Finke",
+              "athlete_id": "288034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y3/hanna_finke"
+            },
+            {
+              "place": 4,
+              "athlete": "Madison Lemond",
+              "athlete_id": "263091",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y4/madison_lemond"
+            },
+            {
+              "place": 5,
+              "athlete": "Ayonna Tolbert",
+              "athlete_id": "296890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xy/ayonna_tolbert"
+            },
+            {
+              "place": 6,
+              "athlete": "Christan Coleman",
+              "athlete_id": "296889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2xp/christan_coleman"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yvelaine Alexandre",
+              "athlete_id": "296891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q2y0/yvelaine_alexandre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lilly Beath",
+              "athlete_id": "284200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31o/lilly_beath"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maggie Hinel",
+              "athlete_id": "278332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31f/maggie_hinel"
+            },
+            {
+              "place": 2,
+              "athlete": "Myia Weizman",
+              "athlete_id": "296919",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31b/myia_weizman"
+            },
+            {
+              "place": 3,
+              "athlete": "Evelina Simonova",
+              "athlete_id": "296921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31d/evelina_simonova"
+            },
+            {
+              "place": 4,
+              "athlete": "Aeleen Lisena",
+              "athlete_id": "296922",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31e/aeleen_lisena"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jalen Bober",
+              "athlete_id": "296924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31s/jalen_bober"
+            },
+            {
+              "place": 2,
+              "athlete": "Nadia Justiniano",
+              "athlete_id": "296925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31t/nadia_justiniano"
+            },
+            {
+              "place": 3,
+              "athlete": "Anna Marye Oliveira",
+              "athlete_id": "296927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31v/anna_marye_oliveira"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Myia Weizman",
+              "athlete_id": "296919",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31b/myia_weizman"
+            },
+            {
+              "place": 2,
+              "athlete": "Mireil Mercado",
+              "athlete_id": "296920",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31c/mireil_mercado"
+            },
+            {
+              "place": 3,
+              "athlete": "Evelina Simonova",
+              "athlete_id": "296921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31d/evelina_simonova"
+            },
+            {
+              "place": 4,
+              "athlete": "Aeleen Lisena",
+              "athlete_id": "296922",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31e/aeleen_lisena"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jalen Bober",
+              "athlete_id": "296924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31s/jalen_bober"
+            },
+            {
+              "place": 2,
+              "athlete": "Nadia Justiniano",
+              "athlete_id": "296925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31t/nadia_justiniano"
+            },
+            {
+              "place": 3,
+              "athlete": "Nicole Bracero",
+              "athlete_id": "296926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31u/nicole_bracero"
+            },
+            {
+              "place": 4,
+              "athlete": "Anna Marye Oliveira",
+              "athlete_id": "296927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31v/anna_marye_oliveira"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eve Brock",
+              "athlete_id": "139640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31j/eve_brock"
+            },
+            {
+              "place": 2,
+              "athlete": "Kellie Clark",
+              "athlete_id": "91172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q320/kellie_clark"
+            },
+            {
+              "place": 3,
+              "athlete": "Amanda DeLauter",
+              "athlete_id": "7507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31l/amanda_delauter"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eve Brock",
+              "athlete_id": "139640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31j/eve_brock"
+            },
+            {
+              "place": 2,
+              "athlete": "Kellie Clark",
+              "athlete_id": "91172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q320/kellie_clark"
+            },
+            {
+              "place": 3,
+              "athlete": "Jennifer Vande Noord",
+              "athlete_id": "220749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31k/jennifer_vande_noord"
+            },
+            {
+              "place": 4,
+              "athlete": "Amanda DeLauter",
+              "athlete_id": "7507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31l/amanda_delauter"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eve Brock",
+              "athlete_id": "139640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31j/eve_brock"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Vande Noord",
+              "athlete_id": "220749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31k/jennifer_vande_noord"
+            },
+            {
+              "place": 3,
+              "athlete": "Amanda DeLauter",
+              "athlete_id": "7507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31l/amanda_delauter"
+            },
+            {
+              "place": 4,
+              "athlete": "Aeleen Lisena",
+              "athlete_id": "296922",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31e/aeleen_lisena"
+            },
+            {
+              "place": 5,
+              "athlete": "Petya Dimitrova Wolfe",
+              "athlete_id": "296923",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31n/petya_dimitrova_wolfe"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maggie Hinel",
+              "athlete_id": "278332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31f/maggie_hinel"
+            },
+            {
+              "place": 2,
+              "athlete": "Myia Weizman",
+              "athlete_id": "296919",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31b/myia_weizman"
+            },
+            {
+              "place": 3,
+              "athlete": "Mireil Mercado",
+              "athlete_id": "296920",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31c/mireil_mercado"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lilly Beath",
+              "athlete_id": "284200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31o/lilly_beath"
+            },
+            {
+              "place": 2,
+              "athlete": "Evelina Simonova",
+              "athlete_id": "296921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31d/evelina_simonova"
+            },
+            {
+              "place": 3,
+              "athlete": "Jennifer Vande Noord",
+              "athlete_id": "220749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31k/jennifer_vande_noord"
+            },
+            {
+              "place": 4,
+              "athlete": "Amanda DeLauter",
+              "athlete_id": "7507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31l/amanda_delauter"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Liliannie Ramirez",
+              "athlete_id": "255402",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31w/liliannie_ramirez"
+            },
+            {
+              "place": 2,
+              "athlete": "Samantha Mcclellan",
+              "athlete_id": "276310",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31x/samantha_mcclellan"
+            },
+            {
+              "place": 3,
+              "athlete": "Jalen Bober",
+              "athlete_id": "296924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31s/jalen_bober"
+            },
+            {
+              "place": 4,
+              "athlete": "Nadia Justiniano",
+              "athlete_id": "296925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31t/nadia_justiniano"
+            },
+            {
+              "place": 5,
+              "athlete": "Kellie Clark",
+              "athlete_id": "91172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q320/kellie_clark"
+            },
+            {
+              "place": 6,
+              "athlete": "Nicole Bracero",
+              "athlete_id": "296926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31u/nicole_bracero"
+            },
+            {
+              "place": 7,
+              "athlete": "Petya Dimitrova Wolfe",
+              "athlete_id": "296923",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31n/petya_dimitrova_wolfe"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eve Brock",
+              "athlete_id": "139640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31j/eve_brock"
+            },
+            {
+              "place": 2,
+              "athlete": "Anna Marye Oliveira",
+              "athlete_id": "296927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31v/anna_marye_oliveira"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jalen Bober",
+              "athlete_id": "296924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_grand_prix_extreme/q31s/jalen_bober"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

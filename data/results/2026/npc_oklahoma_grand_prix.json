@@ -1,0 +1,2625 @@
+{
+  "id": "2026/npc_oklahoma_grand_prix",
+  "name": "NPC Oklahoma Grand Prix",
+  "date": "2026-11-14",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Joao Marostiga",
+              "athlete_id": "256220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczs/joao_marostiga"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joao Marostiga",
+              "athlete_id": "256220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczs/joao_marostiga"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandon Krause",
+              "athlete_id": "144678",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd00/brandon_krause"
+            },
+            {
+              "place": 3,
+              "athlete": "Bryan Victorero",
+              "athlete_id": "257135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczu/bryan_victorero"
+            },
+            {
+              "place": 4,
+              "athlete": "Michael Craig",
+              "athlete_id": "291082",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczv/michael_craig"
+            },
+            {
+              "place": 5,
+              "athlete": "Bryon Horn",
+              "athlete_id": "219825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczt/bryon_horn"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nelson Selele",
+              "athlete_id": "152421",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0b/nelson_selele"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Krause",
+              "athlete_id": "144678",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd00/brandon_krause"
+            }
+          ]
+        },
+        {
+          "slug": "novice-middleweight",
+          "name": "novice middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joao Marostiga",
+              "athlete_id": "256220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczs/joao_marostiga"
+            },
+            {
+              "place": 2,
+              "athlete": "Bryon Horn",
+              "athlete_id": "219825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczt/bryon_horn"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dadrian Farr",
+              "athlete_id": "299064",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd04/dadrian_farr"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Krause",
+              "athlete_id": "144678",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd00/brandon_krause"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Craig",
+              "athlete_id": "291082",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczv/michael_craig"
+            },
+            {
+              "place": 2,
+              "athlete": "Mitch Nikel",
+              "athlete_id": "299065",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd08/mitch_nikel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryan Victorero",
+              "athlete_id": "257135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczu/bryan_victorero"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryan Victorero",
+              "athlete_id": "257135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczu/bryan_victorero"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Craig",
+              "athlete_id": "291082",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczv/michael_craig"
+            },
+            {
+              "place": 3,
+              "athlete": "Bryon Horn",
+              "athlete_id": "219825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczt/bryon_horn"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryon Horn",
+              "athlete_id": "219825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczt/bryon_horn"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryon Horn",
+              "athlete_id": "219825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczt/bryon_horn"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ray Jestice",
+              "athlete_id": "103572",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0a/ray_jestice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Casie James",
+              "athlete_id": "291095",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2c/casie_james"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tabitha Smith",
+              "athlete_id": "105747",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2d/tabitha_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Dawnnetta Fite",
+              "athlete_id": "299083",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd21/dawnnetta_fite"
+            },
+            {
+              "place": 3,
+              "athlete": "Haedyn Noland",
+              "athlete_id": "299085",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd23/haedyn_noland"
+            },
+            {
+              "place": 4,
+              "athlete": "Sierra Randall",
+              "athlete_id": "250743",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2q/sierra_randall"
+            },
+            {
+              "place": 5,
+              "athlete": "Mellissa Farrar",
+              "athlete_id": "167339",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2i/mellissa_farrar"
+            },
+            {
+              "place": 6,
+              "athlete": "Savanah Lajeunesse",
+              "athlete_id": "299086",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd24/savanah_lajeunesse"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cheyenna Lightsey",
+              "athlete_id": "265593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd27/cheyenna_lightsey"
+            },
+            {
+              "place": 2,
+              "athlete": "Shannell Brott",
+              "athlete_id": "274224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd28/shannell_brott"
+            },
+            {
+              "place": 3,
+              "athlete": "Sarah Dodson",
+              "athlete_id": "299084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd22/sarah_dodson"
+            },
+            {
+              "place": 4,
+              "athlete": "Elizabeth Classen",
+              "athlete_id": "299087",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2a/elizabeth_classen"
+            },
+            {
+              "place": 5,
+              "athlete": "Melissa Walker",
+              "athlete_id": "205693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd26/melissa_walker"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dawnnetta Fite",
+              "athlete_id": "299083",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd21/dawnnetta_fite"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarah Dodson",
+              "athlete_id": "299084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd22/sarah_dodson"
+            },
+            {
+              "place": 3,
+              "athlete": "Haedyn Noland",
+              "athlete_id": "299085",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd23/haedyn_noland"
+            },
+            {
+              "place": 4,
+              "athlete": "Savanah Lajeunesse",
+              "athlete_id": "299086",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd24/savanah_lajeunesse"
+            },
+            {
+              "place": 5,
+              "athlete": "Jessica Johnson",
+              "athlete_id": "35549",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd25/jessica_johnson"
+            },
+            {
+              "place": 6,
+              "athlete": "Melissa Walker",
+              "athlete_id": "205693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd26/melissa_walker"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Casie James",
+              "athlete_id": "291095",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2c/casie_james"
+            },
+            {
+              "place": 2,
+              "athlete": "Tabitha Smith",
+              "athlete_id": "105747",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2d/tabitha_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Shannell Brott",
+              "athlete_id": "274224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd28/shannell_brott"
+            },
+            {
+              "place": 4,
+              "athlete": "Sarah Dodson",
+              "athlete_id": "299084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd22/sarah_dodson"
+            },
+            {
+              "place": 5,
+              "athlete": "Haedyn Noland",
+              "athlete_id": "299085",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd23/haedyn_noland"
+            },
+            {
+              "place": 6,
+              "athlete": "Kasondra Moody",
+              "athlete_id": "172211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2h/kasondra_moody"
+            },
+            {
+              "place": 7,
+              "athlete": "Mellissa Farrar",
+              "athlete_id": "167339",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2i/mellissa_farrar"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Casie James",
+              "athlete_id": "291095",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2c/casie_james"
+            },
+            {
+              "place": 2,
+              "athlete": "Tabitha Smith",
+              "athlete_id": "105747",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2d/tabitha_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Mellissa Farrar",
+              "athlete_id": "167339",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2i/mellissa_farrar"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mellissa Farrar",
+              "athlete_id": "167339",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2i/mellissa_farrar"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Johnson",
+              "athlete_id": "35549",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd25/jessica_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ericka Reed",
+              "athlete_id": "248004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2t/ericka_reed"
+            },
+            {
+              "place": 2,
+              "athlete": "Dawnnetta Fite",
+              "athlete_id": "299083",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd21/dawnnetta_fite"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizabeth Classen",
+              "athlete_id": "299087",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2a/elizabeth_classen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizabeth Classen",
+              "athlete_id": "299087",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2a/elizabeth_classen"
+            },
+            {
+              "place": 2,
+              "athlete": "Melissa Walker",
+              "athlete_id": "205693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd26/melissa_walker"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Casie James",
+              "athlete_id": "291095",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2c/casie_james"
+            },
+            {
+              "place": 2,
+              "athlete": "Tabitha Smith",
+              "athlete_id": "105747",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2d/tabitha_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Ericka Reed",
+              "athlete_id": "248004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2t/ericka_reed"
+            },
+            {
+              "place": 4,
+              "athlete": "Dawnnetta Fite",
+              "athlete_id": "299083",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd21/dawnnetta_fite"
+            },
+            {
+              "place": 5,
+              "athlete": "Haedyn Noland",
+              "athlete_id": "299085",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd23/haedyn_noland"
+            },
+            {
+              "place": 6,
+              "athlete": "Sierra Randall",
+              "athlete_id": "250743",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2q/sierra_randall"
+            },
+            {
+              "place": 7,
+              "athlete": "Kasondra Moody",
+              "athlete_id": "172211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2h/kasondra_moody"
+            },
+            {
+              "place": 8,
+              "athlete": "Mellissa Farrar",
+              "athlete_id": "167339",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2i/mellissa_farrar"
+            },
+            {
+              "place": 9,
+              "athlete": "Savanah Lajeunesse",
+              "athlete_id": "299086",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd24/savanah_lajeunesse"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cheyenna Lightsey",
+              "athlete_id": "265593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd27/cheyenna_lightsey"
+            },
+            {
+              "place": 2,
+              "athlete": "Shannell Brott",
+              "athlete_id": "274224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd28/shannell_brott"
+            },
+            {
+              "place": 3,
+              "athlete": "Sarah Dodson",
+              "athlete_id": "299084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd22/sarah_dodson"
+            },
+            {
+              "place": 4,
+              "athlete": "Elizabeth Classen",
+              "athlete_id": "299087",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2a/elizabeth_classen"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tabitha Smith",
+              "athlete_id": "105747",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2d/tabitha_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Sierra Randall",
+              "athlete_id": "250743",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2q/sierra_randall"
+            },
+            {
+              "place": 3,
+              "athlete": "Savanah Lajeunesse",
+              "athlete_id": "299086",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd24/savanah_lajeunesse"
+            },
+            {
+              "place": 4,
+              "athlete": "Elizabeth Classen",
+              "athlete_id": "299087",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd2a/elizabeth_classen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Katie Kanak",
+              "athlete_id": "299106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd6z/katie_kanak"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Kanak",
+              "athlete_id": "299106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd6z/katie_kanak"
+            },
+            {
+              "place": 2,
+              "athlete": "Vanessa Scott",
+              "athlete_id": "299108",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd72/vanessa_scott"
+            },
+            {
+              "place": 3,
+              "athlete": "Rylee Forehand",
+              "athlete_id": "280147",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7p/rylee_forehand"
+            },
+            {
+              "place": 4,
+              "athlete": "Taylor Hernandez",
+              "athlete_id": "280155",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7q/taylor_hernandez"
+            },
+            {
+              "place": 5,
+              "athlete": "Mckenzie Biswell",
+              "athlete_id": "299110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd74/mckenzie_biswell"
+            },
+            {
+              "place": 6,
+              "athlete": "Samar Imran",
+              "athlete_id": "274246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7s/samar_imran"
+            },
+            {
+              "place": 7,
+              "athlete": "Zoe Osterberg",
+              "athlete_id": "173379",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7t/zoe_osterberg"
+            },
+            {
+              "place": 8,
+              "athlete": "Kristen Dunham",
+              "athlete_id": "284827",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7u/kristen_dunham"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarah Del Olmo",
+              "athlete_id": "292968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd89/sarah_del_olmo"
+            },
+            {
+              "place": 2,
+              "athlete": "Arienne Pandi",
+              "athlete_id": "299107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd71/arienne_pandi"
+            },
+            {
+              "place": 3,
+              "athlete": "Ryann Shepherd",
+              "athlete_id": "176851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd8b/ryann_shepherd"
+            },
+            {
+              "place": 4,
+              "athlete": "Lindsay Eaton",
+              "athlete_id": "299112",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd76/lindsay_eaton"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sierra Pearce",
+              "athlete_id": "299109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd73/sierra_pearce"
+            },
+            {
+              "place": 2,
+              "athlete": "Courtney Abernathy",
+              "athlete_id": "299111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd75/courtney_abernathy"
+            },
+            {
+              "place": 3,
+              "athlete": "Bruna Oliveira",
+              "athlete_id": "299115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7b/bruna_oliveira"
+            },
+            {
+              "place": 4,
+              "athlete": "Claire Plomedahl",
+              "athlete_id": "299113",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd77/claire_plomedahl"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Kanak",
+              "athlete_id": "299106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd6z/katie_kanak"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Simmons",
+              "athlete_id": "42028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd70/jessica_simmons"
+            },
+            {
+              "place": 3,
+              "athlete": "Arienne Pandi",
+              "athlete_id": "299107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd71/arienne_pandi"
+            },
+            {
+              "place": 4,
+              "athlete": "Vanessa Scott",
+              "athlete_id": "299108",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd72/vanessa_scott"
+            },
+            {
+              "place": 5,
+              "athlete": "Sierra Pearce",
+              "athlete_id": "299109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd73/sierra_pearce"
+            },
+            {
+              "place": 6,
+              "athlete": "Mckenzie Biswell",
+              "athlete_id": "299110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd74/mckenzie_biswell"
+            },
+            {
+              "place": 7,
+              "athlete": "Courtney Abernathy",
+              "athlete_id": "299111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd75/courtney_abernathy"
+            },
+            {
+              "place": 8,
+              "athlete": "Lindsay Eaton",
+              "athlete_id": "299112",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd76/lindsay_eaton"
+            },
+            {
+              "place": 9,
+              "athlete": "Claire Plomedahl",
+              "athlete_id": "299113",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd77/claire_plomedahl"
+            },
+            {
+              "place": 10,
+              "athlete": "Sydney Thompson",
+              "athlete_id": "299114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd78/sydney_thompson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Kanak",
+              "athlete_id": "299106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd6z/katie_kanak"
+            },
+            {
+              "place": 2,
+              "athlete": "Arienne Pandi",
+              "athlete_id": "299107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd71/arienne_pandi"
+            },
+            {
+              "place": 3,
+              "athlete": "Jenna Rosine",
+              "athlete_id": "145789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7i/jenna_rosine"
+            },
+            {
+              "place": 4,
+              "athlete": "Samar Imran",
+              "athlete_id": "274246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7s/samar_imran"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tabitha Harris",
+              "athlete_id": "251007",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd8n/tabitha_harris"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lindsay Eaton",
+              "athlete_id": "299112",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd76/lindsay_eaton"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristen Dunham",
+              "athlete_id": "284827",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7u/kristen_dunham"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tabitha Harris",
+              "athlete_id": "251007",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd8n/tabitha_harris"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Kanak",
+              "athlete_id": "299106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd6z/katie_kanak"
+            },
+            {
+              "place": 2,
+              "athlete": "Danee Meadows",
+              "athlete_id": "211357",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7w/danee_meadows"
+            },
+            {
+              "place": 3,
+              "athlete": "Jessica Simmons",
+              "athlete_id": "42028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd70/jessica_simmons"
+            },
+            {
+              "place": 4,
+              "athlete": "Vanessa Scott",
+              "athlete_id": "299108",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd72/vanessa_scott"
+            },
+            {
+              "place": 5,
+              "athlete": "Stacy Buckman",
+              "athlete_id": "220445",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7z/stacy_buckman"
+            },
+            {
+              "place": 6,
+              "athlete": "Rylee Forehand",
+              "athlete_id": "280147",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7p/rylee_forehand"
+            },
+            {
+              "place": 7,
+              "athlete": "Anye Brodie",
+              "athlete_id": "271170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7d/anye_brodie"
+            },
+            {
+              "place": 8,
+              "athlete": "Tori Thompson",
+              "athlete_id": "299116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd82/tori_thompson"
+            },
+            {
+              "place": 9,
+              "athlete": "Taylor Hernandez",
+              "athlete_id": "280155",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7q/taylor_hernandez"
+            },
+            {
+              "place": 10,
+              "athlete": "Mckenzie Biswell",
+              "athlete_id": "299110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd74/mckenzie_biswell"
+            },
+            {
+              "place": 11,
+              "athlete": "Hopelynn Handley",
+              "athlete_id": "238762",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd85/hopelynn_handley"
+            },
+            {
+              "place": 12,
+              "athlete": "Samar Imran",
+              "athlete_id": "274246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7s/samar_imran"
+            },
+            {
+              "place": 13,
+              "athlete": "Zoe Osterberg",
+              "athlete_id": "173379",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7t/zoe_osterberg"
+            },
+            {
+              "place": 14,
+              "athlete": "Kristen Dunham",
+              "athlete_id": "284827",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7u/kristen_dunham"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarah Del Olmo",
+              "athlete_id": "292968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd89/sarah_del_olmo"
+            },
+            {
+              "place": 2,
+              "athlete": "Arienne Pandi",
+              "athlete_id": "299107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd71/arienne_pandi"
+            },
+            {
+              "place": 3,
+              "athlete": "Ryann Shepherd",
+              "athlete_id": "176851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd8b/ryann_shepherd"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sierra Pearce",
+              "athlete_id": "299109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd73/sierra_pearce"
+            },
+            {
+              "place": 2,
+              "athlete": "Jenna Rosine",
+              "athlete_id": "145789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7i/jenna_rosine"
+            },
+            {
+              "place": 3,
+              "athlete": "Courtney Abernathy",
+              "athlete_id": "299111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd75/courtney_abernathy"
+            },
+            {
+              "place": 4,
+              "athlete": "Bruna Oliveira",
+              "athlete_id": "299115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7b/bruna_oliveira"
+            },
+            {
+              "place": 5,
+              "athlete": "Claire Plomedahl",
+              "athlete_id": "299113",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd77/claire_plomedahl"
+            },
+            {
+              "place": 6,
+              "athlete": "Sydney Thompson",
+              "athlete_id": "299114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd78/sydney_thompson"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anye Brodie",
+              "athlete_id": "271170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7d/anye_brodie"
+            },
+            {
+              "place": 2,
+              "athlete": "Mckenzie Biswell",
+              "athlete_id": "299110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd74/mckenzie_biswell"
+            },
+            {
+              "place": 3,
+              "athlete": "Courtney Abernathy",
+              "athlete_id": "299111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd75/courtney_abernathy"
+            },
+            {
+              "place": 4,
+              "athlete": "Claire Plomedahl",
+              "athlete_id": "299113",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd77/claire_plomedahl"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rylee Forehand",
+              "athlete_id": "280147",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd7p/rylee_forehand"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Hernan Salas",
+              "athlete_id": "208340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd45/hernan_salas"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hunter Kirkendoll",
+              "athlete_id": "299090",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd41/hunter_kirkendoll"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Gibson",
+              "athlete_id": "232220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3y/eric_gibson"
+            },
+            {
+              "place": 2,
+              "athlete": "Luke Parks",
+              "athlete_id": "299094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd49/luke_parks"
+            },
+            {
+              "place": 3,
+              "athlete": "John Tyler",
+              "athlete_id": "299088",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3z/john_tyler"
+            },
+            {
+              "place": 4,
+              "athlete": "Benny Long",
+              "athlete_id": "299089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd40/benny_long"
+            },
+            {
+              "place": 5,
+              "athlete": "Patrick Christian",
+              "athlete_id": "299091",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd42/patrick_christian"
+            },
+            {
+              "place": 6,
+              "athlete": "Tyler Ewing",
+              "athlete_id": "144675",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4g/tyler_ewing"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christian Spencer",
+              "athlete_id": "3369",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4r/christian_spencer"
+            },
+            {
+              "place": 2,
+              "athlete": "Travis Simpkins",
+              "athlete_id": "299095",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4s/travis_simpkins"
+            },
+            {
+              "place": 3,
+              "athlete": "Joshua Gershon",
+              "athlete_id": "220421",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4t/joshua_gershon"
+            },
+            {
+              "place": 4,
+              "athlete": "James Feathers",
+              "athlete_id": "299096",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4u/james_feathers"
+            },
+            {
+              "place": 5,
+              "athlete": "Jeremy Lake",
+              "athlete_id": "299092",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd43/jeremy_lake"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaden Cline",
+              "athlete_id": "299072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0p/kaden_cline"
+            },
+            {
+              "place": 2,
+              "athlete": "Eric Gibson",
+              "athlete_id": "232220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3y/eric_gibson"
+            },
+            {
+              "place": 3,
+              "athlete": "John Tyler",
+              "athlete_id": "299088",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3z/john_tyler"
+            },
+            {
+              "place": 4,
+              "athlete": "Benny Long",
+              "athlete_id": "299089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd40/benny_long"
+            },
+            {
+              "place": 5,
+              "athlete": "Hunter Kirkendoll",
+              "athlete_id": "299090",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd41/hunter_kirkendoll"
+            },
+            {
+              "place": 6,
+              "athlete": "Patrick Christian",
+              "athlete_id": "299091",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd42/patrick_christian"
+            },
+            {
+              "place": 7,
+              "athlete": "Jeremy Lake",
+              "athlete_id": "299092",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd43/jeremy_lake"
+            },
+            {
+              "place": 8,
+              "athlete": "Hunter Roy",
+              "athlete_id": "299093",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd44/hunter_roy"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christian Spencer",
+              "athlete_id": "3369",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4r/christian_spencer"
+            },
+            {
+              "place": 2,
+              "athlete": "Aj Higdon",
+              "athlete_id": "280136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4c/aj_higdon"
+            },
+            {
+              "place": 3,
+              "athlete": "Jimmy Alfredo",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Salley",
+              "athlete_id": "292349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4a/joseph_salley"
+            },
+            {
+              "place": 2,
+              "athlete": "Jimmy Alfredo",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Patrick Christian",
+              "athlete_id": "299091",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd42/patrick_christian"
+            },
+            {
+              "place": 4,
+              "athlete": "James Feathers",
+              "athlete_id": "299096",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4u/james_feathers"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Salley",
+              "athlete_id": "292349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4a/joseph_salley"
+            },
+            {
+              "place": 2,
+              "athlete": "Travis Simpkins",
+              "athlete_id": "299095",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4s/travis_simpkins"
+            },
+            {
+              "place": 3,
+              "athlete": "James Feathers",
+              "athlete_id": "299096",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4u/james_feathers"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julian Joy",
+              "athlete_id": "144681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4w/julian_joy"
+            },
+            {
+              "place": 2,
+              "athlete": "Benny Long",
+              "athlete_id": "299089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd40/benny_long"
+            },
+            {
+              "place": 3,
+              "athlete": "Jeremy Lake",
+              "athlete_id": "299092",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd43/jeremy_lake"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Doug Barlow",
+              "athlete_id": "139025",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4h/doug_barlow"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Doug Barlow",
+              "athlete_id": "139025",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4h/doug_barlow"
+            },
+            {
+              "place": 2,
+              "athlete": "Todd Bashuk",
+              "athlete_id": "215106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd1s/todd_bashuk"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hunter Kirkendoll",
+              "athlete_id": "299090",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd41/hunter_kirkendoll"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hernan Salas",
+              "athlete_id": "208340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd45/hernan_salas"
+            },
+            {
+              "place": 2,
+              "athlete": "Dylan Gibson",
+              "athlete_id": "92323",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd46/dylan_gibson"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaden Cline",
+              "athlete_id": "299072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0p/kaden_cline"
+            },
+            {
+              "place": 4,
+              "athlete": "Eric Gibson",
+              "athlete_id": "232220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3y/eric_gibson"
+            },
+            {
+              "place": 5,
+              "athlete": "Luke Parks",
+              "athlete_id": "299094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd49/luke_parks"
+            },
+            {
+              "place": 6,
+              "athlete": "Joseph Salley",
+              "athlete_id": "292349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4a/joseph_salley"
+            },
+            {
+              "place": 7,
+              "athlete": "John Tyler",
+              "athlete_id": "299088",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3z/john_tyler"
+            },
+            {
+              "place": 8,
+              "athlete": "Aj Higdon",
+              "athlete_id": "280136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4c/aj_higdon"
+            },
+            {
+              "place": 9,
+              "athlete": "Jimmy Alfredo",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 10,
+              "athlete": "Benny Long",
+              "athlete_id": "299089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd40/benny_long"
+            },
+            {
+              "place": 11,
+              "athlete": "Patrick Christian",
+              "athlete_id": "299091",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd42/patrick_christian"
+            },
+            {
+              "place": 12,
+              "athlete": "Tyler Ewing",
+              "athlete_id": "144675",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4g/tyler_ewing"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christian Spencer",
+              "athlete_id": "3369",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4r/christian_spencer"
+            },
+            {
+              "place": 2,
+              "athlete": "Matthew Harding",
+              "athlete_id": "101060",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd50/matthew_harding"
+            },
+            {
+              "place": 3,
+              "athlete": "Joshua Gershon",
+              "athlete_id": "220421",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4t/joshua_gershon"
+            },
+            {
+              "place": 4,
+              "athlete": "Jeremy Lake",
+              "athlete_id": "299092",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd43/jeremy_lake"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Salley",
+              "athlete_id": "292349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd4a/joseph_salley"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cade McNeil",
+              "athlete_id": "130764",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5d/cade_mcneil"
+            },
+            {
+              "place": 2,
+              "athlete": "Hunter Roy",
+              "athlete_id": "299093",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd44/hunter_roy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Macgregor Hines",
+              "athlete_id": "275144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0z/macgregor_hines"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Garret Munson",
+              "athlete_id": "299081",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd1t/garret_munson"
+            },
+            {
+              "place": 2,
+              "athlete": "Isvany Puerta",
+              "athlete_id": "265571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd1u/isvany_puerta"
+            },
+            {
+              "place": 3,
+              "athlete": "Junior Youmbi",
+              "athlete_id": "299082",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd1v/junior_youmbi"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joao Marostiga",
+              "athlete_id": "256220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczs/joao_marostiga"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Ferreira",
+              "athlete_id": "265570",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0f/michael_ferreira"
+            },
+            {
+              "place": 3,
+              "athlete": "Alerek Torres",
+              "athlete_id": "299080",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd1i/alerek_torres"
+            },
+            {
+              "place": 4,
+              "athlete": "Tristan Blakley",
+              "athlete_id": "299066",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0g/tristan_blakley"
+            },
+            {
+              "place": 5,
+              "athlete": "Aaron Dewitt",
+              "athlete_id": "299067",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0h/aaron_dewitt"
+            },
+            {
+              "place": 6,
+              "athlete": "Alberto Camarillo",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 7,
+              "athlete": "Bryce Olson",
+              "athlete_id": "274214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0l/bryce_olson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Macgregor Hines",
+              "athlete_id": "275144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0z/macgregor_hines"
+            },
+            {
+              "place": 2,
+              "athlete": "Logan Wolfe",
+              "athlete_id": "299069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0m/logan_wolfe"
+            },
+            {
+              "place": 3,
+              "athlete": "Nathan Reid",
+              "athlete_id": "299074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0r/nathan_reid"
+            },
+            {
+              "place": 4,
+              "athlete": "Cooper Wilcox",
+              "athlete_id": "299075",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0u/cooper_wilcox"
+            },
+            {
+              "place": 5,
+              "athlete": "Skylar Abernathy",
+              "athlete_id": "299076",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0v/skylar_abernathy"
+            },
+            {
+              "place": 6,
+              "athlete": "Ryan Miller",
+              "athlete_id": "87239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0c/ryan_miller"
+            },
+            {
+              "place": 7,
+              "athlete": "Christopher Brumley",
+              "athlete_id": "299077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0x/christopher_brumley"
+            },
+            {
+              "place": 8,
+              "athlete": "Eric Eberlein",
+              "athlete_id": "299078",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd16/eric_eberlein"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Logan Wolfe",
+              "athlete_id": "299069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0m/logan_wolfe"
+            },
+            {
+              "place": 2,
+              "athlete": "Paul Falbo",
+              "athlete_id": "299070",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0n/paul_falbo"
+            },
+            {
+              "place": 3,
+              "athlete": "Xander Torix",
+              "athlete_id": "299071",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0o/xander_torix"
+            },
+            {
+              "place": 4,
+              "athlete": "Kaden Cline",
+              "athlete_id": "299072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0p/kaden_cline"
+            },
+            {
+              "place": 5,
+              "athlete": "Frank Luceri",
+              "athlete_id": "299073",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0q/frank_luceri"
+            },
+            {
+              "place": 6,
+              "athlete": "Nathan Reid",
+              "athlete_id": "299074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0r/nathan_reid"
+            },
+            {
+              "place": 7,
+              "athlete": "Tristan Blakley",
+              "athlete_id": "299066",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0g/tristan_blakley"
+            },
+            {
+              "place": 8,
+              "athlete": "Aaron Dewitt",
+              "athlete_id": "299067",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0h/aaron_dewitt"
+            },
+            {
+              "place": 9,
+              "athlete": "Cooper Wilcox",
+              "athlete_id": "299075",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0u/cooper_wilcox"
+            },
+            {
+              "place": 10,
+              "athlete": "Skylar Abernathy",
+              "athlete_id": "299076",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0v/skylar_abernathy"
+            },
+            {
+              "place": 11,
+              "athlete": "Alberto Camarillo",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 12,
+              "athlete": "Christopher Brumley",
+              "athlete_id": "299077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0x/christopher_brumley"
+            },
+            {
+              "place": 13,
+              "athlete": "Bryce Olson",
+              "athlete_id": "274214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0l/bryce_olson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Miller",
+              "athlete_id": "87239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0c/ryan_miller"
+            },
+            {
+              "place": 2,
+              "athlete": "Mitch Nikel",
+              "athlete_id": "299065",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd08/mitch_nikel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Miller",
+              "athlete_id": "87239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0c/ryan_miller"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Eberlein",
+              "athlete_id": "299078",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd16/eric_eberlein"
+            },
+            {
+              "place": 2,
+              "athlete": "Bryce Olson",
+              "athlete_id": "274214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0l/bryce_olson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryce Olson",
+              "athlete_id": "274214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0l/bryce_olson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darren Gonzalez",
+              "athlete_id": "226584",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd1q/darren_gonzalez"
+            },
+            {
+              "place": 2,
+              "athlete": "Bryce Olson",
+              "athlete_id": "274214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0l/bryce_olson"
+            },
+            {
+              "place": 3,
+              "athlete": "Todd Bashuk",
+              "athlete_id": "215106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd1s/todd_bashuk"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nelson Selele",
+              "athlete_id": "152421",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0b/nelson_selele"
+            },
+            {
+              "place": 2,
+              "athlete": "Garret Munson",
+              "athlete_id": "299081",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd1t/garret_munson"
+            },
+            {
+              "place": 3,
+              "athlete": "Isvany Puerta",
+              "athlete_id": "265571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd1u/isvany_puerta"
+            },
+            {
+              "place": 4,
+              "athlete": "Junior Youmbi",
+              "athlete_id": "299082",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd1v/junior_youmbi"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joao Marostiga",
+              "athlete_id": "256220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qczs/joao_marostiga"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Ferreira",
+              "athlete_id": "265570",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0f/michael_ferreira"
+            },
+            {
+              "place": 3,
+              "athlete": "Tristan Blakley",
+              "athlete_id": "299066",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0g/tristan_blakley"
+            },
+            {
+              "place": 4,
+              "athlete": "Aaron Dewitt",
+              "athlete_id": "299067",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0h/aaron_dewitt"
+            },
+            {
+              "place": 5,
+              "athlete": "Ray Jestice",
+              "athlete_id": "103572",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0a/ray_jestice"
+            },
+            {
+              "place": 6,
+              "athlete": "Jeremy Wilcox",
+              "athlete_id": "220419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0j/jeremy_wilcox"
+            },
+            {
+              "place": 7,
+              "athlete": "Alberto Camarillo",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 8,
+              "athlete": "Bryce Olson",
+              "athlete_id": "274214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0l/bryce_olson"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Macgregor Hines",
+              "athlete_id": "275144",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0z/macgregor_hines"
+            },
+            {
+              "place": 2,
+              "athlete": "Logan Wolfe",
+              "athlete_id": "299069",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0m/logan_wolfe"
+            },
+            {
+              "place": 3,
+              "athlete": "Paul Falbo",
+              "athlete_id": "299070",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0n/paul_falbo"
+            },
+            {
+              "place": 4,
+              "athlete": "Xander Torix",
+              "athlete_id": "299071",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0o/xander_torix"
+            },
+            {
+              "place": 5,
+              "athlete": "Nathan Reid",
+              "athlete_id": "299074",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0r/nathan_reid"
+            },
+            {
+              "place": 6,
+              "athlete": "Cooper Wilcox",
+              "athlete_id": "299075",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0u/cooper_wilcox"
+            },
+            {
+              "place": 7,
+              "athlete": "Skylar Abernathy",
+              "athlete_id": "299076",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0v/skylar_abernathy"
+            },
+            {
+              "place": 8,
+              "athlete": "Ryan Miller",
+              "athlete_id": "87239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd0c/ryan_miller"
+            },
+            {
+              "place": 9,
+              "athlete": "Julian Harvey",
+              "athlete_id": "299079",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd1f/julian_harvey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yasmine Way",
+              "athlete_id": "226591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3h/yasmine_way"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yasmine Way",
+              "athlete_id": "226591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3h/yasmine_way"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yasmine Way",
+              "athlete_id": "226591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3h/yasmine_way"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yasmine Way",
+              "athlete_id": "226591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3h/yasmine_way"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mayerly Wiley",
+              "athlete_id": "284810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3g/mayerly_wiley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yasmine Way",
+              "athlete_id": "226591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3h/yasmine_way"
+            },
+            {
+              "place": 2,
+              "athlete": "Shelby Anthony",
+              "athlete_id": "291096",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3p/shelby_anthony"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yasmine Way",
+              "athlete_id": "226591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3h/yasmine_way"
+            },
+            {
+              "place": 2,
+              "athlete": "Natalia Astrada",
+              "athlete_id": "206514",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3i/natalia_astrada"
+            },
+            {
+              "place": 3,
+              "athlete": "Mayerly Wiley",
+              "athlete_id": "284810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3g/mayerly_wiley"
+            },
+            {
+              "place": 4,
+              "athlete": "Dana Graham",
+              "athlete_id": "1347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3k/dana_graham"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yasmine Way",
+              "athlete_id": "226591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3h/yasmine_way"
+            },
+            {
+              "place": 2,
+              "athlete": "Natalia Astrada",
+              "athlete_id": "206514",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3i/natalia_astrada"
+            },
+            {
+              "place": 3,
+              "athlete": "Mayerly Wiley",
+              "athlete_id": "284810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3g/mayerly_wiley"
+            },
+            {
+              "place": 4,
+              "athlete": "Dana Graham",
+              "athlete_id": "1347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3k/dana_graham"
+            },
+            {
+              "place": 5,
+              "athlete": "Shelby Anthony",
+              "athlete_id": "291096",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3p/shelby_anthony"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yasmine Way",
+              "athlete_id": "226591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd3h/yasmine_way"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Taylor Pelkey",
+              "athlete_id": "299098",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5k/taylor_pelkey"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashlee Hartford",
+              "athlete_id": "260276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5h/ashlee_hartford"
+            },
+            {
+              "place": 2,
+              "athlete": "Sierra Arrocha",
+              "athlete_id": "299097",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5i/sierra_arrocha"
+            },
+            {
+              "place": 3,
+              "athlete": "Sydney Murray",
+              "athlete_id": "243895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5j/sydney_murray"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chelsea Mosby-Stewart",
+              "athlete_id": "274230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5p/chelsea_mosbystewart"
+            },
+            {
+              "place": 2,
+              "athlete": "Summer Wood",
+              "athlete_id": "284814",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5q/summer_wood"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Summer Wood",
+              "athlete_id": "284814",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5q/summer_wood"
+            },
+            {
+              "place": 2,
+              "athlete": "Amy Camp",
+              "athlete_id": "299099",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5s/amy_camp"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gloria Orellana",
+              "athlete_id": "217614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5l/gloria_orellana"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gloria Orellana",
+              "athlete_id": "217614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5l/gloria_orellana"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Pelkey",
+              "athlete_id": "299098",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5k/taylor_pelkey"
+            },
+            {
+              "place": 2,
+              "athlete": "Gloria Orellana",
+              "athlete_id": "217614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5l/gloria_orellana"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashlee Hartford",
+              "athlete_id": "260276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5h/ashlee_hartford"
+            },
+            {
+              "place": 4,
+              "athlete": "Sierra Arrocha",
+              "athlete_id": "299097",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5i/sierra_arrocha"
+            },
+            {
+              "place": 5,
+              "athlete": "Sydney Murray",
+              "athlete_id": "243895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5j/sydney_murray"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chelsea Mosby-Stewart",
+              "athlete_id": "274230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5p/chelsea_mosbystewart"
+            },
+            {
+              "place": 2,
+              "athlete": "Summer Wood",
+              "athlete_id": "284814",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5q/summer_wood"
+            },
+            {
+              "place": 3,
+              "athlete": "Amy Camp",
+              "athlete_id": "299099",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5s/amy_camp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Caitlan Byrd-Martinez",
+              "athlete_id": "291101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd6x/caitlan_byrdmartinez"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Felicia Mckinnon",
+              "athlete_id": "201941",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd63/felicia_mckinnon"
+            },
+            {
+              "place": 2,
+              "athlete": "Amelia Holcomb",
+              "athlete_id": "292205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd64/amelia_holcomb"
+            },
+            {
+              "place": 3,
+              "athlete": "Micaela Mcelhany",
+              "athlete_id": "299100",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5y/micaela_mcelhany"
+            },
+            {
+              "place": 4,
+              "athlete": "Lauren Schneider",
+              "athlete_id": "299101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5z/lauren_schneider"
+            },
+            {
+              "place": 5,
+              "athlete": "Andrea Delgado Zapata",
+              "athlete_id": "297908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd67/andrea_delgado_zapata"
+            },
+            {
+              "place": 6,
+              "athlete": "Carelys Barreto Rujano Nava",
+              "athlete_id": "299105",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd68/carelys_barreto_rujano_nava"
+            },
+            {
+              "place": 7,
+              "athlete": "Marissa Salley",
+              "athlete_id": "299102",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd60/marissa_salley"
+            },
+            {
+              "place": 8,
+              "athlete": "Gabi Gibson",
+              "athlete_id": "299103",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd61/gabi_gibson"
+            },
+            {
+              "place": 9,
+              "athlete": "Lynn Schmidt",
+              "athlete_id": "97990",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd6b/lynn_schmidt"
+            },
+            {
+              "place": 10,
+              "athlete": "Samantha Warnke",
+              "athlete_id": "299104",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd62/samantha_warnke"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Micaela Mcelhany",
+              "athlete_id": "299100",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5y/micaela_mcelhany"
+            },
+            {
+              "place": 2,
+              "athlete": "Lauren Schneider",
+              "athlete_id": "299101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5z/lauren_schneider"
+            },
+            {
+              "place": 3,
+              "athlete": "Marissa Salley",
+              "athlete_id": "299102",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd60/marissa_salley"
+            },
+            {
+              "place": 4,
+              "athlete": "Gabi Gibson",
+              "athlete_id": "299103",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd61/gabi_gibson"
+            },
+            {
+              "place": 5,
+              "athlete": "Samantha Warnke",
+              "athlete_id": "299104",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd62/samantha_warnke"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrea Delgado Zapata",
+              "athlete_id": "297908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd67/andrea_delgado_zapata"
+            },
+            {
+              "place": 2,
+              "athlete": "Marissa Salley",
+              "athlete_id": "299102",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd60/marissa_salley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marissa Salley",
+              "athlete_id": "299102",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd60/marissa_salley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lynn Schmidt",
+              "athlete_id": "97990",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd6b/lynn_schmidt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lynn Schmidt",
+              "athlete_id": "97990",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd6b/lynn_schmidt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lynn Schmidt",
+              "athlete_id": "97990",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd6b/lynn_schmidt"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Felicia Mckinnon",
+              "athlete_id": "201941",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd63/felicia_mckinnon"
+            },
+            {
+              "place": 2,
+              "athlete": "Amelia Holcomb",
+              "athlete_id": "292205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd64/amelia_holcomb"
+            },
+            {
+              "place": 3,
+              "athlete": "Micaela Mcelhany",
+              "athlete_id": "299100",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5y/micaela_mcelhany"
+            },
+            {
+              "place": 4,
+              "athlete": "Lauren Schneider",
+              "athlete_id": "299101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5z/lauren_schneider"
+            },
+            {
+              "place": 5,
+              "athlete": "Andrea Delgado Zapata",
+              "athlete_id": "297908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd67/andrea_delgado_zapata"
+            },
+            {
+              "place": 6,
+              "athlete": "Gabi Gibson",
+              "athlete_id": "299103",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd61/gabi_gibson"
+            },
+            {
+              "place": 7,
+              "athlete": "Samantha Warnke",
+              "athlete_id": "299104",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd62/samantha_warnke"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carelys Barreto Rujano Nava",
+              "athlete_id": "299105",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd68/carelys_barreto_rujano_nava"
+            },
+            {
+              "place": 2,
+              "athlete": "Marissa Salley",
+              "athlete_id": "299102",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd60/marissa_salley"
+            },
+            {
+              "place": 3,
+              "athlete": "Lynn Schmidt",
+              "athlete_id": "97990",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd6b/lynn_schmidt"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caitlan Byrd-Martinez",
+              "athlete_id": "291101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd6x/caitlan_byrdmartinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Grace Calvert",
+              "athlete_id": "291098",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd6y/grace_calvert"
+            }
+          ]
+        },
+        {
+          "slug": "collegiate",
+          "name": "collegiate",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amelia Holcomb",
+              "athlete_id": "292205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd64/amelia_holcomb"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carelys Barreto Rujano Nava",
+              "athlete_id": "299105",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd68/carelys_barreto_rujano_nava"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amelia Holcomb",
+              "athlete_id": "292205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd64/amelia_holcomb"
+            },
+            {
+              "place": 2,
+              "athlete": "Lauren Schneider",
+              "athlete_id": "299101",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_oklahoma_grand_prix/qd5z/lauren_schneider"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

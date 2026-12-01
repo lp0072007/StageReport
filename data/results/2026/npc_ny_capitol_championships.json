@@ -1,0 +1,917 @@
+{
+  "id": "2026/npc_ny_capitol_championships",
+  "name": "NPC NY Capitol Championships",
+  "date": "2026-08-29",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Joseph Lipton",
+              "athlete_id": "221917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbk/joseph_lipton"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Nolin",
+              "athlete_id": "291413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgba/tyler_nolin"
+            },
+            {
+              "place": 2,
+              "athlete": "John Ruoppo",
+              "athlete_id": "291414",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbb/john_ruoppo"
+            },
+            {
+              "place": 3,
+              "athlete": "Robert Norris",
+              "athlete_id": "274982",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgb7/robert_norris"
+            },
+            {
+              "place": 4,
+              "athlete": "Fred Santiago",
+              "athlete_id": "182672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbd/fred_santiago"
+            },
+            {
+              "place": 5,
+              "athlete": "Brandon Morgan",
+              "athlete_id": "254447",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbe/brandon_morgan"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Lipton",
+              "athlete_id": "221917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbk/joseph_lipton"
+            },
+            {
+              "place": 2,
+              "athlete": "Rob Wolfe",
+              "athlete_id": "291417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbl/rob_wolfe"
+            },
+            {
+              "place": 3,
+              "athlete": "Tim Chiodo",
+              "athlete_id": "291415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbh/tim_chiodo"
+            },
+            {
+              "place": 4,
+              "athlete": "Darien Smith",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Nolin",
+              "athlete_id": "291413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgba/tyler_nolin"
+            },
+            {
+              "place": 2,
+              "athlete": "Tim Chiodo",
+              "athlete_id": "291415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbh/tim_chiodo"
+            },
+            {
+              "place": 3,
+              "athlete": "Brandon Morgan",
+              "athlete_id": "254447",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbe/brandon_morgan"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darien Smith",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Morgan",
+              "athlete_id": "254447",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbe/brandon_morgan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Norris",
+              "athlete_id": "274982",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgb7/robert_norris"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Norris",
+              "athlete_id": "274982",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgb7/robert_norris"
+            },
+            {
+              "place": 2,
+              "athlete": "John Wozniak",
+              "athlete_id": "73021",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgb6/john_wozniak"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Wozniak",
+              "athlete_id": "73021",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgb6/john_wozniak"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Janell Celustka",
+              "athlete_id": "123728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pge0/janell_celustka"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Larissa Santo",
+              "athlete_id": "291428",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdj/larissa_santo"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Larissa Santo",
+              "athlete_id": "291428",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdj/larissa_santo"
+            },
+            {
+              "place": 2,
+              "athlete": "Lindsey Alfaro",
+              "athlete_id": "291261",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgde/lindsey_alfaro"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashley Walrath",
+              "athlete_id": "291425",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdg/ashley_walrath"
+            },
+            {
+              "place": 4,
+              "athlete": "Laura Beck",
+              "athlete_id": "291429",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdm/laura_beck"
+            },
+            {
+              "place": 5,
+              "athlete": "Ashley Alcantara",
+              "athlete_id": "291426",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdh/ashley_alcantara"
+            },
+            {
+              "place": 6,
+              "athlete": "Vanessa Kelso",
+              "athlete_id": "291427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdi/vanessa_kelso"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Larissa Santo",
+              "athlete_id": "291428",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdj/larissa_santo"
+            },
+            {
+              "place": 2,
+              "athlete": "Leah Demers",
+              "athlete_id": "291430",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdw/leah_demers"
+            },
+            {
+              "place": 3,
+              "athlete": "Vanessa Kelso",
+              "athlete_id": "291427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdi/vanessa_kelso"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lindsey Alfaro",
+              "athlete_id": "291261",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgde/lindsey_alfaro"
+            },
+            {
+              "place": 2,
+              "athlete": "Laura Petrolino",
+              "athlete_id": "69205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdd/laura_petrolino"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashley Walrath",
+              "athlete_id": "291425",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdg/ashley_walrath"
+            },
+            {
+              "place": 4,
+              "athlete": "Ashley Alcantara",
+              "athlete_id": "291426",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdh/ashley_alcantara"
+            },
+            {
+              "place": 5,
+              "athlete": "Vanessa Kelso",
+              "athlete_id": "291427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdi/vanessa_kelso"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Petrolino",
+              "athlete_id": "69205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdd/laura_petrolino"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Larissa Santo",
+              "athlete_id": "291428",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdj/larissa_santo"
+            },
+            {
+              "place": 2,
+              "athlete": "Laura Petrolino",
+              "athlete_id": "69205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdd/laura_petrolino"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashley Walrath",
+              "athlete_id": "291425",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdg/ashley_walrath"
+            },
+            {
+              "place": 4,
+              "athlete": "Laura Beck",
+              "athlete_id": "291429",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdm/laura_beck"
+            },
+            {
+              "place": 5,
+              "athlete": "Ashley Alcantara",
+              "athlete_id": "291426",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdh/ashley_alcantara"
+            },
+            {
+              "place": 6,
+              "athlete": "Vanessa Kelso",
+              "athlete_id": "291427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdi/vanessa_kelso"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lindsey Alfaro",
+              "athlete_id": "291261",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgde/lindsey_alfaro"
+            },
+            {
+              "place": 2,
+              "athlete": "Leah Demers",
+              "athlete_id": "291430",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgdw/leah_demers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Osman Okuyan",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Derek Hanna",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Brian Wade",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Ryan Hodson",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelso Strayhorn",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Kai Leary",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Siddhant Chaturvedi",
+              "athlete_id": "291418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbp/siddhant_chaturvedi"
+            },
+            {
+              "place": 4,
+              "athlete": "Brian Wade",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 5,
+              "athlete": "Ryan Hodson",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 6,
+              "athlete": "Brandon Beauchemin",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 7,
+              "athlete": "Sean Murphy",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Derek Hanna",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandon Beauchemin",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Derek Hanna",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Emmanuel Mccall",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniel Cruz",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Brandon Beauchemin",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Osman Okuyan",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Derek Hanna",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Kai Leary",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Siddhant Chaturvedi",
+              "athlete_id": "291418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbp/siddhant_chaturvedi"
+            },
+            {
+              "place": 5,
+              "athlete": "Daniel Cruz",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 6,
+              "athlete": "Brian Wade",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Lachance",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Louis Uloth",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Emmanuel Mccall",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Ryan Hodson",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kai Leary",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paris Norwood",
+              "athlete_id": "251090",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbr/paris_norwood"
+            },
+            {
+              "place": 2,
+              "athlete": "Erin Demers",
+              "athlete_id": "270412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbs/erin_demers"
+            },
+            {
+              "place": 3,
+              "athlete": "Jeffrey Liang",
+              "athlete_id": "199304",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgc1/jeffrey_liang"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darien Smith",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Siddhant Chaturvedi",
+              "athlete_id": "291418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbp/siddhant_chaturvedi"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joe Mccullough",
+              "athlete_id": "178457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbv/joe_mccullough"
+            }
+          ]
+        },
+        {
+          "slug": "class",
+          "name": "class",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samih Darawsheh",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Paris Norwood",
+              "athlete_id": "251090",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbr/paris_norwood"
+            },
+            {
+              "place": 3,
+              "athlete": "Erin Demers",
+              "athlete_id": "270412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbs/erin_demers"
+            },
+            {
+              "place": 4,
+              "athlete": "Renan Bento",
+              "athlete_id": "271084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbt/renan_bento"
+            },
+            {
+              "place": 5,
+              "athlete": "Diego Fernandes",
+              "athlete_id": "187391",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbu/diego_fernandes"
+            },
+            {
+              "place": 6,
+              "athlete": "Joe Mccullough",
+              "athlete_id": "178457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbv/joe_mccullough"
+            },
+            {
+              "place": 7,
+              "athlete": "Tyler Nolin",
+              "athlete_id": "291413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgba/tyler_nolin"
+            },
+            {
+              "place": 8,
+              "athlete": "Siddhant Chaturvedi",
+              "athlete_id": "291418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgbp/siddhant_chaturvedi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carrie Montes",
+              "athlete_id": "72173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgcz/carrie_montes"
+            },
+            {
+              "place": 2,
+              "athlete": "Anna Colon",
+              "athlete_id": "186804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgd0/anna_colon"
+            },
+            {
+              "place": 3,
+              "athlete": "Candace Stone",
+              "athlete_id": "291423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgd1/candace_stone"
+            },
+            {
+              "place": 4,
+              "athlete": "Kimberly Couch",
+              "athlete_id": "214679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgcy/kimberly_couch"
+            },
+            {
+              "place": 5,
+              "athlete": "Catherine Weinell",
+              "athlete_id": "291424",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgd5/catherine_weinell"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Candace Stone",
+              "athlete_id": "291423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgd1/candace_stone"
+            },
+            {
+              "place": 2,
+              "athlete": "Kimberly Couch",
+              "athlete_id": "214679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgcy/kimberly_couch"
+            },
+            {
+              "place": 3,
+              "athlete": "Catherine Weinell",
+              "athlete_id": "291424",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgd5/catherine_weinell"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Candace Stone",
+              "athlete_id": "291423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgd1/candace_stone"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Candace Stone",
+              "athlete_id": "291423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgd1/candace_stone"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carrie Montes",
+              "athlete_id": "72173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgcz/carrie_montes"
+            },
+            {
+              "place": 2,
+              "athlete": "Anna Colon",
+              "athlete_id": "186804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgd0/anna_colon"
+            },
+            {
+              "place": 3,
+              "athlete": "Candace Stone",
+              "athlete_id": "291423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgd1/candace_stone"
+            },
+            {
+              "place": 4,
+              "athlete": "Kimberly Couch",
+              "athlete_id": "214679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgcy/kimberly_couch"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kimberly Couch",
+              "athlete_id": "214679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgcy/kimberly_couch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Malcuit",
+              "athlete_id": "263332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgcv/taylor_malcuit"
+            },
+            {
+              "place": 2,
+              "athlete": "Laura Bailey",
+              "athlete_id": "433",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgct/laura_bailey"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Malcuit",
+              "athlete_id": "263332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgcv/taylor_malcuit"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Bailey",
+              "athlete_id": "433",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgct/laura_bailey"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Bailey",
+              "athlete_id": "433",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ny_capitol_championships/pgct/laura_bailey"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

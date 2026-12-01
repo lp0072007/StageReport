@@ -1,0 +1,2247 @@
+{
+  "id": "2026/npc_florida_grand_prix",
+  "name": "NPC Florida Grand Prix",
+  "date": "2026-05-02",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Manuel Del Valle",
+              "athlete_id": "252602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzf2/manuel_del_valle"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trevor Richardson",
+              "athlete_id": "24722",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfa/trevor_richardson"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Manuel Del Valle",
+              "athlete_id": "252602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzf2/manuel_del_valle"
+            },
+            {
+              "place": 2,
+              "athlete": "Devon Woods",
+              "athlete_id": "199935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzew/devon_woods"
+            },
+            {
+              "place": 3,
+              "athlete": "Will Figueroa",
+              "athlete_id": "51721",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzf4/will_figueroa"
+            },
+            {
+              "place": 4,
+              "athlete": "Oldens Labonte",
+              "athlete_id": "268425",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzf5/oldens_labonte"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jose Martinez",
+              "athlete_id": "4488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzez/jose_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Josh Graham",
+              "athlete_id": "280645",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzf0/josh_graham"
+            },
+            {
+              "place": 3,
+              "athlete": "Wyatt Rink",
+              "athlete_id": "280644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzex/wyatt_rink"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Devon Woods",
+              "athlete_id": "199935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzew/devon_woods"
+            },
+            {
+              "place": 2,
+              "athlete": "Wyatt Rink",
+              "athlete_id": "280644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzex/wyatt_rink"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josh Graham",
+              "athlete_id": "280645",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzf0/josh_graham"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Will Figueroa",
+              "athlete_id": "51721",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzf4/will_figueroa"
+            },
+            {
+              "place": 2,
+              "athlete": "Omar Rojas",
+              "athlete_id": "280646",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzf8/omar_rojas"
+            }
+          ]
+        },
+        {
+          "slug": "masters-65",
+          "name": "masters 65+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Edwin Roberts",
+              "athlete_id": "270833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfc/edwin_roberts"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Coach John Jenkins",
+              "athlete_id": "199924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfb/coach_john_jenkins"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wyatt Rink",
+              "athlete_id": "280644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzex/wyatt_rink"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Omar Rojas",
+              "athlete_id": "280646",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzf8/omar_rojas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Christina Moore",
+              "athlete_id": "24276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzi0/christina_moore"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Smith",
+              "athlete_id": "28780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhz/nicole_smith"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sunirda Taveras",
+              "athlete_id": "280657",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzi2/sunirda_taveras"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christina Moore",
+              "athlete_id": "24276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzi0/christina_moore"
+            },
+            {
+              "place": 2,
+              "athlete": "Soonya Godfrey",
+              "athlete_id": "207238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzi4/soonya_godfrey"
+            },
+            {
+              "place": 3,
+              "athlete": "Doralice Ferreira",
+              "athlete_id": "258434",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzi9/doralice_ferreira"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tiffiny Johnston Morris",
+              "athlete_id": "280658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzi3/tiffiny_johnston_morris"
+            },
+            {
+              "place": 2,
+              "athlete": "Soonya Godfrey",
+              "athlete_id": "207238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzi4/soonya_godfrey"
+            },
+            {
+              "place": 3,
+              "athlete": "Sunirda Taveras",
+              "athlete_id": "280657",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzi2/sunirda_taveras"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tiffiny Johnston Morris",
+              "athlete_id": "280658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzi3/tiffiny_johnston_morris"
+            },
+            {
+              "place": 2,
+              "athlete": "Mileidis Ayala Cosme",
+              "athlete_id": "219676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzid/mileidis_ayala_cosme"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christina Moore",
+              "athlete_id": "24276",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzi0/christina_moore"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicole Smith",
+              "athlete_id": "28780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhz/nicole_smith"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sunirda Taveras",
+              "athlete_id": "280657",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzi2/sunirda_taveras"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Soonya Godfrey",
+              "athlete_id": "207238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzi4/soonya_godfrey"
+            },
+            {
+              "place": 2,
+              "athlete": "Doralice Ferreira",
+              "athlete_id": "258434",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzi9/doralice_ferreira"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Denise Stoudermire",
+              "athlete_id": "238305",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzkg/denise_stoudermire"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Castro",
+              "athlete_id": "272173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj8/nicole_castro"
+            },
+            {
+              "place": 2,
+              "athlete": "Dana Shifman",
+              "athlete_id": "251206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj9/dana_shifman"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mary Sweetapple",
+              "athlete_id": "227033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzku/mary_sweetapple"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Garcia",
+              "athlete_id": "51912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjv/laura_garcia"
+            },
+            {
+              "place": 2,
+              "athlete": "Michelle Solomon",
+              "athlete_id": "279588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjy/michelle_solomon"
+            }
+          ]
+        },
+        {
+          "slug": "novice-e",
+          "name": "novice e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Epps",
+              "athlete_id": "262620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjs/amy_epps"
+            },
+            {
+              "place": 2,
+              "athlete": "Tera Ming",
+              "athlete_id": "264126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzkm/tera_ming"
+            }
+          ]
+        },
+        {
+          "slug": "novice-f",
+          "name": "novice f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dayanitsa Mauricia",
+              "athlete_id": "279587",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjm/dayanitsa_mauricia"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-c",
+          "name": "true novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yilian Levine",
+              "athlete_id": "280663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj4/yilian_levine"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Lima",
+              "athlete_id": "280664",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj6/jessica_lima"
+            },
+            {
+              "place": 3,
+              "athlete": "Juliana Brunetti",
+              "athlete_id": "280666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjb/juliana_brunetti"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-d",
+          "name": "true novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Garcia",
+              "athlete_id": "51912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjv/laura_garcia"
+            },
+            {
+              "place": 2,
+              "athlete": "Catherine Melendez",
+              "athlete_id": "280668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjw/catherine_melendez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-f",
+          "name": "true novice f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Nelson",
+              "athlete_id": "280670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzkf/anna_nelson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dayanitsa Mauricia",
+              "athlete_id": "279587",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjm/dayanitsa_mauricia"
+            },
+            {
+              "place": 2,
+              "athlete": "Anelise Ikert",
+              "athlete_id": "121021",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzje/anelise_ikert"
+            },
+            {
+              "place": 3,
+              "athlete": "Yilian Levine",
+              "athlete_id": "280663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj4/yilian_levine"
+            },
+            {
+              "place": 4,
+              "athlete": "Dianet Fernandez",
+              "athlete_id": "228847",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj5/dianet_fernandez"
+            },
+            {
+              "place": 5,
+              "athlete": "Kelly Gonzalez Wilder",
+              "athlete_id": "280667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjf/kelly_gonzalez_wilder"
+            },
+            {
+              "place": 6,
+              "athlete": "Dilru Arachige",
+              "athlete_id": "130347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjg/dilru_arachige"
+            },
+            {
+              "place": 7,
+              "athlete": "Amy Epps",
+              "athlete_id": "262620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjs/amy_epps"
+            },
+            {
+              "place": 8,
+              "athlete": "Jessica Lima",
+              "athlete_id": "280664",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj6/jessica_lima"
+            },
+            {
+              "place": 9,
+              "athlete": "April Greeson",
+              "athlete_id": "216056",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzju/april_greeson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dianet Fernandez",
+              "athlete_id": "228847",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj5/dianet_fernandez"
+            },
+            {
+              "place": 2,
+              "athlete": "Catherine Melendez",
+              "athlete_id": "280668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjw/catherine_melendez"
+            },
+            {
+              "place": 3,
+              "athlete": "Amy Epps",
+              "athlete_id": "262620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjs/amy_epps"
+            },
+            {
+              "place": 4,
+              "athlete": "Tammy Pecoraro",
+              "athlete_id": "112358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzk4/tammy_pecoraro"
+            },
+            {
+              "place": 5,
+              "athlete": "April Greeson",
+              "athlete_id": "216056",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzju/april_greeson"
+            },
+            {
+              "place": 6,
+              "athlete": "Michelle Solomon",
+              "athlete_id": "279588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjy/michelle_solomon"
+            },
+            {
+              "place": 7,
+              "athlete": "Lindsay Decanio",
+              "athlete_id": "279595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzk6/lindsay_decanio"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Catherine Melendez",
+              "athlete_id": "280668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjw/catherine_melendez"
+            },
+            {
+              "place": 2,
+              "athlete": "Tammy Pecoraro",
+              "athlete_id": "112358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzk4/tammy_pecoraro"
+            },
+            {
+              "place": 3,
+              "athlete": "Dawn Benitez",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Lindsay Decanio",
+              "athlete_id": "279595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzk6/lindsay_decanio"
+            },
+            {
+              "place": 5,
+              "athlete": "Angelina D'alessandro",
+              "athlete_id": "280669",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzk7/angelina_dalessandro"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dawn Benitez",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Tera Ming",
+              "athlete_id": "264126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzkm/tera_ming"
+            },
+            {
+              "place": 3,
+              "athlete": "Angelina D'alessandro",
+              "athlete_id": "280669",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzk7/angelina_dalessandro"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dawn Benitez",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Angelina D'alessandro",
+              "athlete_id": "280669",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzk7/angelina_dalessandro"
+            },
+            {
+              "place": 3,
+              "athlete": "Mary Sweetapple",
+              "athlete_id": "227033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzku/mary_sweetapple"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mary Sweetapple",
+              "athlete_id": "227033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzku/mary_sweetapple"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ana Julia Daniels",
+              "athlete_id": "228845",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjd/ana_julia_daniels"
+            },
+            {
+              "place": 2,
+              "athlete": "Anelise Ikert",
+              "athlete_id": "121021",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzje/anelise_ikert"
+            },
+            {
+              "place": 3,
+              "athlete": "Kelly Gonzalez Wilder",
+              "athlete_id": "280667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjf/kelly_gonzalez_wilder"
+            },
+            {
+              "place": 4,
+              "athlete": "Dilru Arachige",
+              "athlete_id": "130347",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjg/dilru_arachige"
+            },
+            {
+              "place": 5,
+              "athlete": "Nicole Castro",
+              "athlete_id": "272173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj8/nicole_castro"
+            },
+            {
+              "place": 6,
+              "athlete": "Dana Shifman",
+              "athlete_id": "251206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj9/dana_shifman"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ihona Beys",
+              "athlete_id": "233353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzit/ihona_beys"
+            },
+            {
+              "place": 2,
+              "athlete": "Yilian Levine",
+              "athlete_id": "280663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj4/yilian_levine"
+            },
+            {
+              "place": 3,
+              "athlete": "Dianet Fernandez",
+              "athlete_id": "228847",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj5/dianet_fernandez"
+            },
+            {
+              "place": 4,
+              "athlete": "Jessica Lima",
+              "athlete_id": "280664",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj6/jessica_lima"
+            },
+            {
+              "place": 5,
+              "athlete": "Lillie Brown",
+              "athlete_id": "280665",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj7/lillie_brown"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shamerence Haynes",
+              "athlete_id": "228844",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjz/shamerence_haynes"
+            },
+            {
+              "place": 2,
+              "athlete": "Laura Garcia",
+              "athlete_id": "51912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjv/laura_garcia"
+            },
+            {
+              "place": 3,
+              "athlete": "Catherine Melendez",
+              "athlete_id": "280668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjw/catherine_melendez"
+            },
+            {
+              "place": 4,
+              "athlete": "Michelle Solomon",
+              "athlete_id": "279588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjy/michelle_solomon"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Epps",
+              "athlete_id": "262620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjs/amy_epps"
+            },
+            {
+              "place": 2,
+              "athlete": "Dawn Benitez",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Lindsay Decanio",
+              "athlete_id": "279595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzk6/lindsay_decanio"
+            },
+            {
+              "place": 4,
+              "athlete": "Tera Ming",
+              "athlete_id": "264126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzkm/tera_ming"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Denise Stoudermire",
+              "athlete_id": "238305",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzkg/denise_stoudermire"
+            },
+            {
+              "place": 2,
+              "athlete": "Dayanitsa Mauricia",
+              "athlete_id": "279587",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjm/dayanitsa_mauricia"
+            },
+            {
+              "place": 3,
+              "athlete": "Anna Nelson",
+              "athlete_id": "280670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzkf/anna_nelson"
+            },
+            {
+              "place": 4,
+              "athlete": "Tammy Pecoraro",
+              "athlete_id": "112358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzk4/tammy_pecoraro"
+            },
+            {
+              "place": 5,
+              "athlete": "April Greeson",
+              "athlete_id": "216056",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzju/april_greeson"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Castro",
+              "athlete_id": "272173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj8/nicole_castro"
+            },
+            {
+              "place": 2,
+              "athlete": "Juliana Brunetti",
+              "athlete_id": "280666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzjb/juliana_brunetti"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Castro",
+              "athlete_id": "272173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzj8/nicole_castro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Chris Guzman",
+              "athlete_id": "51229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgj/chris_guzman"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Broadfoot",
+              "athlete_id": "280647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfn/michael_broadfoot"
+            },
+            {
+              "place": 2,
+              "athlete": "Angel Alicea",
+              "athlete_id": "230450",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzg9/angel_alicea"
+            },
+            {
+              "place": 3,
+              "athlete": "Rolando Gomez",
+              "athlete_id": "280649",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzg7/rolando_gomez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chesley Dugazon",
+              "athlete_id": "270886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgk/chesley_dugazon"
+            },
+            {
+              "place": 2,
+              "athlete": "Andy Rodriguez",
+              "athlete_id": "205027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgn/andy_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Valdemir Bautista",
+              "athlete_id": "275064",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgg/valdemir_bautista"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dylan Del Olmo",
+              "athlete_id": "228861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzh0/dylan_del_olmo"
+            },
+            {
+              "place": 2,
+              "athlete": "Saadeh Halum",
+              "athlete_id": "280652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgx/saadeh_halum"
+            },
+            {
+              "place": 3,
+              "athlete": "Joshua Porter",
+              "athlete_id": "280653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgy/joshua_porter"
+            },
+            {
+              "place": 4,
+              "athlete": "Jimy Peralta",
+              "athlete_id": "280651",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgv/jimy_peralta"
+            }
+          ]
+        },
+        {
+          "slug": "novice-e",
+          "name": "novice e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jack Goodman",
+              "athlete_id": "229951",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhd/jack_goodman"
+            },
+            {
+              "place": 2,
+              "athlete": "David Diaz Rosario",
+              "athlete_id": "280655",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhb/david_diaz_rosario"
+            }
+          ]
+        },
+        {
+          "slug": "novice-f",
+          "name": "novice f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Helder Camara",
+              "athlete_id": "280650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgp/helder_camara"
+            },
+            {
+              "place": 2,
+              "athlete": "Payton Richey",
+              "athlete_id": "244348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgq/payton_richey"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Broadfoot",
+              "athlete_id": "280647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfn/michael_broadfoot"
+            },
+            {
+              "place": 2,
+              "athlete": "Rolando Gomez",
+              "athlete_id": "280649",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzg7/rolando_gomez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-d",
+          "name": "true novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Saadeh Halum",
+              "athlete_id": "280652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgx/saadeh_halum"
+            },
+            {
+              "place": 2,
+              "athlete": "Joshua Porter",
+              "athlete_id": "280653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgy/joshua_porter"
+            },
+            {
+              "place": 3,
+              "athlete": "Jimy Peralta",
+              "athlete_id": "280651",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgv/jimy_peralta"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-e",
+          "name": "true novice e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gavin Elliot",
+              "athlete_id": "280654",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzh8/gavin_elliot"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-f",
+          "name": "true novice f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Helder Camara",
+              "athlete_id": "280650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgp/helder_camara"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Valdemir Bautista",
+              "athlete_id": "275064",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgg/valdemir_bautista"
+            },
+            {
+              "place": 2,
+              "athlete": "Chesley Dugazon",
+              "athlete_id": "270886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgk/chesley_dugazon"
+            },
+            {
+              "place": 3,
+              "athlete": "Jimy Peralta",
+              "athlete_id": "280651",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgv/jimy_peralta"
+            },
+            {
+              "place": 4,
+              "athlete": "Frank Revuelta",
+              "athlete_id": "274340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgw/frank_revuelta"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Helder Camara",
+              "athlete_id": "280650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgp/helder_camara"
+            },
+            {
+              "place": 2,
+              "athlete": "Yuri Karukin",
+              "athlete_id": "279581",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgm/yuri_karukin"
+            },
+            {
+              "place": 3,
+              "athlete": "Frank Revuelta",
+              "athlete_id": "274340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgw/frank_revuelta"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cristian Andronicescu",
+              "athlete_id": "49279",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgi/cristian_andronicescu"
+            },
+            {
+              "place": 2,
+              "athlete": "Yuri Karukin",
+              "athlete_id": "279581",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgm/yuri_karukin"
+            },
+            {
+              "place": 3,
+              "athlete": "Frank Revuelta",
+              "athlete_id": "274340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgw/frank_revuelta"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yuri Karukin",
+              "athlete_id": "279581",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgm/yuri_karukin"
+            },
+            {
+              "place": 2,
+              "athlete": "Gavin Elliot",
+              "athlete_id": "280654",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzh8/gavin_elliot"
+            },
+            {
+              "place": 3,
+              "athlete": "David Diaz Rosario",
+              "athlete_id": "280655",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhb/david_diaz_rosario"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Billy Vonstetina",
+              "athlete_id": "280656",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhs/billy_vonstetina"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Edwin Roberts",
+              "athlete_id": "270833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfc/edwin_roberts"
+            },
+            {
+              "place": 2,
+              "athlete": "Billy Vonstetina",
+              "athlete_id": "280656",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhs/billy_vonstetina"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Randy Delossantos",
+              "athlete_id": "167745",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgb/randy_delossantos"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Broadfoot",
+              "athlete_id": "280647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfn/michael_broadfoot"
+            },
+            {
+              "place": 3,
+              "athlete": "Angel Alicea",
+              "athlete_id": "230450",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzg9/angel_alicea"
+            },
+            {
+              "place": 4,
+              "athlete": "Rolando Gomez",
+              "athlete_id": "280649",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzg7/rolando_gomez"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chris Guzman",
+              "athlete_id": "51229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgj/chris_guzman"
+            },
+            {
+              "place": 2,
+              "athlete": "Chesley Dugazon",
+              "athlete_id": "270886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgk/chesley_dugazon"
+            },
+            {
+              "place": 3,
+              "athlete": "Tien Hoang",
+              "athlete_id": "99419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfi/tien_hoang"
+            },
+            {
+              "place": 4,
+              "athlete": "Yuri Karukin",
+              "athlete_id": "279581",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgm/yuri_karukin"
+            },
+            {
+              "place": 5,
+              "athlete": "Andy Rodriguez",
+              "athlete_id": "205027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgn/andy_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fernando Santisteban",
+              "athlete_id": "214671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgf/fernando_santisteban"
+            },
+            {
+              "place": 2,
+              "athlete": "Valdemir Bautista",
+              "athlete_id": "275064",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgg/valdemir_bautista"
+            },
+            {
+              "place": 3,
+              "athlete": "Alexander Grandoit",
+              "athlete_id": "226071",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfj/alexander_grandoit"
+            },
+            {
+              "place": 4,
+              "athlete": "Cristian Andronicescu",
+              "athlete_id": "49279",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgi/cristian_andronicescu"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dylan Del Olmo",
+              "athlete_id": "228861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzh0/dylan_del_olmo"
+            },
+            {
+              "place": 2,
+              "athlete": "Saadeh Halum",
+              "athlete_id": "280652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgx/saadeh_halum"
+            },
+            {
+              "place": 3,
+              "athlete": "Joshua Porter",
+              "athlete_id": "280653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgy/joshua_porter"
+            },
+            {
+              "place": 4,
+              "athlete": "Jimy Peralta",
+              "athlete_id": "280651",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgv/jimy_peralta"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jheremy Garrido",
+              "athlete_id": "133115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhc/jheremy_garrido"
+            },
+            {
+              "place": 2,
+              "athlete": "Jack Goodman",
+              "athlete_id": "229951",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhd/jack_goodman"
+            },
+            {
+              "place": 3,
+              "athlete": "Frank Revuelta",
+              "athlete_id": "274340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgw/frank_revuelta"
+            },
+            {
+              "place": 4,
+              "athlete": "Gavin Elliot",
+              "athlete_id": "280654",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzh8/gavin_elliot"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Frederick Harris",
+              "athlete_id": "203336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzg5/frederick_harris"
+            },
+            {
+              "place": 2,
+              "athlete": "Helder Camara",
+              "athlete_id": "280650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgp/helder_camara"
+            },
+            {
+              "place": 3,
+              "athlete": "Payton Richey",
+              "athlete_id": "244348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgq/payton_richey"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Payton Richey",
+              "athlete_id": "244348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzgq/payton_richey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Manuel Del Valle",
+              "athlete_id": "252602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzf2/manuel_del_valle"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Devon Woods",
+              "athlete_id": "199935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzew/devon_woods"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Broadfoot",
+              "athlete_id": "280647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfn/michael_broadfoot"
+            },
+            {
+              "place": 3,
+              "athlete": "Larry Jurgensen",
+              "athlete_id": "280648",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfo/larry_jurgensen"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wyatt Rink",
+              "athlete_id": "280644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzex/wyatt_rink"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Broadfoot",
+              "athlete_id": "280647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfn/michael_broadfoot"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wyatt Rink",
+              "athlete_id": "280644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzex/wyatt_rink"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Omar Rojas",
+              "athlete_id": "280646",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzf8/omar_rojas"
+            },
+            {
+              "place": 2,
+              "athlete": "Joshua Harden",
+              "athlete_id": "147710",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfv/joshua_harden"
+            },
+            {
+              "place": 3,
+              "athlete": "Larry Jurgensen",
+              "athlete_id": "280648",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfo/larry_jurgensen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Lemin",
+              "athlete_id": "180536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfl/andrew_lemin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Larry Jurgensen",
+              "athlete_id": "280648",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfo/larry_jurgensen"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrew Lemin",
+              "athlete_id": "180536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfl/andrew_lemin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Larry Jurgensen",
+              "athlete_id": "280648",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfo/larry_jurgensen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Coach John Jenkins",
+              "athlete_id": "199924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfb/coach_john_jenkins"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Devon Woods",
+              "athlete_id": "199935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzew/devon_woods"
+            },
+            {
+              "place": 2,
+              "athlete": "Jose Martinez",
+              "athlete_id": "4488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzez/jose_martinez"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Broadfoot",
+              "athlete_id": "280647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfn/michael_broadfoot"
+            },
+            {
+              "place": 4,
+              "athlete": "Omar Rojas",
+              "athlete_id": "280646",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzf8/omar_rojas"
+            },
+            {
+              "place": 5,
+              "athlete": "Larry Jurgensen",
+              "athlete_id": "280648",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfo/larry_jurgensen"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Manuel Del Valle",
+              "athlete_id": "252602",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzf2/manuel_del_valle"
+            },
+            {
+              "place": 2,
+              "athlete": "Tien Hoang",
+              "athlete_id": "99419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfi/tien_hoang"
+            },
+            {
+              "place": 3,
+              "athlete": "Alexander Grandoit",
+              "athlete_id": "226071",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfj/alexander_grandoit"
+            },
+            {
+              "place": 4,
+              "athlete": "Wyatt Rink",
+              "athlete_id": "280644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzex/wyatt_rink"
+            },
+            {
+              "place": 5,
+              "athlete": "Andrew Lemin",
+              "athlete_id": "180536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfl/andrew_lemin"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joshua Harden",
+              "athlete_id": "147710",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzfv/joshua_harden"
+            },
+            {
+              "place": 2,
+              "athlete": "Anthony Rodriguez",
+              "athlete_id": "46364",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzg3/anthony_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Frederick Harris",
+              "athlete_id": "203336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzg5/frederick_harris"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wyatt Rink",
+              "athlete_id": "280644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzex/wyatt_rink"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wyatt Rink",
+              "athlete_id": "280644",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzex/wyatt_rink"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Phyllis Huang",
+              "athlete_id": "233477",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhw/phyllis_huang"
+            }
+          ]
+        },
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Phyllis Huang",
+              "athlete_id": "233477",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhw/phyllis_huang"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Patty Hammers",
+              "athlete_id": "112487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhx/patty_hammers"
+            }
+          ]
+        },
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Patty Hammers",
+              "athlete_id": "112487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhx/patty_hammers"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Patty Hammers",
+              "athlete_id": "112487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzhx/patty_hammers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ana Melissa Cardenas",
+              "athlete_id": "280661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzis/ana_melissa_cardenas"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emiliana Guerra",
+              "athlete_id": "252623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzig/emiliana_guerra"
+            },
+            {
+              "place": 2,
+              "athlete": "Tatiana Carmona",
+              "athlete_id": "157924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzie/tatiana_carmona"
+            },
+            {
+              "place": 3,
+              "athlete": "Daina Dimas",
+              "athlete_id": "280659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzif/daina_dimas"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alysea Freeman",
+              "athlete_id": "280660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzip/alysea_freeman"
+            },
+            {
+              "place": 2,
+              "athlete": "Tanya Newton",
+              "athlete_id": "253752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzir/tanya_newton"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Natalie Imig",
+              "athlete_id": "266303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nziy/natalie_imig"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tatiana Carmona",
+              "athlete_id": "157924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzie/tatiana_carmona"
+            },
+            {
+              "place": 2,
+              "athlete": "Daina Dimas",
+              "athlete_id": "280659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzif/daina_dimas"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alysea Freeman",
+              "athlete_id": "280660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzip/alysea_freeman"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-c",
+          "name": "true novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lia Matos",
+              "athlete_id": "280662",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nziw/lia_matos"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ana Melissa Cardenas",
+              "athlete_id": "280661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzis/ana_melissa_cardenas"
+            },
+            {
+              "place": 2,
+              "athlete": "Bruna Santos",
+              "athlete_id": "184977",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzio/bruna_santos"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tanya Newton",
+              "athlete_id": "253752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzir/tanya_newton"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaylee Gutierrez",
+              "athlete_id": "180019",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzij/kaylee_gutierrez"
+            },
+            {
+              "place": 2,
+              "athlete": "Omayraliz Ortiz",
+              "athlete_id": "253744",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzik/omayraliz_ortiz"
+            },
+            {
+              "place": 3,
+              "athlete": "Emiliana Guerra",
+              "athlete_id": "252623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzig/emiliana_guerra"
+            },
+            {
+              "place": 4,
+              "athlete": "Tatiana Carmona",
+              "athlete_id": "157924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzie/tatiana_carmona"
+            },
+            {
+              "place": 5,
+              "athlete": "Daina Dimas",
+              "athlete_id": "280659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzif/daina_dimas"
+            },
+            {
+              "place": 6,
+              "athlete": "Bruna Santos",
+              "athlete_id": "184977",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzio/bruna_santos"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ana Melissa Cardenas",
+              "athlete_id": "280661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzis/ana_melissa_cardenas"
+            },
+            {
+              "place": 2,
+              "athlete": "Ihona Beys",
+              "athlete_id": "233353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzit/ihona_beys"
+            },
+            {
+              "place": 3,
+              "athlete": "Alysea Freeman",
+              "athlete_id": "280660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzip/alysea_freeman"
+            },
+            {
+              "place": 4,
+              "athlete": "Tanya Newton",
+              "athlete_id": "253752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzir/tanya_newton"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lia Matos",
+              "athlete_id": "280662",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nziw/lia_matos"
+            },
+            {
+              "place": 2,
+              "athlete": "Natalie Imig",
+              "athlete_id": "266303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nziy/natalie_imig"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Pearl Nguyen",
+              "athlete_id": "198159",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzlm/pearl_nguyen"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luna Gu",
+              "athlete_id": "280671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl0/luna_gu"
+            },
+            {
+              "place": 2,
+              "athlete": "Bruna Oconnor",
+              "athlete_id": "280672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl2/bruna_oconnor"
+            },
+            {
+              "place": 3,
+              "athlete": "Audrey Merrill",
+              "athlete_id": "279111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl3/audrey_merrill"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mikayla Vellenga",
+              "athlete_id": "220686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzlf/mikayla_vellenga"
+            }
+          ]
+        },
+        {
+          "slug": "novice-f",
+          "name": "novice f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Margaux Agresta",
+              "athlete_id": "280673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl8/margaux_agresta"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-c",
+          "name": "true novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luna Gu",
+              "athlete_id": "280671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl0/luna_gu"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-f",
+          "name": "true novice f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Margaux Agresta",
+              "athlete_id": "280673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl8/margaux_agresta"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Margaux Agresta",
+              "athlete_id": "280673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl8/margaux_agresta"
+            },
+            {
+              "place": 2,
+              "athlete": "Brooke Caperton",
+              "athlete_id": "142060",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzlb/brooke_caperton"
+            },
+            {
+              "place": 3,
+              "athlete": "Bruna Oconnor",
+              "athlete_id": "280672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl2/bruna_oconnor"
+            },
+            {
+              "place": 4,
+              "athlete": "Audrey Merrill",
+              "athlete_id": "279111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl3/audrey_merrill"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joacine Raymond",
+              "athlete_id": "228877",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzli/joacine_raymond"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexa Lara",
+              "athlete_id": "276663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzll/alexa_lara"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pearl Nguyen",
+              "athlete_id": "198159",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzlm/pearl_nguyen"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jada Bolden",
+              "athlete_id": "171041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl4/jada_bolden"
+            },
+            {
+              "place": 2,
+              "athlete": "Luna Gu",
+              "athlete_id": "280671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl0/luna_gu"
+            },
+            {
+              "place": 3,
+              "athlete": "Bruna Oconnor",
+              "athlete_id": "280672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl2/bruna_oconnor"
+            },
+            {
+              "place": 4,
+              "athlete": "Audrey Merrill",
+              "athlete_id": "279111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl3/audrey_merrill"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yasmin Torrens",
+              "athlete_id": "230458",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzlg/yasmin_torrens"
+            },
+            {
+              "place": 2,
+              "athlete": "Mikayla Vellenga",
+              "athlete_id": "220686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzlf/mikayla_vellenga"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joacine Raymond",
+              "athlete_id": "228877",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzli/joacine_raymond"
+            },
+            {
+              "place": 2,
+              "athlete": "Brooke Caperton",
+              "athlete_id": "142060",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzlb/brooke_caperton"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Margaux Agresta",
+              "athlete_id": "280673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_florida_grand_prix/nzl8/margaux_agresta"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

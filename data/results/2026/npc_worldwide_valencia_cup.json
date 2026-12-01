@@ -1,0 +1,582 @@
+{
+  "id": "2026/npc_worldwide_valencia_cup",
+  "name": "NPC Worldwide Valencia Cup",
+  "date": "2026-05-24",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Josep Campos",
+              "athlete_id": "142589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8ox/josep_campos"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Freddy David Jimenez Bedoya",
+              "athlete_id": "282920",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8p0/freddy_david_jimenez_bedoya"
+            },
+            {
+              "place": 2,
+              "athlete": "Adrian Del Castillo Castelo",
+              "athlete_id": "206281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8p1/adrian_del_castillo_castelo"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josep Campos",
+              "athlete_id": "142589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8ox/josep_campos"
+            },
+            {
+              "place": 2,
+              "athlete": "Kevin Martinez Castro",
+              "athlete_id": "199491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8oy/kevin_martinez_castro"
+            },
+            {
+              "place": 3,
+              "athlete": "Artur Labarre Torres",
+              "athlete_id": "211937",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8oz/artur_labarre_torres"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sento Olombrada Ferragud",
+              "athlete_id": "282919",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8os/sento_olombrada_ferragud"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Fernandez Hernandez",
+              "athlete_id": "208734",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8ou/daniel_fernandez_hernandez"
+            },
+            {
+              "place": 2,
+              "athlete": "Eduardo Martinez Parino",
+              "athlete_id": "187323",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8ov/eduardo_martinez_parino"
+            },
+            {
+              "place": 3,
+              "athlete": "Ignacio Heguy",
+              "athlete_id": "206305",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8ow/ignacio_heguy"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sento Olombrada Ferragud",
+              "athlete_id": "282919",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8os/sento_olombrada_ferragud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lydia Sofia Alzurut Ayala",
+              "athlete_id": "241448",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8q7/lydia_sofia_alzurut_ayala"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marina Soret",
+              "athlete_id": "281249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8q3/marina_soret"
+            },
+            {
+              "place": 2,
+              "athlete": "Melody Alacid Herrero",
+              "athlete_id": "282934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8q4/melody_alacid_herrero"
+            },
+            {
+              "place": 3,
+              "athlete": "Klaudia Pacsay",
+              "athlete_id": "222907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8q5/klaudia_pacsay"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marina Soret",
+              "athlete_id": "281249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8q3/marina_soret"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lydia Sofia Alzurut Ayala",
+              "athlete_id": "241448",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8q7/lydia_sofia_alzurut_ayala"
+            },
+            {
+              "place": 2,
+              "athlete": "Melody Alacid Herrero",
+              "athlete_id": "282934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8q4/melody_alacid_herrero"
+            },
+            {
+              "place": 3,
+              "athlete": "Klaudia Pacsay",
+              "athlete_id": "222907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8q5/klaudia_pacsay"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melody Alacid Herrero",
+              "athlete_id": "282934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8q4/melody_alacid_herrero"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Alejandro Vicent",
+              "athlete_id": "282931",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pq/alejandro_vicent"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Inigo Llanos-Irazola Fernandez",
+              "athlete_id": "282927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pi/inigo_llanosirazola_fernandez"
+            },
+            {
+              "place": 2,
+              "athlete": "Dennie Cominelli",
+              "athlete_id": "282928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pj/dennie_cominelli"
+            },
+            {
+              "place": 3,
+              "athlete": "Julian Andres Lopez Bravo",
+              "athlete_id": "282929",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pk/julian_andres_lopez_bravo"
+            },
+            {
+              "place": 4,
+              "athlete": "Luis Azogue Pilapanta",
+              "athlete_id": "282930",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pl/luis_azogue_pilapanta"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dennie Cominelli",
+              "athlete_id": "282928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pj/dennie_cominelli"
+            },
+            {
+              "place": 2,
+              "athlete": "Julian Andres Lopez Bravo",
+              "athlete_id": "282929",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pk/julian_andres_lopez_bravo"
+            },
+            {
+              "place": 3,
+              "athlete": "Luis Azogue Pilapanta",
+              "athlete_id": "282930",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pl/luis_azogue_pilapanta"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pedro Picon Reverte",
+              "athlete_id": "200193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pt/pedro_picon_reverte"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alejandro Vicent",
+              "athlete_id": "282931",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pq/alejandro_vicent"
+            },
+            {
+              "place": 2,
+              "athlete": "Luis Azogue Pilapanta",
+              "athlete_id": "282930",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pl/luis_azogue_pilapanta"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dennie Cominelli",
+              "athlete_id": "282928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pj/dennie_cominelli"
+            },
+            {
+              "place": 2,
+              "athlete": "Pedro Picon Reverte",
+              "athlete_id": "200193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pt/pedro_picon_reverte"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julian Andres Lopez Bravo",
+              "athlete_id": "282929",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pk/julian_andres_lopez_bravo"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Toni Moreno Llado",
+              "athlete_id": "282925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pg/toni_moreno_llado"
+            },
+            {
+              "place": 2,
+              "athlete": "David Renau",
+              "athlete_id": "282926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8ph/david_renau"
+            },
+            {
+              "place": 3,
+              "athlete": "Inigo Llanos-Irazola Fernandez",
+              "athlete_id": "282927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pi/inigo_llanosirazola_fernandez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Valentin Mikolaev Valev",
+              "athlete_id": "142559",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pf/valentin_mikolaev_valev"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Francisco Jose Batle Amoros",
+              "athlete_id": "282922",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8p4/francisco_jose_batle_amoros"
+            },
+            {
+              "place": 2,
+              "athlete": "Albert Galvan Fullana",
+              "athlete_id": "243971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pb/albert_galvan_fullana"
+            },
+            {
+              "place": 3,
+              "athlete": "Kevin Uribe Restrepo",
+              "athlete_id": "282924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8p6/kevin_uribe_restrepo"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Francisco Jose Batle Amoros",
+              "athlete_id": "282922",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8p4/francisco_jose_batle_amoros"
+            },
+            {
+              "place": 2,
+              "athlete": "Antonio Gil Garre",
+              "athlete_id": "282923",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8p5/antonio_gil_garre"
+            },
+            {
+              "place": 3,
+              "athlete": "Kevin Uribe Restrepo",
+              "athlete_id": "282924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8p6/kevin_uribe_restrepo"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cristyan Petkov Savov",
+              "athlete_id": "282921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8p2/cristyan_petkov_savov"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Fernandez Hernandez",
+              "athlete_id": "208734",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8ou/daniel_fernandez_hernandez"
+            },
+            {
+              "place": 3,
+              "athlete": "Francisco Jose Batle Amoros",
+              "athlete_id": "282922",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8p4/francisco_jose_batle_amoros"
+            },
+            {
+              "place": 4,
+              "athlete": "Antonio Gil Garre",
+              "athlete_id": "282923",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8p5/antonio_gil_garre"
+            },
+            {
+              "place": 5,
+              "athlete": "Kevin Uribe Restrepo",
+              "athlete_id": "282924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8p6/kevin_uribe_restrepo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jorge Fuertes Fernandez",
+              "athlete_id": "230783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pd/jorge_fuertes_fernandez"
+            },
+            {
+              "place": 2,
+              "athlete": "Albert Galvan Fullana",
+              "athlete_id": "243971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pb/albert_galvan_fullana"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Valentin Mikolaev Valev",
+              "athlete_id": "142559",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pf/valentin_mikolaev_valev"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Clara Martinez Merino",
+              "athlete_id": "278906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pw/clara_martinez_merino"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Clara Martinez Merino",
+              "athlete_id": "278906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pw/clara_martinez_merino"
+            },
+            {
+              "place": 2,
+              "athlete": "Lia Lopez Bueso",
+              "athlete_id": "228982",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8px/lia_lopez_bueso"
+            },
+            {
+              "place": 3,
+              "athlete": "Alejandra Gonzalez Ponce",
+              "athlete_id": "282932",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8py/alejandra_gonzalez_ponce"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alejandra Gonzalez Ponce",
+              "athlete_id": "282932",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8py/alejandra_gonzalez_ponce"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Clara Martinez Merino",
+              "athlete_id": "278906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8pw/clara_martinez_merino"
+            },
+            {
+              "place": 2,
+              "athlete": "Lia Lopez Bueso",
+              "athlete_id": "228982",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8px/lia_lopez_bueso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nadia Abselam",
+              "athlete_id": "282933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_valencia_cup/o8q2/nadia_abselam"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

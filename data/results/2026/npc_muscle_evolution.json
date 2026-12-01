@@ -1,0 +1,935 @@
+{
+  "id": "2026/npc_muscle_evolution",
+  "name": "NPC Muscle Evolution",
+  "date": "2026-04-18",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Andrew Scheller",
+              "athlete_id": "132169",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhc/andrew_scheller"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Scheller",
+              "athlete_id": "132169",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhc/andrew_scheller"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Zecchini",
+              "athlete_id": "280216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhd/christopher_zecchini"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elijah Simmons",
+              "athlete_id": "125824",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhe/elijah_simmons"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Mathis",
+              "athlete_id": "280215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhb/john_mathis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charlie Fassett",
+              "athlete_id": "280214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxha/charlie_fassett"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elijah Simmons",
+              "athlete_id": "125824",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhe/elijah_simmons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Cresson",
+              "athlete_id": "280225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxii/lisa_cresson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Cresson",
+              "athlete_id": "280225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxii/lisa_cresson"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Cresson",
+              "athlete_id": "280225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxii/lisa_cresson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jennifer Do",
+              "athlete_id": "151806",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxj1/jennifer_do"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rosalina Costantino",
+              "athlete_id": "280232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxj9/rosalina_costantino"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maia Barseghyan",
+              "athlete_id": "280230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxix/maia_barseghyan"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Phuong Vo",
+              "athlete_id": "280231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxj3/phuong_vo"
+            },
+            {
+              "place": 2,
+              "athlete": "Rosalina Costantino",
+              "athlete_id": "280232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxj9/rosalina_costantino"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shaniqua Green",
+              "athlete_id": "280227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxim/shaniqua_green"
+            },
+            {
+              "place": 2,
+              "athlete": "Maia Barseghyan",
+              "athlete_id": "280230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxix/maia_barseghyan"
+            },
+            {
+              "place": 3,
+              "athlete": "Sophie Pekic",
+              "athlete_id": "280229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxio/sophie_pekic"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jennifer Do",
+              "athlete_id": "151806",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxj1/jennifer_do"
+            },
+            {
+              "place": 2,
+              "athlete": "Maya Arlegui",
+              "athlete_id": "259572",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxj2/maya_arlegui"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Phuong Vo",
+              "athlete_id": "280231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxj3/phuong_vo"
+            },
+            {
+              "place": 2,
+              "athlete": "Maya Arlegui",
+              "athlete_id": "259572",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxj2/maya_arlegui"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rosalina Costantino",
+              "athlete_id": "280232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxj9/rosalina_costantino"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Phuong Vo",
+              "athlete_id": "280231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxj3/phuong_vo"
+            },
+            {
+              "place": 2,
+              "athlete": "Maya Arlegui",
+              "athlete_id": "259572",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxj2/maya_arlegui"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jennifer Do",
+              "athlete_id": "151806",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxj1/jennifer_do"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maia Barseghyan",
+              "athlete_id": "280230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxix/maia_barseghyan"
+            },
+            {
+              "place": 2,
+              "athlete": "Sophie Pekic",
+              "athlete_id": "280229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxio/sophie_pekic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Chance Liang",
+              "athlete_id": "60897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhu/chance_liang"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rico Cruz",
+              "athlete_id": "280219",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxht/rico_cruz"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jyno Viray",
+              "athlete_id": "280221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhz/jyno_viray"
+            },
+            {
+              "place": 2,
+              "athlete": "Carlos Prieto",
+              "athlete_id": "14028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxi3/carlos_prieto"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jerrod Miles",
+              "athlete_id": "280220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhw/jerrod_miles"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "De'mauriae Ross",
+              "athlete_id": "280224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxic/demauriae_ross"
+            },
+            {
+              "place": 2,
+              "athlete": "Ayani Ngalula-Harris",
+              "athlete_id": "280223",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxi9/ayani_ngalulaharris"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryan Morales",
+              "athlete_id": "280222",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxi0/bryan_morales"
+            },
+            {
+              "place": 2,
+              "athlete": "Rico Cruz",
+              "athlete_id": "280219",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxht/rico_cruz"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ayani Ngalula-Harris",
+              "athlete_id": "280223",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxi9/ayani_ngalulaharris"
+            },
+            {
+              "place": 2,
+              "athlete": "Jerrod Miles",
+              "athlete_id": "280220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhw/jerrod_miles"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jerrod Miles",
+              "athlete_id": "280220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhw/jerrod_miles"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Mendoza",
+              "athlete_id": "75986",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhs/joseph_mendoza"
+            },
+            {
+              "place": 3,
+              "athlete": "Carlos Prieto",
+              "athlete_id": "14028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxi3/carlos_prieto"
+            },
+            {
+              "place": 4,
+              "athlete": "Rico Cruz",
+              "athlete_id": "280219",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxht/rico_cruz"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jerrod Miles",
+              "athlete_id": "280220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhw/jerrod_miles"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jerrod Miles",
+              "athlete_id": "280220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhw/jerrod_miles"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jose Garcia",
+              "athlete_id": "60160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxho/jose_garcia"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Mendoza",
+              "athlete_id": "75986",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhs/joseph_mendoza"
+            },
+            {
+              "place": 3,
+              "athlete": "Rico Cruz",
+              "athlete_id": "280219",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxht/rico_cruz"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Raphael Robello",
+              "athlete_id": "280217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhh/raphael_robello"
+            },
+            {
+              "place": 2,
+              "athlete": "Jyno Viray",
+              "athlete_id": "280221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhz/jyno_viray"
+            },
+            {
+              "place": 3,
+              "athlete": "Bryan Morales",
+              "athlete_id": "280222",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxi0/bryan_morales"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chance Liang",
+              "athlete_id": "60897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhu/chance_liang"
+            },
+            {
+              "place": 2,
+              "athlete": "Ramzi Makhlouf",
+              "athlete_id": "260387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhi/ramzi_makhlouf"
+            },
+            {
+              "place": 3,
+              "athlete": "Jerrod Miles",
+              "athlete_id": "280220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhw/jerrod_miles"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "De'mauriae Ross",
+              "athlete_id": "280224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxic/demauriae_ross"
+            }
+          ]
+        },
+        {
+          "slug": "heroes",
+          "name": "heroes",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Raphael Robello",
+              "athlete_id": "280217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhh/raphael_robello"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Christopher Zecchini",
+              "athlete_id": "280216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhd/christopher_zecchini"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charlie Fassett",
+              "athlete_id": "280214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxha/charlie_fassett"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Verdugo",
+              "athlete_id": "37109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhp/alex_verdugo"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Verdugo",
+              "athlete_id": "37109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhp/alex_verdugo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robbie Pattison",
+              "athlete_id": "280218",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhm/robbie_pattison"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robbie Pattison",
+              "athlete_id": "280218",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhm/robbie_pattison"
+            },
+            {
+              "place": 2,
+              "athlete": "Jose Garcia",
+              "athlete_id": "60160",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxho/jose_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Raphael Robello",
+              "athlete_id": "280217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhh/raphael_robello"
+            },
+            {
+              "place": 2,
+              "athlete": "Ramzi Makhlouf",
+              "athlete_id": "260387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhi/ramzi_makhlouf"
+            },
+            {
+              "place": 3,
+              "athlete": "Charlie Fassett",
+              "athlete_id": "280214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxha/charlie_fassett"
+            },
+            {
+              "place": 4,
+              "athlete": "Eder Cervantes",
+              "athlete_id": "155994",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhk/eder_cervantes"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Zecchini",
+              "athlete_id": "280216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxhd/christopher_zecchini"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kristiana Torregosa",
+              "athlete_id": "160361",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxir/kristiana_torregosa"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yessenia Padilla",
+              "athlete_id": "280226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxil/yessenia_padilla"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shaniqua Green",
+              "athlete_id": "280227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxim/shaniqua_green"
+            },
+            {
+              "place": 2,
+              "athlete": "Angelica Mendoza Perez",
+              "athlete_id": "280228",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxin/angelica_mendoza_perez"
+            },
+            {
+              "place": 3,
+              "athlete": "Sophie Pekic",
+              "athlete_id": "280229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxio/sophie_pekic"
+            },
+            {
+              "place": 4,
+              "athlete": "Yessenia Padilla",
+              "athlete_id": "280226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxil/yessenia_padilla"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yessenia Padilla",
+              "athlete_id": "280226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxil/yessenia_padilla"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelica Mendoza Perez",
+              "athlete_id": "280228",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxin/angelica_mendoza_perez"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kristiana Torregosa",
+              "athlete_id": "160361",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxir/kristiana_torregosa"
+            },
+            {
+              "place": 2,
+              "athlete": "Angelica Mendoza Perez",
+              "athlete_id": "280228",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxin/angelica_mendoza_perez"
+            },
+            {
+              "place": 3,
+              "athlete": "Yessenia Padilla",
+              "athlete_id": "280226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxil/yessenia_padilla"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sophie Pekic",
+              "athlete_id": "280229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxio/sophie_pekic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kayla Hirsch",
+              "athlete_id": "216319",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxji/kayla_hirsch"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hanna Augustine",
+              "athlete_id": "280233",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxjd/hanna_augustine"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hanna Augustine",
+              "athlete_id": "280233",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxjd/hanna_augustine"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christiana Lundeen",
+              "athlete_id": "22828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxjk/christiana_lundeen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christiana Lundeen",
+              "athlete_id": "22828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxjk/christiana_lundeen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hanna Augustine",
+              "athlete_id": "280233",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxjd/hanna_augustine"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Felicia Chang",
+              "athlete_id": "241034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxjg/felicia_chang"
+            },
+            {
+              "place": 2,
+              "athlete": "Hanna Augustine",
+              "athlete_id": "280233",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxjd/hanna_augustine"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kayla Hirsch",
+              "athlete_id": "216319",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxji/kayla_hirsch"
+            },
+            {
+              "place": 2,
+              "athlete": "Brittany Torell",
+              "athlete_id": "228765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_muscle_evolution/nxjj/brittany_torell"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

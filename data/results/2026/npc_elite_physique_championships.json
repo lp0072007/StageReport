@@ -1,0 +1,977 @@
+{
+  "id": "2026/npc_elite_physique_championships",
+  "name": "NPC Elite Physique Championships",
+  "date": "2026-05-02",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Omar Dakdouk",
+              "athlete_id": "255744",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2w2/omar_dakdouk"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sean Siegel",
+              "athlete_id": "261795",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2w6/sean_siegel"
+            },
+            {
+              "place": 2,
+              "athlete": "Aidan Stacey",
+              "athlete_id": "197407",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2w7/aidan_stacey"
+            },
+            {
+              "place": 3,
+              "athlete": "Don Davis",
+              "athlete_id": "211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vy/don_davis"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Omar Dakdouk",
+              "athlete_id": "255744",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2w2/omar_dakdouk"
+            },
+            {
+              "place": 2,
+              "athlete": "Conny Molander",
+              "athlete_id": "10413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2w3/conny_molander"
+            },
+            {
+              "place": 3,
+              "athlete": "Mohamad Amireh",
+              "athlete_id": "258332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vz/mohamad_amireh"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Harold Cain",
+              "athlete_id": "295576",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wa/john_harold_cain"
+            },
+            {
+              "place": 2,
+              "athlete": "Dear Ewing",
+              "athlete_id": "281495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wb/dear_ewing"
+            },
+            {
+              "place": 3,
+              "athlete": "Paul Casto",
+              "athlete_id": "277647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2w9/paul_casto"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Yoho",
+              "athlete_id": "208876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wd/daniel_yoho"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Don Davis",
+              "athlete_id": "211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vy/don_davis"
+            },
+            {
+              "place": 2,
+              "athlete": "Mohamad Amireh",
+              "athlete_id": "258332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vz/mohamad_amireh"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-heavyweight",
+          "name": "true novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jarid Shearn",
+              "athlete_id": "281494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vv/jarid_shearn"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paul Casto",
+              "athlete_id": "277647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2w9/paul_casto"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Don Davis",
+              "athlete_id": "211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vy/don_davis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Don Davis",
+              "athlete_id": "211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vy/don_davis"
+            },
+            {
+              "place": 2,
+              "athlete": "Mohamad Amireh",
+              "athlete_id": "258332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vz/mohamad_amireh"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Walters",
+              "athlete_id": "18950",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vw/kyle_walters"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Shahan",
+              "athlete_id": "43538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vx/christopher_shahan"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dear Ewing",
+              "athlete_id": "281495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wb/dear_ewing"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Shahan",
+              "athlete_id": "43538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vx/christopher_shahan"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Evan Giuliani",
+              "athlete_id": "281493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vt/evan_giuliani"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Evan Giuliani",
+              "athlete_id": "281493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vt/evan_giuliani"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Erica Bryant",
+              "athlete_id": "17512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2y6/erica_bryant"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emily Langel",
+              "athlete_id": "270447",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2y7/emily_langel"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melissa Buschagen",
+              "athlete_id": "281505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2y3/melissa_buschagen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melissa Buschagen",
+              "athlete_id": "281505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2y3/melissa_buschagen"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melissa Buschagen",
+              "athlete_id": "281505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2y3/melissa_buschagen"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emily Langel",
+              "athlete_id": "270447",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2y7/emily_langel"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erica Bryant",
+              "athlete_id": "17512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2y6/erica_bryant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Quinn Hilton",
+              "athlete_id": "84239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xu/quinn_hilton"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caley Mcguigan",
+              "athlete_id": "217050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xq/caley_mcguigan"
+            },
+            {
+              "place": 2,
+              "athlete": "Samantha Joyce",
+              "athlete_id": "281504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xr/samantha_joyce"
+            },
+            {
+              "place": 3,
+              "athlete": "Cassidy Keilman",
+              "athlete_id": "229390",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xs/cassidy_keilman"
+            },
+            {
+              "place": 4,
+              "athlete": "Kira Leitzel",
+              "athlete_id": "281502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xl/kira_leitzel"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marcy Zemanek",
+              "athlete_id": "281503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xo/marcy_zemanek"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathleen Eisenhower",
+              "athlete_id": "281501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xk/kathleen_eisenhower"
+            },
+            {
+              "place": 2,
+              "athlete": "Kira Leitzel",
+              "athlete_id": "281502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xl/kira_leitzel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathleen Eisenhower",
+              "athlete_id": "281501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xk/kathleen_eisenhower"
+            },
+            {
+              "place": 2,
+              "athlete": "Kira Leitzel",
+              "athlete_id": "281502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xl/kira_leitzel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marcy Zemanek",
+              "athlete_id": "281503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xo/marcy_zemanek"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Quinn Hilton",
+              "athlete_id": "84239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xu/quinn_hilton"
+            },
+            {
+              "place": 2,
+              "athlete": "Caley Mcguigan",
+              "athlete_id": "217050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xq/caley_mcguigan"
+            },
+            {
+              "place": 3,
+              "athlete": "Lindsey Mckay",
+              "athlete_id": "210433",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xw/lindsey_mckay"
+            },
+            {
+              "place": 4,
+              "athlete": "Layne Henwood",
+              "athlete_id": "232765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xx/layne_henwood"
+            },
+            {
+              "place": 5,
+              "athlete": "Cassidy Keilman",
+              "athlete_id": "229390",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xs/cassidy_keilman"
+            },
+            {
+              "place": 6,
+              "athlete": "Kandace Walters",
+              "athlete_id": "278216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xz/kandace_walters"
+            },
+            {
+              "place": 7,
+              "athlete": "Kira Leitzel",
+              "athlete_id": "281502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xl/kira_leitzel"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samantha Joyce",
+              "athlete_id": "281504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xr/samantha_joyce"
+            },
+            {
+              "place": 2,
+              "athlete": "Melissa Corcoran",
+              "athlete_id": "226541",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2y2/melissa_corcoran"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Marzell Brooks",
+              "athlete_id": "202676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2x1/marzell_brooks"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Proctor",
+              "athlete_id": "163080",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2x7/ryan_proctor"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Wanner",
+              "athlete_id": "281499",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2x5/michael_wanner"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Truex",
+              "athlete_id": "247895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2x3/tyler_truex"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dusty Tenney",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Wanner",
+              "athlete_id": "281499",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2x5/michael_wanner"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Logan Dubyak",
+              "athlete_id": "281500",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xd/logan_dubyak"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dusty Tenney",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeffrey Auguste",
+              "athlete_id": "148372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xg/jeffrey_auguste"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Wanner",
+              "athlete_id": "281499",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2x5/michael_wanner"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Truex",
+              "athlete_id": "247895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2x3/tyler_truex"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Proctor",
+              "athlete_id": "163080",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2x7/ryan_proctor"
+            },
+            {
+              "place": 2,
+              "athlete": "Dusty Tenney",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Wanner",
+              "athlete_id": "281499",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2x5/michael_wanner"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeffrey Auguste",
+              "athlete_id": "148372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xg/jeffrey_auguste"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marzell Brooks",
+              "athlete_id": "202676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2x1/marzell_brooks"
+            },
+            {
+              "place": 2,
+              "athlete": "Greg Bulsak",
+              "athlete_id": "253263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wl/greg_bulsak"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Truex",
+              "athlete_id": "247895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2x3/tyler_truex"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Wendell Wengerd",
+              "athlete_id": "167692",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wk/wendell_wengerd"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Dwyer",
+              "athlete_id": "281497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wt/joseph_dwyer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Harold Cain",
+              "athlete_id": "295576",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wa/john_harold_cain"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Dwyer",
+              "athlete_id": "281497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wt/joseph_dwyer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jarid Shearn",
+              "athlete_id": "281494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vv/jarid_shearn"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dear Ewing",
+              "athlete_id": "281495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wb/dear_ewing"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dustin Vanhook",
+              "athlete_id": "281496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wm/dustin_vanhook"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Don Davis",
+              "athlete_id": "211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vy/don_davis"
+            },
+            {
+              "place": 2,
+              "athlete": "Jarid Shearn",
+              "athlete_id": "281494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vv/jarid_shearn"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Walters",
+              "athlete_id": "18950",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vw/kyle_walters"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dear Ewing",
+              "athlete_id": "281495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wb/dear_ewing"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Yoho",
+              "athlete_id": "208876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wd/daniel_yoho"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melvin Mcneil Iii",
+              "athlete_id": "277691",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wp/melvin_mcneil_iii"
+            },
+            {
+              "place": 2,
+              "athlete": "Don Davis",
+              "athlete_id": "211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vy/don_davis"
+            },
+            {
+              "place": 3,
+              "athlete": "John Harold Cain",
+              "athlete_id": "295576",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wa/john_harold_cain"
+            },
+            {
+              "place": 4,
+              "athlete": "Dear Ewing",
+              "athlete_id": "281495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wb/dear_ewing"
+            },
+            {
+              "place": 5,
+              "athlete": "Joseph Dwyer",
+              "athlete_id": "281497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wt/joseph_dwyer"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wendell Wengerd",
+              "athlete_id": "167692",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wk/wendell_wengerd"
+            },
+            {
+              "place": 2,
+              "athlete": "Greg Bulsak",
+              "athlete_id": "253263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wl/greg_bulsak"
+            },
+            {
+              "place": 3,
+              "athlete": "Dustin Vanhook",
+              "athlete_id": "281496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2wm/dustin_vanhook"
+            },
+            {
+              "place": 4,
+              "athlete": "Jarid Shearn",
+              "athlete_id": "281494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vv/jarid_shearn"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Evan Giuliani",
+              "athlete_id": "281493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2vt/evan_giuliani"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shaquita Bowdry",
+              "athlete_id": "147427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2y9/shaquita_bowdry"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sophia Buonpane",
+              "athlete_id": "203851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2ya/sophia_buonpane"
+            },
+            {
+              "place": 2,
+              "athlete": "Angela Alberini",
+              "athlete_id": "222401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2yb/angela_alberini"
+            },
+            {
+              "place": 3,
+              "athlete": "Shaquita Bowdry",
+              "athlete_id": "147427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2y9/shaquita_bowdry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarah Mazur",
+              "athlete_id": "132838",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xi/sarah_mazur"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarah Mazur",
+              "athlete_id": "132838",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_elite_physique_championships/o2xi/sarah_mazur"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

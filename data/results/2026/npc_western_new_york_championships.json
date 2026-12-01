@@ -1,0 +1,957 @@
+{
+  "id": "2026/npc_western_new_york_championships",
+  "name": "NPC Western New York Championships",
+  "date": "2026-08-01",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kyle Sheridan",
+              "athlete_id": "290117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p895/kyle_sheridan"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chris Walczak",
+              "athlete_id": "290116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88x/chris_walczak"
+            },
+            {
+              "place": 2,
+              "athlete": "Devin Liu",
+              "athlete_id": "181614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p894/devin_liu"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Sheridan",
+              "athlete_id": "290117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p895/kyle_sheridan"
+            },
+            {
+              "place": 2,
+              "athlete": "Dominic Sornberger",
+              "athlete_id": "290118",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p896/dominic_sornberger"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Stange",
+              "athlete_id": "3804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88u/justin_stange"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephen Diffenderfer",
+              "athlete_id": "104738",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88q/stephen_diffenderfer"
+            },
+            {
+              "place": 3,
+              "athlete": "Jared Jacobson",
+              "athlete_id": "290115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88w/jared_jacobson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chris Walczak",
+              "athlete_id": "290116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88x/chris_walczak"
+            },
+            {
+              "place": 2,
+              "athlete": "Jared Jacobson",
+              "athlete_id": "290115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88w/jared_jacobson"
+            },
+            {
+              "place": 3,
+              "athlete": "Annur Arshad",
+              "athlete_id": "290114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88t/annur_arshad"
+            }
+          ]
+        },
+        {
+          "slug": "bantamweight",
+          "name": "bantamweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Myron Cybyk",
+              "athlete_id": "33555",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88r/myron_cybyk"
+            },
+            {
+              "place": 2,
+              "athlete": "Annur Arshad",
+              "athlete_id": "290114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88t/annur_arshad"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chris Walczak",
+              "athlete_id": "290116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88x/chris_walczak"
+            },
+            {
+              "place": 2,
+              "athlete": "Justin Stange",
+              "athlete_id": "3804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88u/justin_stange"
+            },
+            {
+              "place": 3,
+              "athlete": "Jared Jacobson",
+              "athlete_id": "290115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88w/jared_jacobson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephen Diffenderfer",
+              "athlete_id": "104738",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88q/stephen_diffenderfer"
+            },
+            {
+              "place": 2,
+              "athlete": "Myron Cybyk",
+              "athlete_id": "33555",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88r/myron_cybyk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Diane Rodriguez",
+              "athlete_id": "127289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8ar/diane_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emily Arauz De Cybyk",
+              "athlete_id": "242460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8aq/emily_arauz_de_cybyk"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Diane Rodriguez",
+              "athlete_id": "127289",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8ar/diane_rodriguez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Breanna Olszowy",
+              "athlete_id": "290132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8aw/breanna_olszowy"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Breanna Olszowy",
+              "athlete_id": "290132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8aw/breanna_olszowy"
+            },
+            {
+              "place": 2,
+              "athlete": "Aubrey Monk",
+              "athlete_id": "252868",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8b3/aubrey_monk"
+            },
+            {
+              "place": 3,
+              "athlete": "Emily Mcdermott",
+              "athlete_id": "287118",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8b4/emily_mcdermott"
+            },
+            {
+              "place": 4,
+              "athlete": "Charleen Myles",
+              "athlete_id": "290133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8ax/charleen_myles"
+            },
+            {
+              "place": 5,
+              "athlete": "Shannon Mccargo",
+              "athlete_id": "290130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8au/shannon_mccargo"
+            },
+            {
+              "place": 6,
+              "athlete": "Rosemarie Franclemont",
+              "athlete_id": "290134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8b1/rosemarie_franclemont"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Breanna Olszowy",
+              "athlete_id": "290132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8aw/breanna_olszowy"
+            },
+            {
+              "place": 2,
+              "athlete": "Charleen Myles",
+              "athlete_id": "290133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8ax/charleen_myles"
+            },
+            {
+              "place": 3,
+              "athlete": "Vanessa Nguyen",
+              "athlete_id": "290129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8at/vanessa_nguyen"
+            },
+            {
+              "place": 4,
+              "athlete": "Shannon Mccargo",
+              "athlete_id": "290130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8au/shannon_mccargo"
+            },
+            {
+              "place": 5,
+              "athlete": "Shotzie Smith",
+              "athlete_id": "290131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8av/shotzie_smith"
+            },
+            {
+              "place": 6,
+              "athlete": "Rosemarie Franclemont",
+              "athlete_id": "290134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8b1/rosemarie_franclemont"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charleen Myles",
+              "athlete_id": "290133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8ax/charleen_myles"
+            },
+            {
+              "place": 2,
+              "athlete": "Vanessa Nguyen",
+              "athlete_id": "290129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8at/vanessa_nguyen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vanessa Nguyen",
+              "athlete_id": "290129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8at/vanessa_nguyen"
+            },
+            {
+              "place": 2,
+              "athlete": "Shannon Mccargo",
+              "athlete_id": "290130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8au/shannon_mccargo"
+            },
+            {
+              "place": 3,
+              "athlete": "Shotzie Smith",
+              "athlete_id": "290131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8av/shotzie_smith"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aubrey Monk",
+              "athlete_id": "252868",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8b3/aubrey_monk"
+            },
+            {
+              "place": 2,
+              "athlete": "Charleen Myles",
+              "athlete_id": "290133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8ax/charleen_myles"
+            },
+            {
+              "place": 3,
+              "athlete": "Vanessa Nguyen",
+              "athlete_id": "290129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8at/vanessa_nguyen"
+            },
+            {
+              "place": 4,
+              "athlete": "Rosemarie Franclemont",
+              "athlete_id": "290134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8b1/rosemarie_franclemont"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Breanna Olszowy",
+              "athlete_id": "290132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8aw/breanna_olszowy"
+            },
+            {
+              "place": 2,
+              "athlete": "Emily Mcdermott",
+              "athlete_id": "287118",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8b4/emily_mcdermott"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shannon Mccargo",
+              "athlete_id": "290130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8au/shannon_mccargo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kevin Zimmerman",
+              "athlete_id": "236735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8a5/kevin_zimmerman"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyrone Moore",
+              "athlete_id": "73246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89v/tyrone_moore"
+            },
+            {
+              "place": 2,
+              "athlete": "Darius Myles",
+              "athlete_id": "290122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89w/darius_myles"
+            },
+            {
+              "place": 3,
+              "athlete": "Devin Liu",
+              "athlete_id": "181614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p894/devin_liu"
+            },
+            {
+              "place": 4,
+              "athlete": "Mario Fertil",
+              "athlete_id": "290123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89y/mario_fertil"
+            },
+            {
+              "place": 5,
+              "athlete": "Nicholas Cirrito",
+              "athlete_id": "290124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89z/nicholas_cirrito"
+            },
+            {
+              "place": 6,
+              "athlete": "Marty Latko",
+              "athlete_id": "290125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8a0/marty_latko"
+            },
+            {
+              "place": 7,
+              "athlete": "Jason Acevedo",
+              "athlete_id": "290126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8a1/jason_acevedo"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyrone Moore",
+              "athlete_id": "73246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89v/tyrone_moore"
+            },
+            {
+              "place": 2,
+              "athlete": "Darius Myles",
+              "athlete_id": "290122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89w/darius_myles"
+            },
+            {
+              "place": 3,
+              "athlete": "Nicholas Cirrito",
+              "athlete_id": "290124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89z/nicholas_cirrito"
+            },
+            {
+              "place": 4,
+              "athlete": "Noel Vasquez",
+              "athlete_id": "290128",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8ac/noel_vasquez"
+            },
+            {
+              "place": 5,
+              "athlete": "Marty Latko",
+              "athlete_id": "290125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8a0/marty_latko"
+            },
+            {
+              "place": 6,
+              "athlete": "Jason Acevedo",
+              "athlete_id": "290126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8a1/jason_acevedo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kevin Zimmerman",
+              "athlete_id": "236735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8a5/kevin_zimmerman"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyrone Moore",
+              "athlete_id": "73246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89v/tyrone_moore"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mark Williams",
+              "athlete_id": "3858",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8a7/mark_williams"
+            },
+            {
+              "place": 2,
+              "athlete": "Graylan Ingram",
+              "athlete_id": "208853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8ai/graylan_ingram"
+            },
+            {
+              "place": 3,
+              "athlete": "Darius Myles",
+              "athlete_id": "290122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89w/darius_myles"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mark Williams",
+              "athlete_id": "3858",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8a7/mark_williams"
+            },
+            {
+              "place": 2,
+              "athlete": "Jason Acevedo",
+              "athlete_id": "290126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8a1/jason_acevedo"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyrone Moore",
+              "athlete_id": "73246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89v/tyrone_moore"
+            },
+            {
+              "place": 2,
+              "athlete": "Graylan Ingram",
+              "athlete_id": "208853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8ai/graylan_ingram"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kevin Zimmerman",
+              "athlete_id": "236735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8a5/kevin_zimmerman"
+            },
+            {
+              "place": 2,
+              "athlete": "Antonio Antonov",
+              "athlete_id": "197389",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89a/antonio_antonov"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicholas Cirrito",
+              "athlete_id": "290124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89z/nicholas_cirrito"
+            },
+            {
+              "place": 2,
+              "athlete": "Jason Acevedo",
+              "athlete_id": "290126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8a1/jason_acevedo"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darius Myles",
+              "athlete_id": "290122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89w/darius_myles"
+            },
+            {
+              "place": 2,
+              "athlete": "Devin Liu",
+              "athlete_id": "181614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p894/devin_liu"
+            },
+            {
+              "place": 3,
+              "athlete": "Nathan Marciano",
+              "athlete_id": "290127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8a4/nathan_marciano"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Broderick Golda",
+              "athlete_id": "45872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89b/broderick_golda"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Broderick Golda",
+              "athlete_id": "45872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89b/broderick_golda"
+            },
+            {
+              "place": 2,
+              "athlete": "James Wekenmann",
+              "athlete_id": "181619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89c/james_wekenmann"
+            },
+            {
+              "place": 3,
+              "athlete": "Justin Mannara",
+              "athlete_id": "258923",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p898/justin_mannara"
+            },
+            {
+              "place": 4,
+              "athlete": "Evan Gramza",
+              "athlete_id": "290119",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89j/evan_gramza"
+            },
+            {
+              "place": 5,
+              "athlete": "David Pratt",
+              "athlete_id": "112670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89e/david_pratt"
+            },
+            {
+              "place": 6,
+              "athlete": "Cisco Caraballo",
+              "athlete_id": "290120",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89l/cisco_caraballo"
+            },
+            {
+              "place": 7,
+              "athlete": "Eric Campbell",
+              "athlete_id": "278203",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89f/eric_campbell"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Wekenmann",
+              "athlete_id": "181619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89c/james_wekenmann"
+            },
+            {
+              "place": 2,
+              "athlete": "James Dussing",
+              "athlete_id": "290121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89n/james_dussing"
+            },
+            {
+              "place": 3,
+              "athlete": "Evan Gramza",
+              "athlete_id": "290119",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89j/evan_gramza"
+            },
+            {
+              "place": 4,
+              "athlete": "Cisco Caraballo",
+              "athlete_id": "290120",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89l/cisco_caraballo"
+            },
+            {
+              "place": 5,
+              "athlete": "David Pratt",
+              "athlete_id": "112670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89e/david_pratt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Broderick Golda",
+              "athlete_id": "45872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89b/broderick_golda"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Campbell",
+              "athlete_id": "278203",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89f/eric_campbell"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephen Diffenderfer",
+              "athlete_id": "104738",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88q/stephen_diffenderfer"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Mannara",
+              "athlete_id": "258923",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p898/justin_mannara"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephen Diffenderfer",
+              "athlete_id": "104738",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p88q/stephen_diffenderfer"
+            },
+            {
+              "place": 3,
+              "athlete": "Antonio Antonov",
+              "athlete_id": "197389",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89a/antonio_antonov"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Dussing",
+              "athlete_id": "290121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89n/james_dussing"
+            },
+            {
+              "place": 2,
+              "athlete": "Eric Campbell",
+              "athlete_id": "278203",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89f/eric_campbell"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Broderick Golda",
+              "athlete_id": "45872",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89b/broderick_golda"
+            },
+            {
+              "place": 2,
+              "athlete": "James Wekenmann",
+              "athlete_id": "181619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89c/james_wekenmann"
+            },
+            {
+              "place": 3,
+              "athlete": "Devin Liu",
+              "athlete_id": "181614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p894/devin_liu"
+            },
+            {
+              "place": 4,
+              "athlete": "David Pratt",
+              "athlete_id": "112670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p89e/david_pratt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emma Coate",
+              "athlete_id": "32834",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8ao/emma_coate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emma Coate",
+              "athlete_id": "32834",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8ao/emma_coate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emily Arauz De Cybyk",
+              "athlete_id": "242460",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8aq/emily_arauz_de_cybyk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mila Chunco",
+              "athlete_id": "290135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8bh/mila_chunco"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vanessa Greiner",
+              "athlete_id": "225708",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8bi/vanessa_greiner"
+            },
+            {
+              "place": 2,
+              "athlete": "Mila Chunco",
+              "athlete_id": "290135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_new_york_championships/p8bh/mila_chunco"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

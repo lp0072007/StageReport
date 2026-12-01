@@ -1,0 +1,1576 @@
+{
+  "id": "2026/npc_palmetto_classic",
+  "name": "NPC Palmetto Classic",
+  "date": "2026-05-23",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Rod Harris",
+              "athlete_id": "99864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8k2/rod_harris"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shane Hall",
+              "athlete_id": "8744",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8k0/shane_hall"
+            },
+            {
+              "place": 2,
+              "athlete": "Sunday Ezekiel",
+              "athlete_id": "80424",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8k9/sunday_ezekiel"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rod Harris",
+              "athlete_id": "99864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8k2/rod_harris"
+            },
+            {
+              "place": 2,
+              "athlete": "Noah Cook",
+              "athlete_id": "175975",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8k3/noah_cook"
+            },
+            {
+              "place": 3,
+              "athlete": "Jacob Webb",
+              "athlete_id": "119538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8jz/jacob_webb"
+            },
+            {
+              "place": 4,
+              "athlete": "Austin Anderson",
+              "athlete_id": "119928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8jy/austin_anderson"
+            },
+            {
+              "place": 5,
+              "athlete": "Patrick Smith",
+              "athlete_id": "16683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8k6/patrick_smith"
+            },
+            {
+              "place": 6,
+              "athlete": "Tim Lefever",
+              "athlete_id": "248258",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8k7/tim_lefever"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryan Mongiello",
+              "athlete_id": "161958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kf/bryan_mongiello"
+            },
+            {
+              "place": 2,
+              "athlete": "Barry Elliott",
+              "athlete_id": "160799",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ke/barry_elliott"
+            },
+            {
+              "place": 3,
+              "athlete": "Oniel Padilla",
+              "athlete_id": "88267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kh/oniel_padilla"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacob Webb",
+              "athlete_id": "119538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8jz/jacob_webb"
+            },
+            {
+              "place": 2,
+              "athlete": "Shane Hall",
+              "athlete_id": "8744",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8k0/shane_hall"
+            },
+            {
+              "place": 3,
+              "athlete": "Austin Anderson",
+              "athlete_id": "119928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8jy/austin_anderson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Oniel Padilla",
+              "athlete_id": "88267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kh/oniel_padilla"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Austin Anderson",
+              "athlete_id": "119928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8jy/austin_anderson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Patrick Smith",
+              "athlete_id": "16683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8k6/patrick_smith"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Barry Elliott",
+              "athlete_id": "160799",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ke/barry_elliott"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Orin Dennis",
+              "athlete_id": "71940",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ka/orin_dennis"
+            },
+            {
+              "place": 2,
+              "athlete": "Tim Lefever",
+              "athlete_id": "248258",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8k7/tim_lefever"
+            },
+            {
+              "place": 3,
+              "athlete": "Vincent Izzo",
+              "athlete_id": "282886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kc/vincent_izzo"
+            },
+            {
+              "place": 4,
+              "athlete": "Mark Nimmons",
+              "athlete_id": "282887",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kd/mark_nimmons"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joe Kemp",
+              "athlete_id": "228943",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kk/joe_kemp"
+            },
+            {
+              "place": 2,
+              "athlete": "Orin Dennis",
+              "athlete_id": "71940",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ka/orin_dennis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Brandy Cyterski",
+              "athlete_id": "170971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mz/brandy_cyterski"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marcie Turner",
+              "athlete_id": "282902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mj/marcie_turner"
+            },
+            {
+              "place": 2,
+              "athlete": "Ava Roistacher",
+              "athlete_id": "282903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mk/ava_roistacher"
+            },
+            {
+              "place": 3,
+              "athlete": "Leslie Smith",
+              "athlete_id": "58496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mo/leslie_smith"
+            },
+            {
+              "place": 4,
+              "athlete": "Jennifer Hammond",
+              "athlete_id": "282904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ml/jennifer_hammond"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marcie Turner",
+              "athlete_id": "282902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mj/marcie_turner"
+            },
+            {
+              "place": 2,
+              "athlete": "Ava Roistacher",
+              "athlete_id": "282903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mk/ava_roistacher"
+            },
+            {
+              "place": 3,
+              "athlete": "Jennifer Hammond",
+              "athlete_id": "282904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ml/jennifer_hammond"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leslie Smith",
+              "athlete_id": "58496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mo/leslie_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Hammond",
+              "athlete_id": "282904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ml/jennifer_hammond"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marcie Turner",
+              "athlete_id": "282902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mj/marcie_turner"
+            },
+            {
+              "place": 2,
+              "athlete": "Tracey Klein",
+              "athlete_id": "103143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ms/tracey_klein"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hillary Winsch",
+              "athlete_id": "63198",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mu/hillary_winsch"
+            },
+            {
+              "place": 2,
+              "athlete": "Ava Roistacher",
+              "athlete_id": "282903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mk/ava_roistacher"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandy Cyterski",
+              "athlete_id": "170971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mz/brandy_cyterski"
+            },
+            {
+              "place": 2,
+              "athlete": "Leslie Smith",
+              "athlete_id": "58496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mo/leslie_smith"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tracey Klein",
+              "athlete_id": "103143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ms/tracey_klein"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Hammond",
+              "athlete_id": "282904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ml/jennifer_hammond"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marcie Turner",
+              "athlete_id": "282902",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mj/marcie_turner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Paige Reigle",
+              "athlete_id": "170975",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nd/paige_reigle"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daphne Bogert",
+              "athlete_id": "280196",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8na/daphne_bogert"
+            },
+            {
+              "place": 2,
+              "athlete": "Catalina Silkowski",
+              "athlete_id": "282907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8n9/catalina_silkowski"
+            },
+            {
+              "place": 3,
+              "athlete": "Mackenzie Morris",
+              "athlete_id": "278728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nc/mackenzie_morris"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kassandra Boucher",
+              "athlete_id": "282912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nm/kassandra_boucher"
+            },
+            {
+              "place": 2,
+              "athlete": "Emily Hamad",
+              "athlete_id": "250086",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nn/emily_hamad"
+            },
+            {
+              "place": 3,
+              "athlete": "Holly Griffith",
+              "athlete_id": "282913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8no/holly_griffith"
+            },
+            {
+              "place": 4,
+              "athlete": "Emma Atkinson",
+              "athlete_id": "282910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nk/emma_atkinson"
+            },
+            {
+              "place": 5,
+              "athlete": "Alicia Lee",
+              "athlete_id": "282911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nl/alicia_lee"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Catalina Silkowski",
+              "athlete_id": "282907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8n9/catalina_silkowski"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Micah Mallory",
+              "athlete_id": "282908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ni/micah_mallory"
+            },
+            {
+              "place": 2,
+              "athlete": "Becca Harrison",
+              "athlete_id": "282909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nj/becca_harrison"
+            },
+            {
+              "place": 3,
+              "athlete": "Emma Atkinson",
+              "athlete_id": "282910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nk/emma_atkinson"
+            },
+            {
+              "place": 4,
+              "athlete": "Alicia Lee",
+              "athlete_id": "282911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nl/alicia_lee"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Micah Mallory",
+              "athlete_id": "282908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ni/micah_mallory"
+            },
+            {
+              "place": 2,
+              "athlete": "Becca Harrison",
+              "athlete_id": "282909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nj/becca_harrison"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Butchart",
+              "athlete_id": "141790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nz/lisa_butchart"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Butchart",
+              "athlete_id": "141790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nz/lisa_butchart"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paige Reigle",
+              "athlete_id": "170975",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nd/paige_reigle"
+            },
+            {
+              "place": 2,
+              "athlete": "Katelynn Sears",
+              "athlete_id": "168700",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ne/katelynn_sears"
+            },
+            {
+              "place": 3,
+              "athlete": "Daphne Bogert",
+              "athlete_id": "280196",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8na/daphne_bogert"
+            },
+            {
+              "place": 4,
+              "athlete": "Catalina Silkowski",
+              "athlete_id": "282907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8n9/catalina_silkowski"
+            },
+            {
+              "place": 5,
+              "athlete": "Mackenzie Morris",
+              "athlete_id": "278728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nc/mackenzie_morris"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lluvia Arcos Moreno",
+              "athlete_id": "208209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o1/lluvia_arcos_moreno"
+            },
+            {
+              "place": 2,
+              "athlete": "Samantha Lake",
+              "athlete_id": "74620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o2/samantha_lake"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emily Hamad",
+              "athlete_id": "250086",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nn/emily_hamad"
+            },
+            {
+              "place": 2,
+              "athlete": "Holly Griffith",
+              "athlete_id": "282913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8no/holly_griffith"
+            },
+            {
+              "place": 3,
+              "athlete": "Becca Harrison",
+              "athlete_id": "282909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nj/becca_harrison"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kassandra Boucher",
+              "athlete_id": "282912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nm/kassandra_boucher"
+            },
+            {
+              "place": 2,
+              "athlete": "Micah Mallory",
+              "athlete_id": "282908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ni/micah_mallory"
+            },
+            {
+              "place": 3,
+              "athlete": "Emma Atkinson",
+              "athlete_id": "282910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8nk/emma_atkinson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Tony Hodge",
+              "athlete_id": "156471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kq/tony_hodge"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bennett Watts",
+              "athlete_id": "282888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ko/bennett_watts"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Thomas",
+              "athlete_id": "23375",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lk/christopher_thomas"
+            },
+            {
+              "place": 3,
+              "athlete": "Jonathan Hock",
+              "athlete_id": "255777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ll/jonathan_hock"
+            },
+            {
+              "place": 4,
+              "athlete": "James Cobb",
+              "athlete_id": "258612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lm/james_cobb"
+            },
+            {
+              "place": 5,
+              "athlete": "Thomas Travolina",
+              "athlete_id": "282897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ln/thomas_travolina"
+            },
+            {
+              "place": 6,
+              "athlete": "Corrin Land",
+              "athlete_id": "282895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lg/corrin_land"
+            },
+            {
+              "place": 7,
+              "athlete": "Randy Carroll",
+              "athlete_id": "253273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lp/randy_carroll"
+            },
+            {
+              "place": 8,
+              "athlete": "Troy Barnes",
+              "athlete_id": "282898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lq/troy_barnes"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bennett Watts",
+              "athlete_id": "282888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ko/bennett_watts"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyson Hood",
+              "athlete_id": "282896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8li/tyson_hood"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bennie Steele",
+              "athlete_id": "282899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8m2/bennie_steele"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Thomas",
+              "athlete_id": "23375",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lk/christopher_thomas"
+            },
+            {
+              "place": 3,
+              "athlete": "Samuel O'lone",
+              "athlete_id": "282900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8m4/samuel_olone"
+            },
+            {
+              "place": 4,
+              "athlete": "Corrin Land",
+              "athlete_id": "282895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lg/corrin_land"
+            },
+            {
+              "place": 5,
+              "athlete": "Troy Barnes",
+              "athlete_id": "282898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lq/troy_barnes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jonathan Hock",
+              "athlete_id": "255777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ll/jonathan_hock"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justice Jenkins",
+              "athlete_id": "197065",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lt/justice_jenkins"
+            },
+            {
+              "place": 2,
+              "athlete": "Jonathan Hock",
+              "athlete_id": "255777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ll/jonathan_hock"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Juan Frazier",
+              "athlete_id": "165598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8m7/juan_frazier"
+            },
+            {
+              "place": 2,
+              "athlete": "Lawrence Streeter",
+              "athlete_id": "282901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8m8/lawrence_streeter"
+            },
+            {
+              "place": 3,
+              "athlete": "Randy Carroll",
+              "athlete_id": "253273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lp/randy_carroll"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Juan Frazier",
+              "athlete_id": "165598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8m7/juan_frazier"
+            },
+            {
+              "place": 2,
+              "athlete": "Lawrence Streeter",
+              "athlete_id": "282901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8m8/lawrence_streeter"
+            },
+            {
+              "place": 3,
+              "athlete": "Troy Barnes",
+              "athlete_id": "282898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lq/troy_barnes"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Randy Carroll",
+              "athlete_id": "253273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lp/randy_carroll"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tony Hodge",
+              "athlete_id": "156471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kq/tony_hodge"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyson Hood",
+              "athlete_id": "282896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8li/tyson_hood"
+            },
+            {
+              "place": 3,
+              "athlete": "Jonathan Hock",
+              "athlete_id": "255777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ll/jonathan_hock"
+            },
+            {
+              "place": 4,
+              "athlete": "James Cobb",
+              "athlete_id": "258612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lm/james_cobb"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gabe Findley",
+              "athlete_id": "210284",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8mh/gabe_findley"
+            },
+            {
+              "place": 2,
+              "athlete": "Bennie Steele",
+              "athlete_id": "282899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8m2/bennie_steele"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jose Mcmichael",
+              "athlete_id": "164518",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lr/jose_mcmichael"
+            },
+            {
+              "place": 2,
+              "athlete": "Gustavo Soares",
+              "athlete_id": "228833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ls/gustavo_soares"
+            },
+            {
+              "place": 3,
+              "athlete": "Justice Jenkins",
+              "athlete_id": "197065",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lt/justice_jenkins"
+            },
+            {
+              "place": 4,
+              "athlete": "Christopher Thomas",
+              "athlete_id": "23375",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lk/christopher_thomas"
+            },
+            {
+              "place": 5,
+              "athlete": "Chris Conde",
+              "athlete_id": "280193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lv/chris_conde"
+            },
+            {
+              "place": 6,
+              "athlete": "Thomas Travolina",
+              "athlete_id": "282897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ln/thomas_travolina"
+            },
+            {
+              "place": 7,
+              "athlete": "Jarod Cline",
+              "athlete_id": "193737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lx/jarod_cline"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bennett Watts",
+              "athlete_id": "282888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ko/bennett_watts"
+            },
+            {
+              "place": 2,
+              "athlete": "Corrin Land",
+              "athlete_id": "282895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8lg/corrin_land"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Adrien Moreau",
+              "athlete_id": "154344",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8l8/adrien_moreau"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacob Webb",
+              "athlete_id": "119538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8jz/jacob_webb"
+            },
+            {
+              "place": 2,
+              "athlete": "Payne Remeika",
+              "athlete_id": "230879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kn/payne_remeika"
+            },
+            {
+              "place": 3,
+              "athlete": "Bennett Watts",
+              "athlete_id": "282888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ko/bennett_watts"
+            },
+            {
+              "place": 4,
+              "athlete": "Nathan Glocke",
+              "athlete_id": "282889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kp/nathan_glocke"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Glasson",
+              "athlete_id": "282892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8l1/ryan_glasson"
+            },
+            {
+              "place": 2,
+              "athlete": "Bennett Watts",
+              "athlete_id": "282888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ko/bennett_watts"
+            },
+            {
+              "place": 3,
+              "athlete": "Nasir Jones",
+              "athlete_id": "282891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kv/nasir_jones"
+            },
+            {
+              "place": 4,
+              "athlete": "Nathan Glocke",
+              "athlete_id": "282889",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kp/nathan_glocke"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joe Kemp",
+              "athlete_id": "228943",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kk/joe_kemp"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cortez Clinton",
+              "athlete_id": "86998",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kw/cortez_clinton"
+            },
+            {
+              "place": 2,
+              "athlete": "Rod Harris",
+              "athlete_id": "99864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8k2/rod_harris"
+            },
+            {
+              "place": 3,
+              "athlete": "Bryan Mongiello",
+              "athlete_id": "161958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kf/bryan_mongiello"
+            },
+            {
+              "place": 4,
+              "athlete": "Joe Kemp",
+              "athlete_id": "228943",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kk/joe_kemp"
+            },
+            {
+              "place": 5,
+              "athlete": "Barry Elliott",
+              "athlete_id": "160799",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ke/barry_elliott"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tony Hodge",
+              "athlete_id": "156471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kq/tony_hodge"
+            },
+            {
+              "place": 2,
+              "athlete": "Noah Cook",
+              "athlete_id": "175975",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8k3/noah_cook"
+            },
+            {
+              "place": 3,
+              "athlete": "Jacob Webb",
+              "athlete_id": "119538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8jz/jacob_webb"
+            },
+            {
+              "place": 4,
+              "athlete": "Bennett Watts",
+              "athlete_id": "282888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ko/bennett_watts"
+            },
+            {
+              "place": 5,
+              "athlete": "Boden Johnson",
+              "athlete_id": "282890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ku/boden_johnson"
+            },
+            {
+              "place": 6,
+              "athlete": "Nasir Jones",
+              "athlete_id": "282891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kv/nasir_jones"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cameron Ward",
+              "athlete_id": "201996",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8l5/cameron_ward"
+            },
+            {
+              "place": 2,
+              "athlete": "Payne Remeika",
+              "athlete_id": "230879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8kn/payne_remeika"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adrien Moreau",
+              "athlete_id": "154344",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8l8/adrien_moreau"
+            },
+            {
+              "place": 2,
+              "athlete": "Cyrus Harmening",
+              "athlete_id": "282893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8l9/cyrus_harmening"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Cynthia Ellsworth",
+              "athlete_id": "282894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8la/cynthia_ellsworth"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cynthia Ellsworth",
+              "athlete_id": "282894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8la/cynthia_ellsworth"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brittany Rodriguez",
+              "athlete_id": "280185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ld/brittany_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cynthia Ellsworth",
+              "athlete_id": "282894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8la/cynthia_ellsworth"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cynthia Ellsworth",
+              "athlete_id": "282894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8la/cynthia_ellsworth"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brittany Rodriguez",
+              "athlete_id": "280185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ld/brittany_rodriguez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Mariah Restivo",
+              "athlete_id": "282906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8n6/mariah_restivo"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathryn Keller",
+              "athlete_id": "282905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8n1/kathryn_keller"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathryn Keller",
+              "athlete_id": "282905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8n1/kathryn_keller"
+            },
+            {
+              "place": 2,
+              "athlete": "Kimberly Cook",
+              "athlete_id": "38282",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8n3/kimberly_cook"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mariah Restivo",
+              "athlete_id": "282906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8n6/mariah_restivo"
+            },
+            {
+              "place": 2,
+              "athlete": "Kyla Ito",
+              "athlete_id": "248890",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8n7/kyla_ito"
+            },
+            {
+              "place": 3,
+              "athlete": "Kimberly Cook",
+              "athlete_id": "38282",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8n3/kimberly_cook"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathryn Keller",
+              "athlete_id": "282905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8n1/kathryn_keller"
+            },
+            {
+              "place": 2,
+              "athlete": "Christel Valentino",
+              "athlete_id": "80445",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8n5/christel_valentino"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Katelyn Franklin",
+              "athlete_id": "282916",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8od/katelyn_franklin"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amera Hardman",
+              "athlete_id": "282914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o3/amera_hardman"
+            },
+            {
+              "place": 2,
+              "athlete": "Ava Mcneice",
+              "athlete_id": "248246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o4/ava_mcneice"
+            },
+            {
+              "place": 3,
+              "athlete": "Madison Flowers",
+              "athlete_id": "282915",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o5/madison_flowers"
+            },
+            {
+              "place": 4,
+              "athlete": "Elzbieta Butenas",
+              "athlete_id": "158652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o6/elzbieta_butenas"
+            },
+            {
+              "place": 5,
+              "athlete": "Amanda Hood",
+              "athlete_id": "164554",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o7/amanda_hood"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katelyn Franklin",
+              "athlete_id": "282916",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8od/katelyn_franklin"
+            },
+            {
+              "place": 2,
+              "athlete": "Amera Hardman",
+              "athlete_id": "282914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o3/amera_hardman"
+            },
+            {
+              "place": 3,
+              "athlete": "Madison Flowers",
+              "athlete_id": "282915",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o5/madison_flowers"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chrisie Leland",
+              "athlete_id": "67027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8oh/chrisie_leland"
+            },
+            {
+              "place": 2,
+              "athlete": "Samantha Kilgore",
+              "athlete_id": "278488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ol/samantha_kilgore"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chrisie Leland",
+              "athlete_id": "67027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8oh/chrisie_leland"
+            },
+            {
+              "place": 2,
+              "athlete": "Samantha Kilgore",
+              "athlete_id": "278488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ol/samantha_kilgore"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sue Laguna-Whang",
+              "athlete_id": "176008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8om/sue_lagunawhang"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Hood",
+              "athlete_id": "164554",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o7/amanda_hood"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katelyn Franklin",
+              "athlete_id": "282916",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8od/katelyn_franklin"
+            },
+            {
+              "place": 2,
+              "athlete": "Chrisie Leland",
+              "athlete_id": "67027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8oh/chrisie_leland"
+            },
+            {
+              "place": 3,
+              "athlete": "Courtney Durden",
+              "athlete_id": "282917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8oi/courtney_durden"
+            },
+            {
+              "place": 4,
+              "athlete": "Madison Jackson",
+              "athlete_id": "282918",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8oj/madison_jackson"
+            },
+            {
+              "place": 5,
+              "athlete": "Sarah Shawver",
+              "athlete_id": "148619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ok/sarah_shawver"
+            },
+            {
+              "place": 6,
+              "athlete": "Samantha Kilgore",
+              "athlete_id": "278488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8ol/samantha_kilgore"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amera Hardman",
+              "athlete_id": "282914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o3/amera_hardman"
+            },
+            {
+              "place": 2,
+              "athlete": "Maryna Diukareva",
+              "athlete_id": "280626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o9/maryna_diukareva"
+            },
+            {
+              "place": 3,
+              "athlete": "Ava Mcneice",
+              "athlete_id": "248246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o4/ava_mcneice"
+            },
+            {
+              "place": 4,
+              "athlete": "Madison Flowers",
+              "athlete_id": "282915",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o5/madison_flowers"
+            },
+            {
+              "place": 5,
+              "athlete": "Elzbieta Butenas",
+              "athlete_id": "158652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_palmetto_classic/o8o6/elzbieta_butenas"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

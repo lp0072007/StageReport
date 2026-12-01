@@ -1,0 +1,2002 @@
+{
+  "id": "2026/npc_worldwide_powerexpo_classic",
+  "name": "NPC Worldwide PowerExpo Classic",
+  "date": "2026-10-03",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Sergio Fernandes",
+              "athlete_id": "216809",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptva/sergio_fernandes"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Admilson Gomes",
+              "athlete_id": "294860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvk/admilson_gomes"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sergio Fernandes",
+              "athlete_id": "216809",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptva/sergio_fernandes"
+            },
+            {
+              "place": 2,
+              "athlete": "Andre Abreu",
+              "athlete_id": "268905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvb/andre_abreu"
+            },
+            {
+              "place": 3,
+              "athlete": "Filipe Reis",
+              "athlete_id": "280453",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptss/filipe_reis"
+            },
+            {
+              "place": 4,
+              "athlete": "Jose Maneta",
+              "athlete_id": "294855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptul/jose_maneta"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andre Velez",
+              "athlete_id": "228238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptuy/andre_velez"
+            },
+            {
+              "place": 2,
+              "athlete": "Sergio Cunha",
+              "athlete_id": "108080",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptt0/sergio_cunha"
+            },
+            {
+              "place": 3,
+              "athlete": "Vinicius Rocha",
+              "athlete_id": "294857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptv0/vinicius_rocha"
+            },
+            {
+              "place": 4,
+              "athlete": "Antonio Silva",
+              "athlete_id": "128539",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptun/antonio_silva"
+            },
+            {
+              "place": 5,
+              "athlete": "Jamerson Anunciacao De Jesus",
+              "athlete_id": "280456",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptv2/jamerson_anunciacao_de_jesus"
+            },
+            {
+              "place": 6,
+              "athlete": "Jose Carlos Dos Santos Pereira Batista",
+              "athlete_id": "294858",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptv3/jose_carlos_dos_santos_pereira_batista"
+            },
+            {
+              "place": 7,
+              "athlete": "Thiago Barreto Thiago",
+              "athlete_id": "294859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptv4/thiago_barreto_thiago"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-heavyweight",
+          "name": "masters 40+ heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fabio Dias",
+              "athlete_id": "268913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptuo/fabio_dias"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45-heavyweight",
+          "name": "masters 45+ heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Antonio Silva",
+              "athlete_id": "128539",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptun/antonio_silva"
+            },
+            {
+              "place": 2,
+              "athlete": "Fabio Dias",
+              "athlete_id": "268913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptuo/fabio_dias"
+            },
+            {
+              "place": 3,
+              "athlete": "Hugo Raposo",
+              "athlete_id": "294849",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptu9/hugo_raposo"
+            },
+            {
+              "place": 4,
+              "athlete": "Fernando Piedade",
+              "athlete_id": "243475",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptuq/fernando_piedade"
+            },
+            {
+              "place": 5,
+              "athlete": "Carlos Carvalho",
+              "athlete_id": "179927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsg/carlos_carvalho"
+            },
+            {
+              "place": 6,
+              "athlete": "Aderito Pereira",
+              "athlete_id": "294856",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptus/aderito_pereira"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fabio Duarte",
+              "athlete_id": "174127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptut/fabio_duarte"
+            },
+            {
+              "place": 2,
+              "athlete": "Tiago Teixeira",
+              "athlete_id": "294834",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptse/tiago_teixeira"
+            },
+            {
+              "place": 3,
+              "athlete": "Tiago Tome",
+              "athlete_id": "294853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptuh/tiago_tome"
+            },
+            {
+              "place": 4,
+              "athlete": "Pedro Manuel Costa",
+              "athlete_id": "123176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsd/pedro_manuel_costa"
+            },
+            {
+              "place": 5,
+              "athlete": "David Correia",
+              "athlete_id": "294854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptui/david_correia"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Guilherme Brandao",
+              "athlete_id": "294833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsc/guilherme_brandao"
+            },
+            {
+              "place": 2,
+              "athlete": "Lucas Chakal",
+              "athlete_id": "294851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptud/lucas_chakal"
+            },
+            {
+              "place": 3,
+              "athlete": "Eduardo Fontes",
+              "athlete_id": "294852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptue/eduardo_fontes"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tiago Tome",
+              "athlete_id": "294853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptuh/tiago_tome"
+            },
+            {
+              "place": 2,
+              "athlete": "David Correia",
+              "athlete_id": "294854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptui/david_correia"
+            },
+            {
+              "place": 3,
+              "athlete": "Jose Maneta",
+              "athlete_id": "294855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptul/jose_maneta"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sergio Cunha",
+              "athlete_id": "108080",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptt0/sergio_cunha"
+            },
+            {
+              "place": 2,
+              "athlete": "Guilherme Brandao",
+              "athlete_id": "294833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsc/guilherme_brandao"
+            },
+            {
+              "place": 3,
+              "athlete": "Tiago Tome",
+              "athlete_id": "294853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptuh/tiago_tome"
+            },
+            {
+              "place": 4,
+              "athlete": "David Correia",
+              "athlete_id": "294854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptui/david_correia"
+            },
+            {
+              "place": 5,
+              "athlete": "Moises Jesus",
+              "athlete_id": "294847",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pttx/moises_jesus"
+            },
+            {
+              "place": 6,
+              "athlete": "Eduardo Fontes",
+              "athlete_id": "294852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptue/eduardo_fontes"
+            },
+            {
+              "place": 7,
+              "athlete": "Jose Maneta",
+              "athlete_id": "294855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptul/jose_maneta"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sergio Cunha",
+              "athlete_id": "108080",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptt0/sergio_cunha"
+            },
+            {
+              "place": 2,
+              "athlete": "Filipe Reis",
+              "athlete_id": "280453",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptss/filipe_reis"
+            },
+            {
+              "place": 3,
+              "athlete": "David Correia",
+              "athlete_id": "294854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptui/david_correia"
+            },
+            {
+              "place": 4,
+              "athlete": "Moises Jesus",
+              "athlete_id": "294847",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pttx/moises_jesus"
+            },
+            {
+              "place": 5,
+              "athlete": "Jose Maneta",
+              "athlete_id": "294855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptul/jose_maneta"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fernando Piedade",
+              "athlete_id": "243475",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptuq/fernando_piedade"
+            },
+            {
+              "place": 2,
+              "athlete": "Eduardo Fontes",
+              "athlete_id": "294852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptue/eduardo_fontes"
+            },
+            {
+              "place": 3,
+              "athlete": "Vitor Teixeira Ribeiro",
+              "athlete_id": "294850",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptub/vitor_teixeira_ribeiro"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Guilherme Brandao",
+              "athlete_id": "294833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsc/guilherme_brandao"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carla Sa",
+              "athlete_id": "294814",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpr/carla_sa"
+            },
+            {
+              "place": 2,
+              "athlete": "Sara Taneco",
+              "athlete_id": "253517",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptps/sara_taneco"
+            },
+            {
+              "place": 3,
+              "athlete": "Andrea Goncalves",
+              "athlete_id": "294815",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpt/andrea_goncalves"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carla Sa",
+              "athlete_id": "294814",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpr/carla_sa"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sara Taneco",
+              "athlete_id": "253517",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptps/sara_taneco"
+            },
+            {
+              "place": 2,
+              "athlete": "Carla Sa",
+              "athlete_id": "294814",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpr/carla_sa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nicolly Rosa Da Silva",
+              "athlete_id": "253510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpk/nicolly_rosa_da_silva"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rita Lourenco",
+              "athlete_id": "294813",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpe/rita_lourenco"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniela Alqueidao",
+              "athlete_id": "294812",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpc/daniela_alqueidao"
+            },
+            {
+              "place": 3,
+              "athlete": "Livia Bras",
+              "athlete_id": "243455",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpd/livia_bras"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rita Lourenco",
+              "athlete_id": "294813",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpe/rita_lourenco"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniela Alqueidao",
+              "athlete_id": "294812",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpc/daniela_alqueidao"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Catarina Patronillo",
+              "athlete_id": "243463",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpn/catarina_patronillo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rita Lourenco",
+              "athlete_id": "294813",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpe/rita_lourenco"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Livia Bras",
+              "athlete_id": "243455",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpd/livia_bras"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Helena Rodrigues",
+              "athlete_id": "216795",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpq/helena_rodrigues"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Livia Bras",
+              "athlete_id": "243455",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpd/livia_bras"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Flavia Rocha",
+              "athlete_id": "268917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptp9/flavia_rocha"
+            },
+            {
+              "place": 2,
+              "athlete": "Rita Goncalves",
+              "athlete_id": "245838",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpa/rita_goncalves"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniela Cachada",
+              "athlete_id": "268918",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpb/daniela_cachada"
+            },
+            {
+              "place": 4,
+              "athlete": "Daniela Alqueidao",
+              "athlete_id": "294812",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpc/daniela_alqueidao"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicolly Rosa Da Silva",
+              "athlete_id": "253510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpk/nicolly_rosa_da_silva"
+            },
+            {
+              "place": 2,
+              "athlete": "Rita Lourenco",
+              "athlete_id": "294813",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpe/rita_lourenco"
+            },
+            {
+              "place": 3,
+              "athlete": "Liliana Fernandes",
+              "athlete_id": "199513",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpm/liliana_fernandes"
+            },
+            {
+              "place": 4,
+              "athlete": "Catarina Patronillo",
+              "athlete_id": "243463",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpn/catarina_patronillo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Marco Oliveira",
+              "athlete_id": "146738",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptr3/marco_oliveira"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pedro Taipa",
+              "athlete_id": "268883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpy/pedro_taipa"
+            },
+            {
+              "place": 2,
+              "athlete": "Andre Rosado",
+              "athlete_id": "216841",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptql/andre_rosado"
+            },
+            {
+              "place": 3,
+              "athlete": "Miguel Branco",
+              "athlete_id": "294822",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqf/miguel_branco"
+            },
+            {
+              "place": 4,
+              "athlete": "Rafael David",
+              "athlete_id": "243521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq8/rafael_david"
+            },
+            {
+              "place": 5,
+              "athlete": "Ricardo Guerreiro",
+              "athlete_id": "294819",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq9/ricardo_guerreiro"
+            },
+            {
+              "place": 6,
+              "athlete": "Leonardo Correia",
+              "athlete_id": "294823",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqh/leonardo_correia"
+            },
+            {
+              "place": 7,
+              "athlete": "Tiago Barbosa",
+              "athlete_id": "243511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqq/tiago_barbosa"
+            },
+            {
+              "place": 8,
+              "athlete": "Fabio Silva",
+              "athlete_id": "120673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq5/fabio_silva"
+            },
+            {
+              "place": 9,
+              "athlete": "Jose David",
+              "athlete_id": "294821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqb/jose_david"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rui Ferrao",
+              "athlete_id": "294831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptre/rui_ferrao"
+            },
+            {
+              "place": 2,
+              "athlete": "Filipe Alves Pereira",
+              "athlete_id": "123221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptra/filipe_alves_pereira"
+            },
+            {
+              "place": 3,
+              "athlete": "Cesar Filho",
+              "athlete_id": "294829",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrb/cesar_filho"
+            },
+            {
+              "place": 4,
+              "athlete": "Felipe Ale",
+              "athlete_id": "294816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq1/felipe_ale"
+            },
+            {
+              "place": 5,
+              "athlete": "Carlos Duarte",
+              "athlete_id": "216820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrp/carlos_duarte"
+            },
+            {
+              "place": 6,
+              "athlete": "Ruben Pereira",
+              "athlete_id": "268886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrq/ruben_pereira"
+            },
+            {
+              "place": 7,
+              "athlete": "Nelson Patronilho",
+              "athlete_id": "294824",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqi/nelson_patronilho"
+            },
+            {
+              "place": 8,
+              "athlete": "Flavio Seixas",
+              "athlete_id": "294830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrd/flavio_seixas"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marco Gomes",
+              "athlete_id": "146765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqd/marco_gomes"
+            },
+            {
+              "place": 2,
+              "athlete": "Anildo Semedo",
+              "athlete_id": "294818",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq7/anildo_semedo"
+            },
+            {
+              "place": 3,
+              "athlete": "Miguel Branco",
+              "athlete_id": "294822",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqf/miguel_branco"
+            },
+            {
+              "place": 4,
+              "athlete": "Ricardo Guerreiro",
+              "athlete_id": "294819",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq9/ricardo_guerreiro"
+            },
+            {
+              "place": 5,
+              "athlete": "Leonardo Correia",
+              "athlete_id": "294823",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqh/leonardo_correia"
+            },
+            {
+              "place": 6,
+              "athlete": "Nelson Patronilho",
+              "athlete_id": "294824",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqi/nelson_patronilho"
+            },
+            {
+              "place": 7,
+              "athlete": "Jose David",
+              "athlete_id": "294821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqb/jose_david"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rui Ferrao",
+              "athlete_id": "294831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptre/rui_ferrao"
+            },
+            {
+              "place": 2,
+              "athlete": "Felipe Ale",
+              "athlete_id": "294816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq1/felipe_ale"
+            },
+            {
+              "place": 3,
+              "athlete": "Cesar Filho",
+              "athlete_id": "294829",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrb/cesar_filho"
+            },
+            {
+              "place": 4,
+              "athlete": "Lucas Vieira",
+              "athlete_id": "294827",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptr6/lucas_vieira"
+            },
+            {
+              "place": 5,
+              "athlete": "Flavio Seixas",
+              "athlete_id": "294830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrd/flavio_seixas"
+            },
+            {
+              "place": 6,
+              "athlete": "Manuel Antonio Oliveira Sousa",
+              "athlete_id": "268879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq4/manuel_antonio_oliveira_sousa"
+            },
+            {
+              "place": 7,
+              "athlete": "Francisco Silva",
+              "athlete_id": "88554",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptr8/francisco_silva"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pedro Taipa",
+              "athlete_id": "268883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpy/pedro_taipa"
+            },
+            {
+              "place": 2,
+              "athlete": "Joni Fernandes",
+              "athlete_id": "206915",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpz/joni_fernandes"
+            },
+            {
+              "place": 3,
+              "athlete": "Ricardo Peixoto",
+              "athlete_id": "243515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq0/ricardo_peixoto"
+            },
+            {
+              "place": 4,
+              "athlete": "Felipe Ale",
+              "athlete_id": "294816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq1/felipe_ale"
+            },
+            {
+              "place": 5,
+              "athlete": "Igor Sani",
+              "athlete_id": "294817",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq2/igor_sani"
+            },
+            {
+              "place": 6,
+              "athlete": "Bruno Pilar",
+              "athlete_id": "231820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpx/bruno_pilar"
+            },
+            {
+              "place": 7,
+              "athlete": "Manuel Antonio Oliveira Sousa",
+              "athlete_id": "268879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq4/manuel_antonio_oliveira_sousa"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricardo Peixoto",
+              "athlete_id": "243515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq0/ricardo_peixoto"
+            },
+            {
+              "place": 2,
+              "athlete": "Orlando Carvalho",
+              "athlete_id": "123225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptru/orlando_carvalho"
+            },
+            {
+              "place": 3,
+              "athlete": "Felipe Ale",
+              "athlete_id": "294816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq1/felipe_ale"
+            },
+            {
+              "place": 4,
+              "athlete": "Danilo Serage",
+              "athlete_id": "195043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrw/danilo_serage"
+            },
+            {
+              "place": 5,
+              "athlete": "Flavio Seixas",
+              "athlete_id": "294830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrd/flavio_seixas"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricardo Peixoto",
+              "athlete_id": "243515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq0/ricardo_peixoto"
+            },
+            {
+              "place": 2,
+              "athlete": "Jaime Vieira",
+              "athlete_id": "294832",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrz/jaime_vieira"
+            },
+            {
+              "place": 3,
+              "athlete": "Francisco Silva",
+              "athlete_id": "88554",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptr8/francisco_silva"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jose David",
+              "athlete_id": "294821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqb/jose_david"
+            },
+            {
+              "place": 2,
+              "athlete": "Rui Pimentel",
+              "athlete_id": "294825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqu/rui_pimentel"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bruno Pilar",
+              "athlete_id": "231820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpx/bruno_pilar"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fabio Silva",
+              "athlete_id": "120673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq5/fabio_silva"
+            },
+            {
+              "place": 2,
+              "athlete": "Pedro Taipa",
+              "athlete_id": "268883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpy/pedro_taipa"
+            },
+            {
+              "place": 3,
+              "athlete": "Anildo Semedo",
+              "athlete_id": "294818",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq7/anildo_semedo"
+            },
+            {
+              "place": 4,
+              "athlete": "Rafael David",
+              "athlete_id": "243521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq8/rafael_david"
+            },
+            {
+              "place": 5,
+              "athlete": "Ricardo Guerreiro",
+              "athlete_id": "294819",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq9/ricardo_guerreiro"
+            },
+            {
+              "place": 6,
+              "athlete": "Goncalo Vilhena",
+              "athlete_id": "294820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqa/goncalo_vilhena"
+            },
+            {
+              "place": 7,
+              "athlete": "Jose David",
+              "athlete_id": "294821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqb/jose_david"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tiago Silva",
+              "athlete_id": "216840",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqv/tiago_silva"
+            },
+            {
+              "place": 2,
+              "athlete": "Marco Gomes",
+              "athlete_id": "146765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqd/marco_gomes"
+            },
+            {
+              "place": 3,
+              "athlete": "Andre Rosado",
+              "athlete_id": "216841",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptql/andre_rosado"
+            },
+            {
+              "place": 4,
+              "athlete": "Miguel Branco",
+              "athlete_id": "294822",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqf/miguel_branco"
+            },
+            {
+              "place": 5,
+              "athlete": "Leonardo Correia",
+              "athlete_id": "294823",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqh/leonardo_correia"
+            },
+            {
+              "place": 6,
+              "athlete": "Tiago Barbosa",
+              "athlete_id": "243511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqq/tiago_barbosa"
+            },
+            {
+              "place": 7,
+              "athlete": "Fabio Silva",
+              "athlete_id": "120673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq5/fabio_silva"
+            },
+            {
+              "place": 8,
+              "athlete": "Francisco Meneses",
+              "athlete_id": "294826",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptr2/francisco_meneses"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marco Oliveira",
+              "athlete_id": "146738",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptr3/marco_oliveira"
+            },
+            {
+              "place": 2,
+              "athlete": "Fabio Florindo",
+              "athlete_id": "206904",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptr4/fabio_florindo"
+            },
+            {
+              "place": 3,
+              "athlete": "Pablo Ferreira",
+              "athlete_id": "216855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptr5/pablo_ferreira"
+            },
+            {
+              "place": 4,
+              "athlete": "Lucas Vieira",
+              "athlete_id": "294827",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptr6/lucas_vieira"
+            },
+            {
+              "place": 5,
+              "athlete": "Rafael Nogueira Nogueira",
+              "athlete_id": "294828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptr7/rafael_nogueira_nogueira"
+            },
+            {
+              "place": 6,
+              "athlete": "Francisco Silva",
+              "athlete_id": "88554",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptr8/francisco_silva"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricardo Peixoto",
+              "athlete_id": "243515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq0/ricardo_peixoto"
+            },
+            {
+              "place": 2,
+              "athlete": "Filipe Alves Pereira",
+              "athlete_id": "123221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptra/filipe_alves_pereira"
+            },
+            {
+              "place": 3,
+              "athlete": "Cesar Filho",
+              "athlete_id": "294829",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrb/cesar_filho"
+            },
+            {
+              "place": 4,
+              "athlete": "Marco Gama",
+              "athlete_id": "253490",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrc/marco_gama"
+            },
+            {
+              "place": 5,
+              "athlete": "Flavio Seixas",
+              "athlete_id": "294830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrd/flavio_seixas"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rui Ferrao",
+              "athlete_id": "294831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptre/rui_ferrao"
+            },
+            {
+              "place": 2,
+              "athlete": "Igor Sani",
+              "athlete_id": "294817",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq2/igor_sani"
+            },
+            {
+              "place": 3,
+              "athlete": "Orlando Carvalho",
+              "athlete_id": "123225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptru/orlando_carvalho"
+            },
+            {
+              "place": 4,
+              "athlete": "Ruben Mateus",
+              "athlete_id": "184626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pts6/ruben_mateus"
+            },
+            {
+              "place": 5,
+              "athlete": "Ruben Pereira",
+              "athlete_id": "268886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrq/ruben_pereira"
+            }
+          ]
+        },
+        {
+          "slug": "class-g",
+          "name": "class g",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joni Fernandes",
+              "athlete_id": "206915",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptpz/joni_fernandes"
+            },
+            {
+              "place": 2,
+              "athlete": "Carlos Duarte",
+              "athlete_id": "216820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrp/carlos_duarte"
+            }
+          ]
+        },
+        {
+          "slug": "class-h",
+          "name": "class h",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mario Rui Almeida Costa Ferreira",
+              "athlete_id": "228255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pts8/mario_rui_almeida_costa_ferreira"
+            },
+            {
+              "place": 2,
+              "athlete": "Felipe Ale",
+              "athlete_id": "294816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq1/felipe_ale"
+            },
+            {
+              "place": 3,
+              "athlete": "Danilo Serage",
+              "athlete_id": "195043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrw/danilo_serage"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Goncalo Vilhena",
+              "athlete_id": "294820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptqa/goncalo_vilhena"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Miguel Silva",
+              "athlete_id": "216816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsb/miguel_silva"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Afonso Carreiro",
+              "athlete_id": "294839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsm/afonso_carreiro"
+            },
+            {
+              "place": 2,
+              "athlete": "Pedro Tome",
+              "athlete_id": "268933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsf/pedro_tome"
+            },
+            {
+              "place": 3,
+              "athlete": "Pedro Rego",
+              "athlete_id": "294835",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsh/pedro_rego"
+            },
+            {
+              "place": 4,
+              "athlete": "Diogo Oliveira",
+              "athlete_id": "294840",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsp/diogo_oliveira"
+            },
+            {
+              "place": 5,
+              "athlete": "Rafael David",
+              "athlete_id": "243521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq8/rafael_david"
+            },
+            {
+              "place": 6,
+              "athlete": "Rafael Maciel",
+              "athlete_id": "294837",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsk/rafael_maciel"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricardo Pereira",
+              "athlete_id": "262422",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptt7/ricardo_pereira"
+            },
+            {
+              "place": 2,
+              "athlete": "Carlos Baptista",
+              "athlete_id": "294843",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptt2/carlos_baptista"
+            },
+            {
+              "place": 3,
+              "athlete": "Pedro Pereira",
+              "athlete_id": "253502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsv/pedro_pereira"
+            },
+            {
+              "place": 4,
+              "athlete": "Cesar Filho",
+              "athlete_id": "294829",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrb/cesar_filho"
+            },
+            {
+              "place": 5,
+              "athlete": "Ruben Pereira",
+              "athlete_id": "268886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrq/ruben_pereira"
+            },
+            {
+              "place": 6,
+              "athlete": "Pedro Cardoso",
+              "athlete_id": "253498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsx/pedro_cardoso"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Guilherme Brandao",
+              "athlete_id": "294833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsc/guilherme_brandao"
+            },
+            {
+              "place": 2,
+              "athlete": "Afonso Carreiro",
+              "athlete_id": "294839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsm/afonso_carreiro"
+            },
+            {
+              "place": 3,
+              "athlete": "Pedro Rego",
+              "athlete_id": "294835",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsh/pedro_rego"
+            },
+            {
+              "place": 4,
+              "athlete": "Diogo Oliveira",
+              "athlete_id": "294840",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsp/diogo_oliveira"
+            },
+            {
+              "place": 5,
+              "athlete": "Moises Jesus",
+              "athlete_id": "294847",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pttx/moises_jesus"
+            },
+            {
+              "place": 6,
+              "athlete": "Iury Wander Silva Santos",
+              "athlete_id": "294836",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsj/iury_wander_silva_santos"
+            },
+            {
+              "place": 7,
+              "athlete": "Rafael Maciel",
+              "athlete_id": "294837",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsk/rafael_maciel"
+            },
+            {
+              "place": 8,
+              "athlete": "Duarte Madeira",
+              "athlete_id": "294848",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptu5/duarte_madeira"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sergio Cunha",
+              "athlete_id": "108080",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptt0/sergio_cunha"
+            },
+            {
+              "place": 2,
+              "athlete": "Jorge Silva",
+              "athlete_id": "294842",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptt1/jorge_silva"
+            },
+            {
+              "place": 3,
+              "athlete": "Carlos Baptista",
+              "athlete_id": "294843",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptt2/carlos_baptista"
+            },
+            {
+              "place": 4,
+              "athlete": "Pedro Pereira",
+              "athlete_id": "253502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsv/pedro_pereira"
+            },
+            {
+              "place": 5,
+              "athlete": "Cesar Filho",
+              "athlete_id": "294829",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrb/cesar_filho"
+            },
+            {
+              "place": 6,
+              "athlete": "Ruben Pereira",
+              "athlete_id": "268886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrq/ruben_pereira"
+            },
+            {
+              "place": 7,
+              "athlete": "Pedro Calhau",
+              "athlete_id": "294841",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsz/pedro_calhau"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Filipe Reis",
+              "athlete_id": "280453",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptss/filipe_reis"
+            },
+            {
+              "place": 2,
+              "athlete": "Sergio Cunha",
+              "athlete_id": "108080",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptt0/sergio_cunha"
+            },
+            {
+              "place": 3,
+              "athlete": "Flavio Silva",
+              "athlete_id": "243483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsu/flavio_silva"
+            },
+            {
+              "place": 4,
+              "athlete": "Isaac Bianco",
+              "athlete_id": "243485",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pttl/isaac_bianco"
+            },
+            {
+              "place": 5,
+              "athlete": "Pedro Cardoso",
+              "athlete_id": "253498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsx/pedro_cardoso"
+            },
+            {
+              "place": 6,
+              "athlete": "Moises Jesus",
+              "athlete_id": "294847",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pttx/moises_jesus"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricardo Pereira",
+              "athlete_id": "262422",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptt7/ricardo_pereira"
+            },
+            {
+              "place": 2,
+              "athlete": "Hugo Raposo",
+              "athlete_id": "294849",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptu9/hugo_raposo"
+            },
+            {
+              "place": 3,
+              "athlete": "Rafael Maciel",
+              "athlete_id": "294837",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsk/rafael_maciel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vitor Teixeira Ribeiro",
+              "athlete_id": "294850",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptub/vitor_teixeira_ribeiro"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Miguel Silva",
+              "athlete_id": "216816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsb/miguel_silva"
+            },
+            {
+              "place": 2,
+              "athlete": "Guilherme Brandao",
+              "athlete_id": "294833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsc/guilherme_brandao"
+            },
+            {
+              "place": 3,
+              "athlete": "Pedro Manuel Costa",
+              "athlete_id": "123176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsd/pedro_manuel_costa"
+            },
+            {
+              "place": 4,
+              "athlete": "Tiago Teixeira",
+              "athlete_id": "294834",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptse/tiago_teixeira"
+            },
+            {
+              "place": 5,
+              "athlete": "Pedro Tome",
+              "athlete_id": "268933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsf/pedro_tome"
+            },
+            {
+              "place": 6,
+              "athlete": "Carlos Carvalho",
+              "athlete_id": "179927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsg/carlos_carvalho"
+            },
+            {
+              "place": 7,
+              "athlete": "Pedro Rego",
+              "athlete_id": "294835",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsh/pedro_rego"
+            },
+            {
+              "place": 8,
+              "athlete": "Rafael David",
+              "athlete_id": "243521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptq8/rafael_david"
+            },
+            {
+              "place": 9,
+              "athlete": "Iury Wander Silva Santos",
+              "athlete_id": "294836",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsj/iury_wander_silva_santos"
+            },
+            {
+              "place": 10,
+              "athlete": "Rafael Maciel",
+              "athlete_id": "294837",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsk/rafael_maciel"
+            },
+            {
+              "place": 11,
+              "athlete": "Carlos Albornoz",
+              "athlete_id": "294838",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsl/carlos_albornoz"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Miguel Marques",
+              "athlete_id": "199528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pttg/miguel_marques"
+            },
+            {
+              "place": 2,
+              "athlete": "Filipe Alves Pereira",
+              "athlete_id": "123221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptra/filipe_alves_pereira"
+            },
+            {
+              "place": 3,
+              "athlete": "Sergio Cunha",
+              "athlete_id": "108080",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptt0/sergio_cunha"
+            },
+            {
+              "place": 4,
+              "athlete": "Afonso Carreiro",
+              "athlete_id": "294839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsm/afonso_carreiro"
+            },
+            {
+              "place": 5,
+              "athlete": "Carlos Baptista",
+              "athlete_id": "294843",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptt2/carlos_baptista"
+            },
+            {
+              "place": 6,
+              "athlete": "Isaac Bianco",
+              "athlete_id": "243485",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pttl/isaac_bianco"
+            },
+            {
+              "place": 7,
+              "athlete": "Diogo Oliveira",
+              "athlete_id": "294840",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsp/diogo_oliveira"
+            },
+            {
+              "place": 8,
+              "athlete": "Joao Oliveira",
+              "athlete_id": "228254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pttn/joao_oliveira"
+            },
+            {
+              "place": 9,
+              "athlete": "Ruben Pereira",
+              "athlete_id": "268886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrq/ruben_pereira"
+            },
+            {
+              "place": 10,
+              "athlete": "Rui Goncalves",
+              "athlete_id": "294844",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pttp/rui_goncalves"
+            },
+            {
+              "place": 11,
+              "athlete": "Bernardo Ricca",
+              "athlete_id": "294845",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pttq/bernardo_ricca"
+            },
+            {
+              "place": 12,
+              "athlete": "Tiago Correia",
+              "athlete_id": "294846",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pttr/tiago_correia"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Filipe Reis",
+              "athlete_id": "280453",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptss/filipe_reis"
+            },
+            {
+              "place": 2,
+              "athlete": "Ricardo Silva",
+              "athlete_id": "70958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptst/ricardo_silva"
+            },
+            {
+              "place": 3,
+              "athlete": "Flavio Silva",
+              "athlete_id": "243483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsu/flavio_silva"
+            },
+            {
+              "place": 4,
+              "athlete": "Pedro Pereira",
+              "athlete_id": "253502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsv/pedro_pereira"
+            },
+            {
+              "place": 5,
+              "athlete": "Cesar Filho",
+              "athlete_id": "294829",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrb/cesar_filho"
+            },
+            {
+              "place": 6,
+              "athlete": "Pedro Cardoso",
+              "athlete_id": "253498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsx/pedro_cardoso"
+            },
+            {
+              "place": 7,
+              "athlete": "Pedro Cardoso",
+              "athlete_id": "253498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsx/pedro_cardoso"
+            },
+            {
+              "place": 8,
+              "athlete": "Pedro Calhau",
+              "athlete_id": "294841",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsz/pedro_calhau"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rafael Neves",
+              "athlete_id": "268939",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/pttd/rafael_neves"
+            },
+            {
+              "place": 2,
+              "athlete": "Ricardo Pereira",
+              "athlete_id": "262422",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptt7/ricardo_pereira"
+            },
+            {
+              "place": 3,
+              "athlete": "Carlos Duarte",
+              "athlete_id": "216820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptrp/carlos_duarte"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Guilherme Brandao",
+              "athlete_id": "294833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsc/guilherme_brandao"
+            },
+            {
+              "place": 2,
+              "athlete": "Pedro Pereira",
+              "athlete_id": "253502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptsv/pedro_pereira"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sara Matos",
+              "athlete_id": "280483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptw3/sara_matos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Maria D Abreu",
+              "athlete_id": "294861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvm/maria_d_abreu"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Catarina Soares",
+              "athlete_id": "294863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvo/catarina_soares"
+            },
+            {
+              "place": 2,
+              "athlete": "Raquel Ribeiro Neto",
+              "athlete_id": "294864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvp/raquel_ribeiro_neto"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mariana Rocha",
+              "athlete_id": "294862",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvn/mariana_rocha"
+            },
+            {
+              "place": 2,
+              "athlete": "Catarina Soares",
+              "athlete_id": "294863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvo/catarina_soares"
+            },
+            {
+              "place": 3,
+              "athlete": "Ana Rita Correia",
+              "athlete_id": "294865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvq/ana_rita_correia"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tania Rosado",
+              "athlete_id": "294866",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvy/tania_rosado"
+            },
+            {
+              "place": 2,
+              "athlete": "Sonia Goncalves",
+              "athlete_id": "268943",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvz/sonia_goncalves"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Raquel Ribeiro Neto",
+              "athlete_id": "294864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvp/raquel_ribeiro_neto"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria D Abreu",
+              "athlete_id": "294861",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvm/maria_d_abreu"
+            },
+            {
+              "place": 2,
+              "athlete": "Mariana Rocha",
+              "athlete_id": "294862",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvn/mariana_rocha"
+            },
+            {
+              "place": 3,
+              "athlete": "Catarina Soares",
+              "athlete_id": "294863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvo/catarina_soares"
+            },
+            {
+              "place": 4,
+              "athlete": "Raquel Ribeiro Neto",
+              "athlete_id": "294864",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvp/raquel_ribeiro_neto"
+            },
+            {
+              "place": 5,
+              "athlete": "Ana Rita Correia",
+              "athlete_id": "294865",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvq/ana_rita_correia"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Liliana Gomes",
+              "athlete_id": "253513",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvw/liliana_gomes"
+            },
+            {
+              "place": 2,
+              "athlete": "Paula Dourado",
+              "athlete_id": "199586",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvx/paula_dourado"
+            },
+            {
+              "place": 3,
+              "athlete": "Tania Rosado",
+              "athlete_id": "294866",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvy/tania_rosado"
+            },
+            {
+              "place": 4,
+              "athlete": "Sonia Goncalves",
+              "athlete_id": "268943",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptvz/sonia_goncalves"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cristiana Rocha",
+              "athlete_id": "274894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptp4/cristiana_rocha"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anaine Armaroli",
+              "athlete_id": "280462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptp6/anaine_armaroli"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cristiana Rocha",
+              "athlete_id": "274894",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptp4/cristiana_rocha"
+            },
+            {
+              "place": 2,
+              "athlete": "Yasmim Nunes",
+              "athlete_id": "294811",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptp5/yasmim_nunes"
+            },
+            {
+              "place": 3,
+              "athlete": "Anaine Armaroli",
+              "athlete_id": "280462",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_powerexpo_classic/ptp6/anaine_armaroli"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

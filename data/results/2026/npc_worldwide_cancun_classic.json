@@ -1,0 +1,791 @@
+{
+  "id": "2026/npc_worldwide_cancun_classic",
+  "name": "NPC Worldwide Cancun Classic",
+  "date": "2026-09-12",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jair Estrada",
+              "athlete_id": "292584",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku0/jair_estrada"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jair Estrada",
+              "athlete_id": "292584",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku0/jair_estrada"
+            },
+            {
+              "place": 2,
+              "athlete": "Jorge Frias",
+              "athlete_id": "292599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkv6/jorge_frias"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jorge Frias",
+              "athlete_id": "292599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkv6/jorge_frias"
+            },
+            {
+              "place": 2,
+              "athlete": "Carlos Alberto Ortiz Rojas",
+              "athlete_id": "292600",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkv8/carlos_alberto_ortiz_rojas"
+            },
+            {
+              "place": 3,
+              "athlete": "Arturo Campos",
+              "athlete_id": "264025",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkv9/arturo_campos"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Diego Vanegas",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erick Medina Martinez",
+              "athlete_id": "264014",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktz/erick_medina_martinez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vale Canto",
+              "athlete_id": "292585",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku3/vale_canto"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vale Canto",
+              "athlete_id": "292585",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku3/vale_canto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ana Pastor Mendoza Cortez",
+              "athlete_id": "292594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuo/ana_pastor_mendoza_cortez"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Silvia Mariana Chan Beltran",
+              "athlete_id": "292590",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuk/silvia_mariana_chan_beltran"
+            },
+            {
+              "place": 2,
+              "athlete": "Sandra Quijano Can",
+              "athlete_id": "292596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuv/sandra_quijano_can"
+            },
+            {
+              "place": 3,
+              "athlete": "Simone Ferreira",
+              "athlete_id": "291394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuw/simone_ferreira"
+            },
+            {
+              "place": 4,
+              "athlete": "Stefany Carolina Davila Pernia",
+              "athlete_id": "281008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkux/stefany_carolina_davila_pernia"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Silvia Mariana Chan Beltran",
+              "athlete_id": "292590",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuk/silvia_mariana_chan_beltran"
+            },
+            {
+              "place": 2,
+              "athlete": "Viviana Hernandez",
+              "athlete_id": "292591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkul/viviana_hernandez"
+            },
+            {
+              "place": 3,
+              "athlete": "Itzamary Guadalupe Cruz Medina",
+              "athlete_id": "292592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkum/itzamary_guadalupe_cruz_medina"
+            },
+            {
+              "place": 4,
+              "athlete": "Fati De La Curz Morales",
+              "athlete_id": "292593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkun/fati_de_la_curz_morales"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Silvia Mariana Chan Beltran",
+              "athlete_id": "292590",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuk/silvia_mariana_chan_beltran"
+            },
+            {
+              "place": 2,
+              "athlete": "Erika Vargas Rivera",
+              "athlete_id": "292597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuz/erika_vargas_rivera"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria De Jesus Sanchez Juarez",
+              "athlete_id": "292595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuq/maria_de_jesus_sanchez_juarez"
+            },
+            {
+              "place": 2,
+              "athlete": "Sandra Quijano Can",
+              "athlete_id": "292596",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuv/sandra_quijano_can"
+            },
+            {
+              "place": 3,
+              "athlete": "Alejandra Bibiana Rocha Leon",
+              "athlete_id": "292598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkv4/alejandra_bibiana_rocha_leon"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ana Pastor Mendoza Cortez",
+              "athlete_id": "292594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuo/ana_pastor_mendoza_cortez"
+            },
+            {
+              "place": 2,
+              "athlete": "Silvia Mariana Chan Beltran",
+              "athlete_id": "292590",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuk/silvia_mariana_chan_beltran"
+            },
+            {
+              "place": 3,
+              "athlete": "Maria De Jesus Sanchez Juarez",
+              "athlete_id": "292595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuq/maria_de_jesus_sanchez_juarez"
+            },
+            {
+              "place": 4,
+              "athlete": "Viviana Hernandez",
+              "athlete_id": "292591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkul/viviana_hernandez"
+            },
+            {
+              "place": 5,
+              "athlete": "Itzamary Guadalupe Cruz Medina",
+              "athlete_id": "292592",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkum/itzamary_guadalupe_cruz_medina"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Simone Ferreira",
+              "athlete_id": "291394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuw/simone_ferreira"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stefany Carolina Davila Pernia",
+              "athlete_id": "281008",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkux/stefany_carolina_davila_pernia"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Viviana Hernandez",
+              "athlete_id": "292591",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkul/viviana_hernandez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ricardo Rene Valdiviezo Zetina",
+              "athlete_id": "292572",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktd/ricardo_rene_valdiviezo_zetina"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martin Siu",
+              "athlete_id": "292578",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktj/martin_siu"
+            },
+            {
+              "place": 2,
+              "athlete": "Jonathan Bulmaro",
+              "athlete_id": "292579",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktl/jonathan_bulmaro"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricardo Rene Valdiviezo Zetina",
+              "athlete_id": "292572",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktd/ricardo_rene_valdiviezo_zetina"
+            },
+            {
+              "place": 2,
+              "athlete": "Jonathan Bulmaro",
+              "athlete_id": "292579",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktl/jonathan_bulmaro"
+            },
+            {
+              "place": 3,
+              "athlete": "Missael Facio",
+              "athlete_id": "290078",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktm/missael_facio"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricardo Rene Valdiviezo Zetina",
+              "athlete_id": "292572",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktd/ricardo_rene_valdiviezo_zetina"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ricardo Rene Valdiviezo Zetina",
+              "athlete_id": "292572",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktd/ricardo_rene_valdiviezo_zetina"
+            },
+            {
+              "place": 2,
+              "athlete": "Rommel Ramos Hernandez",
+              "athlete_id": "292573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkte/rommel_ramos_hernandez"
+            },
+            {
+              "place": 3,
+              "athlete": "Nelson Salvador",
+              "athlete_id": "292574",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktf/nelson_salvador"
+            },
+            {
+              "place": 4,
+              "athlete": "Salvador Centeno",
+              "athlete_id": "292575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktg/salvador_centeno"
+            },
+            {
+              "place": 5,
+              "athlete": "Raul Cerecedo",
+              "athlete_id": "292576",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkth/raul_cerecedo"
+            },
+            {
+              "place": 6,
+              "athlete": "Stefan Whitwell",
+              "athlete_id": "292577",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkti/stefan_whitwell"
+            },
+            {
+              "place": 7,
+              "athlete": "Martin Siu",
+              "athlete_id": "292578",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktj/martin_siu"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jonathan Bulmaro",
+              "athlete_id": "292579",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktl/jonathan_bulmaro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ivo Tonanez",
+              "athlete_id": "212089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku1/ivo_tonanez"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Oscar Martin Hurtado",
+              "athlete_id": "292582",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktt/oscar_martin_hurtado"
+            },
+            {
+              "place": 2,
+              "athlete": "Eduardo Servin",
+              "athlete_id": "292583",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktv/eduardo_servin"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Oscar Martin Hurtado",
+              "athlete_id": "292582",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktt/oscar_martin_hurtado"
+            },
+            {
+              "place": 2,
+              "athlete": "Martin Siu",
+              "athlete_id": "292578",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktj/martin_siu"
+            },
+            {
+              "place": 3,
+              "athlete": "Eduardo Servin",
+              "athlete_id": "292583",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktv/eduardo_servin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Masserey",
+              "athlete_id": "292580",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktr/matt_masserey"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Oscar Martin Hurtado",
+              "athlete_id": "292582",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktt/oscar_martin_hurtado"
+            },
+            {
+              "place": 2,
+              "athlete": "Erick Medina Martinez",
+              "athlete_id": "264014",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktz/erick_medina_martinez"
+            },
+            {
+              "place": 3,
+              "athlete": "Jair Estrada",
+              "athlete_id": "292584",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku0/jair_estrada"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Masserey",
+              "athlete_id": "292580",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktr/matt_masserey"
+            },
+            {
+              "place": 2,
+              "athlete": "Malpica Marquez Santiago",
+              "athlete_id": "292581",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkts/malpica_marquez_santiago"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ivo Tonanez",
+              "athlete_id": "212089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku1/ivo_tonanez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mayra Arias Naranjo",
+              "athlete_id": "264023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkub/mayra_arias_naranjo"
+            },
+            {
+              "place": 2,
+              "athlete": "Cinthia Castillo",
+              "athlete_id": "292589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkug/cinthia_castillo"
+            },
+            {
+              "place": 3,
+              "athlete": "Meg Mcgary",
+              "athlete_id": "292588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku7/meg_mcgary"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monserrat Camarena",
+              "athlete_id": "292586",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku5/monserrat_camarena"
+            },
+            {
+              "place": 2,
+              "athlete": "Marisol Avila Gonzalez",
+              "athlete_id": "292587",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku6/marisol_avila_gonzalez"
+            },
+            {
+              "place": 3,
+              "athlete": "Meg Mcgary",
+              "athlete_id": "292588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku7/meg_mcgary"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monserrat Camarena",
+              "athlete_id": "292586",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku5/monserrat_camarena"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cinthia Castillo",
+              "athlete_id": "292589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkug/cinthia_castillo"
+            },
+            {
+              "place": 2,
+              "athlete": "Meg Mcgary",
+              "athlete_id": "292588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku7/meg_mcgary"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vanesa Yaresvi Maza Campos",
+              "athlete_id": "244125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku8/vanesa_yaresvi_maza_campos"
+            },
+            {
+              "place": 2,
+              "athlete": "Monserrat Camarena",
+              "athlete_id": "292586",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku5/monserrat_camarena"
+            },
+            {
+              "place": 3,
+              "athlete": "Marisol Avila Gonzalez",
+              "athlete_id": "292587",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku6/marisol_avila_gonzalez"
+            },
+            {
+              "place": 4,
+              "athlete": "Mayra Arias Naranjo",
+              "athlete_id": "264023",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkub/mayra_arias_naranjo"
+            },
+            {
+              "place": 5,
+              "athlete": "Chantell Moguel Riveroll",
+              "athlete_id": "239111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkuc/chantell_moguel_riveroll"
+            },
+            {
+              "place": 6,
+              "athlete": "Meg Mcgary",
+              "athlete_id": "292588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pku7/meg_mcgary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Azul Amelie Avila Acosta",
+              "athlete_id": "292569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkt5/azul_amelie_avila_acosta"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Azul Amelie Avila Acosta",
+              "athlete_id": "292569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkt5/azul_amelie_avila_acosta"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Azul Amelie Avila Acosta",
+              "athlete_id": "292569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkt5/azul_amelie_avila_acosta"
+            },
+            {
+              "place": 2,
+              "athlete": "Maria Hurtado",
+              "athlete_id": "292570",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkt6/maria_hurtado"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Fernanda Perez Carreon",
+              "athlete_id": "279948",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktb/maria_fernanda_perez_carreon"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniela Arcila",
+              "athlete_id": "292571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pktc/daniela_arcila"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Azul Amelie Avila Acosta",
+              "athlete_id": "292569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkt5/azul_amelie_avila_acosta"
+            },
+            {
+              "place": 2,
+              "athlete": "Maria Hurtado",
+              "athlete_id": "292570",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkt6/maria_hurtado"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Azul Amelie Avila Acosta",
+              "athlete_id": "292569",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_cancun_classic/pkt5/azul_amelie_avila_acosta"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

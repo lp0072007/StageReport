@@ -1,0 +1,945 @@
+{
+  "id": "2026/npc_worldwide_veronica_gallego_classic",
+  "name": "NPC Worldwide Veronica Gallego Classic",
+  "date": "2026-07-12",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Elisson Medeiros",
+              "athlete_id": "287492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkr/elisson_medeiros"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elisson Medeiros",
+              "athlete_id": "287492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkr/elisson_medeiros"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pedro Redin Azcona",
+              "athlete_id": "231346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otlx/pedro_redin_azcona"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Saborido Arca",
+              "athlete_id": "287503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otlt/david_saborido_arca"
+            },
+            {
+              "place": 2,
+              "athlete": "Rafa De Pedro Redondo",
+              "athlete_id": "206298",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otlu/rafa_de_pedro_redondo"
+            },
+            {
+              "place": 3,
+              "athlete": "Jose Manuel Parrado San Roman",
+              "athlete_id": "287497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otl9/jose_manuel_parrado_san_roman"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-heavyweight",
+          "name": "masters 40+ heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pedro Redin Azcona",
+              "athlete_id": "231346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otlx/pedro_redin_azcona"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jose Tiamo",
+              "athlete_id": "287502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otlm/jose_tiamo"
+            },
+            {
+              "place": 2,
+              "athlete": "Sergio Bueno Maeso",
+              "athlete_id": "283750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otlg/sergio_bueno_maeso"
+            },
+            {
+              "place": 3,
+              "athlete": "Jose Manuel Pinilla Vela",
+              "athlete_id": "206293",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otlo/jose_manuel_pinilla_vela"
+            },
+            {
+              "place": 4,
+              "athlete": "Cristofer Pines",
+              "athlete_id": "287493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otks/cristofer_pines"
+            },
+            {
+              "place": 5,
+              "athlete": "Krystian Pietrus",
+              "athlete_id": "240624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otl3/krystian_pietrus"
+            },
+            {
+              "place": 6,
+              "athlete": "Gabriel Katzmann",
+              "athlete_id": "286328",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otku/gabriel_katzmann"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elisson Medeiros",
+              "athlete_id": "287492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkr/elisson_medeiros"
+            },
+            {
+              "place": 2,
+              "athlete": "Krystian Pietrus",
+              "athlete_id": "240624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otl3/krystian_pietrus"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elisson Medeiros",
+              "athlete_id": "287492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkr/elisson_medeiros"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Barea Fuster",
+              "athlete_id": "287501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otli/daniel_barea_fuster"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gabriel Katzmann",
+              "athlete_id": "286328",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otku/gabriel_katzmann"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Barea Fuster",
+              "athlete_id": "287501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otli/daniel_barea_fuster"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sonia Laviana",
+              "athlete_id": "176983",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otm1/sonia_laviana"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monica Carrera Alcoholado",
+              "athlete_id": "287504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otlz/monica_carrera_alcoholado"
+            },
+            {
+              "place": 2,
+              "athlete": "Sonia Laviana",
+              "athlete_id": "176983",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otm1/sonia_laviana"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jeannette Alvarez Cortina",
+              "athlete_id": "286372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmk/jeannette_alvarez_cortina"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olena Dyvashchenko",
+              "athlete_id": "287510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otme/olena_dyvashchenko"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veronika Balzerova",
+              "athlete_id": "287509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmb/veronika_balzerova"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-a",
+          "name": "masters 35+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sandra Rico",
+              "athlete_id": "272136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmh/sandra_rico"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veronika Balzerova",
+              "athlete_id": "287509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmb/veronika_balzerova"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veronika Balzerova",
+              "athlete_id": "287509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmb/veronika_balzerova"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeannette Alvarez Cortina",
+              "athlete_id": "286372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmk/jeannette_alvarez_cortina"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leire Teomiro Quesada",
+              "athlete_id": "231295",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmi/leire_teomiro_quesada"
+            },
+            {
+              "place": 2,
+              "athlete": "Sandra Rico",
+              "athlete_id": "272136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmh/sandra_rico"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lucia Lorenzo",
+              "athlete_id": "287511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otml/lucia_lorenzo"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olena Dyvashchenko",
+              "athlete_id": "287510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otme/olena_dyvashchenko"
+            },
+            {
+              "place": 2,
+              "athlete": "Veronika Balzerova",
+              "athlete_id": "287509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmb/veronika_balzerova"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Alfredo Ballart",
+              "athlete_id": "287488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkb/alfredo_ballart"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alfredo Ballart",
+              "athlete_id": "287488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkb/alfredo_ballart"
+            },
+            {
+              "place": 2,
+              "athlete": "Ruben Gutierrez Aviles",
+              "athlete_id": "287490",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkf/ruben_gutierrez_aviles"
+            },
+            {
+              "place": 3,
+              "athlete": "Imaad Alden Alduks",
+              "athlete_id": "241805",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkd/imaad_alden_alduks"
+            },
+            {
+              "place": 4,
+              "athlete": "Jakub Vondruska",
+              "athlete_id": "274950",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkh/jakub_vondruska"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alfredo Ballart",
+              "athlete_id": "287488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkb/alfredo_ballart"
+            },
+            {
+              "place": 2,
+              "athlete": "Eduardo Martin Gonzalez",
+              "athlete_id": "287489",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkc/eduardo_martin_gonzalez"
+            },
+            {
+              "place": 3,
+              "athlete": "Imaad Alden Alduks",
+              "athlete_id": "241805",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkd/imaad_alden_alduks"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jakub Vondruska",
+              "athlete_id": "274950",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkh/jakub_vondruska"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hugo Collado",
+              "athlete_id": "287491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkq/hugo_collado"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alfredo Ballart",
+              "athlete_id": "287488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkb/alfredo_ballart"
+            },
+            {
+              "place": 2,
+              "athlete": "Cristobal Meseguer Mondejar",
+              "athlete_id": "202469",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkj/cristobal_meseguer_mondejar"
+            },
+            {
+              "place": 3,
+              "athlete": "Eduardo Martin Gonzalez",
+              "athlete_id": "287489",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkc/eduardo_martin_gonzalez"
+            },
+            {
+              "place": 4,
+              "athlete": "Imaad Alden Alduks",
+              "athlete_id": "241805",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkd/imaad_alden_alduks"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Said Zaizoun",
+              "athlete_id": "267618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkn/said_zaizoun"
+            },
+            {
+              "place": 2,
+              "athlete": "Gurpreet Singh",
+              "athlete_id": "138534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otko/gurpreet_singh"
+            },
+            {
+              "place": 3,
+              "athlete": "Jakub Vondruska",
+              "athlete_id": "274950",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkh/jakub_vondruska"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Adrian Fragoso",
+              "athlete_id": "287495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkw/adrian_fragoso"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elisson Medeiros",
+              "athlete_id": "287492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkr/elisson_medeiros"
+            },
+            {
+              "place": 2,
+              "athlete": "Krystian Pietrus",
+              "athlete_id": "240624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otl3/krystian_pietrus"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elisson Medeiros",
+              "athlete_id": "287492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkr/elisson_medeiros"
+            },
+            {
+              "place": 2,
+              "athlete": "Cristofer Pines",
+              "athlete_id": "287493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otks/cristofer_pines"
+            },
+            {
+              "place": 3,
+              "athlete": "Vicente Bermejo Rocha",
+              "athlete_id": "287494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkt/vicente_bermejo_rocha"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christian Parra Tarrago",
+              "athlete_id": "287499",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otld/christian_parra_tarrago"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Ulloa",
+              "athlete_id": "287500",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otle/daniel_ulloa"
+            },
+            {
+              "place": 2,
+              "athlete": "Alejandro Sanchez Torres",
+              "athlete_id": "190720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otlf/alejandro_sanchez_torres"
+            },
+            {
+              "place": 3,
+              "athlete": "Sergio Bueno Maeso",
+              "athlete_id": "283750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otlg/sergio_bueno_maeso"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Asier Moreno",
+              "athlete_id": "254979",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otl4/asier_moreno"
+            },
+            {
+              "place": 2,
+              "athlete": "Pablo Sarrio Navalon",
+              "athlete_id": "287496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otl5/pablo_sarrio_navalon"
+            },
+            {
+              "place": 3,
+              "athlete": "Cristofer Pines",
+              "athlete_id": "287493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otks/cristofer_pines"
+            },
+            {
+              "place": 4,
+              "athlete": "Krystian Pietrus",
+              "athlete_id": "240624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otl3/krystian_pietrus"
+            },
+            {
+              "place": 5,
+              "athlete": "Gabriel Katzmann",
+              "athlete_id": "286328",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otku/gabriel_katzmann"
+            },
+            {
+              "place": 6,
+              "athlete": "Jose Manuel Parrado San Roman",
+              "athlete_id": "287497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otl9/jose_manuel_parrado_san_roman"
+            },
+            {
+              "place": 7,
+              "athlete": "Dario Ramirez Robles",
+              "athlete_id": "200791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otla/dario_ramirez_robles"
+            },
+            {
+              "place": 8,
+              "athlete": "Ruben Cano Saavedra",
+              "athlete_id": "272084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otlb/ruben_cano_saavedra"
+            },
+            {
+              "place": 9,
+              "athlete": "Adriano Mazzoni",
+              "athlete_id": "287498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otlc/adriano_mazzoni"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adrian Fragoso",
+              "athlete_id": "287495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkw/adrian_fragoso"
+            },
+            {
+              "place": 2,
+              "athlete": "Luis Garcia Coll",
+              "athlete_id": "267612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkx/luis_garcia_coll"
+            },
+            {
+              "place": 3,
+              "athlete": "Elisson Medeiros",
+              "athlete_id": "287492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkr/elisson_medeiros"
+            },
+            {
+              "place": 4,
+              "athlete": "Damian Soria Jover",
+              "athlete_id": "200179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkz/damian_soria_jover"
+            },
+            {
+              "place": 5,
+              "athlete": "Ele Bas",
+              "athlete_id": "244955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otl0/ele_bas"
+            },
+            {
+              "place": 6,
+              "athlete": "Vicente Bermejo Rocha",
+              "athlete_id": "287494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkt/vicente_bermejo_rocha"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gabriel Katzmann",
+              "athlete_id": "286328",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otku/gabriel_katzmann"
+            },
+            {
+              "place": 2,
+              "athlete": "Vicente Bermejo Rocha",
+              "athlete_id": "287494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otkt/vicente_bermejo_rocha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fitness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pilar Mendoza",
+              "athlete_id": "242583",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otm3/pilar_mendoza"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monica Carrera Alcoholado",
+              "athlete_id": "287504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otlz/monica_carrera_alcoholado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Pamela Carrizo",
+              "athlete_id": "287506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otm6/pamela_carrizo"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Steffany Ospina Castillo",
+              "athlete_id": "287505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otm4/steffany_ospina_castillo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Deisi Andrea Posada",
+              "athlete_id": "287508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otm9/deisi_andrea_posada"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pamela Carrizo",
+              "athlete_id": "287506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otm6/pamela_carrizo"
+            },
+            {
+              "place": 2,
+              "athlete": "Carla Irasuzte Leal",
+              "athlete_id": "228981",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otm7/carla_irasuzte_leal"
+            },
+            {
+              "place": 3,
+              "athlete": "Stefany Urrego",
+              "athlete_id": "287507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otm8/stefany_urrego"
+            },
+            {
+              "place": 4,
+              "athlete": "Deisi Andrea Posada",
+              "athlete_id": "287508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otm9/deisi_andrea_posada"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Steffany Ospina Castillo",
+              "athlete_id": "287505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otm4/steffany_ospina_castillo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Roser Adrover Mas",
+              "athlete_id": "265504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmr/roser_adrover_mas"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Roser Adrover Mas",
+              "athlete_id": "265504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmr/roser_adrover_mas"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veeronika Romantsova",
+              "athlete_id": "287512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmm/veeronika_romantsova"
+            },
+            {
+              "place": 2,
+              "athlete": "Ani Georgieva Kuceva",
+              "athlete_id": "201395",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmn/ani_georgieva_kuceva"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ani Georgieva Kuceva",
+              "athlete_id": "201395",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmn/ani_georgieva_kuceva"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ani Georgieva Kuceva",
+              "athlete_id": "201395",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmn/ani_georgieva_kuceva"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Roser Adrover Mas",
+              "athlete_id": "265504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmr/roser_adrover_mas"
+            },
+            {
+              "place": 2,
+              "athlete": "Veeronika Romantsova",
+              "athlete_id": "287512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmm/veeronika_romantsova"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ani Georgieva Kuceva",
+              "athlete_id": "201395",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_veronica_gallego_classic/otmn/ani_georgieva_kuceva"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

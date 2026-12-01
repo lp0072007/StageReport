@@ -1,0 +1,564 @@
+{
+  "id": "2026/npc_worldwide_spring_showdown",
+  "name": "NPC Worldwide Spring Showdown",
+  "date": "2026-04-04",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Dan Mikael Helgestad",
+              "athlete_id": "227375",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpm/dan_mikael_helgestad"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dan Mikael Helgestad",
+              "athlete_id": "227375",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpm/dan_mikael_helgestad"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pol Marin Garcia",
+              "athlete_id": "278625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpg/pol_marin_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Iker Ramos",
+              "athlete_id": "199492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpc/iker_ramos"
+            },
+            {
+              "place": 2,
+              "athlete": "Aitor Quintana Lopez",
+              "athlete_id": "260358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpe/aitor_quintana_lopez"
+            },
+            {
+              "place": 3,
+              "athlete": "Jonatan Heredia Fuented",
+              "athlete_id": "278624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpf/jonatan_heredia_fuented"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hristiyan Savov",
+              "athlete_id": "163993",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpk/hristiyan_savov"
+            },
+            {
+              "place": 2,
+              "athlete": "Takayoshi Sakai",
+              "athlete_id": "278626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpj/takayoshi_sakai"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Iker Ramos",
+              "athlete_id": "199492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpc/iker_ramos"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pol Marin Garcia",
+              "athlete_id": "278625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpg/pol_marin_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "master's-40",
+          "name": "master's 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aitor Quintana Lopez",
+              "athlete_id": "260358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpe/aitor_quintana_lopez"
+            },
+            {
+              "place": 2,
+              "athlete": "Takayoshi Sakai",
+              "athlete_id": "278626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpj/takayoshi_sakai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Milena Limonghi Levy",
+              "athlete_id": "278639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqs/milena_limonghi_levy"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Saray Pena Fernandez",
+              "athlete_id": "253309",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqt/saray_pena_fernandez"
+            },
+            {
+              "place": 2,
+              "athlete": "Milena Limonghi Levy",
+              "athlete_id": "278639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqs/milena_limonghi_levy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Andoni Pizarro Gomez",
+              "athlete_id": "243610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqk/andoni_pizarro_gomez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alvaro De La Torre",
+              "athlete_id": "278635",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqd/alvaro_de_la_torre"
+            },
+            {
+              "place": 2,
+              "athlete": "Jonathan Vazquez Ortiz",
+              "athlete_id": "260349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqe/jonathan_vazquez_ortiz"
+            },
+            {
+              "place": 3,
+              "athlete": "David Motos",
+              "athlete_id": "278632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrq5/david_motos"
+            },
+            {
+              "place": 4,
+              "athlete": "Manuel Vargas",
+              "athlete_id": "278633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrq8/manuel_vargas"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alejandro Aroz Calvo",
+              "athlete_id": "278634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrq9/alejandro_aroz_calvo"
+            },
+            {
+              "place": 2,
+              "athlete": "Manuel Vargas",
+              "athlete_id": "278633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrq8/manuel_vargas"
+            },
+            {
+              "place": 3,
+              "athlete": "Mohammed Benzakour",
+              "athlete_id": "278630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpu/mohammed_benzakour"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jonathan Vazquez Ortiz",
+              "athlete_id": "260349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqe/jonathan_vazquez_ortiz"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alvaro De La Torre",
+              "athlete_id": "278635",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqd/alvaro_de_la_torre"
+            },
+            {
+              "place": 2,
+              "athlete": "Victor Torres Aguilera",
+              "athlete_id": "253297",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqi/victor_torres_aguilera"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andoni Pizarro Gomez",
+              "athlete_id": "243610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqk/andoni_pizarro_gomez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alejandro Aroz Calvo",
+              "athlete_id": "278634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrq9/alejandro_aroz_calvo"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Albert Lopez Catalan",
+              "athlete_id": "239590",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrq4/albert_lopez_catalan"
+            },
+            {
+              "place": 2,
+              "athlete": "David Motos",
+              "athlete_id": "278632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrq5/david_motos"
+            },
+            {
+              "place": 3,
+              "athlete": "Gonzalo Planas",
+              "athlete_id": "264814",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrq6/gonzalo_planas"
+            },
+            {
+              "place": 4,
+              "athlete": "Ismael Infante Amar",
+              "athlete_id": "260339",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpr/ismael_infante_amar"
+            },
+            {
+              "place": 5,
+              "athlete": "Manuel Vargas",
+              "athlete_id": "278633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrq8/manuel_vargas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Dan Mikael Helgestad",
+              "athlete_id": "227375",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpm/dan_mikael_helgestad"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Javier Aljama Alvarez",
+              "athlete_id": "278627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpq/javier_aljama_alvarez"
+            },
+            {
+              "place": 2,
+              "athlete": "Ismael Infante Amar",
+              "athlete_id": "260339",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpr/ismael_infante_amar"
+            },
+            {
+              "place": 3,
+              "athlete": "Marti Abella",
+              "athlete_id": "278631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpx/marti_abella"
+            },
+            {
+              "place": 4,
+              "athlete": "Joan Lopez",
+              "athlete_id": "278629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpt/joan_lopez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gerard Recio Homs",
+              "athlete_id": "278628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrps/gerard_recio_homs"
+            },
+            {
+              "place": 2,
+              "athlete": "Joan Lopez",
+              "athlete_id": "278629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpt/joan_lopez"
+            },
+            {
+              "place": 3,
+              "athlete": "Mohammed Benzakour",
+              "athlete_id": "278630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpu/mohammed_benzakour"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Guillermo Bermudo Alcalde",
+              "athlete_id": "201383",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrq3/guillermo_bermudo_alcalde"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hristiyan Savov",
+              "athlete_id": "163993",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpk/hristiyan_savov"
+            },
+            {
+              "place": 2,
+              "athlete": "Takayoshi Sakai",
+              "athlete_id": "278626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpj/takayoshi_sakai"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mateus Nunes",
+              "athlete_id": "191666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpz/mateus_nunes"
+            },
+            {
+              "place": 2,
+              "athlete": "Gerard Recio Homs",
+              "athlete_id": "278628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrps/gerard_recio_homs"
+            },
+            {
+              "place": 3,
+              "athlete": "Marti Abella",
+              "athlete_id": "278631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpx/marti_abella"
+            },
+            {
+              "place": 4,
+              "athlete": "Joan Lopez",
+              "athlete_id": "278629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpt/joan_lopez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dan Mikael Helgestad",
+              "athlete_id": "227375",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpm/dan_mikael_helgestad"
+            },
+            {
+              "place": 2,
+              "athlete": "Javier Aljama Alvarez",
+              "athlete_id": "278627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpq/javier_aljama_alvarez"
+            },
+            {
+              "place": 3,
+              "athlete": "Ismael Infante Amar",
+              "athlete_id": "260339",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrpr/ismael_infante_amar"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ana Isabel Romeo Montanes",
+              "athlete_id": "257366",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrql/ana_isabel_romeo_montanes"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olatz Zurinaga Landa",
+              "athlete_id": "260363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqm/olatz_zurinaga_landa"
+            },
+            {
+              "place": 2,
+              "athlete": "Ana Isabel Romeo Montanes",
+              "athlete_id": "257366",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrql/ana_isabel_romeo_montanes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Prado Gregores",
+              "athlete_id": "278636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqo/maria_prado_gregores"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cristinne Yasmin Monzon Reyes",
+              "athlete_id": "278637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqp/cristinne_yasmin_monzon_reyes"
+            },
+            {
+              "place": 2,
+              "athlete": "Maria Prado Gregores",
+              "athlete_id": "278636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqo/maria_prado_gregores"
+            },
+            {
+              "place": 3,
+              "athlete": "Camelia Omega Arino Sanz",
+              "athlete_id": "278638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_spring_showdown/nrqr/camelia_omega_arino_sanz"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

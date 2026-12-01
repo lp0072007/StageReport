@@ -1,0 +1,1114 @@
+{
+  "id": "2026/npc_east_coast_cup",
+  "name": "NPC East Coast Cup",
+  "date": "2026-10-03",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Bruce Taylor",
+              "athlete_id": "19117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbe/bruce_taylor"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sean Baia",
+              "athlete_id": "295210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbo/sean_baia"
+            },
+            {
+              "place": 2,
+              "athlete": "Dave Canney",
+              "athlete_id": "295209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbm/dave_canney"
+            },
+            {
+              "place": 3,
+              "athlete": "Anthony Smith",
+              "athlete_id": "62328",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvb9/anthony_smith"
+            },
+            {
+              "place": 4,
+              "athlete": "Kyle Watson",
+              "athlete_id": "23871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbl/kyle_watson"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bruce Taylor",
+              "athlete_id": "19117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbe/bruce_taylor"
+            },
+            {
+              "place": 2,
+              "athlete": "Wilson Urgilez",
+              "athlete_id": "295206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbc/wilson_urgilez"
+            },
+            {
+              "place": 3,
+              "athlete": "Waldemar Milczarek",
+              "athlete_id": "295207",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbg/waldemar_milczarek"
+            },
+            {
+              "place": 4,
+              "athlete": "Phil Clark",
+              "athlete_id": "295205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvba/phil_clark"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wilson Urgilez",
+              "athlete_id": "295206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbc/wilson_urgilez"
+            },
+            {
+              "place": 2,
+              "athlete": "Phil Clark",
+              "athlete_id": "295205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvba/phil_clark"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Waldemar Milczarek",
+              "athlete_id": "295207",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbg/waldemar_milczarek"
+            },
+            {
+              "place": 2,
+              "athlete": "Kyle Watson",
+              "athlete_id": "23871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbl/kyle_watson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dave Canney",
+              "athlete_id": "295209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbm/dave_canney"
+            },
+            {
+              "place": 2,
+              "athlete": "Kyle Watson",
+              "athlete_id": "23871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbl/kyle_watson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Waldemar Milczarek",
+              "athlete_id": "295207",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbg/waldemar_milczarek"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Harney",
+              "athlete_id": "295208",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbj/michael_harney"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anthony Smith",
+              "athlete_id": "62328",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvb9/anthony_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Phil Clark",
+              "athlete_id": "295205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvba/phil_clark"
+            },
+            {
+              "place": 3,
+              "athlete": "Jeffrey Hodge",
+              "athlete_id": "243695",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbb/jeffrey_hodge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dana Marie Capizzi",
+              "athlete_id": "295223",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvds/dana_marie_capizzi"
+            },
+            {
+              "place": 2,
+              "athlete": "Rosemary Ford",
+              "athlete_id": "271041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdt/rosemary_ford"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dana Marie Capizzi",
+              "athlete_id": "295223",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvds/dana_marie_capizzi"
+            },
+            {
+              "place": 2,
+              "athlete": "Rosemary Ford",
+              "athlete_id": "271041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdt/rosemary_ford"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dana Marie Capizzi",
+              "athlete_id": "295223",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvds/dana_marie_capizzi"
+            },
+            {
+              "place": 2,
+              "athlete": "Rosemary Ford",
+              "athlete_id": "271041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdt/rosemary_ford"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lauren Saifi",
+              "athlete_id": "252165",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pved/lauren_saifi"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Raielle Soares",
+              "athlete_id": "295228",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve8/raielle_soares"
+            },
+            {
+              "place": 2,
+              "athlete": "Olivia Aupperlee",
+              "athlete_id": "252169",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvej/olivia_aupperlee"
+            },
+            {
+              "place": 3,
+              "athlete": "Mary Budnick",
+              "athlete_id": "246111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvee/mary_budnick"
+            },
+            {
+              "place": 4,
+              "athlete": "Adriana Fiori",
+              "athlete_id": "278209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvel/adriana_fiori"
+            },
+            {
+              "place": 5,
+              "athlete": "Allison Giknis",
+              "athlete_id": "295229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve9/allison_giknis"
+            },
+            {
+              "place": 6,
+              "athlete": "Meg Urgilez",
+              "athlete_id": "295232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pven/meg_urgilez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Raielle Soares",
+              "athlete_id": "295228",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve8/raielle_soares"
+            },
+            {
+              "place": 2,
+              "athlete": "Allison Giknis",
+              "athlete_id": "295229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve9/allison_giknis"
+            },
+            {
+              "place": 3,
+              "athlete": "Yuly Cardemas",
+              "athlete_id": "295230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvea/yuly_cardemas"
+            },
+            {
+              "place": 4,
+              "athlete": "Cheryl Tardif",
+              "athlete_id": "295227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve7/cheryl_tardif"
+            },
+            {
+              "place": 5,
+              "athlete": "Allison Hancock",
+              "athlete_id": "295231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvec/allison_hancock"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Allison Giknis",
+              "athlete_id": "295229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve9/allison_giknis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jenna Michaud",
+              "athlete_id": "243712",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pveo/jenna_michaud"
+            },
+            {
+              "place": 2,
+              "athlete": "Yuly Cardemas",
+              "athlete_id": "295230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvea/yuly_cardemas"
+            },
+            {
+              "place": 3,
+              "athlete": "Allison Hancock",
+              "athlete_id": "295231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvec/allison_hancock"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Susan Hill",
+              "athlete_id": "5208",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve6/susan_hill"
+            },
+            {
+              "place": 2,
+              "athlete": "Cheryl Tardif",
+              "athlete_id": "295227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve7/cheryl_tardif"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jenna Michaud",
+              "athlete_id": "243712",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pveo/jenna_michaud"
+            },
+            {
+              "place": 2,
+              "athlete": "Olivia Aupperlee",
+              "athlete_id": "252169",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvej/olivia_aupperlee"
+            },
+            {
+              "place": 3,
+              "athlete": "Adriana Fiori",
+              "athlete_id": "278209",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvel/adriana_fiori"
+            },
+            {
+              "place": 4,
+              "athlete": "Meg Urgilez",
+              "athlete_id": "295232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pven/meg_urgilez"
+            },
+            {
+              "place": 5,
+              "athlete": "Yuly Cardemas",
+              "athlete_id": "295230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvea/yuly_cardemas"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauren Saifi",
+              "athlete_id": "252165",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pved/lauren_saifi"
+            },
+            {
+              "place": 2,
+              "athlete": "Mary Budnick",
+              "athlete_id": "246111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvee/mary_budnick"
+            },
+            {
+              "place": 3,
+              "athlete": "Allison Giknis",
+              "athlete_id": "295229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve9/allison_giknis"
+            },
+            {
+              "place": 4,
+              "athlete": "Cheryl Tardif",
+              "athlete_id": "295227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve7/cheryl_tardif"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Elizeu Mota",
+              "athlete_id": "271035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcx/elizeu_mota"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Max Cerasoli",
+              "athlete_id": "295215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcf/max_cerasoli"
+            },
+            {
+              "place": 2,
+              "athlete": "Jesus Vasquez",
+              "athlete_id": "74110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcg/jesus_vasquez"
+            },
+            {
+              "place": 3,
+              "athlete": "Matthew Rinaldi",
+              "athlete_id": "102573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvch/matthew_rinaldi"
+            },
+            {
+              "place": 4,
+              "athlete": "Ryan Smith",
+              "athlete_id": "17024",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvc9/ryan_smith"
+            },
+            {
+              "place": 5,
+              "athlete": "Jim Millhouse",
+              "athlete_id": "295216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcj/jim_millhouse"
+            },
+            {
+              "place": 6,
+              "athlete": "Pedro Barretos",
+              "athlete_id": "295217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvck/pedro_barretos"
+            },
+            {
+              "place": 7,
+              "athlete": "Andrew Freed",
+              "athlete_id": "295214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvce/andrew_freed"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alberto Nieves",
+              "athlete_id": "295212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvc8/alberto_nieves"
+            },
+            {
+              "place": 2,
+              "athlete": "Ryan Smith",
+              "athlete_id": "17024",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvc9/ryan_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Jim Millhouse",
+              "athlete_id": "295216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcj/jim_millhouse"
+            },
+            {
+              "place": 4,
+              "athlete": "Swarnava Pramanik",
+              "athlete_id": "295213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcb/swarnava_pramanik"
+            },
+            {
+              "place": 5,
+              "athlete": "Pedro Barretos",
+              "athlete_id": "295217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvck/pedro_barretos"
+            },
+            {
+              "place": 6,
+              "athlete": "Ammar Badawi",
+              "athlete_id": "295218",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvct/ammar_badawi"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alberto Nieves",
+              "athlete_id": "295212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvc8/alberto_nieves"
+            },
+            {
+              "place": 2,
+              "athlete": "Ryan Smith",
+              "athlete_id": "17024",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvc9/ryan_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Greg Goerner",
+              "athlete_id": "165398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvca/greg_goerner"
+            },
+            {
+              "place": 4,
+              "athlete": "Swarnava Pramanik",
+              "athlete_id": "295213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcb/swarnava_pramanik"
+            },
+            {
+              "place": 5,
+              "athlete": "Cleiton Alves",
+              "athlete_id": "191061",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcc/cleiton_alves"
+            },
+            {
+              "place": 6,
+              "athlete": "Jacques Eliacin",
+              "athlete_id": "241879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcd/jacques_eliacin"
+            },
+            {
+              "place": 7,
+              "athlete": "Andrew Freed",
+              "athlete_id": "295214",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvce/andrew_freed"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jesus Vasquez",
+              "athlete_id": "74110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcg/jesus_vasquez"
+            },
+            {
+              "place": 2,
+              "athlete": "Luis Abreu",
+              "athlete_id": "171668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcv/luis_abreu"
+            },
+            {
+              "place": 3,
+              "athlete": "James Perini",
+              "athlete_id": "188906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcn/james_perini"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jim Millhouse",
+              "athlete_id": "295216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcj/jim_millhouse"
+            },
+            {
+              "place": 2,
+              "athlete": "James Perini",
+              "athlete_id": "188906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcn/james_perini"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizeu Mota",
+              "athlete_id": "271035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcx/elizeu_mota"
+            },
+            {
+              "place": 2,
+              "athlete": "Jesus Vasquez",
+              "athlete_id": "74110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcg/jesus_vasquez"
+            },
+            {
+              "place": 3,
+              "athlete": "Greg Goerner",
+              "athlete_id": "165398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvca/greg_goerner"
+            },
+            {
+              "place": 4,
+              "athlete": "Swarnava Pramanik",
+              "athlete_id": "295213",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcb/swarnava_pramanik"
+            },
+            {
+              "place": 5,
+              "athlete": "Luis Abreu",
+              "athlete_id": "171668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcv/luis_abreu"
+            },
+            {
+              "place": 6,
+              "athlete": "Cleiton Alves",
+              "athlete_id": "191061",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcc/cleiton_alves"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Max Cerasoli",
+              "athlete_id": "295215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcf/max_cerasoli"
+            },
+            {
+              "place": 2,
+              "athlete": "Matthew Rinaldi",
+              "athlete_id": "102573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvch/matthew_rinaldi"
+            },
+            {
+              "place": 3,
+              "athlete": "Ryan Smith",
+              "athlete_id": "17024",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvc9/ryan_smith"
+            },
+            {
+              "place": 4,
+              "athlete": "Kendel Kegley",
+              "athlete_id": "119544",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvd6/kendel_kegley"
+            },
+            {
+              "place": 5,
+              "athlete": "Ammar Badawi",
+              "athlete_id": "295218",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvct/ammar_badawi"
+            },
+            {
+              "place": 6,
+              "athlete": "Jacques Eliacin",
+              "athlete_id": "241879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvcd/jacques_eliacin"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pedro Barretos",
+              "athlete_id": "295217",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvck/pedro_barretos"
+            },
+            {
+              "place": 2,
+              "athlete": "Ammar Badawi",
+              "athlete_id": "295218",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvct/ammar_badawi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cj Davis",
+              "athlete_id": "280830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbz/cj_davis"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicholas Graziano",
+              "athlete_id": "177212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbu/nicholas_graziano"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Staak",
+              "athlete_id": "295211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvby/robert_staak"
+            },
+            {
+              "place": 2,
+              "athlete": "Connor Johnson",
+              "athlete_id": "74060",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvc0/connor_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chris Meadows",
+              "athlete_id": "26234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbx/chris_meadows"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Staak",
+              "athlete_id": "295211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvby/robert_staak"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elton Carvalho Goncalves",
+              "athlete_id": "271082",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbs/elton_carvalho_goncalves"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Harney",
+              "athlete_id": "295208",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbj/michael_harney"
+            },
+            {
+              "place": 3,
+              "athlete": "Nicholas Graziano",
+              "athlete_id": "177212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbu/nicholas_graziano"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mark Dinklocker",
+              "athlete_id": "243696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvc1/mark_dinklocker"
+            }
+          ]
+        },
+        {
+          "slug": "class",
+          "name": "class",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elton Carvalho Goncalves",
+              "athlete_id": "271082",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbs/elton_carvalho_goncalves"
+            },
+            {
+              "place": 2,
+              "athlete": "Sean Baia",
+              "athlete_id": "295210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbo/sean_baia"
+            },
+            {
+              "place": 3,
+              "athlete": "Chris Meadows",
+              "athlete_id": "26234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbx/chris_meadows"
+            },
+            {
+              "place": 4,
+              "athlete": "Robert Staak",
+              "athlete_id": "295211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvby/robert_staak"
+            },
+            {
+              "place": 5,
+              "athlete": "Cj Davis",
+              "athlete_id": "280830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvbz/cj_davis"
+            },
+            {
+              "place": 6,
+              "athlete": "Connor Johnson",
+              "athlete_id": "74060",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvc0/connor_johnson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Soule",
+              "athlete_id": "295219",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdb/madison_soule"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gisele Ferreira",
+              "athlete_id": "295224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdy/gisele_ferreira"
+            },
+            {
+              "place": 2,
+              "athlete": "Bianca Nunes Lopes",
+              "athlete_id": "183810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve1/bianca_nunes_lopes"
+            },
+            {
+              "place": 3,
+              "athlete": "Destiny Ribadeneyra",
+              "athlete_id": "295225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdz/destiny_ribadeneyra"
+            },
+            {
+              "place": 4,
+              "athlete": "Lily Collins",
+              "athlete_id": "295226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve3/lily_collins"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bianca Nunes Lopes",
+              "athlete_id": "183810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve1/bianca_nunes_lopes"
+            },
+            {
+              "place": 2,
+              "athlete": "Lily Collins",
+              "athlete_id": "295226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pve3/lily_collins"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gisele Ferreira",
+              "athlete_id": "295224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdy/gisele_ferreira"
+            },
+            {
+              "place": 2,
+              "athlete": "Destiny Ribadeneyra",
+              "athlete_id": "295225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdz/destiny_ribadeneyra"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elisabeth Beck",
+              "athlete_id": "295220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdf/elisabeth_beck"
+            },
+            {
+              "place": 2,
+              "athlete": "Amaya Hurley",
+              "athlete_id": "200694",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdk/amaya_hurley"
+            },
+            {
+              "place": 3,
+              "athlete": "Kelsi Blatchkey",
+              "athlete_id": "295221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdl/kelsi_blatchkey"
+            },
+            {
+              "place": 4,
+              "athlete": "Jacqui Williams Mutascio",
+              "athlete_id": "238117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdd/jacqui_williams_mutascio"
+            },
+            {
+              "place": 5,
+              "athlete": "Kelly Angiollo",
+              "athlete_id": "285340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdc/kelly_angiollo"
+            },
+            {
+              "place": 6,
+              "athlete": "Taylor Schirra",
+              "athlete_id": "233260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdi/taylor_schirra"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elisabeth Beck",
+              "athlete_id": "295220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdf/elisabeth_beck"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacqui Williams Mutascio",
+              "athlete_id": "238117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdd/jacqui_williams_mutascio"
+            },
+            {
+              "place": 3,
+              "athlete": "Kelly Angiollo",
+              "athlete_id": "285340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdc/kelly_angiollo"
+            },
+            {
+              "place": 4,
+              "athlete": "Taylor Schirra",
+              "athlete_id": "233260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdi/taylor_schirra"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elisabeth Beck",
+              "athlete_id": "295220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdf/elisabeth_beck"
+            },
+            {
+              "place": 2,
+              "athlete": "Kelsi Blatchkey",
+              "athlete_id": "295221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdl/kelsi_blatchkey"
+            },
+            {
+              "place": 3,
+              "athlete": "Emma Travaglia",
+              "athlete_id": "295222",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdr/emma_travaglia"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacqui Williams Mutascio",
+              "athlete_id": "238117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdd/jacqui_williams_mutascio"
+            },
+            {
+              "place": 2,
+              "athlete": "Kelly Angiollo",
+              "athlete_id": "285340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdc/kelly_angiollo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Angiollo",
+              "athlete_id": "285340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_east_coast_cup/pvdc/kelly_angiollo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,935 @@
+{
+  "id": "2026/npc_worldwide_royal_combat",
+  "name": "NPC Worldwide Royal Combat",
+  "date": "2026-05-17",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Martynas Savickas",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marius Jakubonis",
+              "athlete_id": "279123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ji/marius_jakubonis"
+            },
+            {
+              "place": 2,
+              "athlete": "Deividas Tamuliunas",
+              "athlete_id": "212979",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jy/deividas_tamuliunas"
+            },
+            {
+              "place": 3,
+              "athlete": "Piotr Sevcenko",
+              "athlete_id": "119814",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jz/piotr_sevcenko"
+            },
+            {
+              "place": 4,
+              "athlete": "Albertas Krinickis",
+              "athlete_id": "227682",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6k0/albertas_krinickis"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martynas Savickas",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Eduards Sevcenko",
+              "athlete_id": "282325",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jn/eduards_sevcenko"
+            },
+            {
+              "place": 3,
+              "athlete": "Martin Edovald",
+              "athlete_id": "282324",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jh/martin_edovald"
+            },
+            {
+              "place": 4,
+              "athlete": "Zygimantas Griskonis",
+              "athlete_id": "279122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jj/zygimantas_griskonis"
+            },
+            {
+              "place": 5,
+              "athlete": "Zydrunas Kuseliovas",
+              "athlete_id": "227686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jl/zydrunas_kuseliovas"
+            },
+            {
+              "place": 6,
+              "athlete": "Kamil Struminski",
+              "athlete_id": "212946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jk/kamil_struminski"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zydrunas Kuseliovas",
+              "athlete_id": "227686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jl/zydrunas_kuseliovas"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martins Sleikss",
+              "athlete_id": "168148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6j7/martins_sleikss"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martin Edovald",
+              "athlete_id": "282324",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jh/martin_edovald"
+            },
+            {
+              "place": 2,
+              "athlete": "Marius Jakubonis",
+              "athlete_id": "279123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ji/marius_jakubonis"
+            },
+            {
+              "place": 3,
+              "athlete": "Zygimantas Griskonis",
+              "athlete_id": "279122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jj/zygimantas_griskonis"
+            },
+            {
+              "place": 4,
+              "athlete": "Kamil Struminski",
+              "athlete_id": "212946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jk/kamil_struminski"
+            },
+            {
+              "place": 5,
+              "athlete": "Zydrunas Kuseliovas",
+              "athlete_id": "227686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jl/zydrunas_kuseliovas"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aurelijus Mitasiunas",
+              "athlete_id": "282326",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jw/aurelijus_mitasiunas"
+            },
+            {
+              "place": 2,
+              "athlete": "Jokubas Gaizauskas",
+              "athlete_id": "282323",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jf/jokubas_gaizauskas"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eduards Sevcenko",
+              "athlete_id": "282325",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jn/eduards_sevcenko"
+            },
+            {
+              "place": 2,
+              "athlete": "Hermanis Plisko",
+              "athlete_id": "253523",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jt/hermanis_plisko"
+            },
+            {
+              "place": 3,
+              "athlete": "Marius Jakubonis",
+              "athlete_id": "279123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ji/marius_jakubonis"
+            },
+            {
+              "place": 4,
+              "athlete": "Zygimantas Griskonis",
+              "athlete_id": "279122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jj/zygimantas_griskonis"
+            },
+            {
+              "place": 5,
+              "athlete": "Aurelijus Mitasiunas",
+              "athlete_id": "282326",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jw/aurelijus_mitasiunas"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dainius Dzikevicius",
+              "athlete_id": "253525",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6k4/dainius_dzikevicius"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maksim Maslennikov",
+              "athlete_id": "282321",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6iv/maksim_maslennikov"
+            },
+            {
+              "place": 2,
+              "athlete": "Jokubas Gaizauskas",
+              "athlete_id": "282323",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6jf/jokubas_gaizauskas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Virgina Motiejauskiene",
+              "athlete_id": "281768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ke/virgina_motiejauskiene"
+            },
+            {
+              "place": 2,
+              "athlete": "Vaida Mitasiune",
+              "athlete_id": "282328",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kf/vaida_mitasiune"
+            },
+            {
+              "place": 3,
+              "athlete": "Jurgita Maliejiene",
+              "athlete_id": "227687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kg/jurgita_maliejiene"
+            },
+            {
+              "place": 4,
+              "athlete": "Vaida Budriene",
+              "athlete_id": "279130",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kh/vaida_budriene"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Reda Slavinskaite",
+              "athlete_id": "136963",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6l8/reda_slavinskaite"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sanda Raumane",
+              "athlete_id": "279133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ki/sanda_raumane"
+            },
+            {
+              "place": 2,
+              "athlete": "Nadezda Antusevica",
+              "athlete_id": "282329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kj/nadezda_antusevica"
+            },
+            {
+              "place": 3,
+              "athlete": "Vita Kolkovska",
+              "athlete_id": "251788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kk/vita_kolkovska"
+            },
+            {
+              "place": 4,
+              "athlete": "Kseniia Zavodovskaia",
+              "athlete_id": "178642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ku/kseniia_zavodovskaia"
+            },
+            {
+              "place": 5,
+              "athlete": "Ieva Apine",
+              "athlete_id": "279131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kv/ieva_apine"
+            },
+            {
+              "place": 6,
+              "athlete": "Viviena Ilze Trepule",
+              "athlete_id": "279132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kw/viviena_ilze_trepule"
+            },
+            {
+              "place": 7,
+              "athlete": "Reda Radze",
+              "athlete_id": "281772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kn/reda_radze"
+            },
+            {
+              "place": 8,
+              "athlete": "Vilma Povilioniene",
+              "athlete_id": "281737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ko/vilma_povilioniene"
+            },
+            {
+              "place": 9,
+              "athlete": "Aiste Aleksandraviciute",
+              "athlete_id": "251784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kz/aiste_aleksandraviciute"
+            },
+            {
+              "place": 10,
+              "athlete": "Maiia Khadzhynova",
+              "athlete_id": "282332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kp/maiia_khadzhynova"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sanda Raumane",
+              "athlete_id": "279133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ki/sanda_raumane"
+            },
+            {
+              "place": 2,
+              "athlete": "Nadezda Antusevica",
+              "athlete_id": "282329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kj/nadezda_antusevica"
+            },
+            {
+              "place": 3,
+              "athlete": "Vita Kolkovska",
+              "athlete_id": "251788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kk/vita_kolkovska"
+            },
+            {
+              "place": 4,
+              "athlete": "Laima Auzina",
+              "athlete_id": "282330",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kl/laima_auzina"
+            },
+            {
+              "place": 5,
+              "athlete": "Regina Tselik",
+              "athlete_id": "282331",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6km/regina_tselik"
+            },
+            {
+              "place": 6,
+              "athlete": "Reda Radze",
+              "athlete_id": "281772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kn/reda_radze"
+            },
+            {
+              "place": 7,
+              "athlete": "Vilma Povilioniene",
+              "athlete_id": "281737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ko/vilma_povilioniene"
+            },
+            {
+              "place": 8,
+              "athlete": "Maiia Khadzhynova",
+              "athlete_id": "282332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kp/maiia_khadzhynova"
+            },
+            {
+              "place": 9,
+              "athlete": "Magdalena Golubovska",
+              "athlete_id": "282333",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kq/magdalena_golubovska"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reda Radze",
+              "athlete_id": "281772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kn/reda_radze"
+            },
+            {
+              "place": 2,
+              "athlete": "Evita Lozda Kukjane",
+              "athlete_id": "282334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6l9/evita_lozda_kukjane"
+            },
+            {
+              "place": 3,
+              "athlete": "Dovile Eimontaite",
+              "athlete_id": "279139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6l5/dovile_eimontaite"
+            },
+            {
+              "place": 4,
+              "athlete": "Vilma Povilioniene",
+              "athlete_id": "281737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ko/vilma_povilioniene"
+            },
+            {
+              "place": 5,
+              "athlete": "Aiste Aleksandraviciute",
+              "athlete_id": "251784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kz/aiste_aleksandraviciute"
+            },
+            {
+              "place": 6,
+              "athlete": "Maiia Khadzhynova",
+              "athlete_id": "282332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kp/maiia_khadzhynova"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Violetta Kolunova",
+              "athlete_id": "174552",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6l1/violetta_kolunova"
+            },
+            {
+              "place": 2,
+              "athlete": "Sanda Raumane",
+              "athlete_id": "279133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ki/sanda_raumane"
+            },
+            {
+              "place": 3,
+              "athlete": "Nadezda Antusevica",
+              "athlete_id": "282329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kj/nadezda_antusevica"
+            },
+            {
+              "place": 4,
+              "athlete": "Kseniia Zavodovskaia",
+              "athlete_id": "178642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ku/kseniia_zavodovskaia"
+            },
+            {
+              "place": 5,
+              "athlete": "Dovile Eimontaite",
+              "athlete_id": "279139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6l5/dovile_eimontaite"
+            },
+            {
+              "place": 6,
+              "athlete": "Ieva Apine",
+              "athlete_id": "279131",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kv/ieva_apine"
+            },
+            {
+              "place": 7,
+              "athlete": "Viviena Ilze Trepule",
+              "athlete_id": "279132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kw/viviena_ilze_trepule"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vita Kolkovska",
+              "athlete_id": "251788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kk/vita_kolkovska"
+            },
+            {
+              "place": 2,
+              "athlete": "Regina Tselik",
+              "athlete_id": "282331",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6km/regina_tselik"
+            },
+            {
+              "place": 3,
+              "athlete": "Reda Radze",
+              "athlete_id": "281772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kn/reda_radze"
+            },
+            {
+              "place": 4,
+              "athlete": "Maiia Khadzhynova",
+              "athlete_id": "282332",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kp/maiia_khadzhynova"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reda Slavinskaite",
+              "athlete_id": "136963",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6l8/reda_slavinskaite"
+            },
+            {
+              "place": 2,
+              "athlete": "Evita Lozda Kukjane",
+              "athlete_id": "282334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6l9/evita_lozda_kukjane"
+            },
+            {
+              "place": 3,
+              "athlete": "Laima Auzina",
+              "athlete_id": "282330",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kl/laima_auzina"
+            },
+            {
+              "place": 4,
+              "athlete": "Vilma Povilioniene",
+              "athlete_id": "281737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ko/vilma_povilioniene"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Viviena Ilze Trepule",
+              "athlete_id": "279132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kw/viviena_ilze_trepule"
+            },
+            {
+              "place": 2,
+              "athlete": "Jekaterina Maksimova",
+              "athlete_id": "279137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ld/jekaterina_maksimova"
+            },
+            {
+              "place": 3,
+              "athlete": "Magdalena Golubovska",
+              "athlete_id": "282333",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6kq/magdalena_golubovska"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Renars Janis Bronka",
+              "athlete_id": "227699",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6k6/renars_janis_bronka"
+            },
+            {
+              "place": 2,
+              "athlete": "Roberts Berzins",
+              "athlete_id": "266609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6k7/roberts_berzins"
+            },
+            {
+              "place": 3,
+              "athlete": "Vitalijs Markuss",
+              "athlete_id": "279126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6k8/vitalijs_markuss"
+            },
+            {
+              "place": 4,
+              "athlete": "Edgars Medins",
+              "athlete_id": "282327",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6k5/edgars_medins"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Edgars Medins",
+              "athlete_id": "282327",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6k5/edgars_medins"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Renars Janis Bronka",
+              "athlete_id": "227699",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6k6/renars_janis_bronka"
+            },
+            {
+              "place": 2,
+              "athlete": "Roberts Berzins",
+              "athlete_id": "266609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6k7/roberts_berzins"
+            },
+            {
+              "place": 3,
+              "athlete": "Vitalijs Markuss",
+              "athlete_id": "279126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6k8/vitalijs_markuss"
+            },
+            {
+              "place": 4,
+              "athlete": "Edgars Medins",
+              "athlete_id": "282327",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6k5/edgars_medins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Martins Sleikss",
+              "athlete_id": "168148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6j7/martins_sleikss"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominykas Jukumas",
+              "athlete_id": "279116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6iu/dominykas_jukumas"
+            },
+            {
+              "place": 2,
+              "athlete": "Domantas Sunokas",
+              "athlete_id": "231177",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6iw/domantas_sunokas"
+            },
+            {
+              "place": 3,
+              "athlete": "Lukas Gabrijalovic",
+              "athlete_id": "253521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6j0/lukas_gabrijalovic"
+            },
+            {
+              "place": 4,
+              "athlete": "Orestas Alekna",
+              "athlete_id": "220254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6j1/orestas_alekna"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominykas Jukumas",
+              "athlete_id": "279116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6iu/dominykas_jukumas"
+            },
+            {
+              "place": 2,
+              "athlete": "Maksim Maslennikov",
+              "athlete_id": "282321",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6iv/maksim_maslennikov"
+            },
+            {
+              "place": 3,
+              "athlete": "Domantas Sunokas",
+              "athlete_id": "231177",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6iw/domantas_sunokas"
+            },
+            {
+              "place": 4,
+              "athlete": "Janis Straujups",
+              "athlete_id": "282322",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ix/janis_straujups"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martins Sleikss",
+              "athlete_id": "168148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6j7/martins_sleikss"
+            },
+            {
+              "place": 2,
+              "athlete": "Edzus Prieditis",
+              "athlete_id": "227676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6j8/edzus_prieditis"
+            },
+            {
+              "place": 3,
+              "athlete": "Andrejs Sumarokovs",
+              "athlete_id": "220255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6j9/andrejs_sumarokovs"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martins Sleikss",
+              "athlete_id": "168148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6j7/martins_sleikss"
+            },
+            {
+              "place": 2,
+              "athlete": "Edzus Prieditis",
+              "athlete_id": "227676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6j8/edzus_prieditis"
+            },
+            {
+              "place": 3,
+              "athlete": "Andrejs Sumarokovs",
+              "athlete_id": "220255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6j9/andrejs_sumarokovs"
+            },
+            {
+              "place": 4,
+              "athlete": "Janis Straujups",
+              "athlete_id": "282322",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ix/janis_straujups"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominykas Jukumas",
+              "athlete_id": "279116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6iu/dominykas_jukumas"
+            },
+            {
+              "place": 2,
+              "athlete": "Maksim Maslennikov",
+              "athlete_id": "282321",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6iv/maksim_maslennikov"
+            },
+            {
+              "place": 3,
+              "athlete": "Domantas Sunokas",
+              "athlete_id": "231177",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6iw/domantas_sunokas"
+            },
+            {
+              "place": 4,
+              "athlete": "Lukas Gabrijalovic",
+              "athlete_id": "253521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6j0/lukas_gabrijalovic"
+            },
+            {
+              "place": 5,
+              "athlete": "Orestas Alekna",
+              "athlete_id": "220254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6j1/orestas_alekna"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Iana Poutintseva",
+              "athlete_id": "144061",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6lp/iana_poutintseva"
+            },
+            {
+              "place": 2,
+              "athlete": "Ruta Karpaite",
+              "athlete_id": "282335",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6lq/ruta_karpaite"
+            },
+            {
+              "place": 3,
+              "athlete": "Anastassia Toikka",
+              "athlete_id": "282336",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6lr/anastassia_toikka"
+            },
+            {
+              "place": 4,
+              "athlete": "Reet Reimets",
+              "athlete_id": "219429",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6ls/reet_reimets"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Olga Spyce",
+              "athlete_id": "174544",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6lt/olga_spyce"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olga Spyce",
+              "athlete_id": "174544",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6lt/olga_spyce"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ana Ringe",
+              "athlete_id": "176725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6lu/ana_ringe"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nika Cvirko",
+              "athlete_id": "279136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6lv/nika_cvirko"
+            },
+            {
+              "place": 2,
+              "athlete": "Viktorija Majorova",
+              "athlete_id": "279142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_royal_combat/o6lw/viktorija_majorova"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,886 @@
+{
+  "id": "2026/npc_warrior_classic",
+  "name": "NPC Warrior Classic",
+  "date": "2026-03-21",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Enrique Mencia",
+              "athlete_id": "277687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopj/enrique_mencia"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Rumcik",
+              "athlete_id": "135556",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopk/john_rumcik"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Enrique Mencia",
+              "athlete_id": "277687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopj/enrique_mencia"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dalton Wolf",
+              "athlete_id": "277685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopb/dalton_wolf"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-heavyweight",
+          "name": "true novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Patrick King",
+              "athlete_id": "14873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopd/patrick_king"
+            },
+            {
+              "place": 2,
+              "athlete": "Matthew Stump",
+              "athlete_id": "277686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nope/matthew_stump"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-lightweight",
+          "name": "true novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dalton Wolf",
+              "athlete_id": "277685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopb/dalton_wolf"
+            }
+          ]
+        },
+        {
+          "slug": "bantamweight",
+          "name": "bantamweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mark Lane",
+              "athlete_id": "56433",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopg/mark_lane"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Rumcik",
+              "athlete_id": "135556",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopk/john_rumcik"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mark Lane",
+              "athlete_id": "56433",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopg/mark_lane"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mark Lane",
+              "athlete_id": "56433",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopg/mark_lane"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Patrick King",
+              "athlete_id": "14873",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopd/patrick_king"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Alyssa Alig",
+              "athlete_id": "277696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noql/alyssa_alig"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Alig",
+              "athlete_id": "277696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noql/alyssa_alig"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kim Keiper",
+              "athlete_id": "277695",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqi/kim_keiper"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Alig",
+              "athlete_id": "277696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noql/alyssa_alig"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Teri Vinyard",
+              "athlete_id": "127672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqf/teri_vinyard"
+            },
+            {
+              "place": 2,
+              "athlete": "Kim Keiper",
+              "athlete_id": "277695",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqi/kim_keiper"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Teri Vinyard",
+              "athlete_id": "127672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqf/teri_vinyard"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Alig",
+              "athlete_id": "277696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noql/alyssa_alig"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lexus Martinez",
+              "athlete_id": "277699",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nor0/lexus_martinez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Arika Bekkering",
+              "athlete_id": "277700",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nor1/arika_bekkering"
+            },
+            {
+              "place": 2,
+              "athlete": "Emily Buchanan",
+              "athlete_id": "122833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nor2/emily_buchanan"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lexus Martinez",
+              "athlete_id": "277699",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nor0/lexus_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Arika Bekkering",
+              "athlete_id": "277700",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nor1/arika_bekkering"
+            },
+            {
+              "place": 3,
+              "athlete": "Emily Buchanan",
+              "athlete_id": "122833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nor2/emily_buchanan"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lexus Martinez",
+              "athlete_id": "277699",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nor0/lexus_martinez"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lexus Martinez",
+              "athlete_id": "277699",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nor0/lexus_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Arika Bekkering",
+              "athlete_id": "277700",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nor1/arika_bekkering"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emily Buchanan",
+              "athlete_id": "122833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nor2/emily_buchanan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Denys Mykolenko",
+              "athlete_id": "252899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noq8/denys_mykolenko"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Benitez",
+              "athlete_id": "277693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noq3/john_benitez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laurent Duclair",
+              "athlete_id": "277694",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noq5/laurent_duclair"
+            },
+            {
+              "place": 2,
+              "athlete": "Dimas Jimenez",
+              "athlete_id": "160898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noq7/dimas_jimenez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Benitez",
+              "athlete_id": "277693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noq3/john_benitez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laurent Duclair",
+              "athlete_id": "277694",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noq5/laurent_duclair"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Denys Mykolenko",
+              "athlete_id": "252899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noq8/denys_mykolenko"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Greene",
+              "athlete_id": "218659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqd/justin_greene"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizeu Mota",
+              "athlete_id": "271035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqe/elizeu_mota"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Denys Mykolenko",
+              "athlete_id": "252899",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noq8/denys_mykolenko"
+            },
+            {
+              "place": 2,
+              "athlete": "Laurent Duclair",
+              "athlete_id": "277694",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noq5/laurent_duclair"
+            },
+            {
+              "place": 3,
+              "athlete": "Jarod Cline",
+              "athlete_id": "193737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqa/jarod_cline"
+            },
+            {
+              "place": 4,
+              "athlete": "Dimas Jimenez",
+              "athlete_id": "160898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noq7/dimas_jimenez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Spencer Sherman",
+              "athlete_id": "277690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopr/spencer_sherman"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melvin Mcneil Iii",
+              "athlete_id": "277691",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopt/melvin_mcneil_iii"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jairo Chonax",
+              "athlete_id": "277688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopm/jairo_chonax"
+            },
+            {
+              "place": 2,
+              "athlete": "Melvin Mcneil Iii",
+              "athlete_id": "277691",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopt/melvin_mcneil_iii"
+            },
+            {
+              "place": 3,
+              "athlete": "Taylor Rawlins",
+              "athlete_id": "277692",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopv/taylor_rawlins"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Stump",
+              "athlete_id": "277686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nope/matthew_stump"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Marcoux",
+              "athlete_id": "97481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopq/daniel_marcoux"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35-b",
+          "name": "masters 35+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Marcoux",
+              "athlete_id": "97481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopq/daniel_marcoux"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Micton Urbina",
+              "athlete_id": "277689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopn/micton_urbina"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jairo Chonax",
+              "athlete_id": "277688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopm/jairo_chonax"
+            },
+            {
+              "place": 2,
+              "athlete": "Micton Urbina",
+              "athlete_id": "277689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopn/micton_urbina"
+            },
+            {
+              "place": 3,
+              "athlete": "Dalton Wolf",
+              "athlete_id": "277685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopb/dalton_wolf"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Spencer Sherman",
+              "athlete_id": "277690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopr/spencer_sherman"
+            },
+            {
+              "place": 2,
+              "athlete": "Enrique Mencia",
+              "athlete_id": "277687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopj/enrique_mencia"
+            },
+            {
+              "place": 3,
+              "athlete": "Melvin Mcneil Iii",
+              "athlete_id": "277691",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopt/melvin_mcneil_iii"
+            },
+            {
+              "place": 4,
+              "athlete": "Matthew Stump",
+              "athlete_id": "277686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nope/matthew_stump"
+            },
+            {
+              "place": 5,
+              "athlete": "Taylor Rawlins",
+              "athlete_id": "277692",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopv/taylor_rawlins"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Marcoux",
+              "athlete_id": "97481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nopq/daniel_marcoux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Teri Vinyard",
+              "athlete_id": "127672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqf/teri_vinyard"
+            }
+          ]
+        },
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Teri Vinyard",
+              "athlete_id": "127672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqf/teri_vinyard"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Teri Vinyard",
+              "athlete_id": "127672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqf/teri_vinyard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Emilia Sousa",
+              "athlete_id": "225585",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/norb/emilia_sousa"
+            }
+          ]
+        },
+        {
+          "slug": "armed-forces",
+          "name": "armed forces",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shaquita Bowdry",
+              "athlete_id": "147427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nor9/shaquita_bowdry"
+            },
+            {
+              "place": 2,
+              "athlete": "Savannah Austin",
+              "athlete_id": "156985",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nora/savannah_austin"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emilia Sousa",
+              "athlete_id": "225585",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/norb/emilia_sousa"
+            },
+            {
+              "place": 2,
+              "athlete": "Shaquita Bowdry",
+              "athlete_id": "147427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nor9/shaquita_bowdry"
+            },
+            {
+              "place": 3,
+              "athlete": "Savannah Austin",
+              "athlete_id": "156985",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/nora/savannah_austin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Veronica Murphy",
+              "athlete_id": "277697",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqo/veronica_murphy"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veronica Murphy",
+              "athlete_id": "277697",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqo/veronica_murphy"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veronica Murphy",
+              "athlete_id": "277697",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqo/veronica_murphy"
+            },
+            {
+              "place": 2,
+              "athlete": "Thandi Myeni",
+              "athlete_id": "277698",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqp/thandi_myeni"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veronica Murphy",
+              "athlete_id": "277697",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqo/veronica_murphy"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda DeLauter",
+              "athlete_id": "7507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqr/amanda_delauter"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veronica Murphy",
+              "athlete_id": "277697",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqo/veronica_murphy"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda DeLauter",
+              "athlete_id": "7507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqr/amanda_delauter"
+            },
+            {
+              "place": 3,
+              "athlete": "Thandi Myeni",
+              "athlete_id": "277698",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqp/thandi_myeni"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda DeLauter",
+              "athlete_id": "7507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqr/amanda_delauter"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda DeLauter",
+              "athlete_id": "7507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqr/amanda_delauter"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Veronica Murphy",
+              "athlete_id": "277697",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqo/veronica_murphy"
+            },
+            {
+              "place": 2,
+              "athlete": "Thandi Myeni",
+              "athlete_id": "277698",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_warrior_classic/noqp/thandi_myeni"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

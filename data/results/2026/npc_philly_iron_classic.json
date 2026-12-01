@@ -1,0 +1,641 @@
+{
+  "id": "2026/npc_philly_iron_classic",
+  "name": "NPC Philly Iron Classic",
+  "date": "2026-04-19",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Max Shuster",
+              "athlete_id": "162614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwon/max_shuster"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephen Scalia",
+              "athlete_id": "72909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwoq/stephen_scalia"
+            },
+            {
+              "place": 2,
+              "athlete": "Jimmy Lee",
+              "athlete_id": "280028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwop/jimmy_lee"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Max Shuster",
+              "athlete_id": "162614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwon/max_shuster"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jimmy Lee",
+              "athlete_id": "280028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwop/jimmy_lee"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Max Shuster",
+              "athlete_id": "162614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwon/max_shuster"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Gyllian Oneill",
+              "athlete_id": "280038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpz/gyllian_oneill"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Terri Howe",
+              "athlete_id": "152833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwq2/terri_howe"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gyllian Oneill",
+              "athlete_id": "280038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpz/gyllian_oneill"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gyllian Oneill",
+              "athlete_id": "280038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpz/gyllian_oneill"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-a",
+          "name": "masters 40+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Terri Howe",
+              "athlete_id": "152833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwq2/terri_howe"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-b",
+          "name": "masters 40+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Johnsonwalls",
+              "athlete_id": "280039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwq4/lisa_johnsonwalls"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gyllian Oneill",
+              "athlete_id": "280038",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpz/gyllian_oneill"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Johnsonwalls",
+              "athlete_id": "280039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwq4/lisa_johnsonwalls"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Stephanie Mcmanus",
+              "athlete_id": "253474",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwph/stephanie_mcmanus"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Layla Davias-Grajewski",
+              "athlete_id": "273999",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpp/layla_daviasgrajewski"
+            },
+            {
+              "place": 2,
+              "athlete": "Samantha Rae",
+              "athlete_id": "280037",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpq/samantha_rae"
+            },
+            {
+              "place": 3,
+              "athlete": "Jennifer Hentel",
+              "athlete_id": "221968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpr/jennifer_hentel"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reilly Shimko",
+              "athlete_id": "280033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpf/reilly_shimko"
+            },
+            {
+              "place": 2,
+              "athlete": "Cassidy Keilman",
+              "athlete_id": "229390",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpk/cassidy_keilman"
+            },
+            {
+              "place": 3,
+              "athlete": "Sandra Kimball",
+              "athlete_id": "280035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpl/sandra_kimball"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Reilly Shimko",
+              "athlete_id": "280033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpf/reilly_shimko"
+            },
+            {
+              "place": 2,
+              "athlete": "Tiara Kane",
+              "athlete_id": "280034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpg/tiara_kane"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-a",
+          "name": "masters 40+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Layla Davias-Grajewski",
+              "athlete_id": "273999",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpp/layla_daviasgrajewski"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Hentel",
+              "athlete_id": "221968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpr/jennifer_hentel"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samantha Rae",
+              "athlete_id": "280037",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpq/samantha_rae"
+            },
+            {
+              "place": 2,
+              "athlete": "Winie Carter",
+              "athlete_id": "58045",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpx/winie_carter"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Layla Davias-Grajewski",
+              "athlete_id": "273999",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpp/layla_daviasgrajewski"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Hentel",
+              "athlete_id": "221968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpr/jennifer_hentel"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jackie Worthington",
+              "athlete_id": "280036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpm/jackie_worthington"
+            },
+            {
+              "place": 2,
+              "athlete": "Reilly Shimko",
+              "athlete_id": "280033",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpf/reilly_shimko"
+            },
+            {
+              "place": 3,
+              "athlete": "Cassidy Keilman",
+              "athlete_id": "229390",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpk/cassidy_keilman"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephanie Mcmanus",
+              "athlete_id": "253474",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwph/stephanie_mcmanus"
+            },
+            {
+              "place": 2,
+              "athlete": "Tiara Kane",
+              "athlete_id": "280034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpg/tiara_kane"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lincon Perez",
+              "athlete_id": "280032",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwp9/lincon_perez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kevin Hecht",
+              "athlete_id": "230911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwp2/kevin_hecht"
+            },
+            {
+              "place": 2,
+              "athlete": "Paul Pompa",
+              "athlete_id": "280030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwp3/paul_pompa"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chris Grajewski",
+              "athlete_id": "273968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwp8/chris_grajewski"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-a",
+          "name": "masters 40+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paul Pompa",
+              "athlete_id": "280030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwp3/paul_pompa"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-b",
+          "name": "masters 40+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lincon Perez",
+              "athlete_id": "280032",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwp9/lincon_perez"
+            },
+            {
+              "place": 2,
+              "athlete": "Chris Grajewski",
+              "athlete_id": "273968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwp8/chris_grajewski"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kevin Hecht",
+              "athlete_id": "230911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwp2/kevin_hecht"
+            },
+            {
+              "place": 2,
+              "athlete": "Paul Pompa",
+              "athlete_id": "280030",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwp3/paul_pompa"
+            },
+            {
+              "place": 3,
+              "athlete": "Martin Guadarrama",
+              "athlete_id": "280031",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwp6/martin_guadarrama"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicholas Repici",
+              "athlete_id": "144223",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpd/nicholas_repici"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lincon Perez",
+              "athlete_id": "280032",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwp9/lincon_perez"
+            },
+            {
+              "place": 2,
+              "athlete": "Chris Grajewski",
+              "athlete_id": "273968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwp8/chris_grajewski"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Max Shuster",
+              "athlete_id": "162614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwon/max_shuster"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Max Shuster",
+              "athlete_id": "162614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwon/max_shuster"
+            },
+            {
+              "place": 2,
+              "athlete": "Nathan Jackson",
+              "athlete_id": "18852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwot/nathan_jackson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nathan Jackson",
+              "athlete_id": "18852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwot/nathan_jackson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-a",
+          "name": "masters 40+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karl Shucai",
+              "athlete_id": "280029",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwov/karl_shucai"
+            },
+            {
+              "place": 2,
+              "athlete": "Jimmy Lee",
+              "athlete_id": "280028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwop/jimmy_lee"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Max Shuster",
+              "athlete_id": "162614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwon/max_shuster"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephen Scalia",
+              "athlete_id": "72909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwoq/stephen_scalia"
+            },
+            {
+              "place": 2,
+              "athlete": "Karl Shucai",
+              "athlete_id": "280029",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwov/karl_shucai"
+            },
+            {
+              "place": 3,
+              "athlete": "Nathan Jackson",
+              "athlete_id": "18852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwot/nathan_jackson"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jimmy Lee",
+              "athlete_id": "280028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwop/jimmy_lee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Fingerle",
+              "athlete_id": "157903",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpe/laura_fingerle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Winie Carter",
+              "athlete_id": "58045",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_philly_iron_classic/nwpx/winie_carter"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

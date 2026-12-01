@@ -1,0 +1,1378 @@
+{
+  "id": "2026/npc_natural_gulf_coast",
+  "name": "NPC Natural Gulf Coast",
+  "date": "2026-09-13",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Anthony Blunt",
+              "athlete_id": "29298",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdi/anthony_blunt"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Glen Michaels",
+              "athlete_id": "292221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdd/glen_michaels"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anthony Blunt",
+              "athlete_id": "29298",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdi/anthony_blunt"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-lightweight",
+          "name": "true novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Juan Carlos Pedroza Estrada",
+              "athlete_id": "292218",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjda/juan_carlos_pedroza_estrada"
+            },
+            {
+              "place": 2,
+              "athlete": "Liam Rivera",
+              "athlete_id": "292219",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdb/liam_rivera"
+            }
+          ]
+        },
+        {
+          "slug": "bantamweight",
+          "name": "bantamweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Omr Khtab",
+              "athlete_id": "284127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdg/omr_khtab"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Glen Michaels",
+              "athlete_id": "292221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdd/glen_michaels"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Glen Michaels",
+              "athlete_id": "292221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdd/glen_michaels"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Timothy Holder",
+              "athlete_id": "68540",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdh/timothy_holder"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grant Finch",
+              "athlete_id": "292220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdc/grant_finch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Amanda Zeigler",
+              "athlete_id": "84926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjez/amanda_zeigler"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Morgan Felder",
+              "athlete_id": "292234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjf3/morgan_felder"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Morgan Felder",
+              "athlete_id": "292234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjf3/morgan_felder"
+            },
+            {
+              "place": 2,
+              "athlete": "Kathryn Prewitt",
+              "athlete_id": "292235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjf5/kathryn_prewitt"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-masters-35",
+          "name": "true novice masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathryn Prewitt",
+              "athlete_id": "292235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjf5/kathryn_prewitt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Zeigler",
+              "athlete_id": "84926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjez/amanda_zeigler"
+            },
+            {
+              "place": 2,
+              "athlete": "Morgan Felder",
+              "athlete_id": "292234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjf3/morgan_felder"
+            },
+            {
+              "place": 3,
+              "athlete": "Shirley Swindle",
+              "athlete_id": "269636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjf4/shirley_swindle"
+            },
+            {
+              "place": 4,
+              "athlete": "Kathryn Prewitt",
+              "athlete_id": "292235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjf5/kathryn_prewitt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shirley Swindle",
+              "athlete_id": "269636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjf4/shirley_swindle"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shirley Swindle",
+              "athlete_id": "269636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjf4/shirley_swindle"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Zeigler",
+              "athlete_id": "84926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjez/amanda_zeigler"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathryn Prewitt",
+              "athlete_id": "292235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjf5/kathryn_prewitt"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Morgan Felder",
+              "athlete_id": "292234",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjf3/morgan_felder"
+            }
+          ]
+        },
+        {
+          "slug": "ms-natural-alabama-gulf-coast",
+          "name": "ms natural alabama gulf coast",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shirley Swindle",
+              "athlete_id": "269636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjf4/shirley_swindle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kate Kuykendall",
+              "athlete_id": "262647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgr/kate_kuykendall"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amelia Cramer",
+              "athlete_id": "292242",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjg8/amelia_cramer"
+            },
+            {
+              "place": 2,
+              "athlete": "Natalie Danna",
+              "athlete_id": "292243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgb/natalie_danna"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mackenzie Wright",
+              "athlete_id": "255690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgi/mackenzie_wright"
+            },
+            {
+              "place": 2,
+              "athlete": "Sabrina Waldheim",
+              "athlete_id": "292246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgj/sabrina_waldheim"
+            },
+            {
+              "place": 3,
+              "athlete": "Stefanie Hunt",
+              "athlete_id": "292245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgg/stefanie_hunt"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amelia Cramer",
+              "athlete_id": "292242",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjg8/amelia_cramer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-c",
+          "name": "true novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaitlyn Pringle",
+              "athlete_id": "292244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjge/kaitlyn_pringle"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stefanie Hunt",
+              "athlete_id": "292245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgg/stefanie_hunt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kenyada Payton",
+              "athlete_id": "234185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgm/kenyada_payton"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amelia Cramer",
+              "athlete_id": "292242",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjg8/amelia_cramer"
+            },
+            {
+              "place": 2,
+              "athlete": "Natalie Danna",
+              "athlete_id": "292243",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgb/natalie_danna"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kate Kuykendall",
+              "athlete_id": "262647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgr/kate_kuykendall"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mackenzie Wright",
+              "athlete_id": "255690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgi/mackenzie_wright"
+            },
+            {
+              "place": 2,
+              "athlete": "Sabrina Waldheim",
+              "athlete_id": "292246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgj/sabrina_waldheim"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stefanie Hunt",
+              "athlete_id": "292245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgg/stefanie_hunt"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaitlyn Pringle",
+              "athlete_id": "292244",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjge/kaitlyn_pringle"
+            }
+          ]
+        },
+        {
+          "slug": "class-h",
+          "name": "class h",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kenyada Payton",
+              "athlete_id": "234185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgm/kenyada_payton"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kenyada Payton",
+              "athlete_id": "234185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgm/kenyada_payton"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amelia Cramer",
+              "athlete_id": "292242",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjg8/amelia_cramer"
+            }
+          ]
+        },
+        {
+          "slug": "ms-natural-alabama-gulf-coast",
+          "name": "ms natural alabama gulf coast",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stefanie Hunt",
+              "athlete_id": "292245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjgg/stefanie_hunt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Tremaine Francois",
+              "athlete_id": "288106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjew/tremaine_francois"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jogodhe Lindsey",
+              "athlete_id": "292230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjen/jogodhe_lindsey"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jogodhe Lindsey",
+              "athlete_id": "292230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjen/jogodhe_lindsey"
+            },
+            {
+              "place": 2,
+              "athlete": "Atharv Argade",
+              "athlete_id": "292231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjeo/atharv_argade"
+            },
+            {
+              "place": 3,
+              "athlete": "Xavier Williams",
+              "athlete_id": "292232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjep/xavier_williams"
+            },
+            {
+              "place": 4,
+              "athlete": "Josef Suhonen",
+              "athlete_id": "292227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pje1/josef_suhonen"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Valentino Gardner",
+              "athlete_id": "269679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjev/valentino_gardner"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Omr Khtab",
+              "athlete_id": "284127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdg/omr_khtab"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jogodhe Lindsey",
+              "athlete_id": "292230",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjen/jogodhe_lindsey"
+            },
+            {
+              "place": 2,
+              "athlete": "Austin Wheeler",
+              "athlete_id": "285283",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjeu/austin_wheeler"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tremaine Francois",
+              "athlete_id": "288106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjew/tremaine_francois"
+            }
+          ]
+        },
+        {
+          "slug": "class-h",
+          "name": "class h",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josef Suhonen",
+              "athlete_id": "292227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pje1/josef_suhonen"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Omr Khtab",
+              "athlete_id": "284127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdg/omr_khtab"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grant Finch",
+              "athlete_id": "292220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdc/grant_finch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Anthony Blunt",
+              "athlete_id": "29298",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdi/anthony_blunt"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Muniz-Silva",
+              "athlete_id": "292223",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdr/matt_munizsilva"
+            },
+            {
+              "place": 2,
+              "athlete": "Sam Donegan",
+              "athlete_id": "292229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjeg/sam_donegan"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dawson Lee",
+              "athlete_id": "288115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pje3/dawson_lee"
+            },
+            {
+              "place": 2,
+              "athlete": "Edward Ducre Jr",
+              "athlete_id": "275145",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pje4/edward_ducre_jr"
+            },
+            {
+              "place": 3,
+              "athlete": "Kody Clayton",
+              "athlete_id": "292224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdy/kody_clayton"
+            },
+            {
+              "place": 4,
+              "athlete": "Sam Rockey",
+              "athlete_id": "292225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdz/sam_rockey"
+            },
+            {
+              "place": 5,
+              "athlete": "Matthew Gurgone",
+              "athlete_id": "292226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pje0/matthew_gurgone"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grant Finch",
+              "athlete_id": "292220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdc/grant_finch"
+            },
+            {
+              "place": 2,
+              "athlete": "Demarcus Khorsandsafaie",
+              "athlete_id": "292222",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdk/demarcus_khorsandsafaie"
+            },
+            {
+              "place": 3,
+              "athlete": "Juan Carlos Pedroza Estrada",
+              "athlete_id": "292218",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjda/juan_carlos_pedroza_estrada"
+            },
+            {
+              "place": 4,
+              "athlete": "Liam Rivera",
+              "athlete_id": "292219",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdb/liam_rivera"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kody Clayton",
+              "athlete_id": "292224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdy/kody_clayton"
+            },
+            {
+              "place": 2,
+              "athlete": "Sam Rockey",
+              "athlete_id": "292225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdz/sam_rockey"
+            },
+            {
+              "place": 3,
+              "athlete": "Matthew Gurgone",
+              "athlete_id": "292226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pje0/matthew_gurgone"
+            },
+            {
+              "place": 4,
+              "athlete": "Josef Suhonen",
+              "athlete_id": "292227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pje1/josef_suhonen"
+            },
+            {
+              "place": 5,
+              "athlete": "Damon Gustafson",
+              "athlete_id": "292228",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pje2/damon_gustafson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anthony Blunt",
+              "athlete_id": "29298",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdi/anthony_blunt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Glen Michaels",
+              "athlete_id": "292221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdd/glen_michaels"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anthony Blunt",
+              "athlete_id": "29298",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdi/anthony_blunt"
+            },
+            {
+              "place": 2,
+              "athlete": "Omr Khtab",
+              "athlete_id": "284127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdg/omr_khtab"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephen Baudier",
+              "athlete_id": "291062",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdo/stephen_baudier"
+            },
+            {
+              "place": 2,
+              "athlete": "Grant Finch",
+              "athlete_id": "292220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdc/grant_finch"
+            },
+            {
+              "place": 3,
+              "athlete": "Glen Michaels",
+              "athlete_id": "292221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdd/glen_michaels"
+            },
+            {
+              "place": 4,
+              "athlete": "Matt Muniz-Silva",
+              "athlete_id": "292223",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdr/matt_munizsilva"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Edward Ducre Jr",
+              "athlete_id": "275145",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pje4/edward_ducre_jr"
+            },
+            {
+              "place": 2,
+              "athlete": "Kody Clayton",
+              "athlete_id": "292224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdy/kody_clayton"
+            },
+            {
+              "place": 3,
+              "athlete": "Sam Rockey",
+              "athlete_id": "292225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdz/sam_rockey"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dawson Lee",
+              "athlete_id": "288115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pje3/dawson_lee"
+            },
+            {
+              "place": 2,
+              "athlete": "Matthew Gurgone",
+              "athlete_id": "292226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pje0/matthew_gurgone"
+            },
+            {
+              "place": 3,
+              "athlete": "Josef Suhonen",
+              "athlete_id": "292227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pje1/josef_suhonen"
+            }
+          ]
+        },
+        {
+          "slug": "collegiate",
+          "name": "collegiate",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sam Rockey",
+              "athlete_id": "292225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdz/sam_rockey"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Glen Michaels",
+              "athlete_id": "292221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdd/glen_michaels"
+            },
+            {
+              "place": 2,
+              "athlete": "Demarcus Khorsandsafaie",
+              "athlete_id": "292222",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdk/demarcus_khorsandsafaie"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sam Rockey",
+              "athlete_id": "292225",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdz/sam_rockey"
+            },
+            {
+              "place": 2,
+              "athlete": "Sam Donegan",
+              "athlete_id": "292229",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjeg/sam_donegan"
+            }
+          ]
+        },
+        {
+          "slug": "mr-natural-alabama-gulf-coast",
+          "name": "mr natural alabama gulf coast",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Gurgone",
+              "athlete_id": "292226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pje0/matthew_gurgone"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grant Finch",
+              "athlete_id": "292220",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjdc/grant_finch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Amanda Zeigler",
+              "athlete_id": "84926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjez/amanda_zeigler"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dowda Powell",
+              "athlete_id": "292233",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjex/dowda_powell"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dowda Powell",
+              "athlete_id": "292233",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjex/dowda_powell"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Zeigler",
+              "athlete_id": "84926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjez/amanda_zeigler"
+            },
+            {
+              "place": 2,
+              "athlete": "Rebecca Peytavin",
+              "athlete_id": "139266",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjf0/rebecca_peytavin"
+            },
+            {
+              "place": 3,
+              "athlete": "Dowda Powell",
+              "athlete_id": "292233",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjex/dowda_powell"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Shaden Miller",
+              "athlete_id": "139065",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfm/shaden_miller"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katrina Johnson",
+              "athlete_id": "82623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfk/katrina_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Becca Chaney",
+              "athlete_id": "292236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfg/becca_chaney"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Faith Ochocki",
+              "athlete_id": "292237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfj/faith_ochocki"
+            },
+            {
+              "place": 2,
+              "athlete": "Katrina Johnson",
+              "athlete_id": "82623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfk/katrina_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Becca Chaney",
+              "athlete_id": "292236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfg/becca_chaney"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shaden Miller",
+              "athlete_id": "139065",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfm/shaden_miller"
+            },
+            {
+              "place": 2,
+              "athlete": "Kimmy O'dell",
+              "athlete_id": "255582",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfn/kimmy_odell"
+            },
+            {
+              "place": 3,
+              "athlete": "Faith Ochocki",
+              "athlete_id": "292237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfj/faith_ochocki"
+            },
+            {
+              "place": 4,
+              "athlete": "Katrina Johnson",
+              "athlete_id": "82623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfk/katrina_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Becca Chaney",
+              "athlete_id": "292236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfg/becca_chaney"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cameryn Harris",
+              "athlete_id": "292238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfq/cameryn_harris"
+            }
+          ]
+        },
+        {
+          "slug": "ms-natural-alabama-gulf-coast",
+          "name": "ms natural alabama gulf coast",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cameryn Harris",
+              "athlete_id": "292238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfq/cameryn_harris"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Josie Wilder",
+              "athlete_id": "231142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjg1/josie_wilder"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kali Book",
+              "athlete_id": "292240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfx/kali_book"
+            },
+            {
+              "place": 2,
+              "athlete": "Josie Blanks",
+              "athlete_id": "292241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfy/josie_blanks"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie Harper",
+              "athlete_id": "292239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfs/jamie_harper"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-c",
+          "name": "true novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kali Book",
+              "athlete_id": "292240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfx/kali_book"
+            },
+            {
+              "place": 2,
+              "athlete": "Josie Blanks",
+              "athlete_id": "292241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfy/josie_blanks"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-masters-35",
+          "name": "true novice masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie Harper",
+              "athlete_id": "292239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfs/jamie_harper"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monique Grace",
+              "athlete_id": "242933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfu/monique_grace"
+            },
+            {
+              "place": 2,
+              "athlete": "Jamie Harper",
+              "athlete_id": "292239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfs/jamie_harper"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monique Grace",
+              "athlete_id": "242933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfu/monique_grace"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monique Grace",
+              "athlete_id": "242933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfu/monique_grace"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jamie Harper",
+              "athlete_id": "292239",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfs/jamie_harper"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josie Wilder",
+              "athlete_id": "231142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjg1/josie_wilder"
+            },
+            {
+              "place": 2,
+              "athlete": "Kali Book",
+              "athlete_id": "292240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfx/kali_book"
+            },
+            {
+              "place": 3,
+              "athlete": "Josie Blanks",
+              "athlete_id": "292241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjfy/josie_blanks"
+            }
+          ]
+        },
+        {
+          "slug": "collegiate",
+          "name": "collegiate",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josie Wilder",
+              "athlete_id": "231142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjg1/josie_wilder"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josie Wilder",
+              "athlete_id": "231142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_gulf_coast/pjg1/josie_wilder"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

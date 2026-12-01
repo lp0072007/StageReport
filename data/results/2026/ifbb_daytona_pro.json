@@ -1,0 +1,995 @@
+{
+  "id": "2026/ifbb_daytona_pro",
+  "name": "IFBB Daytona Pro",
+  "date": "2026-09-26",
+  "year": 2026,
+  "org": "ifbb",
+  "federation": "IFBB Pro League",
+  "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rachid Souki",
+              "athlete_id": "105986",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pniw/rachid_souki"
+            },
+            {
+              "place": 2,
+              "athlete": "Llewellyn Davies",
+              "athlete_id": "155804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pniz/llewellyn_davies"
+            },
+            {
+              "place": 3,
+              "athlete": "Brent Sager",
+              "athlete_id": "11711",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnj0/brent_sager"
+            },
+            {
+              "place": 4,
+              "athlete": "Joey Macon",
+              "athlete_id": "53791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnj1/joey_macon"
+            },
+            {
+              "place": 5,
+              "athlete": "Theodore Atkins, Jr.",
+              "athlete_id": "234749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnj2/theodore_atkins_jr"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rachid Souki",
+              "athlete_id": "105986",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pniw/rachid_souki"
+            },
+            {
+              "place": 2,
+              "athlete": "Carlos Gomez",
+              "athlete_id": "14652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnix/carlos_gomez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ronnie Aldrich",
+              "athlete_id": "14859",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pniv/ronnie_aldrich"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pete Haina",
+              "athlete_id": "4504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pniu/pete_haina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cortney Hackett",
+              "athlete_id": "41437",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkj/cortney_hackett"
+            },
+            {
+              "place": 2,
+              "athlete": "Fatima Carlos",
+              "athlete_id": "77632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk6/fatima_carlos"
+            },
+            {
+              "place": 3,
+              "athlete": "Ryan Martin",
+              "athlete_id": "47215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkl/ryan_martin"
+            },
+            {
+              "place": 4,
+              "athlete": "Carla Torchia",
+              "athlete_id": "117309",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk4/carla_torchia"
+            },
+            {
+              "place": 5,
+              "athlete": "Holly Andronicescu",
+              "athlete_id": "21862",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkn/holly_andronicescu"
+            },
+            {
+              "place": 6,
+              "athlete": "Tonya Bauchman",
+              "athlete_id": "161816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk8/tonya_bauchman"
+            },
+            {
+              "place": 7,
+              "athlete": "Ella Proksch",
+              "athlete_id": "235946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk5/ella_proksch"
+            },
+            {
+              "place": 8,
+              "athlete": "Rhonda Sherrer",
+              "athlete_id": "162317",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkc/rhonda_sherrer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fatima Carlos",
+              "athlete_id": "77632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk6/fatima_carlos"
+            },
+            {
+              "place": 2,
+              "athlete": "Carla Torchia",
+              "athlete_id": "117309",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk4/carla_torchia"
+            },
+            {
+              "place": 3,
+              "athlete": "Tonya Bauchman",
+              "athlete_id": "161816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk8/tonya_bauchman"
+            },
+            {
+              "place": 4,
+              "athlete": "Ella Proksch",
+              "athlete_id": "235946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk5/ella_proksch"
+            },
+            {
+              "place": 5,
+              "athlete": "Tina Fennelly",
+              "athlete_id": "146928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkh/tina_fennelly"
+            },
+            {
+              "place": 6,
+              "athlete": "Rhonda Sherrer",
+              "athlete_id": "162317",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkc/rhonda_sherrer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fatima Carlos",
+              "athlete_id": "77632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk6/fatima_carlos"
+            },
+            {
+              "place": 2,
+              "athlete": "Carla Torchia",
+              "athlete_id": "117309",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk4/carla_torchia"
+            },
+            {
+              "place": 3,
+              "athlete": "Tonya Bauchman",
+              "athlete_id": "161816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk8/tonya_bauchman"
+            },
+            {
+              "place": 4,
+              "athlete": "Jennifer Hampton",
+              "athlete_id": "139482",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk9/jennifer_hampton"
+            },
+            {
+              "place": 5,
+              "athlete": "Ella Proksch",
+              "athlete_id": "235946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk5/ella_proksch"
+            },
+            {
+              "place": 6,
+              "athlete": "Mendi Crain",
+              "athlete_id": "221210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkb/mendi_crain"
+            },
+            {
+              "place": 7,
+              "athlete": "Rhonda Sherrer",
+              "athlete_id": "162317",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkc/rhonda_sherrer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dorothy Tiller",
+              "athlete_id": "84169",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk3/dorothy_tiller"
+            },
+            {
+              "place": 2,
+              "athlete": "Carla Torchia",
+              "athlete_id": "117309",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk4/carla_torchia"
+            },
+            {
+              "place": 3,
+              "athlete": "Ella Proksch",
+              "athlete_id": "235946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk5/ella_proksch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yuri Maruyama",
+              "athlete_id": "135957",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkr/yuri_maruyama"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephanie Blake",
+              "athlete_id": "115326",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnks/stephanie_blake"
+            },
+            {
+              "place": 3,
+              "athlete": "Cheryl Sweeney",
+              "athlete_id": "34645",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkt/cheryl_sweeney"
+            },
+            {
+              "place": 4,
+              "athlete": "Lauren Alexander",
+              "athlete_id": "15129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnku/lauren_alexander"
+            },
+            {
+              "place": 5,
+              "athlete": "Jill Humphrey",
+              "athlete_id": "143883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkv/jill_humphrey"
+            },
+            {
+              "place": 6,
+              "athlete": "Angela Ruscili",
+              "athlete_id": "139925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkw/angela_ruscili"
+            },
+            {
+              "place": 7,
+              "athlete": "Jennifer Lynch",
+              "athlete_id": "149350",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkx/jennifer_lynch"
+            },
+            {
+              "place": 8,
+              "athlete": "Myesha Rodgers",
+              "athlete_id": "111235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnky/myesha_rodgers"
+            },
+            {
+              "place": 9,
+              "athlete": "Lauren Huddleston",
+              "athlete_id": "5200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkz/lauren_huddleston"
+            },
+            {
+              "place": 10,
+              "athlete": "Fabiana Alves",
+              "athlete_id": "108374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnl0/fabiana_alves"
+            },
+            {
+              "place": 11,
+              "athlete": "Holly Andronicescu",
+              "athlete_id": "21862",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkn/holly_andronicescu"
+            },
+            {
+              "place": 12,
+              "athlete": "Rashida Gates",
+              "athlete_id": "106408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnl2/rashida_gates"
+            },
+            {
+              "place": 13,
+              "athlete": "Deborah Regan",
+              "athlete_id": "144868",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnl3/deborah_regan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cheryl Sweeney",
+              "athlete_id": "34645",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkt/cheryl_sweeney"
+            },
+            {
+              "place": 2,
+              "athlete": "Jill Humphrey",
+              "athlete_id": "143883",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkv/jill_humphrey"
+            },
+            {
+              "place": 3,
+              "athlete": "Angela Ruscili",
+              "athlete_id": "139925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkw/angela_ruscili"
+            },
+            {
+              "place": 4,
+              "athlete": "Fabiana Alves",
+              "athlete_id": "108374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnl0/fabiana_alves"
+            },
+            {
+              "place": 5,
+              "athlete": "Rashida Gates",
+              "athlete_id": "106408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnl2/rashida_gates"
+            },
+            {
+              "place": 6,
+              "athlete": "Angel Denman",
+              "athlete_id": "32598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnl7/angel_denman"
+            },
+            {
+              "place": 7,
+              "athlete": "Deborah Regan",
+              "athlete_id": "144868",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnl3/deborah_regan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angela Ruscili",
+              "athlete_id": "139925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkw/angela_ruscili"
+            },
+            {
+              "place": 2,
+              "athlete": "Myesha Rodgers",
+              "athlete_id": "111235",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnky/myesha_rodgers"
+            },
+            {
+              "place": 3,
+              "athlete": "Angel Denman",
+              "athlete_id": "32598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnl7/angel_denman"
+            },
+            {
+              "place": 4,
+              "athlete": "Deborah Regan",
+              "athlete_id": "144868",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnl3/deborah_regan"
+            },
+            {
+              "place": 5,
+              "athlete": "Claudia Hill",
+              "athlete_id": "190823",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnl9/claudia_hill"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Helaine deTomasi",
+              "athlete_id": "2152",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnl4/helaine_detomasi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chappell Heard",
+              "athlete_id": "166997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjn/chappell_heard"
+            },
+            {
+              "place": 2,
+              "athlete": "Tre Trotter",
+              "athlete_id": "83839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjv/tre_trotter"
+            },
+            {
+              "place": 3,
+              "athlete": "Ranzino Valentine",
+              "athlete_id": "44789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjw/ranzino_valentine"
+            },
+            {
+              "place": 4,
+              "athlete": "Christopher Allen",
+              "athlete_id": "118915",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjx/christopher_allen"
+            },
+            {
+              "place": 5,
+              "athlete": "Nicholas Simoni",
+              "athlete_id": "230449",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjy/nicholas_simoni"
+            },
+            {
+              "place": 6,
+              "athlete": "Kelvin Williams",
+              "athlete_id": "67856",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjz/kelvin_williams"
+            },
+            {
+              "place": 7,
+              "athlete": "Wayne Soltau",
+              "athlete_id": "139629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjo/wayne_soltau"
+            },
+            {
+              "place": 8,
+              "athlete": "Mark A. Lancaster",
+              "athlete_id": "225672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjp/mark_a_lancaster"
+            },
+            {
+              "place": 9,
+              "athlete": "Juan Blaze",
+              "athlete_id": "233945",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnk2/juan_blaze"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chappell Heard",
+              "athlete_id": "166997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjn/chappell_heard"
+            },
+            {
+              "place": 2,
+              "athlete": "Wayne Soltau",
+              "athlete_id": "139629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjo/wayne_soltau"
+            },
+            {
+              "place": 3,
+              "athlete": "Mark A. Lancaster",
+              "athlete_id": "225672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjp/mark_a_lancaster"
+            },
+            {
+              "place": 4,
+              "athlete": "DeJuan Springer",
+              "athlete_id": "91561",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjq/dejuan_springer"
+            },
+            {
+              "place": 5,
+              "athlete": "Bruce Coates",
+              "athlete_id": "140215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnji/bruce_coates"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martin Burger",
+              "athlete_id": "1863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjj/martin_burger"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeff Mullins",
+              "athlete_id": "6359",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjk/jeff_mullins"
+            },
+            {
+              "place": 3,
+              "athlete": "William Jordan",
+              "athlete_id": "175457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjb/william_jordan"
+            },
+            {
+              "place": 4,
+              "athlete": "Steve Taylor",
+              "athlete_id": "33928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjm/steve_taylor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Steve Taylor",
+              "athlete_id": "33928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjm/steve_taylor"
+            },
+            {
+              "place": 2,
+              "athlete": "Jerry Williams",
+              "athlete_id": "78812",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjt/jerry_williams"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Remi Seales",
+              "athlete_id": "257011",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnj3/remi_seales"
+            },
+            {
+              "place": 2,
+              "athlete": "Mahmood Al Durrah",
+              "athlete_id": "257097",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnj4/mahmood_al_durrah"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Headley",
+              "athlete_id": "116850",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnj5/christopher_headley"
+            },
+            {
+              "place": 4,
+              "athlete": "Christopher Javer",
+              "athlete_id": "291296",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnj6/christopher_javer"
+            },
+            {
+              "place": 5,
+              "athlete": "Antonio Jesus Rodriguez Garcia",
+              "athlete_id": "221673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnj7/antonio_jesus_rodriguez_garcia"
+            },
+            {
+              "place": 6,
+              "athlete": "Christopher Paul",
+              "athlete_id": "167292",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnj8/christopher_paul"
+            },
+            {
+              "place": 7,
+              "athlete": "Theodore Atkins, Jr.",
+              "athlete_id": "234749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnj2/theodore_atkins_jr"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Randy Watson",
+              "athlete_id": "4530",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnja/randy_watson"
+            },
+            {
+              "place": 2,
+              "athlete": "Tim Tevin",
+              "athlete_id": "4616",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjf/tim_tevin"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Paul",
+              "athlete_id": "167292",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnj8/christopher_paul"
+            },
+            {
+              "place": 4,
+              "athlete": "Tom Jimenez",
+              "athlete_id": "17377",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjh/tom_jimenez"
+            },
+            {
+              "place": 5,
+              "athlete": "Bruce Coates",
+              "athlete_id": "140215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnji/bruce_coates"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Randy Watson",
+              "athlete_id": "4530",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnja/randy_watson"
+            },
+            {
+              "place": 2,
+              "athlete": "William Jordan",
+              "athlete_id": "175457",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjb/william_jordan"
+            },
+            {
+              "place": 3,
+              "athlete": "Ed Stokinger",
+              "athlete_id": "180524",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjc/ed_stokinger"
+            },
+            {
+              "place": 4,
+              "athlete": "John Fuller",
+              "athlete_id": "83480",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnjd/john_fuller"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Xavera Lindsay",
+              "athlete_id": "133132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlh/xavera_lindsay"
+            },
+            {
+              "place": 2,
+              "athlete": "Robyn Mays",
+              "athlete_id": "43573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnli/robyn_mays"
+            },
+            {
+              "place": 3,
+              "athlete": "Ryan Martin",
+              "athlete_id": "47215",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnkl/ryan_martin"
+            },
+            {
+              "place": 4,
+              "athlete": "Tamsen Larsen",
+              "athlete_id": "144540",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlk/tamsen_larsen"
+            },
+            {
+              "place": 5,
+              "athlete": "Jada Beverly",
+              "athlete_id": "31630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnll/jada_beverly"
+            },
+            {
+              "place": 6,
+              "athlete": "Michelle Polanik",
+              "athlete_id": "169637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlm/michelle_polanik"
+            },
+            {
+              "place": 7,
+              "athlete": "Jenn Streeter",
+              "athlete_id": "239385",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnln/jenn_streeter"
+            },
+            {
+              "place": 8,
+              "athlete": "Marketa Hildreth",
+              "athlete_id": "139044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlo/marketa_hildreth"
+            },
+            {
+              "place": 9,
+              "athlete": "Carol Ng Sing Lay",
+              "athlete_id": "195517",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlp/carol_ng_sing_lay"
+            },
+            {
+              "place": 10,
+              "athlete": "Elena Heubner",
+              "athlete_id": "215371",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlq/elena_heubner"
+            },
+            {
+              "place": 11,
+              "athlete": "Carrie Mercier",
+              "athlete_id": "67594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlr/carrie_mercier"
+            },
+            {
+              "place": 12,
+              "athlete": "Christine Porter",
+              "athlete_id": "83341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnls/christine_porter"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Xavera Lindsay",
+              "athlete_id": "133132",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlh/xavera_lindsay"
+            },
+            {
+              "place": 2,
+              "athlete": "Tamsen Larsen",
+              "athlete_id": "144540",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlk/tamsen_larsen"
+            },
+            {
+              "place": 3,
+              "athlete": "Michelle Polanik",
+              "athlete_id": "169637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlm/michelle_polanik"
+            },
+            {
+              "place": 4,
+              "athlete": "Marketa Hildreth",
+              "athlete_id": "139044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlo/marketa_hildreth"
+            },
+            {
+              "place": 5,
+              "athlete": "Nadege Raymond",
+              "athlete_id": "92017",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnm2/nadege_raymond"
+            },
+            {
+              "place": 6,
+              "athlete": "Carrie Mercier",
+              "athlete_id": "67594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlr/carrie_mercier"
+            },
+            {
+              "place": 7,
+              "athlete": "Christine Porter",
+              "athlete_id": "83341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnls/christine_porter"
+            },
+            {
+              "place": 8,
+              "athlete": "Stacey Lewis",
+              "athlete_id": "111535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnm3/stacey_lewis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robyn Mays",
+              "athlete_id": "43573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnli/robyn_mays"
+            },
+            {
+              "place": 2,
+              "athlete": "Michelle Polanik",
+              "athlete_id": "169637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlm/michelle_polanik"
+            },
+            {
+              "place": 3,
+              "athlete": "Wendy Heaslip",
+              "athlete_id": "145119",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlu/wendy_heaslip"
+            },
+            {
+              "place": 4,
+              "athlete": "Marketa Hildreth",
+              "athlete_id": "139044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlo/marketa_hildreth"
+            },
+            {
+              "place": 5,
+              "athlete": "Elena Heubner",
+              "athlete_id": "215371",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlq/elena_heubner"
+            },
+            {
+              "place": 6,
+              "athlete": "Nadege Raymond",
+              "athlete_id": "92017",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnm2/nadege_raymond"
+            },
+            {
+              "place": 7,
+              "athlete": "Stacey Lewis",
+              "athlete_id": "111535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnm3/stacey_lewis"
+            },
+            {
+              "place": 8,
+              "athlete": "Michelle Brent",
+              "athlete_id": "245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlw/michelle_brent"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robyn Mays",
+              "athlete_id": "43573",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnli/robyn_mays"
+            },
+            {
+              "place": 2,
+              "athlete": "Wendy Heaslip",
+              "athlete_id": "145119",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlu/wendy_heaslip"
+            },
+            {
+              "place": 3,
+              "athlete": "Eunice Martinez-Kitchen",
+              "athlete_id": "159466",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlv/eunice_martinezkitchen"
+            },
+            {
+              "place": 4,
+              "athlete": "Michelle Brent",
+              "athlete_id": "245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnlw/michelle_brent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Koston",
+              "athlete_id": "127829",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnmf/jessica_koston"
+            },
+            {
+              "place": 2,
+              "athlete": "Lori-Anne Toone",
+              "athlete_id": "237053",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnmd/lorianne_toone"
+            },
+            {
+              "place": 3,
+              "athlete": "Silvia Rodrigues Martins",
+              "athlete_id": "282593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnmh/silvia_rodrigues_martins"
+            },
+            {
+              "place": 4,
+              "athlete": "Tarah Batcha",
+              "athlete_id": "257633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnme/tarah_batcha"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lori-Anne Toone",
+              "athlete_id": "237053",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnmd/lorianne_toone"
+            },
+            {
+              "place": 2,
+              "athlete": "Tarah Batcha",
+              "athlete_id": "257633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_daytona_pro/pnme/tarah_batcha"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

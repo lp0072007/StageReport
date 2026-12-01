@@ -1,0 +1,1877 @@
+{
+  "id": "2026/npc_ace_of_stage_championships",
+  "name": "NPC Ace of Stage Championships",
+  "date": "2026-10-03",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Evan Welle",
+              "athlete_id": "190773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps00/evan_welle"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anthony Muzquiz",
+              "athlete_id": "66909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps05/anthony_muzquiz"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Evan Welle",
+              "athlete_id": "190773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps00/evan_welle"
+            },
+            {
+              "place": 2,
+              "athlete": "Pablo Sierra",
+              "athlete_id": "135010",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps01/pablo_sierra"
+            },
+            {
+              "place": 3,
+              "athlete": "Genesis Jones",
+              "athlete_id": "269136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/przz/genesis_jones"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Genesis Jones",
+              "athlete_id": "269136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/przz/genesis_jones"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shawn Mernagh",
+              "athlete_id": "204318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps03/shawn_mernagh"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shawn Mernagh",
+              "athlete_id": "204318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps03/shawn_mernagh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Amanda Stanton",
+              "athlete_id": "31821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1x/amanda_stanton"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeanette Katzenmeyer",
+              "athlete_id": "242526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1t/jeanette_katzenmeyer"
+            },
+            {
+              "place": 2,
+              "athlete": "Krissy Wilson",
+              "athlete_id": "294417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1u/krissy_wilson"
+            },
+            {
+              "place": 3,
+              "athlete": "Sarina Taylor",
+              "athlete_id": "294415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1r/sarina_taylor"
+            },
+            {
+              "place": 4,
+              "athlete": "Karri Henry",
+              "athlete_id": "294416",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1s/karri_henry"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarina Taylor",
+              "athlete_id": "294415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1r/sarina_taylor"
+            },
+            {
+              "place": 2,
+              "athlete": "Karri Henry",
+              "athlete_id": "294416",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1s/karri_henry"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeanette Katzenmeyer",
+              "athlete_id": "242526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1t/jeanette_katzenmeyer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Stanton",
+              "athlete_id": "31821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1x/amanda_stanton"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeanette Katzenmeyer",
+              "athlete_id": "242526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1t/jeanette_katzenmeyer"
+            },
+            {
+              "place": 3,
+              "athlete": "Sarina Taylor",
+              "athlete_id": "294415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1r/sarina_taylor"
+            },
+            {
+              "place": 4,
+              "athlete": "Karri Henry",
+              "athlete_id": "294416",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1s/karri_henry"
+            },
+            {
+              "place": 5,
+              "athlete": "Rachel Humphreys",
+              "athlete_id": "294418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps21/rachel_humphreys"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Krissy Wilson",
+              "athlete_id": "294417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1u/krissy_wilson"
+            },
+            {
+              "place": 2,
+              "athlete": "Rachel Humphreys",
+              "athlete_id": "294418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps21/rachel_humphreys"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Stanton",
+              "athlete_id": "31821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1x/amanda_stanton"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeanette Katzenmeyer",
+              "athlete_id": "242526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1t/jeanette_katzenmeyer"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarina Taylor",
+              "athlete_id": "294415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1r/sarina_taylor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ashlyn Tapp",
+              "athlete_id": "241642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2o/ashlyn_tapp"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaya Miller",
+              "athlete_id": "294419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps28/kaya_miller"
+            },
+            {
+              "place": 2,
+              "athlete": "Brianna Lakin",
+              "athlete_id": "233909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2a/brianna_lakin"
+            },
+            {
+              "place": 3,
+              "athlete": "Carylann Caldito",
+              "athlete_id": "253062",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2f/carylann_caldito"
+            },
+            {
+              "place": 4,
+              "athlete": "Maribel Herrera",
+              "athlete_id": "273014",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2g/maribel_herrera"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erin Wolfer",
+              "athlete_id": "294421",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2i/erin_wolfer"
+            },
+            {
+              "place": 2,
+              "athlete": "Girlie Mellough",
+              "athlete_id": "126156",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2b/girlie_mellough"
+            },
+            {
+              "place": 3,
+              "athlete": "Aling Hou",
+              "athlete_id": "250773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps31/aling_hou"
+            },
+            {
+              "place": 4,
+              "athlete": "Janine Wilk",
+              "athlete_id": "294425",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2n/janine_wilk"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashlyn Tapp",
+              "athlete_id": "241642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2o/ashlyn_tapp"
+            },
+            {
+              "place": 2,
+              "athlete": "Anna Aldridge",
+              "athlete_id": "294420",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2h/anna_aldridge"
+            },
+            {
+              "place": 3,
+              "athlete": "Jen Muirbrook",
+              "athlete_id": "216973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2q/jen_muirbrook"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Pisarski",
+              "athlete_id": "294422",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2j/anna_pisarski"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Aldridge",
+              "athlete_id": "294420",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2h/anna_aldridge"
+            },
+            {
+              "place": 2,
+              "athlete": "Erin Wolfer",
+              "athlete_id": "294421",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2i/erin_wolfer"
+            },
+            {
+              "place": 3,
+              "athlete": "Anna Pisarski",
+              "athlete_id": "294422",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2j/anna_pisarski"
+            },
+            {
+              "place": 4,
+              "athlete": "Sarah Wolfe",
+              "athlete_id": "294423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2k/sarah_wolfe"
+            },
+            {
+              "place": 5,
+              "athlete": "Kaya Miller",
+              "athlete_id": "294419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps28/kaya_miller"
+            },
+            {
+              "place": 6,
+              "athlete": "Tina Mckinley",
+              "athlete_id": "294424",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2m/tina_mckinley"
+            },
+            {
+              "place": 7,
+              "athlete": "Janine Wilk",
+              "athlete_id": "294425",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2n/janine_wilk"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Beth Vercic",
+              "athlete_id": "164655",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3m/beth_vercic"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephanie Kandzierski",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Jessica Jarvis",
+              "athlete_id": "269146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3j/jessica_jarvis"
+            },
+            {
+              "place": 4,
+              "athlete": "Jen Muirbrook",
+              "athlete_id": "216973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2q/jen_muirbrook"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Beth Vercic",
+              "athlete_id": "164655",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3m/beth_vercic"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Jarvis",
+              "athlete_id": "269146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3j/jessica_jarvis"
+            },
+            {
+              "place": 3,
+              "athlete": "Jen Muirbrook",
+              "athlete_id": "216973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2q/jen_muirbrook"
+            },
+            {
+              "place": 4,
+              "athlete": "Belinda Gajda",
+              "athlete_id": "198351",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2c/belinda_gajda"
+            },
+            {
+              "place": 5,
+              "athlete": "Carylann Caldito",
+              "athlete_id": "253062",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2f/carylann_caldito"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jen Muirbrook",
+              "athlete_id": "216973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2q/jen_muirbrook"
+            },
+            {
+              "place": 2,
+              "athlete": "Stefanne Herman",
+              "athlete_id": "294426",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2u/stefanne_herman"
+            },
+            {
+              "place": 3,
+              "athlete": "Girlie Mellough",
+              "athlete_id": "126156",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2b/girlie_mellough"
+            },
+            {
+              "place": 4,
+              "athlete": "Aling Hou",
+              "athlete_id": "250773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps31/aling_hou"
+            },
+            {
+              "place": 5,
+              "athlete": "Belinda Gajda",
+              "athlete_id": "198351",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2c/belinda_gajda"
+            },
+            {
+              "place": 6,
+              "athlete": "Tina Mckinley",
+              "athlete_id": "294424",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2m/tina_mckinley"
+            },
+            {
+              "place": 7,
+              "athlete": "Tetiana Bernadina-Burt",
+              "athlete_id": "231750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2v/tetiana_bernadinaburt"
+            },
+            {
+              "place": 8,
+              "athlete": "Janine Wilk",
+              "athlete_id": "294425",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2n/janine_wilk"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Belinda Gajda",
+              "athlete_id": "198351",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2c/belinda_gajda"
+            },
+            {
+              "place": 2,
+              "athlete": "Cynthia Santana",
+              "athlete_id": "121384",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3s/cynthia_santana"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carylann Caldito",
+              "athlete_id": "253062",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2f/carylann_caldito"
+            },
+            {
+              "place": 2,
+              "athlete": "Maribel Herrera",
+              "athlete_id": "273014",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2g/maribel_herrera"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaya Miller",
+              "athlete_id": "294419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps28/kaya_miller"
+            },
+            {
+              "place": 2,
+              "athlete": "Krissy Wilson",
+              "athlete_id": "294417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1u/krissy_wilson"
+            },
+            {
+              "place": 3,
+              "athlete": "Brianna Lakin",
+              "athlete_id": "233909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2a/brianna_lakin"
+            },
+            {
+              "place": 4,
+              "athlete": "Girlie Mellough",
+              "athlete_id": "126156",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2b/girlie_mellough"
+            },
+            {
+              "place": 5,
+              "athlete": "Belinda Gajda",
+              "athlete_id": "198351",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2c/belinda_gajda"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ziqing Huang",
+              "athlete_id": "200720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3e/ziqing_huang"
+            },
+            {
+              "place": 2,
+              "athlete": "Erin Wolfer",
+              "athlete_id": "294421",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2i/erin_wolfer"
+            },
+            {
+              "place": 3,
+              "athlete": "Lacee Daniels",
+              "athlete_id": "289508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3g/lacee_daniels"
+            },
+            {
+              "place": 4,
+              "athlete": "Stephanie Kandzierski",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 5,
+              "athlete": "Dalaney Card",
+              "athlete_id": "251285",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3i/dalaney_card"
+            },
+            {
+              "place": 6,
+              "athlete": "Jessica Jarvis",
+              "athlete_id": "269146",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3j/jessica_jarvis"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashlyn Tapp",
+              "athlete_id": "241642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2o/ashlyn_tapp"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarah Wolfe",
+              "athlete_id": "294423",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2k/sarah_wolfe"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Aldridge",
+              "athlete_id": "294420",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2h/anna_aldridge"
+            },
+            {
+              "place": 2,
+              "athlete": "Anna Pisarski",
+              "athlete_id": "294422",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2j/anna_pisarski"
+            },
+            {
+              "place": 3,
+              "athlete": "Jen Muirbrook",
+              "athlete_id": "216973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2q/jen_muirbrook"
+            },
+            {
+              "place": 4,
+              "athlete": "Stefanne Herman",
+              "athlete_id": "294426",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2u/stefanne_herman"
+            },
+            {
+              "place": 5,
+              "athlete": "Tetiana Bernadina-Burt",
+              "athlete_id": "231750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2v/tetiana_bernadinaburt"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Beth Vercic",
+              "athlete_id": "164655",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3m/beth_vercic"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carylann Caldito",
+              "athlete_id": "253062",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2f/carylann_caldito"
+            },
+            {
+              "place": 2,
+              "athlete": "Tetiana Bernadina-Burt",
+              "athlete_id": "231750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2v/tetiana_bernadinaburt"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaya Miller",
+              "athlete_id": "294419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps28/kaya_miller"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Brandon Washington",
+              "athlete_id": "236966",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps10/brandon_washington"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mark Carter",
+              "athlete_id": "136789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps11/mark_carter"
+            },
+            {
+              "place": 2,
+              "athlete": "Zachary Meneses",
+              "athlete_id": "294412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0n/zachary_meneses"
+            },
+            {
+              "place": 3,
+              "athlete": "Jesse Moreno",
+              "athlete_id": "97639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1b/jesse_moreno"
+            }
+          ]
+        },
+        {
+          "slug": "novice-d",
+          "name": "novice d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacob Teems Robinson",
+              "athlete_id": "200313",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0r/jacob_teems_robinson"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Rineer",
+              "athlete_id": "294410",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0j/robert_rineer"
+            },
+            {
+              "place": 3,
+              "athlete": "Ritesh Patel",
+              "athlete_id": "294411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0k/ritesh_patel"
+            },
+            {
+              "place": 4,
+              "athlete": "Cody Romero",
+              "athlete_id": "294407",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps07/cody_romero"
+            },
+            {
+              "place": 5,
+              "athlete": "Darnell Murrel",
+              "athlete_id": "294408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps08/darnell_murrel"
+            },
+            {
+              "place": 6,
+              "athlete": "George Aguilar",
+              "athlete_id": "273034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0o/george_aguilar"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Rineer",
+              "athlete_id": "294410",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0j/robert_rineer"
+            },
+            {
+              "place": 2,
+              "athlete": "Ritesh Patel",
+              "athlete_id": "294411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0k/ritesh_patel"
+            },
+            {
+              "place": 3,
+              "athlete": "Cody Romero",
+              "athlete_id": "294407",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps07/cody_romero"
+            },
+            {
+              "place": 4,
+              "athlete": "Darnell Murrel",
+              "athlete_id": "294408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps08/darnell_murrel"
+            },
+            {
+              "place": 5,
+              "athlete": "Zachary Meneses",
+              "athlete_id": "294412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0n/zachary_meneses"
+            },
+            {
+              "place": 6,
+              "athlete": "George Aguilar",
+              "athlete_id": "273034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0o/george_aguilar"
+            },
+            {
+              "place": 7,
+              "athlete": "David Villacis",
+              "athlete_id": "294413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0p/david_villacis"
+            },
+            {
+              "place": 8,
+              "athlete": "Stephen Bund",
+              "athlete_id": "294414",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0q/stephen_bund"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Morgan",
+              "athlete_id": "121330",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps15/christopher_morgan"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Rineer",
+              "athlete_id": "294410",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0j/robert_rineer"
+            },
+            {
+              "place": 3,
+              "athlete": "Ritesh Patel",
+              "athlete_id": "294411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0k/ritesh_patel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Victor Ciuricov",
+              "athlete_id": "225211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1j/victor_ciuricov"
+            },
+            {
+              "place": 2,
+              "athlete": "Mark Carter",
+              "athlete_id": "136789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps11/mark_carter"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Morgan",
+              "athlete_id": "121330",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps15/christopher_morgan"
+            },
+            {
+              "place": 4,
+              "athlete": "Shawn Daivari",
+              "athlete_id": "8724",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1m/shawn_daivari"
+            },
+            {
+              "place": 5,
+              "athlete": "Keith Kern",
+              "athlete_id": "194908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps16/keith_kern"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephen Bund",
+              "athlete_id": "294414",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0q/stephen_bund"
+            },
+            {
+              "place": 2,
+              "athlete": "Jesse Moreno",
+              "athlete_id": "97639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1b/jesse_moreno"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephen Bund",
+              "athlete_id": "294414",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0q/stephen_bund"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Victor Ciuricov",
+              "athlete_id": "225211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1j/victor_ciuricov"
+            },
+            {
+              "place": 2,
+              "athlete": "Warren Bush",
+              "athlete_id": "96330",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1p/warren_bush"
+            },
+            {
+              "place": 3,
+              "athlete": "Shawn Daivari",
+              "athlete_id": "8724",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps1m/shawn_daivari"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Washington",
+              "athlete_id": "236966",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps10/brandon_washington"
+            },
+            {
+              "place": 2,
+              "athlete": "Mark Carter",
+              "athlete_id": "136789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps11/mark_carter"
+            },
+            {
+              "place": 3,
+              "athlete": "Felix Cardenas",
+              "athlete_id": "277882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps12/felix_cardenas"
+            },
+            {
+              "place": 4,
+              "athlete": "Jacob Teems Robinson",
+              "athlete_id": "200313",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0r/jacob_teems_robinson"
+            },
+            {
+              "place": 5,
+              "athlete": "Gabriel Jaramillo",
+              "athlete_id": "263606",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0g/gabriel_jaramillo"
+            },
+            {
+              "place": 6,
+              "athlete": "Christopher Morgan",
+              "athlete_id": "121330",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps15/christopher_morgan"
+            },
+            {
+              "place": 7,
+              "athlete": "Keith Kern",
+              "athlete_id": "194908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps16/keith_kern"
+            },
+            {
+              "place": 8,
+              "athlete": "Zachary Meneses",
+              "athlete_id": "294412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0n/zachary_meneses"
+            },
+            {
+              "place": 9,
+              "athlete": "George Aguilar",
+              "athlete_id": "273034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0o/george_aguilar"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kavantae Simons",
+              "athlete_id": "170704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps09/kavantae_simons"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Rineer",
+              "athlete_id": "294410",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0j/robert_rineer"
+            },
+            {
+              "place": 3,
+              "athlete": "Chevon Dortch",
+              "athlete_id": "157696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0b/chevon_dortch"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zachary Meneses",
+              "athlete_id": "294412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0n/zachary_meneses"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anthony Muzquiz",
+              "athlete_id": "66909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps05/anthony_muzquiz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jorge Gutierrez De Alba",
+              "athlete_id": "294409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0d/jorge_gutierrez_de_alba"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kavantae Simons",
+              "athlete_id": "170704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps09/kavantae_simons"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cody Romero",
+              "athlete_id": "294407",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps07/cody_romero"
+            },
+            {
+              "place": 2,
+              "athlete": "Darnell Murrel",
+              "athlete_id": "294408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps08/darnell_murrel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jorge Gutierrez De Alba",
+              "athlete_id": "294409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0d/jorge_gutierrez_de_alba"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Harlan Garner",
+              "athlete_id": "196136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0c/harlan_garner"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pablo Sierra",
+              "athlete_id": "135010",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps01/pablo_sierra"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gabriel Jaramillo",
+              "athlete_id": "263606",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0g/gabriel_jaramillo"
+            },
+            {
+              "place": 2,
+              "athlete": "felipe hernandez",
+              "athlete_id": "193046",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0h/felipe_hernandez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jorge Gutierrez De Alba",
+              "athlete_id": "294409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0d/jorge_gutierrez_de_alba"
+            },
+            {
+              "place": 2,
+              "athlete": "Harlan Garner",
+              "athlete_id": "196136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0c/harlan_garner"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kavantae Simons",
+              "athlete_id": "170704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps09/kavantae_simons"
+            },
+            {
+              "place": 2,
+              "athlete": "Chevon Dortch",
+              "athlete_id": "157696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps0b/chevon_dortch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kayla Vidal",
+              "athlete_id": "246040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4c/kayla_vidal"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brianna Lakin",
+              "athlete_id": "233909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2a/brianna_lakin"
+            },
+            {
+              "place": 2,
+              "athlete": "Coleen Green",
+              "athlete_id": "277896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps41/coleen_green"
+            },
+            {
+              "place": 3,
+              "athlete": "Karisa Pavan",
+              "athlete_id": "186451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps42/karisa_pavan"
+            },
+            {
+              "place": 4,
+              "athlete": "Alexandra Viray",
+              "athlete_id": "294428",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3z/alexandra_viray"
+            },
+            {
+              "place": 5,
+              "athlete": "Vanessa Garcia",
+              "athlete_id": "36687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps45/vanessa_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heather Lenz",
+              "athlete_id": "294427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3y/heather_lenz"
+            },
+            {
+              "place": 2,
+              "athlete": "Alexandra Viray",
+              "athlete_id": "294428",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3z/alexandra_viray"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Coleen Green",
+              "athlete_id": "277896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps41/coleen_green"
+            },
+            {
+              "place": 2,
+              "athlete": "Karisa Pavan",
+              "athlete_id": "186451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps42/karisa_pavan"
+            },
+            {
+              "place": 3,
+              "athlete": "Heather Lenz",
+              "athlete_id": "294427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3y/heather_lenz"
+            },
+            {
+              "place": 4,
+              "athlete": "Alexandra Viray",
+              "athlete_id": "294428",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3z/alexandra_viray"
+            },
+            {
+              "place": 5,
+              "athlete": "Vanessa Garcia",
+              "athlete_id": "36687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps45/vanessa_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Coleen Green",
+              "athlete_id": "277896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps41/coleen_green"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kayla Vidal",
+              "athlete_id": "246040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4c/kayla_vidal"
+            },
+            {
+              "place": 2,
+              "athlete": "Alexandra Viray",
+              "athlete_id": "294428",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3z/alexandra_viray"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brianna Lakin",
+              "athlete_id": "233909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps2a/brianna_lakin"
+            },
+            {
+              "place": 2,
+              "athlete": "Coleen Green",
+              "athlete_id": "277896",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps41/coleen_green"
+            },
+            {
+              "place": 3,
+              "athlete": "Karisa Pavan",
+              "athlete_id": "186451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps42/karisa_pavan"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heather Lenz",
+              "athlete_id": "294427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3y/heather_lenz"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heather Lenz",
+              "athlete_id": "294427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps3y/heather_lenz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Adison Milne",
+              "athlete_id": "258053",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4i/adison_milne"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adison Milne",
+              "athlete_id": "258053",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4i/adison_milne"
+            },
+            {
+              "place": 2,
+              "athlete": "Maria Dedic",
+              "athlete_id": "294429",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4j/maria_dedic"
+            },
+            {
+              "place": 3,
+              "athlete": "Megan Harkins",
+              "athlete_id": "294430",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4k/megan_harkins"
+            },
+            {
+              "place": 4,
+              "athlete": "Xenia Freeman",
+              "athlete_id": "151089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4l/xenia_freeman"
+            },
+            {
+              "place": 5,
+              "athlete": "Gailyn Mcevoy",
+              "athlete_id": "294431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4m/gailyn_mcevoy"
+            },
+            {
+              "place": 6,
+              "athlete": "Antoinette Anatihan",
+              "athlete_id": "113919",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4n/antoinette_anatihan"
+            },
+            {
+              "place": 7,
+              "athlete": "Andrea Rangel",
+              "athlete_id": "294432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4o/andrea_rangel"
+            },
+            {
+              "place": 8,
+              "athlete": "Valerie Escobar",
+              "athlete_id": "294433",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4p/valerie_escobar"
+            },
+            {
+              "place": 9,
+              "athlete": "Christine Pierro",
+              "athlete_id": "294434",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4q/christine_pierro"
+            },
+            {
+              "place": 10,
+              "athlete": "Elba Uribe Pena",
+              "athlete_id": "196157",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4r/elba_uribe_pena"
+            },
+            {
+              "place": 11,
+              "athlete": "Sindy Amador",
+              "athlete_id": "184561",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4s/sindy_amador"
+            },
+            {
+              "place": 12,
+              "athlete": "Sue Moss",
+              "athlete_id": "228143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4t/sue_moss"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rosa Graham",
+              "athlete_id": "294436",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps51/rosa_graham"
+            },
+            {
+              "place": 2,
+              "athlete": "Xenia Freeman",
+              "athlete_id": "151089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4l/xenia_freeman"
+            },
+            {
+              "place": 3,
+              "athlete": "Gailyn Mcevoy",
+              "athlete_id": "294431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4m/gailyn_mcevoy"
+            },
+            {
+              "place": 4,
+              "athlete": "Yesenia Carrillo Jimenez",
+              "athlete_id": "294435",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4x/yesenia_carrillo_jimenez"
+            },
+            {
+              "place": 5,
+              "athlete": "Andrea Rangel",
+              "athlete_id": "294432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4o/andrea_rangel"
+            },
+            {
+              "place": 6,
+              "athlete": "Valerie Escobar",
+              "athlete_id": "294433",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4p/valerie_escobar"
+            },
+            {
+              "place": 7,
+              "athlete": "Christine Pierro",
+              "athlete_id": "294434",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4q/christine_pierro"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Winnie Chan",
+              "athlete_id": "118773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps5e/winnie_chan"
+            },
+            {
+              "place": 2,
+              "athlete": "Anita Barrios",
+              "athlete_id": "246048",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4u/anita_barrios"
+            },
+            {
+              "place": 3,
+              "athlete": "Kris Vilas",
+              "athlete_id": "149260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps5g/kris_vilas"
+            },
+            {
+              "place": 4,
+              "athlete": "Christina Galvez",
+              "athlete_id": "267167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4w/christina_galvez"
+            },
+            {
+              "place": 5,
+              "athlete": "Joleen Cruz",
+              "athlete_id": "274374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps5h/joleen_cruz"
+            },
+            {
+              "place": 6,
+              "athlete": "Christine Pierro",
+              "athlete_id": "294434",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4q/christine_pierro"
+            },
+            {
+              "place": 7,
+              "athlete": "Sindy Amador",
+              "athlete_id": "184561",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4s/sindy_amador"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joey Ingram",
+              "athlete_id": "76444",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4v/joey_ingram"
+            },
+            {
+              "place": 2,
+              "athlete": "Vanessa Barraza",
+              "athlete_id": "277378",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4y/vanessa_barraza"
+            },
+            {
+              "place": 3,
+              "athlete": "Andrea Rangel",
+              "athlete_id": "294432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4o/andrea_rangel"
+            },
+            {
+              "place": 4,
+              "athlete": "Elba Uribe Pena",
+              "athlete_id": "196157",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4r/elba_uribe_pena"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Valerie Escobar",
+              "athlete_id": "294433",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4p/valerie_escobar"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leola Harkless",
+              "athlete_id": "228142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps5w/leola_harkless"
+            },
+            {
+              "place": 2,
+              "athlete": "Sharon Mccrimon",
+              "athlete_id": "141528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps5c/sharon_mccrimon"
+            },
+            {
+              "place": 3,
+              "athlete": "Sue Moss",
+              "athlete_id": "228143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4t/sue_moss"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leola Harkless",
+              "athlete_id": "228142",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps5w/leola_harkless"
+            },
+            {
+              "place": 2,
+              "athlete": "Sue Moss",
+              "athlete_id": "228143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4t/sue_moss"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anita Barrios",
+              "athlete_id": "246048",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4u/anita_barrios"
+            },
+            {
+              "place": 2,
+              "athlete": "Joey Ingram",
+              "athlete_id": "76444",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4v/joey_ingram"
+            },
+            {
+              "place": 3,
+              "athlete": "Christina Galvez",
+              "athlete_id": "267167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4w/christina_galvez"
+            },
+            {
+              "place": 4,
+              "athlete": "Yesenia Carrillo Jimenez",
+              "athlete_id": "294435",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4x/yesenia_carrillo_jimenez"
+            },
+            {
+              "place": 5,
+              "athlete": "Vanessa Barraza",
+              "athlete_id": "277378",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4y/vanessa_barraza"
+            },
+            {
+              "place": 6,
+              "athlete": "Antoinette Anatihan",
+              "athlete_id": "113919",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4n/antoinette_anatihan"
+            },
+            {
+              "place": 7,
+              "athlete": "Elba Uribe Pena",
+              "athlete_id": "196157",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4r/elba_uribe_pena"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adison Milne",
+              "athlete_id": "258053",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4i/adison_milne"
+            },
+            {
+              "place": 2,
+              "athlete": "Winnie Chan",
+              "athlete_id": "118773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps5e/winnie_chan"
+            },
+            {
+              "place": 3,
+              "athlete": "Corinne Galland",
+              "athlete_id": "140393",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps5f/corinne_galland"
+            },
+            {
+              "place": 4,
+              "athlete": "Kris Vilas",
+              "athlete_id": "149260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps5g/kris_vilas"
+            },
+            {
+              "place": 5,
+              "athlete": "Joleen Cruz",
+              "athlete_id": "274374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps5h/joleen_cruz"
+            },
+            {
+              "place": 6,
+              "athlete": "Rosa Graham",
+              "athlete_id": "294436",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps51/rosa_graham"
+            },
+            {
+              "place": 7,
+              "athlete": "Gailyn Mcevoy",
+              "athlete_id": "294431",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4m/gailyn_mcevoy"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emily Andrews",
+              "athlete_id": "254459",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps59/emily_andrews"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Harkins",
+              "athlete_id": "294430",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4k/megan_harkins"
+            },
+            {
+              "place": 3,
+              "athlete": "Xenia Freeman",
+              "athlete_id": "151089",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4l/xenia_freeman"
+            },
+            {
+              "place": 4,
+              "athlete": "Sharon Mccrimon",
+              "athlete_id": "141528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps5c/sharon_mccrimon"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Dedic",
+              "athlete_id": "294429",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4j/maria_dedic"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joey Ingram",
+              "athlete_id": "76444",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps4v/joey_ingram"
+            },
+            {
+              "place": 2,
+              "athlete": "Joleen Cruz",
+              "athlete_id": "274374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps5h/joleen_cruz"
+            },
+            {
+              "place": 3,
+              "athlete": "Sharon Mccrimon",
+              "athlete_id": "141528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_ace_of_stage_championships/ps5c/sharon_mccrimon"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

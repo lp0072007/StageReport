@@ -1,0 +1,911 @@
+{
+  "id": "2026/npc_southeast_natural_championships",
+  "name": "NPC Southeast Natural Championships",
+  "date": "2026-05-02",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Donyae Brown",
+              "athlete_id": "265732",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9z/donyae_brown"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Donyae Brown",
+              "athlete_id": "265732",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9z/donyae_brown"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dennis Yeddo",
+              "athlete_id": "109265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9x/dennis_yeddo"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dennis Yeddo",
+              "athlete_id": "109265",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9x/dennis_yeddo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Wendy Price",
+              "athlete_id": "111133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nza6/wendy_price"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Koren Townsend",
+              "athlete_id": "189491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nza0/koren_townsend"
+            },
+            {
+              "place": 2,
+              "athlete": "Shannon Hocken",
+              "athlete_id": "262668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nza1/shannon_hocken"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Koren Townsend",
+              "athlete_id": "189491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nza0/koren_townsend"
+            },
+            {
+              "place": 2,
+              "athlete": "Allison Rohrbach",
+              "athlete_id": "245901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nza4/allison_rohrbach"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shannon Hocken",
+              "athlete_id": "262668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nza1/shannon_hocken"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wendy Price",
+              "athlete_id": "111133",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nza6/wendy_price"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Allison Rohrbach",
+              "athlete_id": "245901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nza4/allison_rohrbach"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Sydney Brooks",
+              "athlete_id": "280630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbf/sydney_brooks"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sydney Brooks",
+              "athlete_id": "280630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbf/sydney_brooks"
+            },
+            {
+              "place": 2,
+              "athlete": "Carolyn Brady",
+              "athlete_id": "280631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbg/carolyn_brady"
+            },
+            {
+              "place": 3,
+              "athlete": "Breyonna Jackson",
+              "athlete_id": "280628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbd/breyonna_jackson"
+            },
+            {
+              "place": 4,
+              "athlete": "Saniyah Woullard",
+              "athlete_id": "280629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbe/saniyah_woullard"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Breyonna Jackson",
+              "athlete_id": "280628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbd/breyonna_jackson"
+            },
+            {
+              "place": 2,
+              "athlete": "Saniyah Woullard",
+              "athlete_id": "280629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbe/saniyah_woullard"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sydney Brooks",
+              "athlete_id": "280630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbf/sydney_brooks"
+            },
+            {
+              "place": 2,
+              "athlete": "Carolyn Brady",
+              "athlete_id": "280631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbg/carolyn_brady"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Onica Cole",
+              "athlete_id": "13603",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbm/onica_cole"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelsey Vaughn",
+              "athlete_id": "222387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbv/kelsey_vaughn"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robbyn Imel",
+              "athlete_id": "252216",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbj/robbyn_imel"
+            },
+            {
+              "place": 2,
+              "athlete": "Josephine Nelan",
+              "athlete_id": "264967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbk/josephine_nelan"
+            },
+            {
+              "place": 3,
+              "athlete": "Breyonna Jackson",
+              "athlete_id": "280628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbd/breyonna_jackson"
+            },
+            {
+              "place": 4,
+              "athlete": "Onica Cole",
+              "athlete_id": "13603",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbm/onica_cole"
+            },
+            {
+              "place": 5,
+              "athlete": "Saniyah Woullard",
+              "athlete_id": "280629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbe/saniyah_woullard"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sydney Brooks",
+              "athlete_id": "280630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbf/sydney_brooks"
+            },
+            {
+              "place": 2,
+              "athlete": "Carolyn Brady",
+              "athlete_id": "280631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbg/carolyn_brady"
+            },
+            {
+              "place": 3,
+              "athlete": "Samantha Flaherty",
+              "athlete_id": "176000",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbs/samantha_flaherty"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Onica Cole",
+              "athlete_id": "13603",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbm/onica_cole"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Raekwon Byrd",
+              "athlete_id": "237263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9n/raekwon_byrd"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Logan Mazingo",
+              "athlete_id": "280621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9g/logan_mazingo"
+            },
+            {
+              "place": 2,
+              "athlete": "William Ellegor",
+              "athlete_id": "280620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9f/william_ellegor"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Sudheimer",
+              "athlete_id": "280622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9i/michael_sudheimer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darius Duntin",
+              "athlete_id": "280619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9e/darius_duntin"
+            },
+            {
+              "place": 2,
+              "athlete": "William Ellegor",
+              "athlete_id": "280620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9f/william_ellegor"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Logan Mazingo",
+              "athlete_id": "280621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9g/logan_mazingo"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Sudheimer",
+              "athlete_id": "280622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9i/michael_sudheimer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Raeisi Daniels",
+              "athlete_id": "253274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9o/raeisi_daniels"
+            },
+            {
+              "place": 2,
+              "athlete": "Kiaz Magwood",
+              "athlete_id": "253687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9q/kiaz_magwood"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Sudheimer",
+              "athlete_id": "280622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9i/michael_sudheimer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Sipe",
+              "athlete_id": "232397",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9w/andrew_sipe"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ethan Godwin",
+              "athlete_id": "263389",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9j/ethan_godwin"
+            },
+            {
+              "place": 2,
+              "athlete": "William Ellegor",
+              "athlete_id": "280620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9f/william_ellegor"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darius Duntin",
+              "athlete_id": "280619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9e/darius_duntin"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Sudheimer",
+              "athlete_id": "280622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9i/michael_sudheimer"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Raekwon Byrd",
+              "athlete_id": "237263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9n/raekwon_byrd"
+            },
+            {
+              "place": 2,
+              "athlete": "Raeisi Daniels",
+              "athlete_id": "253274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9o/raeisi_daniels"
+            },
+            {
+              "place": 3,
+              "athlete": "Logan Mazingo",
+              "athlete_id": "280621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9g/logan_mazingo"
+            },
+            {
+              "place": 4,
+              "athlete": "Kiaz Magwood",
+              "athlete_id": "253687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9q/kiaz_magwood"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Vincent Johnson",
+              "athlete_id": "244710",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzag/vincent_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Logan Mazingo",
+              "athlete_id": "280621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9g/logan_mazingo"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Sudheimer",
+              "athlete_id": "280622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9i/michael_sudheimer"
+            },
+            {
+              "place": 3,
+              "athlete": "Ke'shawn Sanders",
+              "athlete_id": "280623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nza9/keshawn_sanders"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Logan Mazingo",
+              "athlete_id": "280621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9g/logan_mazingo"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Sudheimer",
+              "athlete_id": "280622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9i/michael_sudheimer"
+            },
+            {
+              "place": 3,
+              "athlete": "Ke'shawn Sanders",
+              "athlete_id": "280623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nza9/keshawn_sanders"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Sudheimer",
+              "athlete_id": "280622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9i/michael_sudheimer"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vincent Johnson",
+              "athlete_id": "244710",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzag/vincent_johnson"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandon Moore",
+              "athlete_id": "26975",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzah/brandon_moore"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Sudheimer",
+              "athlete_id": "280622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9i/michael_sudheimer"
+            },
+            {
+              "place": 4,
+              "athlete": "Bruce Arriola-Tamayo",
+              "athlete_id": "255785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzaj/bruce_arriolatamayo"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Logan Mazingo",
+              "athlete_id": "280621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nz9g/logan_mazingo"
+            },
+            {
+              "place": 2,
+              "athlete": "Alex Schachinger",
+              "athlete_id": "280187",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzae/alex_schachinger"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bruce Arriola-Tamayo",
+              "athlete_id": "255785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzaj/bruce_arriolatamayo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Shanell Thomas",
+              "athlete_id": "280624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzal/shanell_thomas"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shanell Thomas",
+              "athlete_id": "280624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzal/shanell_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Dominique Johnson",
+              "athlete_id": "109065",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzam/dominique_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shanell Thomas",
+              "athlete_id": "280624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzal/shanell_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Dominique Johnson",
+              "athlete_id": "109065",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzam/dominique_johnson"
+            },
+            {
+              "place": 3,
+              "athlete": "Charlotte Curtis",
+              "athlete_id": "280625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzan/charlotte_curtis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Ferguson",
+              "athlete_id": "227871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzas/jessica_ferguson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shanell Thomas",
+              "athlete_id": "280624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzal/shanell_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Charlotte Curtis",
+              "athlete_id": "280625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzan/charlotte_curtis"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Ferguson",
+              "athlete_id": "227871",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzas/jessica_ferguson"
+            },
+            {
+              "place": 2,
+              "athlete": "Dominique Johnson",
+              "athlete_id": "109065",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzam/dominique_johnson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Mary Beth Kinsey",
+              "athlete_id": "234597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzay/mary_beth_kinsey"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mary Beth Kinsey",
+              "athlete_id": "234597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzay/mary_beth_kinsey"
+            },
+            {
+              "place": 2,
+              "athlete": "Maryna Diukareva",
+              "athlete_id": "280626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzav/maryna_diukareva"
+            },
+            {
+              "place": 3,
+              "athlete": "Trenika Satterwhite",
+              "athlete_id": "238378",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzaw/trenika_satterwhite"
+            },
+            {
+              "place": 4,
+              "athlete": "Kristen Collins",
+              "athlete_id": "3526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzax/kristen_collins"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maryna Diukareva",
+              "athlete_id": "280626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzav/maryna_diukareva"
+            },
+            {
+              "place": 2,
+              "athlete": "Trenika Satterwhite",
+              "athlete_id": "238378",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzaw/trenika_satterwhite"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristen Collins",
+              "athlete_id": "3526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzax/kristen_collins"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mary Beth Kinsey",
+              "athlete_id": "234597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzay/mary_beth_kinsey"
+            },
+            {
+              "place": 2,
+              "athlete": "Trenika Satterwhite",
+              "athlete_id": "238378",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzaw/trenika_satterwhite"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristen Collins",
+              "athlete_id": "3526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzax/kristen_collins"
+            },
+            {
+              "place": 4,
+              "athlete": "Kristy Schiano",
+              "athlete_id": "243249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzb5/kristy_schiano"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mary Beth Kinsey",
+              "athlete_id": "234597",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzay/mary_beth_kinsey"
+            },
+            {
+              "place": 2,
+              "athlete": "Trenika Satterwhite",
+              "athlete_id": "238378",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzaw/trenika_satterwhite"
+            },
+            {
+              "place": 3,
+              "athlete": "Roberta Veliz",
+              "athlete_id": "280627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzbc/roberta_veliz"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cierra Quinn",
+              "athlete_id": "274054",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzb6/cierra_quinn"
+            },
+            {
+              "place": 2,
+              "athlete": "Maryna Diukareva",
+              "athlete_id": "280626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzav/maryna_diukareva"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristen Collins",
+              "athlete_id": "3526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzax/kristen_collins"
+            },
+            {
+              "place": 4,
+              "athlete": "Kristy Schiano",
+              "athlete_id": "243249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_southeast_natural_championships/nzb5/kristy_schiano"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

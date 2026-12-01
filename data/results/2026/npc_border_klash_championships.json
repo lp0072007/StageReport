@@ -1,0 +1,1091 @@
+{
+  "id": "2026/npc_border_klash_championships",
+  "name": "NPC Border Klash Championships",
+  "date": "2026-06-06",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nick Morrill",
+              "athlete_id": "284729",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogon/nick_morrill"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Goode",
+              "athlete_id": "182232",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogoq/alex_goode"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jason Peterson",
+              "athlete_id": "69498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogoj/jason_peterson"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nick Morrill",
+              "athlete_id": "284729",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogon/nick_morrill"
+            },
+            {
+              "place": 2,
+              "athlete": "Corey McGee",
+              "athlete_id": "66034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogop/corey_mcgee"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Thombs",
+              "athlete_id": "284727",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogog/christopher_thombs"
+            },
+            {
+              "place": 2,
+              "athlete": "Evan Hamilton",
+              "athlete_id": "284728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogol/evan_hamilton"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Thombs",
+              "athlete_id": "284727",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogog/christopher_thombs"
+            },
+            {
+              "place": 2,
+              "athlete": "Ken Percell",
+              "athlete_id": "268759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogoh/ken_percell"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nick Morrill",
+              "athlete_id": "284729",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogon/nick_morrill"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ken Percell",
+              "athlete_id": "268759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogoh/ken_percell"
+            },
+            {
+              "place": 2,
+              "athlete": "Jason Peterson",
+              "athlete_id": "69498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogoj/jason_peterson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Danielle Pope",
+              "athlete_id": "191567",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqb/danielle_pope"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Knechelle Walker",
+              "athlete_id": "284734",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogq9/knechelle_walker"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Bader",
+              "athlete_id": "170987",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqd/laura_bader"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Knechelle Walker",
+              "athlete_id": "284734",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogq9/knechelle_walker"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Bader",
+              "athlete_id": "170987",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqd/laura_bader"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danielle Pope",
+              "athlete_id": "191567",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqb/danielle_pope"
+            },
+            {
+              "place": 2,
+              "athlete": "Knechelle Walker",
+              "athlete_id": "284734",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogq9/knechelle_walker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Caroline White",
+              "athlete_id": "284736",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqk/caroline_white"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline White",
+              "athlete_id": "284736",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqk/caroline_white"
+            },
+            {
+              "place": 2,
+              "athlete": "Catalina Silkowski",
+              "athlete_id": "282907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqp/catalina_silkowski"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashley Antell",
+              "athlete_id": "284737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogql/ashley_antell"
+            },
+            {
+              "place": 4,
+              "athlete": "Hailey Crooks",
+              "athlete_id": "284738",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqm/hailey_crooks"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline White",
+              "athlete_id": "284736",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqk/caroline_white"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashley Antell",
+              "athlete_id": "284737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogql/ashley_antell"
+            },
+            {
+              "place": 3,
+              "athlete": "Hailey Crooks",
+              "athlete_id": "284738",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqm/hailey_crooks"
+            },
+            {
+              "place": 4,
+              "athlete": "Kim Carey",
+              "athlete_id": "284739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqn/kim_carey"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gretchen Yarborough",
+              "athlete_id": "220801",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqt/gretchen_yarborough"
+            },
+            {
+              "place": 2,
+              "athlete": "Tabitha Lessman",
+              "athlete_id": "80004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqz/tabitha_lessman"
+            },
+            {
+              "place": 3,
+              "athlete": "Iris Bias",
+              "athlete_id": "237119",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr0/iris_bias"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kim Carey",
+              "athlete_id": "284739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqn/kim_carey"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Catalina Silkowski",
+              "athlete_id": "282907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqp/catalina_silkowski"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tabitha Lessman",
+              "athlete_id": "80004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqz/tabitha_lessman"
+            },
+            {
+              "place": 2,
+              "athlete": "Iris Bias",
+              "athlete_id": "237119",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr0/iris_bias"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline White",
+              "athlete_id": "284736",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqk/caroline_white"
+            },
+            {
+              "place": 2,
+              "athlete": "Gretchen Yarborough",
+              "athlete_id": "220801",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqt/gretchen_yarborough"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashley Antell",
+              "athlete_id": "284737",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogql/ashley_antell"
+            },
+            {
+              "place": 4,
+              "athlete": "Hailey Crooks",
+              "athlete_id": "284738",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqm/hailey_crooks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Gabe Findley",
+              "athlete_id": "210284",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpz/gabe_findley"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jackson Pearl",
+              "athlete_id": "221623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogph/jackson_pearl"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Mitchell",
+              "athlete_id": "80700",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpi/robert_mitchell"
+            },
+            {
+              "place": 3,
+              "athlete": "Bennett Watts",
+              "athlete_id": "282888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogov/bennett_watts"
+            },
+            {
+              "place": 4,
+              "athlete": "Riley Mauppin",
+              "athlete_id": "227111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpk/riley_mauppin"
+            },
+            {
+              "place": 5,
+              "athlete": "Matt Hinnant",
+              "athlete_id": "281791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogow/matt_hinnant"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Mitchell",
+              "athlete_id": "80700",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpi/robert_mitchell"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Galvin Smith",
+              "athlete_id": "79501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpr/galvin_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Hibbs",
+              "athlete_id": "190667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpp/michael_hibbs"
+            },
+            {
+              "place": 3,
+              "athlete": "Matt Hinnant",
+              "athlete_id": "281791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogow/matt_hinnant"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Galvin Smith",
+              "athlete_id": "79501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpr/galvin_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Johnny Hurley",
+              "athlete_id": "141771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpw/johnny_hurley"
+            },
+            {
+              "place": 3,
+              "athlete": "Jason Hughes",
+              "athlete_id": "172370",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogq1/jason_hughes"
+            },
+            {
+              "place": 4,
+              "athlete": "Michael Hibbs",
+              "athlete_id": "190667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpp/michael_hibbs"
+            },
+            {
+              "place": 5,
+              "athlete": "Darren Polirer",
+              "athlete_id": "280192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpx/darren_polirer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Mitchell",
+              "athlete_id": "80700",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpi/robert_mitchell"
+            },
+            {
+              "place": 2,
+              "athlete": "Johnny Hurley",
+              "athlete_id": "141771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpw/johnny_hurley"
+            },
+            {
+              "place": 3,
+              "athlete": "Darren Polirer",
+              "athlete_id": "280192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpx/darren_polirer"
+            },
+            {
+              "place": 4,
+              "athlete": "Troy Leisenring",
+              "athlete_id": "284733",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpy/troy_leisenring"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Devante Orebeau",
+              "athlete_id": "113352",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogq8/devante_orebeau"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jackson Pearl",
+              "athlete_id": "221623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogph/jackson_pearl"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Mitchell",
+              "athlete_id": "80700",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpi/robert_mitchell"
+            },
+            {
+              "place": 3,
+              "athlete": "Bennett Watts",
+              "athlete_id": "282888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogov/bennett_watts"
+            },
+            {
+              "place": 4,
+              "athlete": "Michael Hibbs",
+              "athlete_id": "190667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpp/michael_hibbs"
+            },
+            {
+              "place": 5,
+              "athlete": "Matt Hinnant",
+              "athlete_id": "281791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogow/matt_hinnant"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gabe Findley",
+              "athlete_id": "210284",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpz/gabe_findley"
+            },
+            {
+              "place": 2,
+              "athlete": "Galvin Smith",
+              "athlete_id": "79501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpr/galvin_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Jason Hughes",
+              "athlete_id": "172370",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogq1/jason_hughes"
+            },
+            {
+              "place": 4,
+              "athlete": "Riley Mauppin",
+              "athlete_id": "227111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpk/riley_mauppin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Andrew Scott",
+              "athlete_id": "231350",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogp1/andrew_scott"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicolas Gomes",
+              "athlete_id": "284730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogor/nicolas_gomes"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Thombs",
+              "athlete_id": "284727",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogog/christopher_thombs"
+            },
+            {
+              "place": 3,
+              "athlete": "Harrison Whitt",
+              "athlete_id": "284731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogot/harrison_whitt"
+            },
+            {
+              "place": 4,
+              "athlete": "Ken Percell",
+              "athlete_id": "268759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogoh/ken_percell"
+            },
+            {
+              "place": 5,
+              "athlete": "Bennett Watts",
+              "athlete_id": "282888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogov/bennett_watts"
+            },
+            {
+              "place": 6,
+              "athlete": "Matt Hinnant",
+              "athlete_id": "281791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogow/matt_hinnant"
+            },
+            {
+              "place": 7,
+              "athlete": "Kyle Coker",
+              "athlete_id": "251847",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogox/kyle_coker"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Scott",
+              "athlete_id": "231350",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogp1/andrew_scott"
+            },
+            {
+              "place": 2,
+              "athlete": "Evan Hamilton",
+              "athlete_id": "284728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogol/evan_hamilton"
+            },
+            {
+              "place": 3,
+              "athlete": "Gavin Bilbruck",
+              "athlete_id": "159629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogp4/gavin_bilbruck"
+            },
+            {
+              "place": 4,
+              "athlete": "Harrison Whitt",
+              "athlete_id": "284731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogot/harrison_whitt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Hinnant",
+              "athlete_id": "281791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogow/matt_hinnant"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ken Percell",
+              "athlete_id": "268759",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogoh/ken_percell"
+            },
+            {
+              "place": 2,
+              "athlete": "Eric Shea",
+              "athlete_id": "239237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogoz/eric_shea"
+            },
+            {
+              "place": 3,
+              "athlete": "Matthew Saunders",
+              "athlete_id": "284732",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogp0/matthew_saunders"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Coker",
+              "athlete_id": "251847",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogox/kyle_coker"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Scott",
+              "athlete_id": "231350",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogp1/andrew_scott"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicolas Gomes",
+              "athlete_id": "284730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogor/nicolas_gomes"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Thombs",
+              "athlete_id": "284727",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogog/christopher_thombs"
+            },
+            {
+              "place": 4,
+              "athlete": "Gavin Bilbruck",
+              "athlete_id": "159629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogp4/gavin_bilbruck"
+            },
+            {
+              "place": 5,
+              "athlete": "Corey McGee",
+              "athlete_id": "66034",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogop/corey_mcgee"
+            },
+            {
+              "place": 6,
+              "athlete": "Bennett Watts",
+              "athlete_id": "282888",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogov/bennett_watts"
+            },
+            {
+              "place": 7,
+              "athlete": "Matt Hinnant",
+              "athlete_id": "281791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogow/matt_hinnant"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cameron Ward",
+              "athlete_id": "201996",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogpd/cameron_ward"
+            },
+            {
+              "place": 2,
+              "athlete": "Harrison Whitt",
+              "athlete_id": "284731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogot/harrison_whitt"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Evan Hamilton",
+              "athlete_id": "284728",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogol/evan_hamilton"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephanie Anders",
+              "athlete_id": "284735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqf/stephanie_anders"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephanie Anders",
+              "athlete_id": "284735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqf/stephanie_anders"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephanie Anders",
+              "athlete_id": "284735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqf/stephanie_anders"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Glover",
+              "athlete_id": "187799",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqi/hannah_glover"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephanie Anders",
+              "athlete_id": "284735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogqf/stephanie_anders"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nicole Dehoney",
+              "athlete_id": "139820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogre/nicole_dehoney"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elzbieta Butenas",
+              "athlete_id": "158652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr6/elzbieta_butenas"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Cole",
+              "athlete_id": "159385",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr3/amanda_cole"
+            },
+            {
+              "place": 3,
+              "athlete": "Claire Litchfield",
+              "athlete_id": "246210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr8/claire_litchfield"
+            },
+            {
+              "place": 4,
+              "athlete": "Tarrah Lagler",
+              "athlete_id": "284740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr4/tarrah_lagler"
+            },
+            {
+              "place": 5,
+              "athlete": "Cora Cunningham",
+              "athlete_id": "258070",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogra/cora_cunningham"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Cole",
+              "athlete_id": "159385",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr3/amanda_cole"
+            },
+            {
+              "place": 2,
+              "athlete": "Tarrah Lagler",
+              "athlete_id": "284740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr4/tarrah_lagler"
+            },
+            {
+              "place": 3,
+              "athlete": "Angela Langen",
+              "athlete_id": "284741",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr5/angela_langen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Dehoney",
+              "athlete_id": "139820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogre/nicole_dehoney"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Cole",
+              "athlete_id": "159385",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr3/amanda_cole"
+            },
+            {
+              "place": 3,
+              "athlete": "Tarrah Lagler",
+              "athlete_id": "284740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr4/tarrah_lagler"
+            },
+            {
+              "place": 4,
+              "athlete": "Kristy Schiano",
+              "athlete_id": "243249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogrd/kristy_schiano"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Cole",
+              "athlete_id": "159385",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr3/amanda_cole"
+            },
+            {
+              "place": 2,
+              "athlete": "Tarrah Lagler",
+              "athlete_id": "284740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr4/tarrah_lagler"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristy Schiano",
+              "athlete_id": "243249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogrd/kristy_schiano"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cora Cunningham",
+              "athlete_id": "258070",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogra/cora_cunningham"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Dehoney",
+              "athlete_id": "139820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogre/nicole_dehoney"
+            },
+            {
+              "place": 2,
+              "athlete": "Elzbieta Butenas",
+              "athlete_id": "158652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr6/elzbieta_butenas"
+            },
+            {
+              "place": 3,
+              "athlete": "Amanda Cole",
+              "athlete_id": "159385",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr3/amanda_cole"
+            },
+            {
+              "place": 4,
+              "athlete": "Claire Litchfield",
+              "athlete_id": "246210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr8/claire_litchfield"
+            },
+            {
+              "place": 5,
+              "athlete": "Tarrah Lagler",
+              "athlete_id": "284740",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogr4/tarrah_lagler"
+            },
+            {
+              "place": 6,
+              "athlete": "Kristy Schiano",
+              "athlete_id": "243249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_border_klash_championships/ogrd/kristy_schiano"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

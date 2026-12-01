@@ -1,0 +1,989 @@
+{
+  "id": "2026/npc_natural_muscle",
+  "name": "NPC Natural Muscle",
+  "date": "2026-07-18",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Devin Benjamin",
+              "athlete_id": "268793",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwu/devin_benjamin"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Devin Benjamin",
+              "athlete_id": "268793",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwu/devin_benjamin"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gavin Theriot",
+              "athlete_id": "288111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvy/gavin_theriot"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gavin Theriot",
+              "athlete_id": "288111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvy/gavin_theriot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Imani Vaughn",
+              "athlete_id": "249212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxx7/imani_vaughn"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Imani Vaughn",
+              "athlete_id": "249212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxx7/imani_vaughn"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Constance McCullum",
+              "athlete_id": "106584",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxx4/constance_mccullum"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Constance McCullum",
+              "athlete_id": "106584",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxx4/constance_mccullum"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Constance McCullum",
+              "athlete_id": "106584",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxx4/constance_mccullum"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Imani Vaughn",
+              "athlete_id": "249212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxx7/imani_vaughn"
+            },
+            {
+              "place": 2,
+              "athlete": "Constance McCullum",
+              "athlete_id": "106584",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxx4/constance_mccullum"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kate Kuykendall",
+              "athlete_id": "262647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxh/kate_kuykendall"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashlyn Stegall",
+              "athlete_id": "285292",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxi/ashlyn_stegall"
+            },
+            {
+              "place": 2,
+              "athlete": "Steiner Prevost",
+              "athlete_id": "236990",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxj/steiner_prevost"
+            },
+            {
+              "place": 3,
+              "athlete": "Paige Lejeune",
+              "athlete_id": "288124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxk/paige_lejeune"
+            },
+            {
+              "place": 4,
+              "athlete": "Lyric Abbess",
+              "athlete_id": "288125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxm/lyric_abbess"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paige Lejeune",
+              "athlete_id": "288124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxk/paige_lejeune"
+            },
+            {
+              "place": 2,
+              "athlete": "Lyric Abbess",
+              "athlete_id": "288125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxm/lyric_abbess"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kate Kuykendall",
+              "athlete_id": "262647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxh/kate_kuykendall"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashlyn Stegall",
+              "athlete_id": "285292",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxi/ashlyn_stegall"
+            },
+            {
+              "place": 3,
+              "athlete": "Steiner Prevost",
+              "athlete_id": "236990",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxj/steiner_prevost"
+            },
+            {
+              "place": 4,
+              "athlete": "Paige Lejeune",
+              "athlete_id": "288124",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxk/paige_lejeune"
+            },
+            {
+              "place": 5,
+              "athlete": "Jewel Heter",
+              "athlete_id": "288123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxg/jewel_heter"
+            },
+            {
+              "place": 6,
+              "athlete": "Lyric Abbess",
+              "athlete_id": "288125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxm/lyric_abbess"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Tremaine Francois",
+              "athlete_id": "288106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvj/tremaine_francois"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chris Fields",
+              "athlete_id": "257171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvf/chris_fields"
+            },
+            {
+              "place": 2,
+              "athlete": "Darryl Garner Ii",
+              "athlete_id": "275136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvu/darryl_garner_ii"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Landon Fitzgerald",
+              "athlete_id": "249180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxva/landon_fitzgerald"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeffrey Jackson",
+              "athlete_id": "275134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvc/jeffrey_jackson"
+            },
+            {
+              "place": 3,
+              "athlete": "Gregory Wooden",
+              "athlete_id": "288104",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvd/gregory_wooden"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tremaine Francois",
+              "athlete_id": "288106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvj/tremaine_francois"
+            },
+            {
+              "place": 2,
+              "athlete": "Christian Ash",
+              "athlete_id": "288107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvm/christian_ash"
+            },
+            {
+              "place": 3,
+              "athlete": "Zion Sims",
+              "athlete_id": "288108",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvn/zion_sims"
+            },
+            {
+              "place": 4,
+              "athlete": "Garrett Doyle",
+              "athlete_id": "288109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvo/garrett_doyle"
+            },
+            {
+              "place": 5,
+              "athlete": "Timothy Sanders",
+              "athlete_id": "288110",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvp/timothy_sanders"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tremaine Francois",
+              "athlete_id": "288106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvj/tremaine_francois"
+            },
+            {
+              "place": 2,
+              "athlete": "Gregory Wooden",
+              "athlete_id": "288104",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvd/gregory_wooden"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gregory Wooden",
+              "athlete_id": "288104",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvd/gregory_wooden"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Randy Burgard",
+              "athlete_id": "288105",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvh/randy_burgard"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Darryl Garner Ii",
+              "athlete_id": "275136",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvu/darryl_garner_ii"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Landon Fitzgerald",
+              "athlete_id": "249180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxva/landon_fitzgerald"
+            },
+            {
+              "place": 2,
+              "athlete": "Chris Fields",
+              "athlete_id": "257171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvf/chris_fields"
+            },
+            {
+              "place": 3,
+              "athlete": "Jeffrey Jackson",
+              "athlete_id": "275134",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvc/jeffrey_jackson"
+            },
+            {
+              "place": 4,
+              "athlete": "Randy Burgard",
+              "athlete_id": "288105",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvh/randy_burgard"
+            },
+            {
+              "place": 5,
+              "athlete": "Gregory Wooden",
+              "athlete_id": "288104",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvd/gregory_wooden"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tremaine Francois",
+              "athlete_id": "288106",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvj/tremaine_francois"
+            },
+            {
+              "place": 2,
+              "athlete": "Christian Ash",
+              "athlete_id": "288107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvm/christian_ash"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Landon Fitzgerald",
+              "athlete_id": "249180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxva/landon_fitzgerald"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Tevyn Johnson",
+              "athlete_id": "209338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwe/tevyn_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jirus Thomas",
+              "athlete_id": "268800",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwr/jirus_thomas"
+            },
+            {
+              "place": 2,
+              "athlete": "Landon Pierce",
+              "athlete_id": "288119",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwp/landon_pierce"
+            },
+            {
+              "place": 3,
+              "athlete": "Edga Gutierrez Marquez",
+              "athlete_id": "288121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwt/edga_gutierrez_marquez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Landon Fitzgerald",
+              "athlete_id": "249180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxva/landon_fitzgerald"
+            },
+            {
+              "place": 2,
+              "athlete": "Conor Montalbano",
+              "athlete_id": "288114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxw2/conor_montalbano"
+            },
+            {
+              "place": 3,
+              "athlete": "Thomas Tarver",
+              "athlete_id": "114916",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxw3/thomas_tarver"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tevyn Johnson",
+              "athlete_id": "209338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwe/tevyn_johnson"
+            },
+            {
+              "place": 2,
+              "athlete": "Dawson Lee",
+              "athlete_id": "288115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxw7/dawson_lee"
+            },
+            {
+              "place": 3,
+              "athlete": "Ramon Hartfield",
+              "athlete_id": "288116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwa/ramon_hartfield"
+            },
+            {
+              "place": 4,
+              "athlete": "Caden Pierce",
+              "athlete_id": "288117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwd/caden_pierce"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Conor Montalbano",
+              "athlete_id": "288114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxw2/conor_montalbano"
+            },
+            {
+              "place": 2,
+              "athlete": "Landon Mcdade",
+              "athlete_id": "288112",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvz/landon_mcdade"
+            },
+            {
+              "place": 3,
+              "athlete": "Rajah Salman",
+              "athlete_id": "288118",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwn/rajah_salman"
+            },
+            {
+              "place": 4,
+              "athlete": "Jacob Mayhone",
+              "athlete_id": "288113",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxw0/jacob_mayhone"
+            },
+            {
+              "place": 5,
+              "athlete": "Landon Pierce",
+              "athlete_id": "288119",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwp/landon_pierce"
+            },
+            {
+              "place": 6,
+              "athlete": "Logan Thomas Smith",
+              "athlete_id": "288120",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwq/logan_thomas_smith"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dawson Lee",
+              "athlete_id": "288115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxw7/dawson_lee"
+            },
+            {
+              "place": 2,
+              "athlete": "Christian Ash",
+              "athlete_id": "288107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvm/christian_ash"
+            },
+            {
+              "place": 3,
+              "athlete": "Gavin Theriot",
+              "athlete_id": "288111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvy/gavin_theriot"
+            },
+            {
+              "place": 4,
+              "athlete": "Ramon Hartfield",
+              "athlete_id": "288116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwa/ramon_hartfield"
+            },
+            {
+              "place": 5,
+              "athlete": "Calvin Clark",
+              "athlete_id": "92253",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwb/calvin_clark"
+            },
+            {
+              "place": 6,
+              "athlete": "Zion Sims",
+              "athlete_id": "288108",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvn/zion_sims"
+            },
+            {
+              "place": 7,
+              "athlete": "Caden Pierce",
+              "athlete_id": "288117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwd/caden_pierce"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Devin Benjamin",
+              "athlete_id": "268793",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwu/devin_benjamin"
+            },
+            {
+              "place": 2,
+              "athlete": "Rajah Salman",
+              "athlete_id": "288118",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwn/rajah_salman"
+            },
+            {
+              "place": 3,
+              "athlete": "Edga Gutierrez Marquez",
+              "athlete_id": "288121",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwt/edga_gutierrez_marquez"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Landon Fitzgerald",
+              "athlete_id": "249180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxva/landon_fitzgerald"
+            },
+            {
+              "place": 2,
+              "athlete": "Conor Montalbano",
+              "athlete_id": "288114",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxw2/conor_montalbano"
+            },
+            {
+              "place": 3,
+              "athlete": "Landon Mcdade",
+              "athlete_id": "288112",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvz/landon_mcdade"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tevyn Johnson",
+              "athlete_id": "209338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwe/tevyn_johnson"
+            },
+            {
+              "place": 2,
+              "athlete": "Dawson Lee",
+              "athlete_id": "288115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxw7/dawson_lee"
+            },
+            {
+              "place": 3,
+              "athlete": "Christian Ash",
+              "athlete_id": "288107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvm/christian_ash"
+            },
+            {
+              "place": 4,
+              "athlete": "Gavin Theriot",
+              "athlete_id": "288111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvy/gavin_theriot"
+            },
+            {
+              "place": 5,
+              "athlete": "Ramon Hartfield",
+              "athlete_id": "288116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwa/ramon_hartfield"
+            },
+            {
+              "place": 6,
+              "athlete": "Calvin Clark",
+              "athlete_id": "92253",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwb/calvin_clark"
+            },
+            {
+              "place": 7,
+              "athlete": "Caden Pierce",
+              "athlete_id": "288117",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxwd/caden_pierce"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Landon Fitzgerald",
+              "athlete_id": "249180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxva/landon_fitzgerald"
+            },
+            {
+              "place": 2,
+              "athlete": "Gavin Theriot",
+              "athlete_id": "288111",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvy/gavin_theriot"
+            },
+            {
+              "place": 3,
+              "athlete": "Landon Mcdade",
+              "athlete_id": "288112",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxvz/landon_mcdade"
+            },
+            {
+              "place": 4,
+              "athlete": "Jacob Mayhone",
+              "athlete_id": "288113",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxw0/jacob_mayhone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Shaden Miller",
+              "athlete_id": "139065",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxb/shaden_miller"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shaden Miller",
+              "athlete_id": "139065",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxb/shaden_miller"
+            },
+            {
+              "place": 2,
+              "athlete": "Piper Beilke",
+              "athlete_id": "288122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxa/piper_beilke"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Piper Beilke",
+              "athlete_id": "288122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxa/piper_beilke"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shaden Miller",
+              "athlete_id": "139065",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxb/shaden_miller"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Miller",
+              "athlete_id": "92231",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxf/amanda_miller"
+            },
+            {
+              "place": 3,
+              "athlete": "Jewel Heter",
+              "athlete_id": "288123",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxg/jewel_heter"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Piper Beilke",
+              "athlete_id": "288122",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxa/piper_beilke"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Angela Barberito",
+              "athlete_id": "288126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxt/angela_barberito"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angela Barberito",
+              "athlete_id": "288126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxt/angela_barberito"
+            },
+            {
+              "place": 2,
+              "athlete": "Asonta Kouri",
+              "athlete_id": "288127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxu/asonta_kouri"
+            },
+            {
+              "place": 3,
+              "athlete": "Neshira Millender",
+              "athlete_id": "288128",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxv/neshira_millender"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angela Barberito",
+              "athlete_id": "288126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxt/angela_barberito"
+            },
+            {
+              "place": 2,
+              "athlete": "Asonta Kouri",
+              "athlete_id": "288127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxu/asonta_kouri"
+            },
+            {
+              "place": 3,
+              "athlete": "Neshira Millender",
+              "athlete_id": "288128",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxv/neshira_millender"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angela Barberito",
+              "athlete_id": "288126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxt/angela_barberito"
+            },
+            {
+              "place": 2,
+              "athlete": "Asonta Kouri",
+              "athlete_id": "288127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxu/asonta_kouri"
+            },
+            {
+              "place": 3,
+              "athlete": "Neshira Millender",
+              "athlete_id": "288128",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxv/neshira_millender"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angela Barberito",
+              "athlete_id": "288126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxt/angela_barberito"
+            },
+            {
+              "place": 2,
+              "athlete": "Asonta Kouri",
+              "athlete_id": "288127",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxu/asonta_kouri"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kristen Carroll",
+              "athlete_id": "285300",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxy4/kristen_carroll"
+            },
+            {
+              "place": 2,
+              "athlete": "Neshira Millender",
+              "athlete_id": "288128",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_muscle/oxxv/neshira_millender"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

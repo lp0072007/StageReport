@@ -1,0 +1,1432 @@
+{
+  "id": "2026/npc_vancouver_open",
+  "name": "NPC Vancouver Open",
+  "date": "2026-03-28",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Connor Sliney",
+              "athlete_id": "259754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/nozy/connor_sliney"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Connor Sliney",
+              "athlete_id": "259754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/nozy/connor_sliney"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Austin Dickinson",
+              "athlete_id": "220312",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/nozz/austin_dickinson"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Connor Sliney",
+              "athlete_id": "259754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/nozy/connor_sliney"
+            },
+            {
+              "place": 2,
+              "athlete": "Austin Dickinson",
+              "athlete_id": "220312",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/nozz/austin_dickinson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Evan Toupin",
+              "athlete_id": "277773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/nozx/evan_toupin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rick Vahlberg",
+              "athlete_id": "65663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/nozw/rick_vahlberg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Hannah Walasavage",
+              "athlete_id": "277779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1c/hannah_walasavage"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Walasavage",
+              "athlete_id": "277779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1c/hannah_walasavage"
+            },
+            {
+              "place": 2,
+              "athlete": "Christine Pham",
+              "athlete_id": "112698",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1l/christine_pham"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gretchen Barocio",
+              "athlete_id": "277780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1g/gretchen_barocio"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarah Falardeau",
+              "athlete_id": "277781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1k/sarah_falardeau"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gretchen Barocio",
+              "athlete_id": "277780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1g/gretchen_barocio"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarah Falardeau",
+              "athlete_id": "277781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1k/sarah_falardeau"
+            },
+            {
+              "place": 3,
+              "athlete": "Christine Pham",
+              "athlete_id": "112698",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1l/christine_pham"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathy Dreiblatt",
+              "athlete_id": "7891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1a/kathy_dreiblatt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gretchen Barocio",
+              "athlete_id": "277780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1g/gretchen_barocio"
+            },
+            {
+              "place": 2,
+              "athlete": "Kathy Dreiblatt",
+              "athlete_id": "7891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1a/kathy_dreiblatt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathy Dreiblatt",
+              "athlete_id": "7891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1a/kathy_dreiblatt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kathy Dreiblatt",
+              "athlete_id": "7891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1a/kathy_dreiblatt"
+            },
+            {
+              "place": 2,
+              "athlete": "Cookie Trupp",
+              "athlete_id": "269054",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np19/cookie_trupp"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Walasavage",
+              "athlete_id": "277779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1c/hannah_walasavage"
+            },
+            {
+              "place": 2,
+              "athlete": "Shannon Mcguigan",
+              "athlete_id": "259795",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np16/shannon_mcguigan"
+            },
+            {
+              "place": 3,
+              "athlete": "Kathy Dreiblatt",
+              "athlete_id": "7891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1a/kathy_dreiblatt"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gretchen Barocio",
+              "athlete_id": "277780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1g/gretchen_barocio"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarah Falardeau",
+              "athlete_id": "277781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1k/sarah_falardeau"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Yaya Simmons",
+              "athlete_id": "266733",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np45/yaya_simmons"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauren Reber",
+              "athlete_id": "160484",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2q/lauren_reber"
+            },
+            {
+              "place": 2,
+              "athlete": "Miranda Malagon",
+              "athlete_id": "277787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2m/miranda_malagon"
+            },
+            {
+              "place": 3,
+              "athlete": "Claire Couch",
+              "athlete_id": "56784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2s/claire_couch"
+            },
+            {
+              "place": 4,
+              "athlete": "Alicia Akers",
+              "athlete_id": "273835",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2t/alicia_akers"
+            },
+            {
+              "place": 5,
+              "athlete": "Marina Lilley",
+              "athlete_id": "277789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2o/marina_lilley"
+            },
+            {
+              "place": 6,
+              "athlete": "Kara Addington",
+              "athlete_id": "183520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2v/kara_addington"
+            },
+            {
+              "place": 7,
+              "athlete": "Andrea Coiteux",
+              "athlete_id": "277785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2g/andrea_coiteux"
+            },
+            {
+              "place": 8,
+              "athlete": "Stefanie Magnuson",
+              "athlete_id": "273833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2x/stefanie_magnuson"
+            },
+            {
+              "place": 9,
+              "athlete": "Crystal Olivas",
+              "athlete_id": "78212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2y/crystal_olivas"
+            },
+            {
+              "place": 10,
+              "athlete": "Brandi Goodrum-Matt",
+              "athlete_id": "233924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2z/brandi_goodrummatt"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kira Kalberg",
+              "athlete_id": "277793",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3e/kira_kalberg"
+            },
+            {
+              "place": 2,
+              "athlete": "Casidee Nielsen",
+              "athlete_id": "277792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3d/casidee_nielsen"
+            },
+            {
+              "place": 3,
+              "athlete": "Chelsee Beebe",
+              "athlete_id": "277794",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3f/chelsee_beebe"
+            },
+            {
+              "place": 4,
+              "athlete": "Hannah Lundholm",
+              "athlete_id": "196797",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3u/hannah_lundholm"
+            },
+            {
+              "place": 5,
+              "athlete": "Kayla Kimball",
+              "athlete_id": "277796",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3h/kayla_kimball"
+            },
+            {
+              "place": 6,
+              "athlete": "Kadra Norris",
+              "athlete_id": "277795",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3g/kadra_norris"
+            },
+            {
+              "place": 7,
+              "athlete": "Emily Rowney",
+              "athlete_id": "277791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np38/emily_rowney"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Miranda Malagon",
+              "athlete_id": "277787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2m/miranda_malagon"
+            },
+            {
+              "place": 2,
+              "athlete": "Abigail Milian-Padilla",
+              "athlete_id": "277788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2n/abigail_milianpadilla"
+            },
+            {
+              "place": 3,
+              "athlete": "Marina Lilley",
+              "athlete_id": "277789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2o/marina_lilley"
+            },
+            {
+              "place": 4,
+              "athlete": "Andrea Coiteux",
+              "athlete_id": "277785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2g/andrea_coiteux"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Casidee Nielsen",
+              "athlete_id": "277792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3d/casidee_nielsen"
+            },
+            {
+              "place": 2,
+              "athlete": "Kira Kalberg",
+              "athlete_id": "277793",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3e/kira_kalberg"
+            },
+            {
+              "place": 3,
+              "athlete": "Chelsee Beebe",
+              "athlete_id": "277794",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3f/chelsee_beebe"
+            },
+            {
+              "place": 4,
+              "athlete": "Kadra Norris",
+              "athlete_id": "277795",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3g/kadra_norris"
+            },
+            {
+              "place": 5,
+              "athlete": "Kayla Kimball",
+              "athlete_id": "277796",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3h/kayla_kimball"
+            },
+            {
+              "place": 6,
+              "athlete": "Shauntae Joner",
+              "athlete_id": "277790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np32/shauntae_joner"
+            },
+            {
+              "place": 7,
+              "athlete": "Emily Rowney",
+              "athlete_id": "277791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np38/emily_rowney"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauren Reber",
+              "athlete_id": "160484",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2q/lauren_reber"
+            },
+            {
+              "place": 2,
+              "athlete": "Claire Couch",
+              "athlete_id": "56784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2s/claire_couch"
+            },
+            {
+              "place": 3,
+              "athlete": "Alicia Akers",
+              "athlete_id": "273835",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2t/alicia_akers"
+            },
+            {
+              "place": 4,
+              "athlete": "Kara Addington",
+              "athlete_id": "183520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2v/kara_addington"
+            },
+            {
+              "place": 5,
+              "athlete": "Kadra Norris",
+              "athlete_id": "277795",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3g/kadra_norris"
+            },
+            {
+              "place": 6,
+              "athlete": "Crystal Olivas",
+              "athlete_id": "78212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2y/crystal_olivas"
+            },
+            {
+              "place": 7,
+              "athlete": "Emily Rowney",
+              "athlete_id": "277791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np38/emily_rowney"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kara Addington",
+              "athlete_id": "183520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2v/kara_addington"
+            },
+            {
+              "place": 2,
+              "athlete": "Shauntae Joner",
+              "athlete_id": "277790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np32/shauntae_joner"
+            },
+            {
+              "place": 3,
+              "athlete": "Emily Rowney",
+              "athlete_id": "277791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np38/emily_rowney"
+            },
+            {
+              "place": 4,
+              "athlete": "Brandi Goodrum-Matt",
+              "athlete_id": "233924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2z/brandi_goodrummatt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sandra Bibiana Limbeck",
+              "athlete_id": "255939",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np30/sandra_bibiana_limbeck"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandi Goodrum-Matt",
+              "athlete_id": "233924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2z/brandi_goodrummatt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sandra Bibiana Limbeck",
+              "athlete_id": "255939",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np30/sandra_bibiana_limbeck"
+            },
+            {
+              "place": 2,
+              "athlete": "Stefanie Magnuson",
+              "athlete_id": "273833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2x/stefanie_magnuson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauren Reber",
+              "athlete_id": "160484",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2q/lauren_reber"
+            },
+            {
+              "place": 2,
+              "athlete": "Claire Couch",
+              "athlete_id": "56784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2s/claire_couch"
+            },
+            {
+              "place": 3,
+              "athlete": "Marina Lilley",
+              "athlete_id": "277789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2o/marina_lilley"
+            },
+            {
+              "place": 4,
+              "athlete": "Crystal Olivas",
+              "athlete_id": "78212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2y/crystal_olivas"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sandra Bibiana Limbeck",
+              "athlete_id": "255939",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np30/sandra_bibiana_limbeck"
+            },
+            {
+              "place": 2,
+              "athlete": "Kara Addington",
+              "athlete_id": "183520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2v/kara_addington"
+            },
+            {
+              "place": 3,
+              "athlete": "Abigail Milian-Padilla",
+              "athlete_id": "277788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2n/abigail_milianpadilla"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rylee Johnson",
+              "athlete_id": "246251",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3y/rylee_johnson"
+            },
+            {
+              "place": 2,
+              "athlete": "Kira Kalberg",
+              "athlete_id": "277793",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3e/kira_kalberg"
+            },
+            {
+              "place": 3,
+              "athlete": "Emily Rowney",
+              "athlete_id": "277791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np38/emily_rowney"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yaya Simmons",
+              "athlete_id": "266733",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np45/yaya_simmons"
+            },
+            {
+              "place": 2,
+              "athlete": "Sam Ivy",
+              "athlete_id": "171103",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np46/sam_ivy"
+            },
+            {
+              "place": 3,
+              "athlete": "Casidee Nielsen",
+              "athlete_id": "277792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3d/casidee_nielsen"
+            },
+            {
+              "place": 4,
+              "athlete": "Hannah Lundholm",
+              "athlete_id": "196797",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3u/hannah_lundholm"
+            },
+            {
+              "place": 5,
+              "athlete": "Chelsee Beebe",
+              "athlete_id": "277794",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3f/chelsee_beebe"
+            },
+            {
+              "place": 6,
+              "athlete": "Kadra Norris",
+              "athlete_id": "277795",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3g/kadra_norris"
+            },
+            {
+              "place": 7,
+              "athlete": "Kayla Kimball",
+              "athlete_id": "277796",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np3h/kayla_kimball"
+            }
+          ]
+        },
+        {
+          "slug": "heroes",
+          "name": "heroes",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shauntae Joner",
+              "athlete_id": "277790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np32/shauntae_joner"
+            },
+            {
+              "place": 2,
+              "athlete": "Helena Soomer Lincoln",
+              "athlete_id": "205796",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np33/helena_soomer_lincoln"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Zack Stewart",
+              "athlete_id": "117647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np12/zack_stewart"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eddie Sanchez",
+              "athlete_id": "277777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0l/eddie_sanchez"
+            },
+            {
+              "place": 2,
+              "athlete": "Logan Thompson",
+              "athlete_id": "277774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np04/logan_thompson"
+            },
+            {
+              "place": 3,
+              "athlete": "Conner Neibert",
+              "athlete_id": "277775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np05/conner_neibert"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Collins",
+              "athlete_id": "226320",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0x/david_collins"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Pietras",
+              "athlete_id": "277778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0y/tyler_pietras"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Conner Neibert",
+              "athlete_id": "277775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np05/conner_neibert"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Collins",
+              "athlete_id": "226320",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0x/david_collins"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Pietras",
+              "athlete_id": "277778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0y/tyler_pietras"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eddie Sanchez",
+              "athlete_id": "277777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0l/eddie_sanchez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Seminara",
+              "athlete_id": "246246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0r/david_seminara"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Tillman",
+              "athlete_id": "199333",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0t/michael_tillman"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luciano Neves",
+              "athlete_id": "233895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0k/luciano_neves"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Riley Noon",
+              "athlete_id": "220171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0i/riley_noon"
+            },
+            {
+              "place": 2,
+              "athlete": "Christian Borja",
+              "athlete_id": "61917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0j/christian_borja"
+            },
+            {
+              "place": 3,
+              "athlete": "Eddie Sanchez",
+              "athlete_id": "277777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0l/eddie_sanchez"
+            },
+            {
+              "place": 4,
+              "athlete": "David Seminara",
+              "athlete_id": "246246",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0r/david_seminara"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Collins",
+              "athlete_id": "226320",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0x/david_collins"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zack Stewart",
+              "athlete_id": "117647",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np12/zack_stewart"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Pietras",
+              "athlete_id": "277778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0y/tyler_pietras"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jeff Dallon",
+              "athlete_id": "277776",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np07/jeff_dallon"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeff Dallon",
+              "athlete_id": "277776",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np07/jeff_dallon"
+            },
+            {
+              "place": 2,
+              "athlete": "Travis Foster",
+              "athlete_id": "220286",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np08/travis_foster"
+            },
+            {
+              "place": 3,
+              "athlete": "Evan Toupin",
+              "athlete_id": "277773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/nozx/evan_toupin"
+            },
+            {
+              "place": 4,
+              "athlete": "Austin Dickinson",
+              "athlete_id": "220312",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/nozz/austin_dickinson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Evan Toupin",
+              "athlete_id": "277773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/nozx/evan_toupin"
+            },
+            {
+              "place": 2,
+              "athlete": "Logan Thompson",
+              "athlete_id": "277774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np04/logan_thompson"
+            },
+            {
+              "place": 3,
+              "athlete": "Conner Neibert",
+              "athlete_id": "277775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np05/conner_neibert"
+            },
+            {
+              "place": 4,
+              "athlete": "Charles Keller",
+              "athlete_id": "15917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np06/charles_keller"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeff Dallon",
+              "athlete_id": "277776",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np07/jeff_dallon"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Travis Foster",
+              "athlete_id": "220286",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np08/travis_foster"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charles Keller",
+              "athlete_id": "15917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np06/charles_keller"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rick Vahlberg",
+              "athlete_id": "65663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/nozw/rick_vahlberg"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Riley Noon",
+              "athlete_id": "220171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0i/riley_noon"
+            },
+            {
+              "place": 2,
+              "athlete": "Christian Borja",
+              "athlete_id": "61917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0j/christian_borja"
+            },
+            {
+              "place": 3,
+              "athlete": "Luciano Neves",
+              "athlete_id": "233895",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np0k/luciano_neves"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeff Dallon",
+              "athlete_id": "277776",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np07/jeff_dallon"
+            },
+            {
+              "place": 2,
+              "athlete": "Travis Foster",
+              "athlete_id": "220286",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np08/travis_foster"
+            },
+            {
+              "place": 3,
+              "athlete": "Evan Toupin",
+              "athlete_id": "277773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/nozx/evan_toupin"
+            },
+            {
+              "place": 4,
+              "athlete": "Austin Dickinson",
+              "athlete_id": "220312",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/nozz/austin_dickinson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Raniece Hardy",
+              "athlete_id": "229801",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np14/raniece_hardy"
+            },
+            {
+              "place": 2,
+              "athlete": "Lisa Koykar",
+              "athlete_id": "250746",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np15/lisa_koykar"
+            },
+            {
+              "place": 3,
+              "athlete": "Shannon Mcguigan",
+              "athlete_id": "259795",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np16/shannon_mcguigan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Koykar",
+              "athlete_id": "250746",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np15/lisa_koykar"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Clem",
+              "athlete_id": "233900",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np18/jennifer_clem"
+            },
+            {
+              "place": 3,
+              "athlete": "Cookie Trupp",
+              "athlete_id": "269054",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np19/cookie_trupp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrea Coiteux",
+              "athlete_id": "277785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2g/andrea_coiteux"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicole Milian",
+              "athlete_id": "277786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2h/nicole_milian"
+            },
+            {
+              "place": 3,
+              "athlete": "Liezl Nelson",
+              "athlete_id": "273824",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2c/liezl_nelson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrea Coiteux",
+              "athlete_id": "277785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2g/andrea_coiteux"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicole Milian",
+              "athlete_id": "277786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2h/nicole_milian"
+            },
+            {
+              "place": 3,
+              "athlete": "Rachel Rivera",
+              "athlete_id": "11281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2e/rachel_rivera"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Juleanne Sandoval",
+              "athlete_id": "254971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2a/juleanne_sandoval"
+            },
+            {
+              "place": 2,
+              "athlete": "Rachel Rivera",
+              "athlete_id": "11281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2e/rachel_rivera"
+            },
+            {
+              "place": 3,
+              "athlete": "Liezl Nelson",
+              "athlete_id": "273824",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2c/liezl_nelson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Malieka Johnson",
+              "athlete_id": "217778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np28/malieka_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Juleanne Sandoval",
+              "athlete_id": "254971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2a/juleanne_sandoval"
+            },
+            {
+              "place": 2,
+              "athlete": "Malieka Johnson",
+              "athlete_id": "217778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np28/malieka_johnson"
+            },
+            {
+              "place": 3,
+              "athlete": "Liezl Nelson",
+              "athlete_id": "273824",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np2c/liezl_nelson"
+            }
+          ]
+        },
+        {
+          "slug": "heroes",
+          "name": "heroes",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Malieka Johnson",
+              "athlete_id": "217778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np28/malieka_johnson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Meadow Evenson",
+              "athlete_id": "241679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1v/meadow_evenson"
+            },
+            {
+              "place": 2,
+              "athlete": "Hannah Ale",
+              "athlete_id": "277783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1z/hannah_ale"
+            },
+            {
+              "place": 3,
+              "athlete": "Nicole York",
+              "athlete_id": "277782",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1s/nicole_york"
+            },
+            {
+              "place": 4,
+              "athlete": "Ali Stewart",
+              "athlete_id": "30588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1t/ali_stewart"
+            },
+            {
+              "place": 5,
+              "athlete": "Frankie Macgregor",
+              "athlete_id": "232195",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1u/frankie_macgregor"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Meadow Evenson",
+              "athlete_id": "241679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1v/meadow_evenson"
+            },
+            {
+              "place": 2,
+              "athlete": "Ali Stewart",
+              "athlete_id": "30588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1t/ali_stewart"
+            },
+            {
+              "place": 3,
+              "athlete": "Frankie Macgregor",
+              "athlete_id": "232195",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1u/frankie_macgregor"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole York",
+              "athlete_id": "277782",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1s/nicole_york"
+            },
+            {
+              "place": 2,
+              "athlete": "Kat Ross",
+              "athlete_id": "277784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np25/kat_ross"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Ale",
+              "athlete_id": "277783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1z/hannah_ale"
+            },
+            {
+              "place": 2,
+              "athlete": "Ali Stewart",
+              "athlete_id": "30588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1t/ali_stewart"
+            },
+            {
+              "place": 3,
+              "athlete": "Kat Ross",
+              "athlete_id": "277784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np25/kat_ross"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole York",
+              "athlete_id": "277782",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1s/nicole_york"
+            },
+            {
+              "place": 2,
+              "athlete": "Ali Stewart",
+              "athlete_id": "30588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1t/ali_stewart"
+            },
+            {
+              "place": 3,
+              "athlete": "Frankie Macgregor",
+              "athlete_id": "232195",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_vancouver_open/np1u/frankie_macgregor"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

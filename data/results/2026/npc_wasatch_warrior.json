@@ -1,0 +1,2123 @@
+{
+  "id": "2026/npc_wasatch_warrior",
+  "name": "NPC Wasatch Warrior",
+  "date": "2026-04-18",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Auston Tesch",
+              "athlete_id": "231681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufl/auston_tesch"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Auston Tesch",
+              "athlete_id": "231681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufl/auston_tesch"
+            },
+            {
+              "place": 2,
+              "athlete": "Neil Hollstein",
+              "athlete_id": "125926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufm/neil_hollstein"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dan Herrin",
+              "athlete_id": "86236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuf5/dan_herrin"
+            },
+            {
+              "place": 2,
+              "athlete": "Julian Arroyuelo",
+              "athlete_id": "130138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuf6/julian_arroyuelo"
+            },
+            {
+              "place": 3,
+              "athlete": "Richard Stevenson",
+              "athlete_id": "167749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuf4/richard_stevenson"
+            },
+            {
+              "place": 4,
+              "athlete": "Timothy Zenick",
+              "athlete_id": "266749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuf8/timothy_zenick"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caden Woodhouse",
+              "athlete_id": "172028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufd/caden_woodhouse"
+            },
+            {
+              "place": 2,
+              "athlete": "Austin Oliver",
+              "athlete_id": "279368",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufe/austin_oliver"
+            },
+            {
+              "place": 3,
+              "athlete": "Rich Trump",
+              "athlete_id": "204120",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufb/rich_trump"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Hollmann",
+              "athlete_id": "196182",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufj/tyler_hollmann"
+            },
+            {
+              "place": 2,
+              "athlete": "Jason Andrada",
+              "athlete_id": "279370",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufk/jason_andrada"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Richard Stevenson",
+              "athlete_id": "167749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuf4/richard_stevenson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paul Wach",
+              "athlete_id": "279367",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuf3/paul_wach"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julian Arroyuelo",
+              "athlete_id": "130138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuf6/julian_arroyuelo"
+            },
+            {
+              "place": 2,
+              "athlete": "Angel Arriola",
+              "athlete_id": "277905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufh/angel_arriola"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rich Trump",
+              "athlete_id": "204120",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufb/rich_trump"
+            },
+            {
+              "place": 2,
+              "athlete": "Timothy Zenick",
+              "athlete_id": "266749",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuf8/timothy_zenick"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dan Herrin",
+              "athlete_id": "86236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuf5/dan_herrin"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dan Herrin",
+              "athlete_id": "86236",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuf5/dan_herrin"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kanyon Lee",
+              "athlete_id": "279369",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufi/kanyon_lee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Heather Mair",
+              "athlete_id": "279396",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuig/heather_mair"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rachael Park",
+              "athlete_id": "124295",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuih/rachael_park"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heather Mair",
+              "athlete_id": "279396",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuig/heather_mair"
+            },
+            {
+              "place": 2,
+              "athlete": "Rachael Park",
+              "athlete_id": "124295",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuih/rachael_park"
+            },
+            {
+              "place": 3,
+              "athlete": "Becky Rodeback",
+              "athlete_id": "279397",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuii/becky_rodeback"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lu LaFleur",
+              "athlete_id": "139408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuio/lu_lafleur"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Becky Rodeback",
+              "athlete_id": "279397",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuii/becky_rodeback"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Becky Rodeback",
+              "athlete_id": "279397",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuii/becky_rodeback"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Pohl",
+              "athlete_id": "63931",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuil/jennifer_pohl"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jennifer Pohl",
+              "athlete_id": "63931",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuil/jennifer_pohl"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heather Mair",
+              "athlete_id": "279396",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuig/heather_mair"
+            },
+            {
+              "place": 2,
+              "athlete": "Lu LaFleur",
+              "athlete_id": "139408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuio/lu_lafleur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Savannah Palmer",
+              "athlete_id": "279412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nukj/savannah_palmer"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shealiann Ray",
+              "athlete_id": "277930",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujf/shealiann_ray"
+            },
+            {
+              "place": 2,
+              "athlete": "Grace Thornton",
+              "athlete_id": "279401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj6/grace_thornton"
+            },
+            {
+              "place": 3,
+              "athlete": "Brookelynn Buhler",
+              "athlete_id": "279403",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujb/brookelynn_buhler"
+            },
+            {
+              "place": 4,
+              "athlete": "Chantal Gautreaux",
+              "athlete_id": "250750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuji/chantal_gautreaux"
+            },
+            {
+              "place": 5,
+              "athlete": "Melanie Grover",
+              "athlete_id": "279405",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujd/melanie_grover"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danielle Smith",
+              "athlete_id": "15449",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujv/danielle_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Mckiala Cameron",
+              "athlete_id": "277929",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nukd/mckiala_cameron"
+            },
+            {
+              "place": 3,
+              "athlete": "Lindsee Gallegos",
+              "athlete_id": "279407",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujm/lindsee_gallegos"
+            },
+            {
+              "place": 4,
+              "athlete": "Jessica Haslam",
+              "athlete_id": "279400",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj3/jessica_haslam"
+            },
+            {
+              "place": 5,
+              "athlete": "Kaycee Pearce",
+              "athlete_id": "270193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujz/kaycee_pearce"
+            },
+            {
+              "place": 6,
+              "athlete": "Emily Sullivan",
+              "athlete_id": "67684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuka/emily_sullivan"
+            },
+            {
+              "place": 7,
+              "athlete": "Brittney Hughes",
+              "athlete_id": "277933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuk2/brittney_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Savannah Palmer",
+              "athlete_id": "279412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nukj/savannah_palmer"
+            },
+            {
+              "place": 2,
+              "athlete": "Josie Parmenter",
+              "athlete_id": "279411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuk4/josie_parmenter"
+            },
+            {
+              "place": 3,
+              "athlete": "Regina Nonemaker",
+              "athlete_id": "277999",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj5/regina_nonemaker"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grace Thornton",
+              "athlete_id": "279401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj6/grace_thornton"
+            },
+            {
+              "place": 2,
+              "athlete": "Brookelynn Buhler",
+              "athlete_id": "279403",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujb/brookelynn_buhler"
+            },
+            {
+              "place": 3,
+              "athlete": "Delaney Lee",
+              "athlete_id": "279404",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujc/delaney_lee"
+            },
+            {
+              "place": 4,
+              "athlete": "Melanie Grover",
+              "athlete_id": "279405",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujd/melanie_grover"
+            },
+            {
+              "place": 5,
+              "athlete": "Alyssa Webber",
+              "athlete_id": "279406",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuje/alyssa_webber"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lindsee Gallegos",
+              "athlete_id": "279407",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujm/lindsee_gallegos"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Haslam",
+              "athlete_id": "279400",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj3/jessica_haslam"
+            },
+            {
+              "place": 3,
+              "athlete": "Emily Sullivan",
+              "athlete_id": "67684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuka/emily_sullivan"
+            },
+            {
+              "place": 4,
+              "athlete": "Ruth Nielson",
+              "athlete_id": "279408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujr/ruth_nielson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-c",
+          "name": "true novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Savannah Palmer",
+              "athlete_id": "279412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nukj/savannah_palmer"
+            },
+            {
+              "place": 2,
+              "athlete": "Josie Parmenter",
+              "athlete_id": "279411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuk4/josie_parmenter"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kerry Seibold",
+              "athlete_id": "143653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj1/kerry_seibold"
+            },
+            {
+              "place": 2,
+              "athlete": "Miriam Swan",
+              "athlete_id": "279398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuir/miriam_swan"
+            },
+            {
+              "place": 3,
+              "athlete": "Jessica Haslam",
+              "athlete_id": "279400",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj3/jessica_haslam"
+            },
+            {
+              "place": 4,
+              "athlete": "Emily Kadue",
+              "athlete_id": "251036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj4/emily_kadue"
+            },
+            {
+              "place": 5,
+              "athlete": "Regina Nonemaker",
+              "athlete_id": "277999",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj5/regina_nonemaker"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kerry Seibold",
+              "athlete_id": "143653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj1/kerry_seibold"
+            },
+            {
+              "place": 2,
+              "athlete": "Emily Kadue",
+              "athlete_id": "251036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj4/emily_kadue"
+            },
+            {
+              "place": 3,
+              "athlete": "Ruth Nielson",
+              "athlete_id": "279408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujr/ruth_nielson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trisha Sarvela",
+              "athlete_id": "173535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujp/trisha_sarvela"
+            },
+            {
+              "place": 2,
+              "athlete": "Emily Kadue",
+              "athlete_id": "251036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj4/emily_kadue"
+            },
+            {
+              "place": 3,
+              "athlete": "Ruth Nielson",
+              "athlete_id": "279408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujr/ruth_nielson"
+            },
+            {
+              "place": 4,
+              "athlete": "Melanie Grover",
+              "athlete_id": "279405",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujd/melanie_grover"
+            },
+            {
+              "place": 5,
+              "athlete": "Amparo Jeffrey",
+              "athlete_id": "279409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujt/amparo_jeffrey"
+            },
+            {
+              "place": 6,
+              "athlete": "Kelly Evans",
+              "athlete_id": "279402",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj9/kelly_evans"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trisha Sarvela",
+              "athlete_id": "173535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujp/trisha_sarvela"
+            },
+            {
+              "place": 2,
+              "athlete": "Amparo Jeffrey",
+              "athlete_id": "279409",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujt/amparo_jeffrey"
+            },
+            {
+              "place": 3,
+              "athlete": "Kelly Evans",
+              "athlete_id": "279402",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj9/kelly_evans"
+            },
+            {
+              "place": 4,
+              "athlete": "Denise Pearson",
+              "athlete_id": "143878",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul1/denise_pearson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Celeste Mansell",
+              "athlete_id": "223956",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuk6/celeste_mansell"
+            },
+            {
+              "place": 2,
+              "athlete": "Alyssa Webber",
+              "athlete_id": "279406",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuje/alyssa_webber"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grace Thornton",
+              "athlete_id": "279401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj6/grace_thornton"
+            },
+            {
+              "place": 2,
+              "athlete": "Miriam Swan",
+              "athlete_id": "279398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuir/miriam_swan"
+            },
+            {
+              "place": 3,
+              "athlete": "Emily Kadue",
+              "athlete_id": "251036",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj4/emily_kadue"
+            },
+            {
+              "place": 4,
+              "athlete": "Kelly Evans",
+              "athlete_id": "279402",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj9/kelly_evans"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashly Dwyer",
+              "athlete_id": "237980",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujk/ashly_dwyer"
+            },
+            {
+              "place": 2,
+              "athlete": "Shealiann Ray",
+              "athlete_id": "277930",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujf/shealiann_ray"
+            },
+            {
+              "place": 3,
+              "athlete": "Lindsee Gallegos",
+              "athlete_id": "279407",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujm/lindsee_gallegos"
+            },
+            {
+              "place": 4,
+              "athlete": "Brookelynn Buhler",
+              "athlete_id": "279403",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujb/brookelynn_buhler"
+            },
+            {
+              "place": 5,
+              "athlete": "Chantal Gautreaux",
+              "athlete_id": "250750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuji/chantal_gautreaux"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Danielle Smith",
+              "athlete_id": "15449",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujv/danielle_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Kerry Seibold",
+              "athlete_id": "143653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj1/kerry_seibold"
+            },
+            {
+              "place": 3,
+              "athlete": "Abigail Vargas",
+              "athlete_id": "277931",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujx/abigail_vargas"
+            },
+            {
+              "place": 4,
+              "athlete": "Sky Caldwell",
+              "athlete_id": "279410",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujy/sky_caldwell"
+            },
+            {
+              "place": 5,
+              "athlete": "Kaycee Pearce",
+              "athlete_id": "270193",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujz/kaycee_pearce"
+            },
+            {
+              "place": 6,
+              "athlete": "Ruth Nielson",
+              "athlete_id": "279408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujr/ruth_nielson"
+            },
+            {
+              "place": 7,
+              "athlete": "Melanie Grover",
+              "athlete_id": "279405",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujd/melanie_grover"
+            },
+            {
+              "place": 8,
+              "athlete": "Brittney Hughes",
+              "athlete_id": "277933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuk2/brittney_hughes"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Savannah Palmer",
+              "athlete_id": "279412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nukj/savannah_palmer"
+            },
+            {
+              "place": 2,
+              "athlete": "Mckiala Cameron",
+              "athlete_id": "277929",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nukd/mckiala_cameron"
+            },
+            {
+              "place": 3,
+              "athlete": "Jessica Haslam",
+              "athlete_id": "279400",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj3/jessica_haslam"
+            },
+            {
+              "place": 4,
+              "athlete": "Emily Sullivan",
+              "athlete_id": "67684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuka/emily_sullivan"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josie Parmenter",
+              "athlete_id": "279411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuk4/josie_parmenter"
+            },
+            {
+              "place": 2,
+              "athlete": "Regina Nonemaker",
+              "athlete_id": "277999",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj5/regina_nonemaker"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emily Sullivan",
+              "athlete_id": "67684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuka/emily_sullivan"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grace Thornton",
+              "athlete_id": "279401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuj6/grace_thornton"
+            },
+            {
+              "place": 2,
+              "athlete": "Josie Parmenter",
+              "athlete_id": "279411",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuk4/josie_parmenter"
+            },
+            {
+              "place": 3,
+              "athlete": "Abigail Vargas",
+              "athlete_id": "277931",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nujx/abigail_vargas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Sergio Cobio",
+              "athlete_id": "231742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhf/sergio_cobio"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sergio Cobio",
+              "athlete_id": "231742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhf/sergio_cobio"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael York",
+              "athlete_id": "279387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuh7/michael_york"
+            },
+            {
+              "place": 3,
+              "athlete": "Christian Grover",
+              "athlete_id": "279373",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug0/christian_grover"
+            },
+            {
+              "place": 4,
+              "athlete": "Logan Lemone",
+              "athlete_id": "279388",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuh9/logan_lemone"
+            },
+            {
+              "place": 5,
+              "athlete": "Jimmy Rex",
+              "athlete_id": "279394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhj/jimmy_rex"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Braydon Rees",
+              "athlete_id": "279382",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugx/braydon_rees"
+            },
+            {
+              "place": 2,
+              "athlete": "Nestor Calderon",
+              "athlete_id": "227135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhl/nestor_calderon"
+            },
+            {
+              "place": 3,
+              "athlete": "Corbin Kuehn",
+              "athlete_id": "279395",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhm/corbin_kuehn"
+            },
+            {
+              "place": 4,
+              "athlete": "Tyler Muhonen",
+              "athlete_id": "197687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhn/tyler_muhonen"
+            },
+            {
+              "place": 5,
+              "athlete": "Jaxon Millet",
+              "athlete_id": "269515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuho/jaxon_millet"
+            },
+            {
+              "place": 6,
+              "athlete": "Wyatt Isaacson",
+              "athlete_id": "277916",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhp/wyatt_isaacson"
+            },
+            {
+              "place": 7,
+              "athlete": "Daniel Harshberger",
+              "athlete_id": "188399",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuh4/daniel_harshberger"
+            },
+            {
+              "place": 8,
+              "athlete": "Braxton Sirrine",
+              "athlete_id": "251028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugo/braxton_sirrine"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael York",
+              "athlete_id": "279387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuh7/michael_york"
+            },
+            {
+              "place": 2,
+              "athlete": "Christian Grover",
+              "athlete_id": "279373",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug0/christian_grover"
+            },
+            {
+              "place": 3,
+              "athlete": "Logan Lemone",
+              "athlete_id": "279388",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuh9/logan_lemone"
+            },
+            {
+              "place": 4,
+              "athlete": "Kanyon Sonnenberg",
+              "athlete_id": "279389",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuha/kanyon_sonnenberg"
+            },
+            {
+              "place": 5,
+              "athlete": "Ashton Buchholz",
+              "athlete_id": "279390",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhb/ashton_buchholz"
+            },
+            {
+              "place": 6,
+              "athlete": "Adiel Azuara",
+              "athlete_id": "279391",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhc/adiel_azuara"
+            },
+            {
+              "place": 7,
+              "athlete": "Peter Corless",
+              "athlete_id": "279392",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhd/peter_corless"
+            },
+            {
+              "place": 8,
+              "athlete": "Alfonso Arevalo",
+              "athlete_id": "279393",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhe/alfonso_arevalo"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Braydon Rees",
+              "athlete_id": "279382",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugx/braydon_rees"
+            },
+            {
+              "place": 2,
+              "athlete": "Mckay Meier",
+              "athlete_id": "279383",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugy/mckay_meier"
+            },
+            {
+              "place": 3,
+              "athlete": "Logan Tolman",
+              "athlete_id": "279384",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugz/logan_tolman"
+            },
+            {
+              "place": 4,
+              "athlete": "Dylan Rawe",
+              "athlete_id": "279385",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuh0/dylan_rawe"
+            },
+            {
+              "place": 5,
+              "athlete": "Dallan Carter",
+              "athlete_id": "279380",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugj/dallan_carter"
+            },
+            {
+              "place": 6,
+              "athlete": "Jj Loveland",
+              "athlete_id": "279386",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuh2/jj_loveland"
+            },
+            {
+              "place": 7,
+              "athlete": "Talon Birch",
+              "athlete_id": "279379",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugh/talon_birch"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jimmy Rex",
+              "athlete_id": "279394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhj/jimmy_rex"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mike Bird",
+              "athlete_id": "253445",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuif/mike_bird"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Harshberger",
+              "athlete_id": "188399",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuh4/daniel_harshberger"
+            },
+            {
+              "place": 2,
+              "athlete": "Schiron Nichols",
+              "athlete_id": "180927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuh5/schiron_nichols"
+            },
+            {
+              "place": 3,
+              "athlete": "Dallan Carter",
+              "athlete_id": "279380",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugj/dallan_carter"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sergio Cobio",
+              "athlete_id": "231742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhf/sergio_cobio"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael York",
+              "athlete_id": "279387",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuh7/michael_york"
+            },
+            {
+              "place": 3,
+              "athlete": "Logan Lemone",
+              "athlete_id": "279388",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuh9/logan_lemone"
+            },
+            {
+              "place": 4,
+              "athlete": "Adiel Azuara",
+              "athlete_id": "279391",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhc/adiel_azuara"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aj Fletcher",
+              "athlete_id": "277917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhw/aj_fletcher"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chase Elsberry",
+              "athlete_id": "216950",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuia/chase_elsberry"
+            },
+            {
+              "place": 2,
+              "athlete": "Logan Tolman",
+              "athlete_id": "279384",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugz/logan_tolman"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gregory Valerio",
+              "athlete_id": "251029",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nui2/gregory_valerio"
+            },
+            {
+              "place": 2,
+              "athlete": "Nestor Calderon",
+              "athlete_id": "227135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhl/nestor_calderon"
+            },
+            {
+              "place": 3,
+              "athlete": "Mckay Meier",
+              "athlete_id": "279383",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugy/mckay_meier"
+            },
+            {
+              "place": 4,
+              "athlete": "Tyler Muhonen",
+              "athlete_id": "197687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhn/tyler_muhonen"
+            },
+            {
+              "place": 5,
+              "athlete": "Wyatt Isaacson",
+              "athlete_id": "277916",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhp/wyatt_isaacson"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Braydon Rees",
+              "athlete_id": "279382",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugx/braydon_rees"
+            },
+            {
+              "place": 2,
+              "athlete": "Jake Seguin",
+              "athlete_id": "231692",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nui8/jake_seguin"
+            },
+            {
+              "place": 3,
+              "athlete": "Jaxon Millet",
+              "athlete_id": "269515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuho/jaxon_millet"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Corbin Kuehn",
+              "athlete_id": "279395",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhm/corbin_kuehn"
+            },
+            {
+              "place": 2,
+              "athlete": "Joao Borges",
+              "athlete_id": "149292",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nui0/joao_borges"
+            },
+            {
+              "place": 3,
+              "athlete": "Jj Loveland",
+              "athlete_id": "279386",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuh2/jj_loveland"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aj Fletcher",
+              "athlete_id": "277917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhw/aj_fletcher"
+            },
+            {
+              "place": 2,
+              "athlete": "Logan Lemone",
+              "athlete_id": "279388",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuh9/logan_lemone"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Muhonen",
+              "athlete_id": "197687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhn/tyler_muhonen"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aj Fletcher",
+              "athlete_id": "277917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuhw/aj_fletcher"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Alex Van Berckelaer",
+              "athlete_id": "279371",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufo/alex_van_berckelaer"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Van Berckelaer",
+              "athlete_id": "279371",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufo/alex_van_berckelaer"
+            },
+            {
+              "place": 2,
+              "athlete": "Kanyon Lee",
+              "athlete_id": "279369",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufi/kanyon_lee"
+            },
+            {
+              "place": 3,
+              "athlete": "Tommy Hasleton",
+              "athlete_id": "277907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufs/tommy_hasleton"
+            },
+            {
+              "place": 4,
+              "athlete": "Benjamin Evans",
+              "athlete_id": "179394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuft/benjamin_evans"
+            },
+            {
+              "place": 5,
+              "athlete": "Jason Andrada",
+              "athlete_id": "279370",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufk/jason_andrada"
+            },
+            {
+              "place": 6,
+              "athlete": "Parker Bradshaw",
+              "athlete_id": "277908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufv/parker_bradshaw"
+            },
+            {
+              "place": 7,
+              "athlete": "Micah Flores",
+              "athlete_id": "279372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufw/micah_flores"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Liam Woolley",
+              "athlete_id": "216916",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug4/liam_woolley"
+            },
+            {
+              "place": 2,
+              "athlete": "Max Traynor",
+              "athlete_id": "216917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug7/max_traynor"
+            },
+            {
+              "place": 3,
+              "athlete": "Wayne Dunn",
+              "athlete_id": "279377",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug9/wayne_dunn"
+            },
+            {
+              "place": 4,
+              "athlete": "Corey Frydel",
+              "athlete_id": "277909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug2/corey_frydel"
+            },
+            {
+              "place": 5,
+              "athlete": "Braxton Sirrine",
+              "athlete_id": "251028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugo/braxton_sirrine"
+            },
+            {
+              "place": 6,
+              "athlete": "Jarrett Apgood",
+              "athlete_id": "279381",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugp/jarrett_apgood"
+            },
+            {
+              "place": 7,
+              "athlete": "Talon Birch",
+              "athlete_id": "279379",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugh/talon_birch"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tom Hasleton",
+              "athlete_id": "279374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug5/tom_hasleton"
+            },
+            {
+              "place": 2,
+              "athlete": "Christian Grover",
+              "athlete_id": "279373",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug0/christian_grover"
+            },
+            {
+              "place": 3,
+              "athlete": "Wayne Dunn",
+              "athlete_id": "279377",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug9/wayne_dunn"
+            },
+            {
+              "place": 4,
+              "athlete": "Benjamin Evans",
+              "athlete_id": "179394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuft/benjamin_evans"
+            },
+            {
+              "place": 5,
+              "athlete": "Justin Christensen",
+              "athlete_id": "279376",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug8/justin_christensen"
+            },
+            {
+              "place": 6,
+              "athlete": "Sam Larsen",
+              "athlete_id": "279378",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugg/sam_larsen"
+            },
+            {
+              "place": 7,
+              "athlete": "Talon Birch",
+              "athlete_id": "279379",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugh/talon_birch"
+            },
+            {
+              "place": 8,
+              "athlete": "Joe Vance",
+              "athlete_id": "23049",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuga/joe_vance"
+            },
+            {
+              "place": 9,
+              "athlete": "Dallan Carter",
+              "athlete_id": "279380",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugj/dallan_carter"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angel Arriola",
+              "athlete_id": "277905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufh/angel_arriola"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tom Hasleton",
+              "athlete_id": "279374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug5/tom_hasleton"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dallan Carter",
+              "athlete_id": "279380",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugj/dallan_carter"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Van Berckelaer",
+              "athlete_id": "279371",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufo/alex_van_berckelaer"
+            },
+            {
+              "place": 2,
+              "athlete": "Angel Arriola",
+              "athlete_id": "277905",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufh/angel_arriola"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Hollmann",
+              "athlete_id": "196182",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufj/tyler_hollmann"
+            },
+            {
+              "place": 2,
+              "athlete": "Julian Arroyuelo",
+              "athlete_id": "130138",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuf6/julian_arroyuelo"
+            },
+            {
+              "place": 3,
+              "athlete": "Tommy Hasleton",
+              "athlete_id": "277907",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufs/tommy_hasleton"
+            },
+            {
+              "place": 4,
+              "athlete": "Christian Grover",
+              "athlete_id": "279373",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug0/christian_grover"
+            },
+            {
+              "place": 5,
+              "athlete": "Parker Bradshaw",
+              "athlete_id": "277908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufv/parker_bradshaw"
+            },
+            {
+              "place": 6,
+              "athlete": "Corey Frydel",
+              "athlete_id": "277909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug2/corey_frydel"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Auston Tesch",
+              "athlete_id": "231681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nufl/auston_tesch"
+            },
+            {
+              "place": 2,
+              "athlete": "Liam Woolley",
+              "athlete_id": "216916",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug4/liam_woolley"
+            },
+            {
+              "place": 3,
+              "athlete": "Tom Hasleton",
+              "athlete_id": "279374",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug5/tom_hasleton"
+            },
+            {
+              "place": 4,
+              "athlete": "Trey Done",
+              "athlete_id": "279375",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug6/trey_done"
+            },
+            {
+              "place": 5,
+              "athlete": "Max Traynor",
+              "athlete_id": "216917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug7/max_traynor"
+            },
+            {
+              "place": 6,
+              "athlete": "Justin Christensen",
+              "athlete_id": "279376",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug8/justin_christensen"
+            },
+            {
+              "place": 7,
+              "athlete": "Wayne Dunn",
+              "athlete_id": "279377",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug9/wayne_dunn"
+            },
+            {
+              "place": 8,
+              "athlete": "Joe Vance",
+              "athlete_id": "23049",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuga/joe_vance"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Liam Woolley",
+              "athlete_id": "216916",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug4/liam_woolley"
+            },
+            {
+              "place": 2,
+              "athlete": "Max Traynor",
+              "athlete_id": "216917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nug7/max_traynor"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joe Vance",
+              "athlete_id": "23049",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuga/joe_vance"
+            },
+            {
+              "place": 2,
+              "athlete": "Braxton Sirrine",
+              "athlete_id": "251028",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nugo/braxton_sirrine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Miriam Swan",
+              "athlete_id": "279398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuir/miriam_swan"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Miriam Swan",
+              "athlete_id": "279398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuir/miriam_swan"
+            },
+            {
+              "place": 2,
+              "athlete": "Journie Briggs",
+              "athlete_id": "279399",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuis/journie_briggs"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline Betts",
+              "athlete_id": "277918",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuiw/caroline_betts"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Miriam Swan",
+              "athlete_id": "279398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuir/miriam_swan"
+            },
+            {
+              "place": 2,
+              "athlete": "Journie Briggs",
+              "athlete_id": "279399",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuis/journie_briggs"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Miriam Swan",
+              "athlete_id": "279398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuir/miriam_swan"
+            },
+            {
+              "place": 2,
+              "athlete": "Caroline Betts",
+              "athlete_id": "277918",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuiw/caroline_betts"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Miriam Swan",
+              "athlete_id": "279398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuir/miriam_swan"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caroline Betts",
+              "athlete_id": "277918",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuiw/caroline_betts"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Journie Briggs",
+              "athlete_id": "279399",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuis/journie_briggs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Mackenzie Holsombake",
+              "athlete_id": "264786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulo/mackenzie_holsombake"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizabeth Gilmour",
+              "athlete_id": "253479",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulc/elizabeth_gilmour"
+            },
+            {
+              "place": 2,
+              "athlete": "Mackenzie Holsombake",
+              "athlete_id": "264786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulo/mackenzie_holsombake"
+            },
+            {
+              "place": 3,
+              "athlete": "Madison Skov",
+              "athlete_id": "279421",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulu/madison_skov"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lila Cowdell",
+              "athlete_id": "279413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul2/lila_cowdell"
+            },
+            {
+              "place": 2,
+              "athlete": "Kaylyn Ibarra",
+              "athlete_id": "279414",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul3/kaylyn_ibarra"
+            },
+            {
+              "place": 3,
+              "athlete": "Marin Chavez",
+              "athlete_id": "279415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul4/marin_chavez"
+            },
+            {
+              "place": 4,
+              "athlete": "Julia Pohl",
+              "athlete_id": "279416",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul5/julia_pohl"
+            },
+            {
+              "place": 5,
+              "athlete": "Crystal Wren",
+              "athlete_id": "279417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul6/crystal_wren"
+            },
+            {
+              "place": 6,
+              "athlete": "Brittany Lemmon",
+              "athlete_id": "279418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul7/brittany_lemmon"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Brady",
+              "athlete_id": "103750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulj/amanda_brady"
+            },
+            {
+              "place": 2,
+              "athlete": "Abigail Bird",
+              "athlete_id": "279419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulb/abigail_bird"
+            },
+            {
+              "place": 3,
+              "athlete": "Elizabeth Gilmour",
+              "athlete_id": "253479",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulc/elizabeth_gilmour"
+            },
+            {
+              "place": 4,
+              "athlete": "Maddy Mecham",
+              "athlete_id": "279420",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nule/maddy_mecham"
+            },
+            {
+              "place": 5,
+              "athlete": "Brittany Lemmon",
+              "athlete_id": "279418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul7/brittany_lemmon"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Brady",
+              "athlete_id": "103750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulj/amanda_brady"
+            },
+            {
+              "place": 2,
+              "athlete": "Crystal Wren",
+              "athlete_id": "279417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul6/crystal_wren"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angie Hartley",
+              "athlete_id": "153633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulh/angie_hartley"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rene' Steelman",
+              "athlete_id": "225825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/num0/rene_steelman"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mackenzie Holsombake",
+              "athlete_id": "264786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulo/mackenzie_holsombake"
+            },
+            {
+              "place": 2,
+              "athlete": "Brittany Lemmon",
+              "athlete_id": "279418",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul7/brittany_lemmon"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paige Pickler",
+              "athlete_id": "141886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulq/paige_pickler"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Brady",
+              "athlete_id": "103750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulj/amanda_brady"
+            },
+            {
+              "place": 3,
+              "athlete": "Linsey Star Blackburn",
+              "athlete_id": "275880",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nuls/linsey_star_blackburn"
+            },
+            {
+              "place": 4,
+              "athlete": "Julia Pohl",
+              "athlete_id": "279416",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul5/julia_pohl"
+            },
+            {
+              "place": 5,
+              "athlete": "Madison Skov",
+              "athlete_id": "279421",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulu/madison_skov"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Allie Lee Dugger",
+              "athlete_id": "244622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulf/allie_lee_dugger"
+            },
+            {
+              "place": 2,
+              "athlete": "Kaylyn Ibarra",
+              "athlete_id": "279414",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul3/kaylyn_ibarra"
+            },
+            {
+              "place": 3,
+              "athlete": "Angie Hartley",
+              "athlete_id": "153633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulh/angie_hartley"
+            },
+            {
+              "place": 4,
+              "athlete": "Crystal Wren",
+              "athlete_id": "279417",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul6/crystal_wren"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Abigail Bird",
+              "athlete_id": "279419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulb/abigail_bird"
+            },
+            {
+              "place": 2,
+              "athlete": "Elizabeth Gilmour",
+              "athlete_id": "253479",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nulc/elizabeth_gilmour"
+            },
+            {
+              "place": 3,
+              "athlete": "Lila Cowdell",
+              "athlete_id": "279413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul2/lila_cowdell"
+            },
+            {
+              "place": 4,
+              "athlete": "Maddy Mecham",
+              "athlete_id": "279420",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nule/maddy_mecham"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marin Chavez",
+              "athlete_id": "279415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul4/marin_chavez"
+            },
+            {
+              "place": 2,
+              "athlete": "Julia Pohl",
+              "athlete_id": "279416",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul5/julia_pohl"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marin Chavez",
+              "athlete_id": "279415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_wasatch_warrior/nul4/marin_chavez"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

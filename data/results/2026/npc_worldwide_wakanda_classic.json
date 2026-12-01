@@ -1,0 +1,911 @@
+{
+  "id": "2026/npc_worldwide_wakanda_classic",
+  "name": "NPC Worldwide Wakanda Classic",
+  "date": "2026-05-30",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Manu Dominguez",
+              "athlete_id": "216736",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocih/manu_dominguez"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alejandro Bohorquez",
+              "athlete_id": "163928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ociq/alejandro_bohorquez"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Manu Dominguez",
+              "athlete_id": "216736",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocih/manu_dominguez"
+            },
+            {
+              "place": 2,
+              "athlete": "Alvaro Santamaria",
+              "athlete_id": "201403",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocii/alvaro_santamaria"
+            },
+            {
+              "place": 3,
+              "athlete": "Sebastian Dettelbacher",
+              "athlete_id": "248533",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochz/sebastian_dettelbacher"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eneko Moro",
+              "athlete_id": "283762",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocic/eneko_moro"
+            },
+            {
+              "place": 2,
+              "athlete": "Kunal Mahtani",
+              "athlete_id": "171560",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocid/kunal_mahtani"
+            },
+            {
+              "place": 3,
+              "athlete": "Emilio Jose Bueno Alcaraz",
+              "athlete_id": "203404",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocie/emilio_jose_bueno_alcaraz"
+            },
+            {
+              "place": 4,
+              "athlete": "Jonathan Espeso",
+              "athlete_id": "283761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocib/jonathan_espeso"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-heavyweight",
+          "name": "masters 40+ heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emilio Jose Bueno Alcaraz",
+              "athlete_id": "203404",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocie/emilio_jose_bueno_alcaraz"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jose Enrique Vazquez Carreira",
+              "athlete_id": "283764",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocio/jose_enrique_vazquez_carreira"
+            },
+            {
+              "place": 2,
+              "athlete": "Adrian Garcia",
+              "athlete_id": "124767",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocip/adrian_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sebastian Dettelbacher",
+              "athlete_id": "248533",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochz/sebastian_dettelbacher"
+            },
+            {
+              "place": 2,
+              "athlete": "Adrian Garcia",
+              "athlete_id": "124767",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocip/adrian_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jonathan Espeso",
+              "athlete_id": "283761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocib/jonathan_espeso"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-lightweight",
+          "name": "masters 40+ lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alfredo Lorenzo Tejedor",
+              "athlete_id": "283763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocil/alfredo_lorenzo_tejedor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50-lightweight",
+          "name": "masters 50+ lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alfredo Lorenzo Tejedor",
+              "athlete_id": "283763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocil/alfredo_lorenzo_tejedor"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chafik Bouchaib",
+              "athlete_id": "283753",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochc/chafik_bouchaib"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alfredo Lorenzo Tejedor",
+              "athlete_id": "283763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocil/alfredo_lorenzo_tejedor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Sonia Laviana Gonzalez",
+              "athlete_id": "208743",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjq/sonia_laviana_gonzalez"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mariana Brandao",
+              "athlete_id": "156200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjt/mariana_brandao"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sonia Laviana Gonzalez",
+              "athlete_id": "208743",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjq/sonia_laviana_gonzalez"
+            },
+            {
+              "place": 2,
+              "athlete": "Patri Sanchez",
+              "athlete_id": "283774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjr/patri_sanchez"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sonia Laviana Gonzalez",
+              "athlete_id": "208743",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjq/sonia_laviana_gonzalez"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mariana Brandao",
+              "athlete_id": "156200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjt/mariana_brandao"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Caterina Roman Sanchez",
+              "athlete_id": "252730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjc/caterina_roman_sanchez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monica Manzano",
+              "athlete_id": "283770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocj9/monica_manzano"
+            },
+            {
+              "place": 2,
+              "athlete": "Lucia Lorenzo Bull",
+              "athlete_id": "283772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjg/lucia_lorenzo_bull"
+            },
+            {
+              "place": 3,
+              "athlete": "Lydia Carrion",
+              "athlete_id": "281251",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjh/lydia_carrion"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monica Manzano",
+              "athlete_id": "283770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocj9/monica_manzano"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monica Manzano",
+              "athlete_id": "283770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocj9/monica_manzano"
+            },
+            {
+              "place": 2,
+              "athlete": "Maria Palazon",
+              "athlete_id": "241426",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocja/maria_palazon"
+            },
+            {
+              "place": 3,
+              "athlete": "Ana Maria Bermejo Hierro",
+              "athlete_id": "245020",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjb/ana_maria_bermejo_hierro"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caterina Roman Sanchez",
+              "athlete_id": "252730",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjc/caterina_roman_sanchez"
+            },
+            {
+              "place": 2,
+              "athlete": "Noelia Merino",
+              "athlete_id": "272143",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjd/noelia_merino"
+            },
+            {
+              "place": 3,
+              "athlete": "Wiktoria Kowalska",
+              "athlete_id": "283771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocje/wiktoria_kowalska"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lucia Lorenzo Bull",
+              "athlete_id": "283772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjg/lucia_lorenzo_bull"
+            },
+            {
+              "place": 2,
+              "athlete": "Lydia Carrion",
+              "athlete_id": "281251",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjh/lydia_carrion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Dimitri Misurov",
+              "athlete_id": "164869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocj8/dimitri_misurov"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ariel Ortiz Fermin",
+              "athlete_id": "283765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocit/ariel_ortiz_fermin"
+            },
+            {
+              "place": 2,
+              "athlete": "Jorge San Martin",
+              "athlete_id": "93237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ociu/jorge_san_martin"
+            },
+            {
+              "place": 3,
+              "athlete": "Ibai Latorre Cotanda",
+              "athlete_id": "257372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ociv/ibai_latorre_cotanda"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jose Machon",
+              "athlete_id": "283769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocj5/jose_machon"
+            },
+            {
+              "place": 2,
+              "athlete": "Vicente Samperio",
+              "athlete_id": "156188",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocia/vicente_samperio"
+            },
+            {
+              "place": 3,
+              "athlete": "Ruben Magro Benito",
+              "athlete_id": "283767",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocj3/ruben_magro_benito"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryan Cedeno Estrella",
+              "athlete_id": "283768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocj4/bryan_cedeno_estrella"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dimitri Misurov",
+              "athlete_id": "164869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocj8/dimitri_misurov"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adrian Gomez",
+              "athlete_id": "253491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochw/adrian_gomez"
+            },
+            {
+              "place": 2,
+              "athlete": "Ariel Ortiz Fermin",
+              "athlete_id": "283765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocit/ariel_ortiz_fermin"
+            },
+            {
+              "place": 3,
+              "athlete": "Jose Gayo Ariza",
+              "athlete_id": "283766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ociy/jose_gayo_ariza"
+            },
+            {
+              "place": 4,
+              "athlete": "Alejandro Bueno",
+              "athlete_id": "178099",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ociz/alejandro_bueno"
+            },
+            {
+              "place": 5,
+              "athlete": "David Motos",
+              "athlete_id": "278632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocj0/david_motos"
+            },
+            {
+              "place": 6,
+              "athlete": "Jorge San Martin",
+              "athlete_id": "93237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ociu/jorge_san_martin"
+            },
+            {
+              "place": 7,
+              "athlete": "Ibai Latorre Cotanda",
+              "athlete_id": "257372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ociv/ibai_latorre_cotanda"
+            },
+            {
+              "place": 8,
+              "athlete": "Ruben Magro Benito",
+              "athlete_id": "283767",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocj3/ruben_magro_benito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "David Quiceno Rodriguez",
+              "athlete_id": "204009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/och3/david_quiceno_rodriguez"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ayman Dardour",
+              "athlete_id": "283752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochb/ayman_dardour"
+            },
+            {
+              "place": 2,
+              "athlete": "Ruben Huerta",
+              "athlete_id": "283754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochd/ruben_huerta"
+            },
+            {
+              "place": 3,
+              "athlete": "Miguel Villar Hernandez",
+              "athlete_id": "283755",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/oche/miguel_villar_hernandez"
+            },
+            {
+              "place": 4,
+              "athlete": "Victor Segur Nieto",
+              "athlete_id": "283756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochf/victor_segur_nieto"
+            },
+            {
+              "place": 5,
+              "athlete": "Adrian Fernandez Centeno",
+              "athlete_id": "283757",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochh/adrian_fernandez_centeno"
+            },
+            {
+              "place": 6,
+              "athlete": "Jose Luis Gutierrez",
+              "athlete_id": "283758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochn/jose_luis_gutierrez"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ayman Dardour",
+              "athlete_id": "283752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochb/ayman_dardour"
+            },
+            {
+              "place": 2,
+              "athlete": "Chafik Bouchaib",
+              "athlete_id": "283753",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochc/chafik_bouchaib"
+            },
+            {
+              "place": 3,
+              "athlete": "Ruben Huerta",
+              "athlete_id": "283754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochd/ruben_huerta"
+            },
+            {
+              "place": 4,
+              "athlete": "Miguel Villar Hernandez",
+              "athlete_id": "283755",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/oche/miguel_villar_hernandez"
+            },
+            {
+              "place": 5,
+              "athlete": "Victor Segur Nieto",
+              "athlete_id": "283756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochf/victor_segur_nieto"
+            },
+            {
+              "place": 6,
+              "athlete": "Alejandro Sanchez Torres",
+              "athlete_id": "190720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochg/alejandro_sanchez_torres"
+            },
+            {
+              "place": 7,
+              "athlete": "Adrian Fernandez Centeno",
+              "athlete_id": "283757",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochh/adrian_fernandez_centeno"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Francisco Lopez Roman",
+              "athlete_id": "281227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/och9/francisco_lopez_roman"
+            },
+            {
+              "place": 2,
+              "athlete": "Vicente Samperio",
+              "athlete_id": "156188",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocia/vicente_samperio"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Quiceno Rodriguez",
+              "athlete_id": "204009",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/och3/david_quiceno_rodriguez"
+            },
+            {
+              "place": 2,
+              "athlete": "Yulian Gouveia Esteso",
+              "athlete_id": "259264",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/och4/yulian_gouveia_esteso"
+            },
+            {
+              "place": 3,
+              "athlete": "Alejandro Sobrino Acero",
+              "athlete_id": "257360",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/och5/alejandro_sobrino_acero"
+            },
+            {
+              "place": 4,
+              "athlete": "Francisco Jose Batle Amoros",
+              "athlete_id": "282922",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/och6/francisco_jose_batle_amoros"
+            },
+            {
+              "place": 5,
+              "athlete": "Daniel Canizares Rodriguez",
+              "athlete_id": "201376",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/och7/daniel_canizares_rodriguez"
+            },
+            {
+              "place": 6,
+              "athlete": "Sergio Bueno Maeso",
+              "athlete_id": "283750",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/och8/sergio_bueno_maeso"
+            },
+            {
+              "place": 7,
+              "athlete": "Francisco Lopez Roman",
+              "athlete_id": "281227",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/och9/francisco_lopez_roman"
+            },
+            {
+              "place": 8,
+              "athlete": "George Osborne",
+              "athlete_id": "283751",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocha/george_osborne"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Juan Maria Molleja Garcia",
+              "athlete_id": "255648",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocho/juan_maria_molleja_garcia"
+            },
+            {
+              "place": 2,
+              "athlete": "Ruben Huerta",
+              "athlete_id": "283754",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochd/ruben_huerta"
+            },
+            {
+              "place": 3,
+              "athlete": "Alejandro Sanchez Torres",
+              "athlete_id": "190720",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochg/alejandro_sanchez_torres"
+            },
+            {
+              "place": 4,
+              "athlete": "Luis Ortega Segura",
+              "athlete_id": "204027",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochr/luis_ortega_segura"
+            },
+            {
+              "place": 5,
+              "athlete": "Anxo Martinez Fernandez",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kevin Martin Ortiz",
+              "athlete_id": "212621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocht/kevin_martin_ortiz"
+            },
+            {
+              "place": 2,
+              "athlete": "Bourama Keita",
+              "athlete_id": "260345",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochu/bourama_keita"
+            },
+            {
+              "place": 3,
+              "athlete": "Ayman Dardour",
+              "athlete_id": "283752",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochb/ayman_dardour"
+            },
+            {
+              "place": 4,
+              "athlete": "Adrian Gomez",
+              "athlete_id": "253491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochw/adrian_gomez"
+            },
+            {
+              "place": 5,
+              "athlete": "Pablo Latorre",
+              "athlete_id": "283760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochx/pablo_latorre"
+            },
+            {
+              "place": 6,
+              "athlete": "Chafik Bouchaib",
+              "athlete_id": "283753",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochc/chafik_bouchaib"
+            },
+            {
+              "place": 7,
+              "athlete": "Sebastian Dettelbacher",
+              "athlete_id": "248533",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochz/sebastian_dettelbacher"
+            },
+            {
+              "place": 8,
+              "athlete": "Alejandro Alvaro Garrido",
+              "athlete_id": "206284",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/oci0/alejandro_alvaro_garrido"
+            },
+            {
+              "place": 9,
+              "athlete": "Miguel Villar Hernandez",
+              "athlete_id": "283755",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/oche/miguel_villar_hernandez"
+            },
+            {
+              "place": 10,
+              "athlete": "Noel Martin Montero",
+              "athlete_id": "274944",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/oci2/noel_martin_montero"
+            },
+            {
+              "place": 11,
+              "athlete": "Victor Segur Nieto",
+              "athlete_id": "283756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochf/victor_segur_nieto"
+            },
+            {
+              "place": 12,
+              "athlete": "Christian Alvarez",
+              "athlete_id": "144412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/oci4/christian_alvarez"
+            },
+            {
+              "place": 13,
+              "athlete": "Adrian Fernandez Centeno",
+              "athlete_id": "283757",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochh/adrian_fernandez_centeno"
+            },
+            {
+              "place": 14,
+              "athlete": "Miquel Ques Fiol",
+              "athlete_id": "240440",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/oci6/miquel_ques_fiol"
+            },
+            {
+              "place": 15,
+              "athlete": "Ele Bas",
+              "athlete_id": "244955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/oci7/ele_bas"
+            },
+            {
+              "place": 16,
+              "athlete": "Jose Luis Gutierrez",
+              "athlete_id": "283758",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ochn/jose_luis_gutierrez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Teresa Solano Ecija",
+              "athlete_id": "283773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjp/maria_teresa_solano_ecija"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mairym Ardila",
+              "athlete_id": "218669",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjl/mairym_ardila"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mairym Ardila",
+              "athlete_id": "218669",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjl/mairym_ardila"
+            },
+            {
+              "place": 2,
+              "athlete": "Karen Jimenez",
+              "athlete_id": "27473",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjn/karen_jimenez"
+            },
+            {
+              "place": 3,
+              "athlete": "Nita Rodriguez",
+              "athlete_id": "243960",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_wakanda_classic/ocjo/nita_rodriguez"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

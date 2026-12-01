@@ -1,0 +1,833 @@
+{
+  "id": "2026/npc_worldwide_tbjp_international_pro_qualifier",
+  "name": "NPC Worldwide tbJP International Pro Qualifier",
+  "date": "2026-07-18",
+  "year": 2026,
+  "org": "npcw",
+  "federation": "NPC Worldwide",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner-earned-pro-card",
+          "name": "overall winner & earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ben Bogdanovs",
+              "athlete_id": "252015",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyhs/ben_bogdanovs"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ben Bogdanovs",
+              "athlete_id": "252015",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyhs/ben_bogdanovs"
+            },
+            {
+              "place": 2,
+              "athlete": "Mofoluwaso Olufemi",
+              "athlete_id": "260180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyht/mofoluwaso_olufemi"
+            },
+            {
+              "place": 3,
+              "athlete": "Stuart Holmes",
+              "athlete_id": "284747",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyhu/stuart_holmes"
+            },
+            {
+              "place": 4,
+              "athlete": "Juris Skribans",
+              "athlete_id": "111808",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyhv/juris_skribans"
+            },
+            {
+              "place": 5,
+              "athlete": "Luke Blake",
+              "athlete_id": "269314",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyhw/luke_blake"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Muhammad Al-Yasseri",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kunal Mahtani Mahtani",
+              "athlete_id": "288251",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyhp/kunal_mahtani_mahtani"
+            },
+            {
+              "place": 2,
+              "athlete": "Reza Hagipour",
+              "athlete_id": "119833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyhq/reza_hagipour"
+            }
+          ]
+        },
+        {
+          "slug": "bantamweight",
+          "name": "bantamweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mark Powers",
+              "athlete_id": "287221",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyhx/mark_powers"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Laura Haywood",
+              "athlete_id": "287252",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyio/laura_haywood"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rebecca Warren",
+              "athlete_id": "185404",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyim/rebecca_warren"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Mcmillan",
+              "athlete_id": "264839",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyin/jessica_mcmillan"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Haywood",
+              "athlete_id": "287252",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyio/laura_haywood"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chloe Davies",
+              "athlete_id": "284760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyip/chloe_davies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner-earned-pro-card",
+          "name": "overall winner & earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Amy Dinar",
+              "athlete_id": "170351",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjq/amy_dinar"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jasmin Lindstrom",
+              "athlete_id": "160621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjb/jasmin_lindstrom"
+            },
+            {
+              "place": 2,
+              "athlete": "Lotte Harris-Turner",
+              "athlete_id": "287269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjc/lotte_harristurner"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jo Weir",
+              "athlete_id": "288256",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjm/jo_weir"
+            },
+            {
+              "place": 2,
+              "athlete": "Klaudia Patho",
+              "athlete_id": "277961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjn/klaudia_patho"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lucky Bashari",
+              "athlete_id": "288257",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjo/lucky_bashari"
+            },
+            {
+              "place": 2,
+              "athlete": "Rosanna Viteri",
+              "athlete_id": "178637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjp/rosanna_viteri"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amy Dinar",
+              "athlete_id": "170351",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjq/amy_dinar"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dora Takacs",
+              "athlete_id": "281722",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjr/dora_takacs"
+            },
+            {
+              "place": 2,
+              "athlete": "Leire Teomiro Quesada",
+              "athlete_id": "231295",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjs/leire_teomiro_quesada"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauren Curphey",
+              "athlete_id": "233454",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjt/lauren_curphey"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicole Belton",
+              "athlete_id": "160330",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyju/nicole_belton"
+            },
+            {
+              "place": 3,
+              "athlete": "Marta Senger",
+              "athlete_id": "174274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjv/marta_senger"
+            },
+            {
+              "place": 4,
+              "athlete": "Hannah Holland",
+              "athlete_id": "287263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjw/hannah_holland"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marina Granja",
+              "athlete_id": "287268",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjx/marina_granja"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sandra Riekasiute",
+              "athlete_id": "239451",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjd/sandra_riekasiute"
+            },
+            {
+              "place": 2,
+              "athlete": "Nadia Powell",
+              "athlete_id": "287275",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyje/nadia_powell"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashleigh Sives Jackson",
+              "athlete_id": "213801",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjf/ashleigh_sives_jackson"
+            },
+            {
+              "place": 4,
+              "athlete": "Lotte Harris-Turner",
+              "athlete_id": "287269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjc/lotte_harristurner"
+            },
+            {
+              "place": 5,
+              "athlete": "Nadine Geryani",
+              "athlete_id": "201983",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjh/nadine_geryani"
+            }
+          ]
+        },
+        {
+          "slug": "class-g",
+          "name": "class g",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Heidi Marler",
+              "athlete_id": "161274",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjy/heidi_marler"
+            }
+          ]
+        },
+        {
+          "slug": "class-h",
+          "name": "class h",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kellis Abunaw",
+              "athlete_id": "284774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyji/kellis_abunaw"
+            },
+            {
+              "place": 2,
+              "athlete": "Jasmin Lindstrom",
+              "athlete_id": "160621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjb/jasmin_lindstrom"
+            },
+            {
+              "place": 3,
+              "athlete": "Vanessa Anoe",
+              "athlete_id": "230857",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyjk/vanessa_anoe"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nadia Powell",
+              "athlete_id": "287275",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyje/nadia_powell"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner-earned-pro-card",
+          "name": "overall winner & earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lee Fenton",
+              "athlete_id": "155822",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyii/lee_fenton"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Abdenour Kader",
+              "athlete_id": "287240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyi7/abdenour_kader"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leon Flack",
+              "athlete_id": "287250",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyic/leon_flack"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brandon Jurhill",
+              "athlete_id": "224179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyid/brandon_jurhill"
+            },
+            {
+              "place": 2,
+              "athlete": "Kerry Taylor",
+              "athlete_id": "266525",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyie/kerry_taylor"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ben Fok",
+              "athlete_id": "188310",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyif/ben_fok"
+            },
+            {
+              "place": 2,
+              "athlete": "Hamza Guizani",
+              "athlete_id": "225263",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyig/hamza_guizani"
+            },
+            {
+              "place": 3,
+              "athlete": "Gurpreet Singh",
+              "athlete_id": "138534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyih/gurpreet_singh"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sabastine Gardiner Badu",
+              "athlete_id": "220061",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyi8/sabastine_gardiner_badu"
+            },
+            {
+              "place": 2,
+              "athlete": "Cristobal Meseguer Mondejar",
+              "athlete_id": "202469",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyi9/cristobal_meseguer_mondejar"
+            },
+            {
+              "place": 3,
+              "athlete": "Abdenour Kader",
+              "athlete_id": "287240",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyi7/abdenour_kader"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lee Fenton",
+              "athlete_id": "155822",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyii/lee_fenton"
+            },
+            {
+              "place": 2,
+              "athlete": "Jonny Taylor",
+              "athlete_id": "287242",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyij/jonny_taylor"
+            },
+            {
+              "place": 3,
+              "athlete": "Majid Al Mheiri",
+              "athlete_id": "288253",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyik/majid_al_mheiri"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Simon Chandler",
+              "athlete_id": "162832",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyil/simon_chandler"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karandeep Singh",
+              "athlete_id": "185742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyib/karandeep_singh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner-earned-pro-card",
+          "name": "overall winner & earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Leroy Wilson",
+              "athlete_id": "277944",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyhy/leroy_wilson"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leroy Wilson",
+              "athlete_id": "277944",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyhy/leroy_wilson"
+            },
+            {
+              "place": 2,
+              "athlete": "Rory Pickford",
+              "athlete_id": "252016",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyhz/rory_pickford"
+            },
+            {
+              "place": 3,
+              "athlete": "Jim Morrissey",
+              "athlete_id": "283435",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyi0/jim_morrissey"
+            },
+            {
+              "place": 4,
+              "athlete": "Asier Moreno",
+              "athlete_id": "254979",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyi1/asier_moreno"
+            },
+            {
+              "place": 5,
+              "athlete": "Cristian Visinoiu",
+              "athlete_id": "266526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyi2/cristian_visinoiu"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Daniel Burke",
+              "athlete_id": "162812",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyi3/daniel_burke"
+            },
+            {
+              "place": 2,
+              "athlete": "Kadir Can Yilmaz",
+              "athlete_id": "288252",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyi4/kadir_can_yilmaz"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Max Gombos",
+              "athlete_id": "159574",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyi5/max_gombos"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicholas Smith",
+              "athlete_id": "120226",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyi6/nicholas_smith"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner-earned-pro-card",
+          "name": "overall winner & earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Uerica Bauer",
+              "athlete_id": "287255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyiq/uerica_bauer"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Uerica Bauer",
+              "athlete_id": "287255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyiq/uerica_bauer"
+            },
+            {
+              "place": 2,
+              "athlete": "Lauren Evans",
+              "athlete_id": "141045",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyir/lauren_evans"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carla Irasuzte Leal",
+              "athlete_id": "228981",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyis/carla_irasuzte_leal"
+            },
+            {
+              "place": 2,
+              "athlete": "Emily Rich",
+              "athlete_id": "155841",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyit/emily_rich"
+            },
+            {
+              "place": 3,
+              "athlete": "Melene Brandsborg",
+              "athlete_id": "288254",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyiu/melene_brandsborg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner-earned-pro-card",
+          "name": "overall winner & earned pro card",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Juliana Motta Tavares Dos Santos",
+              "athlete_id": "257778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyj7/juliana_motta_tavares_dos_santos"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robyn Vrsalovich",
+              "athlete_id": "287281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyiv/robyn_vrsalovich"
+            },
+            {
+              "place": 2,
+              "athlete": "Niamh Craske",
+              "athlete_id": "220073",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyiw/niamh_craske"
+            },
+            {
+              "place": 3,
+              "athlete": "Alexandra Bullen",
+              "athlete_id": "287256",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyix/alexandra_bullen"
+            },
+            {
+              "place": 4,
+              "athlete": "Giuseppina Longo",
+              "athlete_id": "256519",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyiy/giuseppina_longo"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Becca Collett",
+              "athlete_id": "260139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyiz/becca_collett"
+            },
+            {
+              "place": 2,
+              "athlete": "Chloe Thompson",
+              "athlete_id": "160308",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyj0/chloe_thompson"
+            },
+            {
+              "place": 3,
+              "athlete": "Eliana Viteri",
+              "athlete_id": "288255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyj1/eliana_viteri"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jaime Fowler",
+              "athlete_id": "240334",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyj2/jaime_fowler"
+            },
+            {
+              "place": 2,
+              "athlete": "Marta Quartermain",
+              "athlete_id": "277962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyj3/marta_quartermain"
+            },
+            {
+              "place": 3,
+              "athlete": "Courtney Davidson",
+              "athlete_id": "287260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyj4/courtney_davidson"
+            },
+            {
+              "place": 4,
+              "athlete": "Kimberly Heming",
+              "athlete_id": "257775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyj5/kimberly_heming"
+            },
+            {
+              "place": 5,
+              "athlete": "Jemima Milford",
+              "athlete_id": "287257",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyj6/jemima_milford"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Juliana Motta Tavares Dos Santos",
+              "athlete_id": "257778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyj7/juliana_motta_tavares_dos_santos"
+            },
+            {
+              "place": 2,
+              "athlete": "Louise Dowd",
+              "athlete_id": "283440",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyj8/louise_dowd"
+            },
+            {
+              "place": 3,
+              "athlete": "Beatrice Amato",
+              "athlete_id": "268600",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyj9/beatrice_amato"
+            },
+            {
+              "place": 4,
+              "athlete": "Francesca Beoletto",
+              "athlete_id": "282317",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_tbjp_international_pro_qualifier/oyja/francesca_beoletto"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

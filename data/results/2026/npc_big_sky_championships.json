@@ -1,0 +1,2842 @@
+{
+  "id": "2026/npc_big_sky_championships",
+  "name": "NPC Big Sky Championships",
+  "date": "2026-04-11",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Cody Kilgore",
+              "athlete_id": "150255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstg/cody_kilgore"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dean Meenach",
+              "athlete_id": "278911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nst1/dean_meenach"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cody Kilgore",
+              "athlete_id": "150255",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstg/cody_kilgore"
+            },
+            {
+              "place": 2,
+              "athlete": "Mike Doran",
+              "athlete_id": "60909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsth/mike_doran"
+            },
+            {
+              "place": 3,
+              "athlete": "Don Davis",
+              "athlete_id": "211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssy/don_davis"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominick Cappadora",
+              "athlete_id": "189280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsst/dominick_cappadora"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Church",
+              "athlete_id": "66039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssv/tyler_church"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zach Howard",
+              "athlete_id": "278908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssu/zach_howard"
+            },
+            {
+              "place": 2,
+              "athlete": "Zackery Davison",
+              "athlete_id": "278909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssw/zackery_davison"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominick Cappadora",
+              "athlete_id": "189280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsst/dominick_cappadora"
+            },
+            {
+              "place": 2,
+              "athlete": "Zach Howard",
+              "athlete_id": "278908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssu/zach_howard"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Church",
+              "athlete_id": "66039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssv/tyler_church"
+            },
+            {
+              "place": 4,
+              "athlete": "Zackery Davison",
+              "athlete_id": "278909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssw/zackery_davison"
+            },
+            {
+              "place": 5,
+              "athlete": "Brian Baehmer",
+              "athlete_id": "278910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssx/brian_baehmer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Don Davis",
+              "athlete_id": "211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssy/don_davis"
+            },
+            {
+              "place": 2,
+              "athlete": "Ray Pacatte",
+              "athlete_id": "91311",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssz/ray_pacatte"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Church",
+              "athlete_id": "66039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssv/tyler_church"
+            },
+            {
+              "place": 4,
+              "athlete": "Dean Meenach",
+              "athlete_id": "278911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nst1/dean_meenach"
+            },
+            {
+              "place": 5,
+              "athlete": "Brian Baehmer",
+              "athlete_id": "278910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssx/brian_baehmer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ray Pacatte",
+              "athlete_id": "91311",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssz/ray_pacatte"
+            },
+            {
+              "place": 2,
+              "athlete": "Dean Meenach",
+              "athlete_id": "278911",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nst1/dean_meenach"
+            },
+            {
+              "place": 3,
+              "athlete": "David Malone",
+              "athlete_id": "9967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstb/david_malone"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rick Vahlberg",
+              "athlete_id": "65663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nst9/rick_vahlberg"
+            },
+            {
+              "place": 2,
+              "athlete": "David Malone",
+              "athlete_id": "9967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstb/david_malone"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rick Vahlberg",
+              "athlete_id": "65663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nst9/rick_vahlberg"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominick Cappadora",
+              "athlete_id": "189280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsst/dominick_cappadora"
+            },
+            {
+              "place": 2,
+              "athlete": "Zakari Miller",
+              "athlete_id": "278912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nst4/zakari_miller"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Waychoff",
+              "athlete_id": "278913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstj/tyler_waychoff"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zakari Miller",
+              "athlete_id": "278912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nst4/zakari_miller"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Vallieres",
+              "athlete_id": "47249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt07/laura_vallieres"
+            },
+            {
+              "place": 2,
+              "athlete": "Ingrid Mclellan",
+              "athlete_id": "226855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszz/ingrid_mclellan"
+            },
+            {
+              "place": 3,
+              "athlete": "Cassie Sellars",
+              "athlete_id": "278961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszw/cassie_sellars"
+            },
+            {
+              "place": 4,
+              "athlete": "Kristy Misiaszek",
+              "athlete_id": "98959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt0m/kristy_misiaszek"
+            },
+            {
+              "place": 5,
+              "athlete": "Mary Wall",
+              "athlete_id": "278962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszx/mary_wall"
+            },
+            {
+              "place": 6,
+              "athlete": "Debbie Hinds",
+              "athlete_id": "226852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt01/debbie_hinds"
+            },
+            {
+              "place": 7,
+              "athlete": "Amy Justice",
+              "athlete_id": "5532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt02/amy_justice"
+            },
+            {
+              "place": 8,
+              "athlete": "Amy Brantner",
+              "athlete_id": "7882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt03/amy_brantner"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ingrid Mclellan",
+              "athlete_id": "226855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszz/ingrid_mclellan"
+            },
+            {
+              "place": 2,
+              "athlete": "Cassie Sellars",
+              "athlete_id": "278961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszw/cassie_sellars"
+            },
+            {
+              "place": 3,
+              "athlete": "Debbie Hinds",
+              "athlete_id": "226852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt01/debbie_hinds"
+            },
+            {
+              "place": 4,
+              "athlete": "Amy Justice",
+              "athlete_id": "5532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt02/amy_justice"
+            },
+            {
+              "place": 5,
+              "athlete": "Amy Brantner",
+              "athlete_id": "7882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt03/amy_brantner"
+            },
+            {
+              "place": 6,
+              "athlete": "Patricia Egbert",
+              "athlete_id": "278963",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszy/patricia_egbert"
+            },
+            {
+              "place": 7,
+              "athlete": "Suzie Johnson",
+              "athlete_id": "113536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt05/suzie_johnson"
+            },
+            {
+              "place": 8,
+              "athlete": "Angela Craddock",
+              "athlete_id": "226851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt06/angela_craddock"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cassie Sellars",
+              "athlete_id": "278961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszw/cassie_sellars"
+            },
+            {
+              "place": 2,
+              "athlete": "Mary Wall",
+              "athlete_id": "278962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszx/mary_wall"
+            },
+            {
+              "place": 3,
+              "athlete": "Patricia Egbert",
+              "athlete_id": "278963",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszy/patricia_egbert"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Vallieres",
+              "athlete_id": "47249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt07/laura_vallieres"
+            },
+            {
+              "place": 2,
+              "athlete": "Ingrid Mclellan",
+              "athlete_id": "226855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszz/ingrid_mclellan"
+            },
+            {
+              "place": 3,
+              "athlete": "Patricia Egbert",
+              "athlete_id": "278963",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszy/patricia_egbert"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Vallieres",
+              "athlete_id": "47249",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt07/laura_vallieres"
+            },
+            {
+              "place": 2,
+              "athlete": "Ingrid Mclellan",
+              "athlete_id": "226855",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszz/ingrid_mclellan"
+            },
+            {
+              "place": 3,
+              "athlete": "Amy Brantner",
+              "athlete_id": "7882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt03/amy_brantner"
+            },
+            {
+              "place": 4,
+              "athlete": "Patricia Egbert",
+              "athlete_id": "278963",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszy/patricia_egbert"
+            },
+            {
+              "place": 5,
+              "athlete": "Angela Craddock",
+              "athlete_id": "226851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt06/angela_craddock"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cassie Sellars",
+              "athlete_id": "278961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszw/cassie_sellars"
+            },
+            {
+              "place": 2,
+              "athlete": "Amy Justice",
+              "athlete_id": "5532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt02/amy_justice"
+            },
+            {
+              "place": 3,
+              "athlete": "Amy Brantner",
+              "athlete_id": "7882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt03/amy_brantner"
+            },
+            {
+              "place": 4,
+              "athlete": "Angela Craddock",
+              "athlete_id": "226851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt06/angela_craddock"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kristy Misiaszek",
+              "athlete_id": "98959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt0m/kristy_misiaszek"
+            },
+            {
+              "place": 2,
+              "athlete": "Debbie Hinds",
+              "athlete_id": "226852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt01/debbie_hinds"
+            },
+            {
+              "place": 3,
+              "athlete": "Amy Justice",
+              "athlete_id": "5532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt02/amy_justice"
+            },
+            {
+              "place": 4,
+              "athlete": "Amy Brantner",
+              "athlete_id": "7882",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt03/amy_brantner"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Debbie Hinds",
+              "athlete_id": "226852",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt01/debbie_hinds"
+            },
+            {
+              "place": 2,
+              "athlete": "Suzie Johnson",
+              "athlete_id": "113536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt05/suzie_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Janice Maas",
+              "athlete_id": "278964",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt0y/janice_maas"
+            },
+            {
+              "place": 2,
+              "athlete": "Suzie Johnson",
+              "athlete_id": "113536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt05/suzie_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Janice Maas",
+              "athlete_id": "278964",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt0y/janice_maas"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angela Craddock",
+              "athlete_id": "226851",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt06/angela_craddock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Allison Wergin",
+              "athlete_id": "132914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxs/allison_wergin"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hope Sabanal",
+              "athlete_id": "278944",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxk/hope_sabanal"
+            },
+            {
+              "place": 2,
+              "athlete": "Miranda Lacasse",
+              "athlete_id": "278945",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxl/miranda_lacasse"
+            },
+            {
+              "place": 3,
+              "athlete": "Mackenzie Richer",
+              "athlete_id": "278946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxm/mackenzie_richer"
+            },
+            {
+              "place": 4,
+              "athlete": "Katelyn Kinkle",
+              "athlete_id": "278947",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxn/katelyn_kinkle"
+            },
+            {
+              "place": 5,
+              "athlete": "Cloey Story",
+              "athlete_id": "278948",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxo/cloey_story"
+            },
+            {
+              "place": 6,
+              "athlete": "Abigail Creighton",
+              "athlete_id": "229044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxp/abigail_creighton"
+            },
+            {
+              "place": 7,
+              "athlete": "Jamie Laabs",
+              "athlete_id": "278949",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxq/jamie_laabs"
+            },
+            {
+              "place": 8,
+              "athlete": "Raquel Green",
+              "athlete_id": "278950",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxr/raquel_green"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shelly Shelton",
+              "athlete_id": "278952",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy5/shelly_shelton"
+            },
+            {
+              "place": 2,
+              "athlete": "Tiana Newton",
+              "athlete_id": "189885",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyd/tiana_newton"
+            },
+            {
+              "place": 3,
+              "athlete": "Shannon Carey",
+              "athlete_id": "197175",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxt/shannon_carey"
+            },
+            {
+              "place": 4,
+              "athlete": "Casey Babinecz",
+              "athlete_id": "278954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy7/casey_babinecz"
+            },
+            {
+              "place": 5,
+              "athlete": "Savanah Collins",
+              "athlete_id": "278959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyg/savanah_collins"
+            },
+            {
+              "place": 6,
+              "athlete": "Sydney Bickler",
+              "athlete_id": "226854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyh/sydney_bickler"
+            },
+            {
+              "place": 7,
+              "athlete": "Avery Richardson",
+              "athlete_id": "278957",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsya/avery_richardson"
+            },
+            {
+              "place": 8,
+              "athlete": "Tovah Olauson",
+              "athlete_id": "278958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyb/tovah_olauson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kindal Holcomb",
+              "athlete_id": "256703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyx/kindal_holcomb"
+            },
+            {
+              "place": 2,
+              "athlete": "Katharine Johnson",
+              "athlete_id": "80384",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyy/katharine_johnson"
+            },
+            {
+              "place": 3,
+              "athlete": "Meghan Mcknight",
+              "athlete_id": "251363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyz/meghan_mcknight"
+            },
+            {
+              "place": 4,
+              "athlete": "Ayda Sharkey",
+              "athlete_id": "252825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsz0/ayda_sharkey"
+            },
+            {
+              "place": 5,
+              "athlete": "Lindsay Bicsak",
+              "athlete_id": "278953",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy6/lindsay_bicsak"
+            },
+            {
+              "place": 6,
+              "athlete": "Shawnee Manolis",
+              "athlete_id": "278955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy8/shawnee_manolis"
+            },
+            {
+              "place": 7,
+              "athlete": "Samantha Hopper",
+              "athlete_id": "198461",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsz3/samantha_hopper"
+            },
+            {
+              "place": 8,
+              "athlete": "Casey Sievers",
+              "athlete_id": "278956",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy9/casey_sievers"
+            },
+            {
+              "place": 9,
+              "athlete": "Wendy Alderson",
+              "athlete_id": "278951",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxw/wendy_alderson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hope Sabanal",
+              "athlete_id": "278944",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxk/hope_sabanal"
+            },
+            {
+              "place": 2,
+              "athlete": "Mackenzie Richer",
+              "athlete_id": "278946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxm/mackenzie_richer"
+            },
+            {
+              "place": 3,
+              "athlete": "Savanah Collins",
+              "athlete_id": "278959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyg/savanah_collins"
+            },
+            {
+              "place": 4,
+              "athlete": "Cloey Story",
+              "athlete_id": "278948",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxo/cloey_story"
+            },
+            {
+              "place": 5,
+              "athlete": "Jamie Laabs",
+              "athlete_id": "278949",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxq/jamie_laabs"
+            },
+            {
+              "place": 6,
+              "athlete": "Collette Lilyquist",
+              "athlete_id": "278960",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsza/collette_lilyquist"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shelly Shelton",
+              "athlete_id": "278952",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy5/shelly_shelton"
+            },
+            {
+              "place": 2,
+              "athlete": "Lindsay Bicsak",
+              "athlete_id": "278953",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy6/lindsay_bicsak"
+            },
+            {
+              "place": 3,
+              "athlete": "Casey Babinecz",
+              "athlete_id": "278954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy7/casey_babinecz"
+            },
+            {
+              "place": 4,
+              "athlete": "Shawnee Manolis",
+              "athlete_id": "278955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy8/shawnee_manolis"
+            },
+            {
+              "place": 5,
+              "athlete": "Casey Sievers",
+              "athlete_id": "278956",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy9/casey_sievers"
+            },
+            {
+              "place": 6,
+              "athlete": "Avery Richardson",
+              "athlete_id": "278957",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsya/avery_richardson"
+            },
+            {
+              "place": 7,
+              "athlete": "Tovah Olauson",
+              "athlete_id": "278958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyb/tovah_olauson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Allison Wergin",
+              "athlete_id": "132914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxs/allison_wergin"
+            },
+            {
+              "place": 2,
+              "athlete": "Shannon Carey",
+              "athlete_id": "197175",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxt/shannon_carey"
+            },
+            {
+              "place": 3,
+              "athlete": "Katelyn Kinkle",
+              "athlete_id": "278947",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxn/katelyn_kinkle"
+            },
+            {
+              "place": 4,
+              "athlete": "Jamie Laabs",
+              "athlete_id": "278949",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxq/jamie_laabs"
+            },
+            {
+              "place": 5,
+              "athlete": "Wendy Alderson",
+              "athlete_id": "278951",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxw/wendy_alderson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Meghan Rodriguez",
+              "athlete_id": "220358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyp/meghan_rodriguez"
+            },
+            {
+              "place": 2,
+              "athlete": "Katrina Furness",
+              "athlete_id": "33491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyu/katrina_furness"
+            },
+            {
+              "place": 3,
+              "athlete": "Jamie Laabs",
+              "athlete_id": "278949",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxq/jamie_laabs"
+            },
+            {
+              "place": 4,
+              "athlete": "Tovah Olauson",
+              "athlete_id": "278958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyb/tovah_olauson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lindsay Bicsak",
+              "athlete_id": "278953",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy6/lindsay_bicsak"
+            },
+            {
+              "place": 2,
+              "athlete": "Katrina Furness",
+              "athlete_id": "33491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyu/katrina_furness"
+            },
+            {
+              "place": 3,
+              "athlete": "Stacey Luetzen",
+              "athlete_id": "173938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsz8/stacey_luetzen"
+            },
+            {
+              "place": 4,
+              "athlete": "Leeann Habel",
+              "athlete_id": "147769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsz9/leeann_habel"
+            },
+            {
+              "place": 5,
+              "athlete": "Collette Lilyquist",
+              "athlete_id": "278960",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsza/collette_lilyquist"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stacey Luetzen",
+              "athlete_id": "173938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsz8/stacey_luetzen"
+            },
+            {
+              "place": 2,
+              "athlete": "Leeann Habel",
+              "athlete_id": "147769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsz9/leeann_habel"
+            }
+          ]
+        },
+        {
+          "slug": "a",
+          "name": "a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Allison Wergin",
+              "athlete_id": "132914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxs/allison_wergin"
+            },
+            {
+              "place": 2,
+              "athlete": "Hope Sabanal",
+              "athlete_id": "278944",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxk/hope_sabanal"
+            },
+            {
+              "place": 3,
+              "athlete": "Mackenzie Richer",
+              "athlete_id": "278946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxm/mackenzie_richer"
+            },
+            {
+              "place": 4,
+              "athlete": "Katelyn Kinkle",
+              "athlete_id": "278947",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxn/katelyn_kinkle"
+            },
+            {
+              "place": 5,
+              "athlete": "Miranda Lacasse",
+              "athlete_id": "278945",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxl/miranda_lacasse"
+            },
+            {
+              "place": 6,
+              "athlete": "Cloey Story",
+              "athlete_id": "278948",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxo/cloey_story"
+            },
+            {
+              "place": 7,
+              "athlete": "Abigail Creighton",
+              "athlete_id": "229044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxp/abigail_creighton"
+            },
+            {
+              "place": 8,
+              "athlete": "Jamie Laabs",
+              "athlete_id": "278949",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxq/jamie_laabs"
+            }
+          ]
+        },
+        {
+          "slug": "b",
+          "name": "b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tiana Newton",
+              "athlete_id": "189885",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyd/tiana_newton"
+            },
+            {
+              "place": 2,
+              "athlete": "Shelly Shelton",
+              "athlete_id": "278952",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy5/shelly_shelton"
+            },
+            {
+              "place": 3,
+              "athlete": "Shannon Carey",
+              "athlete_id": "197175",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxt/shannon_carey"
+            },
+            {
+              "place": 4,
+              "athlete": "Casey Babinecz",
+              "athlete_id": "278954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy7/casey_babinecz"
+            },
+            {
+              "place": 5,
+              "athlete": "Savanah Collins",
+              "athlete_id": "278959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyg/savanah_collins"
+            },
+            {
+              "place": 6,
+              "athlete": "Meghan Rodriguez",
+              "athlete_id": "220358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyp/meghan_rodriguez"
+            },
+            {
+              "place": 7,
+              "athlete": "Raquel Green",
+              "athlete_id": "278950",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxr/raquel_green"
+            },
+            {
+              "place": 8,
+              "athlete": "Sydney Bickler",
+              "athlete_id": "226854",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyh/sydney_bickler"
+            },
+            {
+              "place": 9,
+              "athlete": "Avery Richardson",
+              "athlete_id": "278957",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsya/avery_richardson"
+            }
+          ]
+        },
+        {
+          "slug": "c",
+          "name": "c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sam Ivy",
+              "athlete_id": "171103",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszb/sam_ivy"
+            },
+            {
+              "place": 2,
+              "athlete": "Kindal Holcomb",
+              "athlete_id": "256703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyx/kindal_holcomb"
+            },
+            {
+              "place": 3,
+              "athlete": "Meghan Mcknight",
+              "athlete_id": "251363",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyz/meghan_mcknight"
+            },
+            {
+              "place": 4,
+              "athlete": "Ayda Sharkey",
+              "athlete_id": "252825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsz0/ayda_sharkey"
+            },
+            {
+              "place": 5,
+              "athlete": "Katharine Johnson",
+              "athlete_id": "80384",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyy/katharine_johnson"
+            },
+            {
+              "place": 6,
+              "athlete": "Lindsay Bicsak",
+              "athlete_id": "278953",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy6/lindsay_bicsak"
+            },
+            {
+              "place": 7,
+              "athlete": "Shawnee Manolis",
+              "athlete_id": "278955",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy8/shawnee_manolis"
+            },
+            {
+              "place": 8,
+              "athlete": "Samantha Hopper",
+              "athlete_id": "198461",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsz3/samantha_hopper"
+            },
+            {
+              "place": 9,
+              "athlete": "Casey Sievers",
+              "athlete_id": "278956",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy9/casey_sievers"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tovah Olauson",
+              "athlete_id": "278958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyb/tovah_olauson"
+            },
+            {
+              "place": 2,
+              "athlete": "Collette Lilyquist",
+              "athlete_id": "278960",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsza/collette_lilyquist"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ayda Sharkey",
+              "athlete_id": "252825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsz0/ayda_sharkey"
+            },
+            {
+              "place": 2,
+              "athlete": "Avery Richardson",
+              "athlete_id": "278957",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsya/avery_richardson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Chase Elsberry",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Solorio",
+              "athlete_id": "278924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsv4/jordan_solorio"
+            },
+            {
+              "place": 2,
+              "athlete": "Matt Ehnes",
+              "athlete_id": "99515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvf/matt_ehnes"
+            },
+            {
+              "place": 3,
+              "athlete": "Patrick Garcia",
+              "athlete_id": "255443",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvg/patrick_garcia"
+            },
+            {
+              "place": 4,
+              "athlete": "Kodai Yamamoto",
+              "athlete_id": "278926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsv8/kodai_yamamoto"
+            },
+            {
+              "place": 5,
+              "athlete": "Aaron Beaulaurier",
+              "athlete_id": "278934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvp/aaron_beaulaurier"
+            },
+            {
+              "place": 6,
+              "athlete": "Thomas Neyman",
+              "athlete_id": "278925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsv6/thomas_neyman"
+            },
+            {
+              "place": 7,
+              "athlete": "Orrin Yatsko",
+              "athlete_id": "278927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsv9/orrin_yatsko"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Moore",
+              "athlete_id": "4620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvn/michael_moore"
+            },
+            {
+              "place": 2,
+              "athlete": "Nathan Alderson",
+              "athlete_id": "11539",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswg/nathan_alderson"
+            },
+            {
+              "place": 3,
+              "athlete": "Rich Drever",
+              "athlete_id": "278933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvo/rich_drever"
+            },
+            {
+              "place": 4,
+              "athlete": "Nicholas Garcia",
+              "athlete_id": "43402",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswi/nicholas_garcia"
+            },
+            {
+              "place": 5,
+              "athlete": "Mike Bicsak",
+              "athlete_id": "278935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvq/mike_bicsak"
+            },
+            {
+              "place": 6,
+              "athlete": "Brandyn Mcknight",
+              "athlete_id": "278936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvr/brandyn_mcknight"
+            },
+            {
+              "place": 7,
+              "athlete": "Chris Capozzi",
+              "athlete_id": "278923",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsun/chris_capozzi"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brady Abbott",
+              "athlete_id": "96273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswn/brady_abbott"
+            },
+            {
+              "place": 2,
+              "athlete": "Landen Conner",
+              "athlete_id": "278939",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvw/landen_conner"
+            },
+            {
+              "place": 3,
+              "athlete": "Drayson Leese",
+              "athlete_id": "251344",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswq/drayson_leese"
+            },
+            {
+              "place": 4,
+              "athlete": "Derek Malo",
+              "athlete_id": "278938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvv/derek_malo"
+            },
+            {
+              "place": 5,
+              "athlete": "Dustin Roberts",
+              "athlete_id": "278941",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswc/dustin_roberts"
+            },
+            {
+              "place": 6,
+              "athlete": "Evan Kitt",
+              "athlete_id": "278942",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswe/evan_kitt"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Solorio",
+              "athlete_id": "278924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsv4/jordan_solorio"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Evans",
+              "athlete_id": "234845",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstw/jacob_evans"
+            },
+            {
+              "place": 3,
+              "athlete": "Thomas Neyman",
+              "athlete_id": "278925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsv6/thomas_neyman"
+            },
+            {
+              "place": 4,
+              "athlete": "Zackery Davison",
+              "athlete_id": "278909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssw/zackery_davison"
+            },
+            {
+              "place": 5,
+              "athlete": "Kodai Yamamoto",
+              "athlete_id": "278926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsv8/kodai_yamamoto"
+            },
+            {
+              "place": 6,
+              "athlete": "Orrin Yatsko",
+              "athlete_id": "278927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsv9/orrin_yatsko"
+            },
+            {
+              "place": 7,
+              "athlete": "Evan Buckalew",
+              "athlete_id": "278928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsva/evan_buckalew"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Thiem",
+              "athlete_id": "278932",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvl/christopher_thiem"
+            },
+            {
+              "place": 2,
+              "athlete": "Josiah Gordon",
+              "athlete_id": "278914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstm/josiah_gordon"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Moore",
+              "athlete_id": "4620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvn/michael_moore"
+            },
+            {
+              "place": 4,
+              "athlete": "Rich Drever",
+              "athlete_id": "278933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvo/rich_drever"
+            },
+            {
+              "place": 5,
+              "athlete": "Aaron Beaulaurier",
+              "athlete_id": "278934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvp/aaron_beaulaurier"
+            },
+            {
+              "place": 6,
+              "athlete": "Mike Bicsak",
+              "athlete_id": "278935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvq/mike_bicsak"
+            },
+            {
+              "place": 7,
+              "athlete": "Brandyn Mcknight",
+              "athlete_id": "278936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvr/brandyn_mcknight"
+            },
+            {
+              "place": 8,
+              "athlete": "Christian Cameron",
+              "athlete_id": "278937",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvs/christian_cameron"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-c",
+          "name": "true novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Landen Conner",
+              "athlete_id": "278939",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvw/landen_conner"
+            },
+            {
+              "place": 2,
+              "athlete": "Derek Malo",
+              "athlete_id": "278938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvv/derek_malo"
+            },
+            {
+              "place": 3,
+              "athlete": "Luke Almos",
+              "athlete_id": "278940",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswb/luke_almos"
+            },
+            {
+              "place": 4,
+              "athlete": "Dustin Roberts",
+              "athlete_id": "278941",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswc/dustin_roberts"
+            },
+            {
+              "place": 5,
+              "athlete": "John Quinn",
+              "athlete_id": "5522",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstn/john_quinn"
+            },
+            {
+              "place": 6,
+              "athlete": "Evan Kitt",
+              "athlete_id": "278942",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswe/evan_kitt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nathan Alderson",
+              "athlete_id": "11539",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswg/nathan_alderson"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Moore",
+              "athlete_id": "4620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvn/michael_moore"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bob Hunt",
+              "athlete_id": "278929",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvc/bob_hunt"
+            },
+            {
+              "place": 2,
+              "athlete": "Patrick Garcia",
+              "athlete_id": "255443",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvg/patrick_garcia"
+            },
+            {
+              "place": 3,
+              "athlete": "Mike Bicsak",
+              "athlete_id": "278935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvq/mike_bicsak"
+            },
+            {
+              "place": 4,
+              "athlete": "Dustin Roberts",
+              "athlete_id": "278941",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswc/dustin_roberts"
+            },
+            {
+              "place": 5,
+              "athlete": "Tom Warner",
+              "athlete_id": "251341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswu/tom_warner"
+            },
+            {
+              "place": 6,
+              "athlete": "Christian Cameron",
+              "athlete_id": "278937",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvs/christian_cameron"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bob Hunt",
+              "athlete_id": "278929",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvc/bob_hunt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bob Hunt",
+              "athlete_id": "278929",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvc/bob_hunt"
+            }
+          ]
+        },
+        {
+          "slug": "a",
+          "name": "a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chase Elsberry",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 2,
+              "athlete": "Bob Hunt",
+              "athlete_id": "278929",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvc/bob_hunt"
+            },
+            {
+              "place": 3,
+              "athlete": "Vincent Hawkes",
+              "athlete_id": "134731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstx/vincent_hawkes"
+            },
+            {
+              "place": 4,
+              "athlete": "Shayne Woods",
+              "athlete_id": "164625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsve/shayne_woods"
+            },
+            {
+              "place": 5,
+              "athlete": "Matt Ehnes",
+              "athlete_id": "99515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvf/matt_ehnes"
+            },
+            {
+              "place": 6,
+              "athlete": "Patrick Garcia",
+              "athlete_id": "255443",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvg/patrick_garcia"
+            },
+            {
+              "place": 7,
+              "athlete": "Jacob Evans",
+              "athlete_id": "234845",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstw/jacob_evans"
+            },
+            {
+              "place": 8,
+              "athlete": "Orrin Yatsko",
+              "athlete_id": "278927",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsv9/orrin_yatsko"
+            },
+            {
+              "place": 9,
+              "athlete": "Andrew Belgum",
+              "athlete_id": "278930",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvj/andrew_belgum"
+            },
+            {
+              "place": 10,
+              "athlete": "Francis Banks",
+              "athlete_id": "278931",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvk/francis_banks"
+            }
+          ]
+        },
+        {
+          "slug": "b",
+          "name": "b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Thiem",
+              "athlete_id": "278932",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvl/christopher_thiem"
+            },
+            {
+              "place": 2,
+              "athlete": "Josiah Gordon",
+              "athlete_id": "278914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstm/josiah_gordon"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Griffin",
+              "athlete_id": "3039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsum/tyler_griffin"
+            },
+            {
+              "place": 4,
+              "athlete": "Michael Moore",
+              "athlete_id": "4620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvn/michael_moore"
+            },
+            {
+              "place": 5,
+              "athlete": "Rich Drever",
+              "athlete_id": "278933",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvo/rich_drever"
+            },
+            {
+              "place": 6,
+              "athlete": "Mike Bicsak",
+              "athlete_id": "278935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvq/mike_bicsak"
+            },
+            {
+              "place": 7,
+              "athlete": "Aaron Beaulaurier",
+              "athlete_id": "278934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvp/aaron_beaulaurier"
+            },
+            {
+              "place": 8,
+              "athlete": "Brandyn Mcknight",
+              "athlete_id": "278936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvr/brandyn_mcknight"
+            }
+          ]
+        },
+        {
+          "slug": "c",
+          "name": "c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bauer Seewald",
+              "athlete_id": "251329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsuz/bauer_seewald"
+            },
+            {
+              "place": 2,
+              "athlete": "Brady Abbott",
+              "athlete_id": "96273",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswn/brady_abbott"
+            },
+            {
+              "place": 3,
+              "athlete": "Landen Conner",
+              "athlete_id": "278939",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvw/landen_conner"
+            },
+            {
+              "place": 4,
+              "athlete": "Derek Malo",
+              "athlete_id": "278938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvv/derek_malo"
+            },
+            {
+              "place": 5,
+              "athlete": "Drayson Leese",
+              "athlete_id": "251344",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswq/drayson_leese"
+            },
+            {
+              "place": 6,
+              "athlete": "Nathan Alderson",
+              "athlete_id": "11539",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswg/nathan_alderson"
+            },
+            {
+              "place": 7,
+              "athlete": "Gage Warner",
+              "athlete_id": "231745",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsws/gage_warner"
+            },
+            {
+              "place": 8,
+              "athlete": "Nicholas Garcia",
+              "athlete_id": "43402",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswi/nicholas_garcia"
+            },
+            {
+              "place": 9,
+              "athlete": "Tom Warner",
+              "athlete_id": "251341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nswu/tom_warner"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Solorio",
+              "athlete_id": "278924",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsv4/jordan_solorio"
+            },
+            {
+              "place": 2,
+              "athlete": "Josiah Gordon",
+              "athlete_id": "278914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstm/josiah_gordon"
+            },
+            {
+              "place": 3,
+              "athlete": "Derek Malo",
+              "athlete_id": "278938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvv/derek_malo"
+            },
+            {
+              "place": 4,
+              "athlete": "Landen Conner",
+              "athlete_id": "278939",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvw/landen_conner"
+            },
+            {
+              "place": 5,
+              "athlete": "Patrick Garcia",
+              "athlete_id": "255443",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvg/patrick_garcia"
+            },
+            {
+              "place": 6,
+              "athlete": "Aaron Beaulaurier",
+              "athlete_id": "278934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvp/aaron_beaulaurier"
+            },
+            {
+              "place": 7,
+              "athlete": "Christian Cameron",
+              "athlete_id": "278937",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvs/christian_cameron"
+            },
+            {
+              "place": 8,
+              "athlete": "Brandyn Mcknight",
+              "athlete_id": "278936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvr/brandyn_mcknight"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Landen Conner",
+              "athlete_id": "278939",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsvw/landen_conner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Travis Carlton",
+              "athlete_id": "52176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsui/travis_carlton"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Setlock",
+              "athlete_id": "197141",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstv/tyler_setlock"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephen Latham",
+              "athlete_id": "197137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsua/stephen_latham"
+            },
+            {
+              "place": 3,
+              "athlete": "Zach Howard",
+              "athlete_id": "278908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssu/zach_howard"
+            },
+            {
+              "place": 4,
+              "athlete": "Gavin Woods",
+              "athlete_id": "227652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsuc/gavin_woods"
+            },
+            {
+              "place": 5,
+              "athlete": "Thomas Rowan",
+              "athlete_id": "278920",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsu5/thomas_rowan"
+            },
+            {
+              "place": 6,
+              "athlete": "Jordan Cotterell",
+              "athlete_id": "278918",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsu0/jordan_cotterell"
+            },
+            {
+              "place": 7,
+              "athlete": "John Quinn",
+              "athlete_id": "5522",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstn/john_quinn"
+            },
+            {
+              "place": 8,
+              "athlete": "Chance Yanzick",
+              "athlete_id": "278916",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstp/chance_yanzick"
+            },
+            {
+              "place": 9,
+              "athlete": "Ethan Cramer",
+              "athlete_id": "278915",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsto/ethan_cramer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zach Howard",
+              "athlete_id": "278908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssu/zach_howard"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Evans",
+              "athlete_id": "234845",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstw/jacob_evans"
+            },
+            {
+              "place": 3,
+              "athlete": "Adam Loveless",
+              "athlete_id": "278919",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsu4/adam_loveless"
+            },
+            {
+              "place": 4,
+              "athlete": "Thomas Rowan",
+              "athlete_id": "278920",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsu5/thomas_rowan"
+            },
+            {
+              "place": 5,
+              "athlete": "Jordan Cotterell",
+              "athlete_id": "278918",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsu0/jordan_cotterell"
+            },
+            {
+              "place": 6,
+              "athlete": "Daniel To",
+              "athlete_id": "278921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsu7/daniel_to"
+            },
+            {
+              "place": 7,
+              "athlete": "Aaron Combel",
+              "athlete_id": "278922",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsu8/aaron_combel"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Waychoff",
+              "athlete_id": "278913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstj/tyler_waychoff"
+            },
+            {
+              "place": 2,
+              "athlete": "Josiah Gordon",
+              "athlete_id": "278914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstm/josiah_gordon"
+            },
+            {
+              "place": 3,
+              "athlete": "John Quinn",
+              "athlete_id": "5522",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstn/john_quinn"
+            },
+            {
+              "place": 4,
+              "athlete": "Ethan Cramer",
+              "athlete_id": "278915",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsto/ethan_cramer"
+            },
+            {
+              "place": 5,
+              "athlete": "Chance Yanzick",
+              "athlete_id": "278916",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstp/chance_yanzick"
+            },
+            {
+              "place": 6,
+              "athlete": "Brian Baehmer",
+              "athlete_id": "278910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssx/brian_baehmer"
+            },
+            {
+              "place": 7,
+              "athlete": "Jominique Evans",
+              "athlete_id": "278917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstr/jominique_evans"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zakari Miller",
+              "athlete_id": "278912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nst4/zakari_miller"
+            },
+            {
+              "place": 2,
+              "athlete": "Jordan Cotterell",
+              "athlete_id": "278918",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsu0/jordan_cotterell"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Baehmer",
+              "athlete_id": "278910",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssx/brian_baehmer"
+            },
+            {
+              "place": 2,
+              "athlete": "Peter Zeno",
+              "athlete_id": "112280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstt/peter_zeno"
+            },
+            {
+              "place": 3,
+              "athlete": "Jonathan Johnson",
+              "athlete_id": "1930",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstu/jonathan_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rick Vahlberg",
+              "athlete_id": "65663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nst9/rick_vahlberg"
+            },
+            {
+              "place": 2,
+              "athlete": "Peter Zeno",
+              "athlete_id": "112280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstt/peter_zeno"
+            }
+          ]
+        },
+        {
+          "slug": "a",
+          "name": "a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Setlock",
+              "athlete_id": "197141",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstv/tyler_setlock"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Evans",
+              "athlete_id": "234845",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstw/jacob_evans"
+            },
+            {
+              "place": 3,
+              "athlete": "Vincent Hawkes",
+              "athlete_id": "134731",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstx/vincent_hawkes"
+            },
+            {
+              "place": 4,
+              "athlete": "Zakari Miller",
+              "athlete_id": "278912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nst4/zakari_miller"
+            },
+            {
+              "place": 5,
+              "athlete": "Zackery Davison",
+              "athlete_id": "278909",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssw/zackery_davison"
+            },
+            {
+              "place": 6,
+              "athlete": "Jordan Cotterell",
+              "athlete_id": "278918",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsu0/jordan_cotterell"
+            },
+            {
+              "place": 7,
+              "athlete": "Jonathan Johnson",
+              "athlete_id": "1930",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstu/jonathan_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "b",
+          "name": "b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Travis Carlton",
+              "athlete_id": "52176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsui/travis_carlton"
+            },
+            {
+              "place": 2,
+              "athlete": "Josiah Gordon",
+              "athlete_id": "278914",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstm/josiah_gordon"
+            },
+            {
+              "place": 3,
+              "athlete": "Zach Howard",
+              "athlete_id": "278908",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nssu/zach_howard"
+            },
+            {
+              "place": 4,
+              "athlete": "Gavin Woods",
+              "athlete_id": "227652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsuc/gavin_woods"
+            },
+            {
+              "place": 5,
+              "athlete": "Tyler Griffin",
+              "athlete_id": "3039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsum/tyler_griffin"
+            },
+            {
+              "place": 6,
+              "athlete": "Chris Capozzi",
+              "athlete_id": "278923",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsun/chris_capozzi"
+            },
+            {
+              "place": 7,
+              "athlete": "Jominique Evans",
+              "athlete_id": "278917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstr/jominique_evans"
+            }
+          ]
+        },
+        {
+          "slug": "c",
+          "name": "c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chad Sievers",
+              "athlete_id": "197145",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsuu/chad_sievers"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephen Latham",
+              "athlete_id": "197137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsua/stephen_latham"
+            },
+            {
+              "place": 3,
+              "athlete": "Travis Seltenreich",
+              "athlete_id": "197139",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsuw/travis_seltenreich"
+            },
+            {
+              "place": 4,
+              "athlete": "Jake Renouard",
+              "athlete_id": "80375",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsux/jake_renouard"
+            },
+            {
+              "place": 5,
+              "athlete": "Tyler Waychoff",
+              "athlete_id": "278913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstj/tyler_waychoff"
+            },
+            {
+              "place": 6,
+              "athlete": "Bauer Seewald",
+              "athlete_id": "251329",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsuz/bauer_seewald"
+            },
+            {
+              "place": 7,
+              "athlete": "John Quinn",
+              "athlete_id": "5522",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstn/john_quinn"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Cotterell",
+              "athlete_id": "278918",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsu0/jordan_cotterell"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tyler Waychoff",
+              "athlete_id": "278913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nstj/tyler_waychoff"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel To",
+              "athlete_id": "278921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsu7/daniel_to"
+            },
+            {
+              "place": 3,
+              "athlete": "Aaron Combel",
+              "athlete_id": "278922",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsu8/aaron_combel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "wheelchair",
+          "name": "wheelchair",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katherine Haggard",
+              "athlete_id": "278943",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsxj/katherine_haggard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Holland Wheaton",
+              "athlete_id": "244487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1p/holland_wheaton"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cherish Summers",
+              "athlete_id": "269624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1f/cherish_summers"
+            },
+            {
+              "place": 2,
+              "athlete": "Rebecca Cotterell",
+              "athlete_id": "60218",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1g/rebecca_cotterell"
+            },
+            {
+              "place": 3,
+              "athlete": "Carrie Hornberger",
+              "athlete_id": "227658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1h/carrie_hornberger"
+            },
+            {
+              "place": 4,
+              "athlete": "Lashara Davis",
+              "athlete_id": "269626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1i/lashara_davis"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mary Wall",
+              "athlete_id": "278962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszx/mary_wall"
+            },
+            {
+              "place": 2,
+              "athlete": "Casey Babinecz",
+              "athlete_id": "278954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy7/casey_babinecz"
+            },
+            {
+              "place": 3,
+              "athlete": "Vaughn Barber",
+              "athlete_id": "278965",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt13/vaughn_barber"
+            },
+            {
+              "place": 4,
+              "athlete": "Katy Joy Galan",
+              "athlete_id": "278966",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt14/katy_joy_galan"
+            },
+            {
+              "place": 5,
+              "athlete": "Sharon Harris",
+              "athlete_id": "26846",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt19/sharon_harris"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mary Wall",
+              "athlete_id": "278962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszx/mary_wall"
+            },
+            {
+              "place": 2,
+              "athlete": "Casey Babinecz",
+              "athlete_id": "278954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy7/casey_babinecz"
+            },
+            {
+              "place": 3,
+              "athlete": "Vaughn Barber",
+              "athlete_id": "278965",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt13/vaughn_barber"
+            },
+            {
+              "place": 4,
+              "athlete": "Katy Joy Galan",
+              "athlete_id": "278966",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt14/katy_joy_galan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cherish Summers",
+              "athlete_id": "269624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1f/cherish_summers"
+            },
+            {
+              "place": 2,
+              "athlete": "Rebecca Cotterell",
+              "athlete_id": "60218",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1g/rebecca_cotterell"
+            },
+            {
+              "place": 3,
+              "athlete": "Meghan Rodriguez",
+              "athlete_id": "220358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyp/meghan_rodriguez"
+            },
+            {
+              "place": 4,
+              "athlete": "Carrie Hornberger",
+              "athlete_id": "227658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1h/carrie_hornberger"
+            },
+            {
+              "place": 5,
+              "athlete": "Sharon Harris",
+              "athlete_id": "26846",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt19/sharon_harris"
+            },
+            {
+              "place": 6,
+              "athlete": "Lashara Davis",
+              "athlete_id": "269626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1i/lashara_davis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sharon Harris",
+              "athlete_id": "26846",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt19/sharon_harris"
+            }
+          ]
+        },
+        {
+          "slug": "a",
+          "name": "a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Holland Wheaton",
+              "athlete_id": "244487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1p/holland_wheaton"
+            },
+            {
+              "place": 2,
+              "athlete": "Cherish Summers",
+              "athlete_id": "269624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1f/cherish_summers"
+            },
+            {
+              "place": 3,
+              "athlete": "Rebecca Cotterell",
+              "athlete_id": "60218",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1g/rebecca_cotterell"
+            },
+            {
+              "place": 4,
+              "athlete": "Carrie Hornberger",
+              "athlete_id": "227658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1h/carrie_hornberger"
+            },
+            {
+              "place": 5,
+              "athlete": "Sharon Harris",
+              "athlete_id": "26846",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt19/sharon_harris"
+            },
+            {
+              "place": 6,
+              "athlete": "Lashara Davis",
+              "athlete_id": "269626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1i/lashara_davis"
+            }
+          ]
+        },
+        {
+          "slug": "b",
+          "name": "b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mary Wall",
+              "athlete_id": "278962",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nszx/mary_wall"
+            },
+            {
+              "place": 2,
+              "athlete": "Meghan Rodriguez",
+              "athlete_id": "220358",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsyp/meghan_rodriguez"
+            },
+            {
+              "place": 3,
+              "athlete": "Casey Babinecz",
+              "athlete_id": "278954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nsy7/casey_babinecz"
+            },
+            {
+              "place": 4,
+              "athlete": "Vaughn Barber",
+              "athlete_id": "278965",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt13/vaughn_barber"
+            },
+            {
+              "place": 5,
+              "athlete": "Katy Joy Galan",
+              "athlete_id": "278966",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt14/katy_joy_galan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Julie Howell",
+              "athlete_id": "132892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt23/julie_howell"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julie Howell",
+              "athlete_id": "132892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt23/julie_howell"
+            },
+            {
+              "place": 2,
+              "athlete": "Shauna Johnson",
+              "athlete_id": "169617",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt29/shauna_johnson"
+            },
+            {
+              "place": 3,
+              "athlete": "Zenna Heward",
+              "athlete_id": "278968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1x/zenna_heward"
+            },
+            {
+              "place": 4,
+              "athlete": "Casey Larson",
+              "athlete_id": "278970",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1z/casey_larson"
+            },
+            {
+              "place": 5,
+              "athlete": "Haleigh Loran",
+              "athlete_id": "278973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt22/haleigh_loran"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caitlee Hall",
+              "athlete_id": "278969",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1y/caitlee_hall"
+            },
+            {
+              "place": 2,
+              "athlete": "Sharre Anderson",
+              "athlete_id": "244704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2f/sharre_anderson"
+            },
+            {
+              "place": 3,
+              "athlete": "Tess Majors",
+              "athlete_id": "278972",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt21/tess_majors"
+            },
+            {
+              "place": 4,
+              "athlete": "Chelsey Trowbridge",
+              "athlete_id": "231760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2e/chelsey_trowbridge"
+            },
+            {
+              "place": 5,
+              "athlete": "Sufia West",
+              "athlete_id": "244688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt25/sufia_west"
+            },
+            {
+              "place": 6,
+              "athlete": "Amy Jones",
+              "athlete_id": "244693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt26/amy_jones"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Haleigh Ghering",
+              "athlete_id": "278967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1w/haleigh_ghering"
+            },
+            {
+              "place": 2,
+              "athlete": "Zenna Heward",
+              "athlete_id": "278968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1x/zenna_heward"
+            },
+            {
+              "place": 3,
+              "athlete": "Caitlee Hall",
+              "athlete_id": "278969",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1y/caitlee_hall"
+            },
+            {
+              "place": 4,
+              "athlete": "Casey Larson",
+              "athlete_id": "278970",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1z/casey_larson"
+            },
+            {
+              "place": 5,
+              "athlete": "Amanda Funke",
+              "athlete_id": "278971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt20/amanda_funke"
+            },
+            {
+              "place": 6,
+              "athlete": "Tess Majors",
+              "athlete_id": "278972",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt21/tess_majors"
+            },
+            {
+              "place": 7,
+              "athlete": "Haleigh Loran",
+              "athlete_id": "278973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt22/haleigh_loran"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julie Howell",
+              "athlete_id": "132892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt23/julie_howell"
+            },
+            {
+              "place": 2,
+              "athlete": "Zenna Heward",
+              "athlete_id": "278968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1x/zenna_heward"
+            },
+            {
+              "place": 3,
+              "athlete": "Shauna Johnson",
+              "athlete_id": "169617",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt29/shauna_johnson"
+            },
+            {
+              "place": 4,
+              "athlete": "Candace Samantha Diams Reichlin",
+              "athlete_id": "278974",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2a/candace_samantha_diams_reichlin"
+            },
+            {
+              "place": 5,
+              "athlete": "Andrea Barham",
+              "athlete_id": "26655",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2b/andrea_barham"
+            },
+            {
+              "place": 6,
+              "athlete": "Dana Smith",
+              "athlete_id": "258094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2c/dana_smith"
+            },
+            {
+              "place": 7,
+              "athlete": "Casey Larson",
+              "athlete_id": "278970",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1z/casey_larson"
+            },
+            {
+              "place": 8,
+              "athlete": "Chelsey Trowbridge",
+              "athlete_id": "231760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2e/chelsey_trowbridge"
+            },
+            {
+              "place": 9,
+              "athlete": "Sharre Anderson",
+              "athlete_id": "244704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2f/sharre_anderson"
+            },
+            {
+              "place": 10,
+              "athlete": "Amanda Funke",
+              "athlete_id": "278971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt20/amanda_funke"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julie Howell",
+              "athlete_id": "132892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt23/julie_howell"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Funke",
+              "athlete_id": "278971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt20/amanda_funke"
+            },
+            {
+              "place": 3,
+              "athlete": "Sufia West",
+              "athlete_id": "244688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt25/sufia_west"
+            },
+            {
+              "place": 4,
+              "athlete": "Amy Jones",
+              "athlete_id": "244693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt26/amy_jones"
+            }
+          ]
+        },
+        {
+          "slug": "a",
+          "name": "a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julie Howell",
+              "athlete_id": "132892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt23/julie_howell"
+            },
+            {
+              "place": 2,
+              "athlete": "Haleigh Ghering",
+              "athlete_id": "278967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1w/haleigh_ghering"
+            },
+            {
+              "place": 3,
+              "athlete": "Shauna Johnson",
+              "athlete_id": "169617",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt29/shauna_johnson"
+            },
+            {
+              "place": 4,
+              "athlete": "Dana Smith",
+              "athlete_id": "258094",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2c/dana_smith"
+            },
+            {
+              "place": 5,
+              "athlete": "Andrea Barham",
+              "athlete_id": "26655",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2b/andrea_barham"
+            },
+            {
+              "place": 6,
+              "athlete": "Casey Larson",
+              "athlete_id": "278970",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1z/casey_larson"
+            },
+            {
+              "place": 7,
+              "athlete": "Haleigh Loran",
+              "athlete_id": "278973",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt22/haleigh_loran"
+            }
+          ]
+        },
+        {
+          "slug": "b",
+          "name": "b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Caitlee Hall",
+              "athlete_id": "278969",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1y/caitlee_hall"
+            },
+            {
+              "place": 2,
+              "athlete": "Zenna Heward",
+              "athlete_id": "278968",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt1x/zenna_heward"
+            },
+            {
+              "place": 3,
+              "athlete": "Candace Samantha Diams Reichlin",
+              "athlete_id": "278974",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2a/candace_samantha_diams_reichlin"
+            },
+            {
+              "place": 4,
+              "athlete": "Eva Marquis",
+              "athlete_id": "207571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2x/eva_marquis"
+            },
+            {
+              "place": 5,
+              "athlete": "Sharre Anderson",
+              "athlete_id": "244704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2f/sharre_anderson"
+            },
+            {
+              "place": 6,
+              "athlete": "Tess Majors",
+              "athlete_id": "278972",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt21/tess_majors"
+            },
+            {
+              "place": 7,
+              "athlete": "Chelsey Trowbridge",
+              "athlete_id": "231760",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2e/chelsey_trowbridge"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eva Marquis",
+              "athlete_id": "207571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_big_sky_championships/nt2x/eva_marquis"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

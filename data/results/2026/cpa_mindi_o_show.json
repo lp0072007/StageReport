@@ -1,0 +1,874 @@
+{
+  "id": "2026/cpa_mindi_o_show",
+  "name": "CPA Mindi O Show",
+  "date": "2026-05-03",
+  "year": 2026,
+  "org": "cpa",
+  "federation": "CPA",
+  "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Justin Benudiz",
+              "athlete_id": "183093",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00k/justin_benudiz"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Benudiz",
+              "athlete_id": "183093",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00k/justin_benudiz"
+            },
+            {
+              "place": 2,
+              "athlete": "Nick Geris",
+              "athlete_id": "280783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00l/nick_geris"
+            },
+            {
+              "place": 3,
+              "athlete": "Changwoo Park",
+              "athlete_id": "242621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00j/changwoo_park"
+            },
+            {
+              "place": 4,
+              "athlete": "Miles Ming",
+              "athlete_id": "226805",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00n/miles_ming"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Conti",
+              "athlete_id": "160539",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00q/jordan_conti"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Landi",
+              "athlete_id": "196562",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00r/kyle_landi"
+            }
+          ]
+        },
+        {
+          "slug": "bantamweight",
+          "name": "bantamweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Landi",
+              "athlete_id": "196562",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00r/kyle_landi"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nick Geris",
+              "athlete_id": "280783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00l/nick_geris"
+            },
+            {
+              "place": 2,
+              "athlete": "Casey Tennant",
+              "athlete_id": "265797",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00p/casey_tennant"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Changwoo Park",
+              "athlete_id": "242621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00j/changwoo_park"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Marie-Soleil Lemieux",
+              "athlete_id": "280787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01p/mariesoleil_lemieux"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Locatelli",
+              "athlete_id": "247622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01s/lisa_locatelli"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-a",
+          "name": "masters 40+ a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monique Ralphs",
+              "athlete_id": "280788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01r/monique_ralphs"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40-b",
+          "name": "masters 40+ b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paulina Pearce",
+              "athlete_id": "192946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01t/paulina_pearce"
+            },
+            {
+              "place": 2,
+              "athlete": "Lisa Locatelli",
+              "athlete_id": "247622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01s/lisa_locatelli"
+            },
+            {
+              "place": 3,
+              "athlete": "Brenda Smith",
+              "athlete_id": "58878",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01x/brenda_smith"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paulina Pearce",
+              "athlete_id": "192946",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01t/paulina_pearce"
+            },
+            {
+              "place": 2,
+              "athlete": "Lisa Locatelli",
+              "athlete_id": "247622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01s/lisa_locatelli"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marie-Soleil Lemieux",
+              "athlete_id": "280787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01p/mariesoleil_lemieux"
+            },
+            {
+              "place": 2,
+              "athlete": "Monique Ralphs",
+              "athlete_id": "280788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01r/monique_ralphs"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lisa Locatelli",
+              "athlete_id": "247622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01s/lisa_locatelli"
+            },
+            {
+              "place": 2,
+              "athlete": "Brenda Smith",
+              "athlete_id": "58878",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01x/brenda_smith"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Isabella Nichol",
+              "athlete_id": "240238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02i/isabella_nichol"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charlotte Groulx",
+              "athlete_id": "280789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o027/charlotte_groulx"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charlotte Groulx",
+              "athlete_id": "280789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o027/charlotte_groulx"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Debora Chisholm",
+              "athlete_id": "265811",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02k/debora_chisholm"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Vaillancourt",
+              "athlete_id": "231541",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02g/jessica_vaillancourt"
+            },
+            {
+              "place": 2,
+              "athlete": "Rae Stapleton",
+              "athlete_id": "273595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02a/rae_stapleton"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rae Stapleton",
+              "athlete_id": "273595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02a/rae_stapleton"
+            },
+            {
+              "place": 2,
+              "athlete": "Leighann Fendley-Leonard",
+              "athlete_id": "265812",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02b/leighann_fendleyleonard"
+            },
+            {
+              "place": 3,
+              "athlete": "Marina Lintz",
+              "athlete_id": "255434",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02f/marina_lintz"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aline Wirth",
+              "athlete_id": "96833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o029/aline_wirth"
+            },
+            {
+              "place": 2,
+              "athlete": "Rae Stapleton",
+              "athlete_id": "273595",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02a/rae_stapleton"
+            },
+            {
+              "place": 3,
+              "athlete": "Leighann Fendley-Leonard",
+              "athlete_id": "265812",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02b/leighann_fendleyleonard"
+            },
+            {
+              "place": 4,
+              "athlete": "Charlotte Groulx",
+              "athlete_id": "280789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o027/charlotte_groulx"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isabella Nichol",
+              "athlete_id": "240238",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02i/isabella_nichol"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Vaillancourt",
+              "athlete_id": "231541",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02g/jessica_vaillancourt"
+            },
+            {
+              "place": 3,
+              "athlete": "Debora Chisholm",
+              "athlete_id": "265811",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02k/debora_chisholm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Dean El-Hindi",
+              "athlete_id": "176574",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00w/dean_elhindi"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Callan",
+              "athlete_id": "221512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01d/kyle_callan"
+            },
+            {
+              "place": 2,
+              "athlete": "Roop Sharma",
+              "athlete_id": "279280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o018/roop_sharma"
+            },
+            {
+              "place": 3,
+              "athlete": "Sukant Sharma",
+              "athlete_id": "254262",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01c/sukant_sharma"
+            },
+            {
+              "place": 4,
+              "athlete": "Steve Preston",
+              "athlete_id": "221521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01i/steve_preston"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Simpson",
+              "athlete_id": "4427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o016/robert_simpson"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Rendulic",
+              "athlete_id": "280785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o010/joseph_rendulic"
+            },
+            {
+              "place": 3,
+              "athlete": "Abdallah Ahmad",
+              "athlete_id": "280784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00y/abdallah_ahmad"
+            },
+            {
+              "place": 4,
+              "athlete": "Sukant Sharma",
+              "athlete_id": "254262",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01c/sukant_sharma"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Simpson",
+              "athlete_id": "4427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o016/robert_simpson"
+            },
+            {
+              "place": 2,
+              "athlete": "Kyle Callan",
+              "athlete_id": "221512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01d/kyle_callan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Steve Preston",
+              "athlete_id": "221521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01i/steve_preston"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Steve Preston",
+              "athlete_id": "221521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01i/steve_preston"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Khue Nguyen",
+              "athlete_id": "280786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01j/khue_nguyen"
+            },
+            {
+              "place": 2,
+              "athlete": "Sukant Sharma",
+              "athlete_id": "254262",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01c/sukant_sharma"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dean El-Hindi",
+              "athlete_id": "176574",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00w/dean_elhindi"
+            },
+            {
+              "place": 2,
+              "athlete": "Robert Simpson",
+              "athlete_id": "4427",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o016/robert_simpson"
+            },
+            {
+              "place": 3,
+              "athlete": "Justin Benudiz",
+              "athlete_id": "183093",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00k/justin_benudiz"
+            },
+            {
+              "place": 4,
+              "athlete": "Roop Sharma",
+              "athlete_id": "279280",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o018/roop_sharma"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Callan",
+              "athlete_id": "221512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01d/kyle_callan"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Rendulic",
+              "athlete_id": "280785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o010/joseph_rendulic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Dean El-Hindi",
+              "athlete_id": "176574",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00w/dean_elhindi"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kyle Landi",
+              "athlete_id": "196562",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00r/kyle_landi"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joseph Rendulic",
+              "athlete_id": "280785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o010/joseph_rendulic"
+            },
+            {
+              "place": 2,
+              "athlete": "Abdallah Ahmad",
+              "athlete_id": "280784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00y/abdallah_ahmad"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Conti",
+              "athlete_id": "160539",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00q/jordan_conti"
+            },
+            {
+              "place": 2,
+              "athlete": "Casey Tennant",
+              "athlete_id": "265797",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00p/casey_tennant"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Casey Tennant",
+              "athlete_id": "265797",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00p/casey_tennant"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dean El-Hindi",
+              "athlete_id": "176574",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00w/dean_elhindi"
+            },
+            {
+              "place": 2,
+              "athlete": "Jordan Conti",
+              "athlete_id": "160539",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00q/jordan_conti"
+            },
+            {
+              "place": 3,
+              "athlete": "Abdallah Ahmad",
+              "athlete_id": "280784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00y/abdallah_ahmad"
+            },
+            {
+              "place": 4,
+              "athlete": "Kyle Landi",
+              "athlete_id": "196562",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o00r/kyle_landi"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andre Ducharme",
+              "athlete_id": "173786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o012/andre_ducharme"
+            },
+            {
+              "place": 2,
+              "athlete": "Joseph Rendulic",
+              "athlete_id": "280785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o010/joseph_rendulic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marie-Soleil Lemieux",
+              "athlete_id": "280787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01p/mariesoleil_lemieux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nasim Mansouri",
+              "athlete_id": "199293",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o025/nasim_mansouri"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monique Ralphs",
+              "athlete_id": "280788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01r/monique_ralphs"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nasim Mansouri",
+              "athlete_id": "199293",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o025/nasim_mansouri"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monique Ralphs",
+              "athlete_id": "280788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01r/monique_ralphs"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rebeca Felipe",
+              "athlete_id": "256898",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o023/rebeca_felipe"
+            },
+            {
+              "place": 2,
+              "athlete": "Monique Ralphs",
+              "athlete_id": "280788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o01r/monique_ralphs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Holly Whitney",
+              "athlete_id": "262381",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02o/holly_whitney"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Meghan Klassen",
+              "athlete_id": "280791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02n/meghan_klassen"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Manpreet Kahlon",
+              "athlete_id": "280790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02m/manpreet_kahlon"
+            },
+            {
+              "place": 2,
+              "athlete": "Meghan Klassen",
+              "athlete_id": "280791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02n/meghan_klassen"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Catherine Lefebvre",
+              "athlete_id": "201687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02s/catherine_lefebvre"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Holly Whitney",
+              "athlete_id": "262381",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02o/holly_whitney"
+            },
+            {
+              "place": 2,
+              "athlete": "Manpreet Kahlon",
+              "athlete_id": "280790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02m/manpreet_kahlon"
+            },
+            {
+              "place": 3,
+              "athlete": "Meghan Klassen",
+              "athlete_id": "280791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/cpa_mindi_o_show/o02n/meghan_klassen"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

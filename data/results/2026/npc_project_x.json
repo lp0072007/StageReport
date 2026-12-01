@@ -1,0 +1,1264 @@
+{
+  "id": "2026/npc_project_x",
+  "name": "NPC Project X",
+  "date": "2026-09-12",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "George Pacheco",
+              "athlete_id": "167441",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5e/george_pacheco"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Larry Gonzales",
+              "athlete_id": "231937",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5c/larry_gonzales"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel McDonald",
+              "athlete_id": "10200",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5k/daniel_mcdonald"
+            },
+            {
+              "place": 3,
+              "athlete": "Rick Bustillos",
+              "athlete_id": "203610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5d/rick_bustillos"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "George Pacheco",
+              "athlete_id": "167441",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5e/george_pacheco"
+            },
+            {
+              "place": 2,
+              "athlete": "David Soto",
+              "athlete_id": "214303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4n/david_soto"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alejandro Sierra",
+              "athlete_id": "224096",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4a/alejandro_sierra"
+            },
+            {
+              "place": 2,
+              "athlete": "Rudy Soto",
+              "athlete_id": "292169",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4x/rudy_soto"
+            },
+            {
+              "place": 3,
+              "athlete": "Will Otero",
+              "athlete_id": "292171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj56/will_otero"
+            },
+            {
+              "place": 4,
+              "athlete": "Carlos Lovera",
+              "athlete_id": "224116",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj57/carlos_lovera"
+            },
+            {
+              "place": 5,
+              "athlete": "Christian Garris",
+              "athlete_id": "292167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4c/christian_garris"
+            },
+            {
+              "place": 6,
+              "athlete": "Austin Lemons",
+              "athlete_id": "214307",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj52/austin_lemons"
+            },
+            {
+              "place": 7,
+              "athlete": "Erasmo Garcia",
+              "athlete_id": "280164",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5a/erasmo_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Soto",
+              "athlete_id": "214303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4n/david_soto"
+            },
+            {
+              "place": 2,
+              "athlete": "Larry Gonzales",
+              "athlete_id": "231937",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5c/larry_gonzales"
+            },
+            {
+              "place": 3,
+              "athlete": "Rick Bustillos",
+              "athlete_id": "203610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5d/rick_bustillos"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erasmo Garcia",
+              "athlete_id": "280164",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5a/erasmo_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Will Otero",
+              "athlete_id": "292171",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj56/will_otero"
+            },
+            {
+              "place": 2,
+              "athlete": "Larry Gonzales",
+              "athlete_id": "231937",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5c/larry_gonzales"
+            },
+            {
+              "place": 3,
+              "athlete": "Rick Bustillos",
+              "athlete_id": "203610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5d/rick_bustillos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Madison Willingham",
+              "athlete_id": "248084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6c/madison_willingham"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Willingham",
+              "athlete_id": "248084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6c/madison_willingham"
+            },
+            {
+              "place": 2,
+              "athlete": "Shannon Sheltra",
+              "athlete_id": "292173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6a/shannon_sheltra"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shannon Sheltra",
+              "athlete_id": "292173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6a/shannon_sheltra"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Baldonado",
+              "athlete_id": "161673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6g/amanda_baldonado"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shannon Sheltra",
+              "athlete_id": "292173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6a/shannon_sheltra"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Baldonado",
+              "athlete_id": "161673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6g/amanda_baldonado"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Willingham",
+              "athlete_id": "248084",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6c/madison_willingham"
+            },
+            {
+              "place": 2,
+              "athlete": "Shannon Sheltra",
+              "athlete_id": "292173",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6a/shannon_sheltra"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Amanda Baldonado",
+              "athlete_id": "161673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6g/amanda_baldonado"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Franchesca Conner",
+              "athlete_id": "280181",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6u/franchesca_conner"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tabitha Nye",
+              "athlete_id": "292181",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj76/tabitha_nye"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kiley Everett",
+              "athlete_id": "292179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6p/kiley_everett"
+            },
+            {
+              "place": 2,
+              "athlete": "Abbey Aultman",
+              "athlete_id": "292177",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6n/abbey_aultman"
+            },
+            {
+              "place": 3,
+              "athlete": "Amethyst Mendez",
+              "athlete_id": "290302",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6r/amethyst_mendez"
+            },
+            {
+              "place": 4,
+              "athlete": "Lacey Roman",
+              "athlete_id": "290296",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6s/lacey_roman"
+            },
+            {
+              "place": 5,
+              "athlete": "Shayzi Huffman",
+              "athlete_id": "292180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6t/shayzi_huffman"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Abbey Aultman",
+              "athlete_id": "292177",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6n/abbey_aultman"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashley Sandoval",
+              "athlete_id": "292178",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6o/ashley_sandoval"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lacey Roman",
+              "athlete_id": "290296",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6s/lacey_roman"
+            },
+            {
+              "place": 2,
+              "athlete": "Cheyenne Portis",
+              "athlete_id": "292176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6l/cheyenne_portis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cheyenne Portis",
+              "athlete_id": "292176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6l/cheyenne_portis"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cheyenne Portis",
+              "athlete_id": "292176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6l/cheyenne_portis"
+            },
+            {
+              "place": 2,
+              "athlete": "Terri Brown Davidson",
+              "athlete_id": "292175",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6k/terri_brown_davidson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tabitha Nye",
+              "athlete_id": "292181",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj76/tabitha_nye"
+            },
+            {
+              "place": 2,
+              "athlete": "Marijana Radosevich",
+              "athlete_id": "167474",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj78/marijana_radosevich"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashley Sandoval",
+              "athlete_id": "292178",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6o/ashley_sandoval"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Franchesca Conner",
+              "athlete_id": "280181",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6u/franchesca_conner"
+            },
+            {
+              "place": 2,
+              "athlete": "Abbey Aultman",
+              "athlete_id": "292177",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6n/abbey_aultman"
+            },
+            {
+              "place": 3,
+              "athlete": "Amethyst Mendez",
+              "athlete_id": "290302",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6r/amethyst_mendez"
+            },
+            {
+              "place": 4,
+              "athlete": "Cheyenne Portis",
+              "athlete_id": "292176",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6l/cheyenne_portis"
+            },
+            {
+              "place": 5,
+              "athlete": "Shayzi Huffman",
+              "athlete_id": "292180",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6t/shayzi_huffman"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kiley Everett",
+              "athlete_id": "292179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6p/kiley_everett"
+            },
+            {
+              "place": 2,
+              "athlete": "Lacey Roman",
+              "athlete_id": "290296",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6s/lacey_roman"
+            },
+            {
+              "place": 3,
+              "athlete": "Danielle Martinez",
+              "athlete_id": "107199",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj75/danielle_martinez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Chez Graston",
+              "athlete_id": "124773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5x/chez_graston"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Ortega",
+              "athlete_id": "194468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5w/ryan_ortega"
+            },
+            {
+              "place": 2,
+              "athlete": "Erasmo Garcia",
+              "athlete_id": "280164",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5a/erasmo_garcia"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Waldys German",
+              "athlete_id": "292172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj62/waldys_german"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kahlid Williams",
+              "athlete_id": "94508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4h/kahlid_williams"
+            },
+            {
+              "place": 2,
+              "athlete": "Rodrigo Gonzalez",
+              "athlete_id": "30893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5o/rodrigo_gonzalez"
+            },
+            {
+              "place": 3,
+              "athlete": "Eli Gibson",
+              "athlete_id": "158897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5p/eli_gibson"
+            },
+            {
+              "place": 4,
+              "athlete": "Skyler Link",
+              "athlete_id": "124784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5q/skyler_link"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Grollman",
+              "athlete_id": "274803",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5u/andrew_grollman"
+            },
+            {
+              "place": 2,
+              "athlete": "Eli Gibson",
+              "athlete_id": "158897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5p/eli_gibson"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chez Graston",
+              "athlete_id": "124773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5x/chez_graston"
+            },
+            {
+              "place": 2,
+              "athlete": "Farshad Ahmadi",
+              "athlete_id": "132318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4m/farshad_ahmadi"
+            },
+            {
+              "place": 3,
+              "athlete": "Rodrigo Gonzalez",
+              "athlete_id": "30893",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5o/rodrigo_gonzalez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eli Gibson",
+              "athlete_id": "158897",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5p/eli_gibson"
+            },
+            {
+              "place": 2,
+              "athlete": "Dominic Calderon",
+              "athlete_id": "47091",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj51/dominic_calderon"
+            },
+            {
+              "place": 3,
+              "athlete": "Waldys German",
+              "athlete_id": "292172",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj62/waldys_german"
+            },
+            {
+              "place": 4,
+              "athlete": "Skyler Link",
+              "athlete_id": "124784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5q/skyler_link"
+            },
+            {
+              "place": 5,
+              "athlete": "Justin Vigil",
+              "athlete_id": "292170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj53/justin_vigil"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kahlid Williams",
+              "athlete_id": "94508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4h/kahlid_williams"
+            },
+            {
+              "place": 2,
+              "athlete": "Tom Clarke",
+              "athlete_id": "248613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5s/tom_clarke"
+            },
+            {
+              "place": 3,
+              "athlete": "Armando Villela",
+              "athlete_id": "158115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4v/armando_villela"
+            },
+            {
+              "place": 4,
+              "athlete": "Andrew Grollman",
+              "athlete_id": "274803",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5u/andrew_grollman"
+            },
+            {
+              "place": 5,
+              "athlete": "Dre Hawkins",
+              "athlete_id": "167458",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5v/dre_hawkins"
+            },
+            {
+              "place": 6,
+              "athlete": "Ryan Ortega",
+              "athlete_id": "194468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj5w/ryan_ortega"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Alejandro Sierra",
+              "athlete_id": "224096",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4a/alejandro_sierra"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jose Lopez",
+              "athlete_id": "11197",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4f/jose_lopez"
+            },
+            {
+              "place": 2,
+              "athlete": "Farshad Ahmadi",
+              "athlete_id": "132318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4m/farshad_ahmadi"
+            },
+            {
+              "place": 3,
+              "athlete": "David Soto",
+              "athlete_id": "214303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4n/david_soto"
+            },
+            {
+              "place": 4,
+              "athlete": "Isaac Aragon",
+              "athlete_id": "274781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4o/isaac_aragon"
+            },
+            {
+              "place": 5,
+              "athlete": "Justin Burke",
+              "athlete_id": "105509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4k/justin_burke"
+            },
+            {
+              "place": 6,
+              "athlete": "Caleb Ajanel De Leon",
+              "athlete_id": "292168",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4g/caleb_ajanel_de_leon"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jose Lopez",
+              "athlete_id": "11197",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4f/jose_lopez"
+            },
+            {
+              "place": 2,
+              "athlete": "Caleb Ajanel De Leon",
+              "athlete_id": "292168",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4g/caleb_ajanel_de_leon"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kahlid Williams",
+              "athlete_id": "94508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4h/kahlid_williams"
+            },
+            {
+              "place": 2,
+              "athlete": "Jose Lopez",
+              "athlete_id": "11197",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4f/jose_lopez"
+            },
+            {
+              "place": 3,
+              "athlete": "Benjamin Segotta",
+              "athlete_id": "288277",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4d/benjamin_segotta"
+            },
+            {
+              "place": 4,
+              "athlete": "Justin Burke",
+              "athlete_id": "105509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4k/justin_burke"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Santiago Gutierrez",
+              "athlete_id": "274788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4r/santiago_gutierrez"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alejandro Sierra",
+              "athlete_id": "224096",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4a/alejandro_sierra"
+            },
+            {
+              "place": 2,
+              "athlete": "Bradley Ramirez",
+              "athlete_id": "203604",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4b/bradley_ramirez"
+            },
+            {
+              "place": 3,
+              "athlete": "Christian Garris",
+              "athlete_id": "292167",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4c/christian_garris"
+            },
+            {
+              "place": 4,
+              "athlete": "Benjamin Segotta",
+              "athlete_id": "288277",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4d/benjamin_segotta"
+            },
+            {
+              "place": 5,
+              "athlete": "Santiago Cabrera",
+              "athlete_id": "248068",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4e/santiago_cabrera"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rudy Soto",
+              "athlete_id": "292169",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4x/rudy_soto"
+            },
+            {
+              "place": 2,
+              "athlete": "Farshad Ahmadi",
+              "athlete_id": "132318",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4m/farshad_ahmadi"
+            },
+            {
+              "place": 3,
+              "athlete": "David Soto",
+              "athlete_id": "214303",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4n/david_soto"
+            },
+            {
+              "place": 4,
+              "athlete": "Isaac Aragon",
+              "athlete_id": "274781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4o/isaac_aragon"
+            },
+            {
+              "place": 5,
+              "athlete": "Dominic Calderon",
+              "athlete_id": "47091",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj51/dominic_calderon"
+            },
+            {
+              "place": 6,
+              "athlete": "Austin Lemons",
+              "athlete_id": "214307",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj52/austin_lemons"
+            },
+            {
+              "place": 7,
+              "athlete": "Justin Vigil",
+              "athlete_id": "292170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj53/justin_vigil"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kahlid Williams",
+              "athlete_id": "94508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4h/kahlid_williams"
+            },
+            {
+              "place": 2,
+              "athlete": "Armando Villela",
+              "athlete_id": "158115",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4v/armando_villela"
+            },
+            {
+              "place": 3,
+              "athlete": "Justin Burke",
+              "athlete_id": "105509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4k/justin_burke"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Benjamin Segotta",
+              "athlete_id": "288277",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4d/benjamin_segotta"
+            },
+            {
+              "place": 2,
+              "athlete": "Justin Burke",
+              "athlete_id": "105509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj4k/justin_burke"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Shanna Otero",
+              "athlete_id": "292174",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6j/shanna_otero"
+            }
+          ]
+        },
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shanna Otero",
+              "athlete_id": "292174",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6j/shanna_otero"
+            },
+            {
+              "place": 2,
+              "athlete": "Terri Brown Davidson",
+              "athlete_id": "292175",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj6k/terri_brown_davidson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Brianna Sanchez",
+              "athlete_id": "216309",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7x/brianna_sanchez"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erika Cordova",
+              "athlete_id": "292183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7o/erika_cordova"
+            },
+            {
+              "place": 2,
+              "athlete": "Jasmine Gallegos",
+              "athlete_id": "231971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7s/jasmine_gallegos"
+            },
+            {
+              "place": 3,
+              "athlete": "Brittany Lefleur",
+              "athlete_id": "292184",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7p/brittany_lefleur"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erika Cordova",
+              "athlete_id": "292183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7o/erika_cordova"
+            },
+            {
+              "place": 2,
+              "athlete": "Brittany Lefleur",
+              "athlete_id": "292184",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7p/brittany_lefleur"
+            },
+            {
+              "place": 3,
+              "athlete": "Nazareth Diaz",
+              "athlete_id": "292185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7q/nazareth_diaz"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erika Cordova",
+              "athlete_id": "292183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7o/erika_cordova"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erika Cordova",
+              "athlete_id": "292183",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7o/erika_cordova"
+            },
+            {
+              "place": 2,
+              "athlete": "Jasmine Gallegos",
+              "athlete_id": "231971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7s/jasmine_gallegos"
+            },
+            {
+              "place": 3,
+              "athlete": "Nazareth Diaz",
+              "athlete_id": "292185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7q/nazareth_diaz"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brianna Sanchez",
+              "athlete_id": "216309",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7x/brianna_sanchez"
+            },
+            {
+              "place": 2,
+              "athlete": "Brittany Lefleur",
+              "athlete_id": "292184",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7p/brittany_lefleur"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jasmine Gallegos",
+              "athlete_id": "231971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7s/jasmine_gallegos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Candace Maestas",
+              "athlete_id": "254248",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7b/candace_maestas"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarah Rebeiz",
+              "athlete_id": "290324",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7f/sarah_rebeiz"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Loren Petmecky",
+              "athlete_id": "292182",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj79/loren_petmecky"
+            },
+            {
+              "place": 2,
+              "athlete": "Erika Hernandez",
+              "athlete_id": "264816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7a/erika_hernandez"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Candace Maestas",
+              "athlete_id": "254248",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7b/candace_maestas"
+            },
+            {
+              "place": 2,
+              "athlete": "Severiana Meyer",
+              "athlete_id": "280175",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7c/severiana_meyer"
+            },
+            {
+              "place": 3,
+              "athlete": "Erika Hernandez",
+              "athlete_id": "264816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7a/erika_hernandez"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Severiana Meyer",
+              "athlete_id": "280175",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7c/severiana_meyer"
+            },
+            {
+              "place": 2,
+              "athlete": "Janet Medrano",
+              "athlete_id": "274763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7i/janet_medrano"
+            },
+            {
+              "place": 3,
+              "athlete": "Loren Petmecky",
+              "athlete_id": "292182",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj79/loren_petmecky"
+            },
+            {
+              "place": 4,
+              "athlete": "Sarah Rebeiz",
+              "athlete_id": "290324",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7f/sarah_rebeiz"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Candace Maestas",
+              "athlete_id": "254248",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7b/candace_maestas"
+            },
+            {
+              "place": 2,
+              "athlete": "Shana Duran",
+              "athlete_id": "203636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7e/shana_duran"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shana Duran",
+              "athlete_id": "203636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7e/shana_duran"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarah Rebeiz",
+              "athlete_id": "290324",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7f/sarah_rebeiz"
+            },
+            {
+              "place": 3,
+              "athlete": "Erika Hernandez",
+              "athlete_id": "264816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_project_x/pj7a/erika_hernandez"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

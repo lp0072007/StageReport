@@ -1,0 +1,576 @@
+{
+  "id": "2026/npc_natural_powerhouse_classic",
+  "name": "NPC Natural Powerhouse Classic",
+  "date": "2026-04-25",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Samuel Robinson",
+              "athlete_id": "258386",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqc/samuel_robinson"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samuel Robinson",
+              "athlete_id": "258386",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqc/samuel_robinson"
+            },
+            {
+              "place": 2,
+              "athlete": "Gavin Walls",
+              "athlete_id": "227211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqb/gavin_walls"
+            }
+          ]
+        },
+        {
+          "slug": "novice-lightweight",
+          "name": "novice lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gavin Walls",
+              "athlete_id": "227211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqb/gavin_walls"
+            }
+          ]
+        },
+        {
+          "slug": "bantamweight",
+          "name": "bantamweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julian Castillo",
+              "athlete_id": "84415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwq7/julian_castillo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julian Castillo",
+              "athlete_id": "84415",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwq7/julian_castillo"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeff Mumaw",
+              "athlete_id": "98766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwq6/jeff_mumaw"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeff Mumaw",
+              "athlete_id": "98766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwq6/jeff_mumaw"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeff Mumaw",
+              "athlete_id": "98766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwq6/jeff_mumaw"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Adriana Ball",
+              "athlete_id": "102498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqx/adriana_ball"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Vitella",
+              "athlete_id": "280044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqu/katie_vitella"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adriana Ball",
+              "athlete_id": "102498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqx/adriana_ball"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Patrick",
+              "athlete_id": "17990",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqy/megan_patrick"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alisha Elema",
+              "athlete_id": "245649",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqv/alisha_elema"
+            },
+            {
+              "place": 2,
+              "athlete": "Katie Vitella",
+              "athlete_id": "280044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqu/katie_vitella"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Maria Eduarda Petrazzini Legg",
+              "athlete_id": "280049",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwrd/maria_eduarda_petrazzini_legg"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Eduarda Petrazzini Legg",
+              "athlete_id": "280049",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwrd/maria_eduarda_petrazzini_legg"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laney Jorgensen",
+              "athlete_id": "280047",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwr8/laney_jorgensen"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 2,
+              "athlete": "Laney Jorgensen",
+              "athlete_id": "280047",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwr8/laney_jorgensen"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Maria Eduarda Petrazzini Legg",
+              "athlete_id": "280049",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwrd/maria_eduarda_petrazzini_legg"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laney Jorgensen",
+              "athlete_id": "280047",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwr8/laney_jorgensen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Gregory Thaxton Jr",
+              "athlete_id": "278502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwr2/gregory_thaxton_jr"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gregory Thaxton Jr",
+              "athlete_id": "278502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwr2/gregory_thaxton_jr"
+            },
+            {
+              "place": 2,
+              "athlete": "Khen Slagle",
+              "athlete_id": "280046",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwr0/khen_slagle"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Uzochi Nwoko",
+              "athlete_id": "280045",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqz/uzochi_nwoko"
+            },
+            {
+              "place": 2,
+              "athlete": "Khen Slagle",
+              "athlete_id": "280046",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwr0/khen_slagle"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gregory Thaxton Jr",
+              "athlete_id": "278502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwr2/gregory_thaxton_jr"
+            },
+            {
+              "place": 2,
+              "athlete": "Ryan Pierson",
+              "athlete_id": "197815",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwr7/ryan_pierson"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Lane",
+              "athlete_id": "72917",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwr4/christopher_lane"
+            },
+            {
+              "place": 2,
+              "athlete": "Khen Slagle",
+              "athlete_id": "280046",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwr0/khen_slagle"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Uzochi Nwoko",
+              "athlete_id": "280045",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqz/uzochi_nwoko"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Samuel Robinson",
+              "athlete_id": "258386",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqc/samuel_robinson"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gavin Walls",
+              "athlete_id": "227211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqb/gavin_walls"
+            },
+            {
+              "place": 2,
+              "athlete": "Colin Mcgrath",
+              "athlete_id": "280040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqf/colin_mcgrath"
+            },
+            {
+              "place": 3,
+              "athlete": "Saptarshi Das",
+              "athlete_id": "280041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqg/saptarshi_das"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryson Hutzel",
+              "athlete_id": "280043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqm/bryson_hutzel"
+            },
+            {
+              "place": 2,
+              "athlete": "Colin Mcgrath",
+              "athlete_id": "280040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqf/colin_mcgrath"
+            },
+            {
+              "place": 3,
+              "athlete": "Saptarshi Das",
+              "athlete_id": "280041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqg/saptarshi_das"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brad South",
+              "athlete_id": "278829",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwql/brad_south"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Saptarshi Das",
+              "athlete_id": "280041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqg/saptarshi_das"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samuel Robinson",
+              "athlete_id": "258386",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqc/samuel_robinson"
+            },
+            {
+              "place": 2,
+              "athlete": "Gavin Walls",
+              "athlete_id": "227211",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqb/gavin_walls"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Logan Geraltowski",
+              "athlete_id": "210205",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqq/logan_geraltowski"
+            },
+            {
+              "place": 2,
+              "athlete": "Bryson Hutzel",
+              "athlete_id": "280043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqm/bryson_hutzel"
+            },
+            {
+              "place": 3,
+              "athlete": "Colin Mcgrath",
+              "athlete_id": "280040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqf/colin_mcgrath"
+            },
+            {
+              "place": 4,
+              "athlete": "Noah Black",
+              "athlete_id": "171282",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqt/noah_black"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grant Gedda",
+              "athlete_id": "280042",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqj/grant_gedda"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grant Gedda",
+              "athlete_id": "280042",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwqj/grant_gedda"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Alyssa Albers",
+              "athlete_id": "280050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwrf/alyssa_albers"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Albers",
+              "athlete_id": "280050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwrf/alyssa_albers"
+            },
+            {
+              "place": 2,
+              "athlete": "Jordyn Bommersbach",
+              "athlete_id": "280051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwrg/jordyn_bommersbach"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Albers",
+              "athlete_id": "280050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwrf/alyssa_albers"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordyn Bommersbach",
+              "athlete_id": "280051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_natural_powerhouse_classic/nwrg/jordyn_bommersbach"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

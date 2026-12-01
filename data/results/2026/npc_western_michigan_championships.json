@@ -1,0 +1,1505 @@
+{
+  "id": "2026/npc_western_michigan_championships",
+  "name": "NPC Western Michigan Championships",
+  "date": "2026-11-14",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Douglas Deruyter",
+              "athlete_id": "250787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr6/douglas_deruyter"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Douglas Deruyter",
+              "athlete_id": "250787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr6/douglas_deruyter"
+            },
+            {
+              "place": 2,
+              "athlete": "Gus Stackhouse",
+              "athlete_id": "105004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr9/gus_stackhouse"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashton McDaniel",
+              "athlete_id": "141821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrd/ashton_mcdaniel"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Allan Jamick",
+              "athlete_id": "299612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrh/allan_jamick"
+            },
+            {
+              "place": 2,
+              "athlete": "Jose Torres",
+              "athlete_id": "45043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr7/jose_torres"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryan Stepke",
+              "athlete_id": "299609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr1/bryan_stepke"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Wolfgang",
+              "athlete_id": "269689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr2/christopher_wolfgang"
+            },
+            {
+              "place": 3,
+              "athlete": "Thomas Eckmann",
+              "athlete_id": "299610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr3/thomas_eckmann"
+            },
+            {
+              "place": 4,
+              "athlete": "Ryan Sunnerville",
+              "athlete_id": "283881",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr4/ryan_sunnerville"
+            },
+            {
+              "place": 5,
+              "athlete": "Cuong Nguyen",
+              "athlete_id": "74447",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr0/cuong_nguyen"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Braun",
+              "athlete_id": "299611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfra/david_braun"
+            },
+            {
+              "place": 2,
+              "athlete": "Zarek Rudesill",
+              "athlete_id": "297384",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrl/zarek_rudesill"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryan Stepke",
+              "athlete_id": "299609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr1/bryan_stepke"
+            },
+            {
+              "place": 2,
+              "athlete": "Thomas Eckmann",
+              "athlete_id": "299610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr3/thomas_eckmann"
+            },
+            {
+              "place": 3,
+              "athlete": "Jose Torres",
+              "athlete_id": "45043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr7/jose_torres"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Wolfgang",
+              "athlete_id": "269689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr2/christopher_wolfgang"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Douglas Deruyter",
+              "athlete_id": "250787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr6/douglas_deruyter"
+            },
+            {
+              "place": 2,
+              "athlete": "Gus Stackhouse",
+              "athlete_id": "105004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr9/gus_stackhouse"
+            },
+            {
+              "place": 3,
+              "athlete": "David Braun",
+              "athlete_id": "299611",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfra/david_braun"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Douglas Deruyter",
+              "athlete_id": "250787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr6/douglas_deruyter"
+            },
+            {
+              "place": 2,
+              "athlete": "Jose Torres",
+              "athlete_id": "45043",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr7/jose_torres"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cuong Nguyen",
+              "athlete_id": "74447",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr0/cuong_nguyen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Regina Shotaro Winarski",
+              "athlete_id": "299621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfse/regina_shotaro_winarski"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olivia Schafer",
+              "athlete_id": "299618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfs6/olivia_schafer"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Ipema",
+              "athlete_id": "299619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfs8/megan_ipema"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olivia Schafer",
+              "athlete_id": "299618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfs6/olivia_schafer"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Ipema",
+              "athlete_id": "299619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfs8/megan_ipema"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Desiree Roberts",
+              "athlete_id": "274070",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsh/desiree_roberts"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Regina Shotaro Winarski",
+              "athlete_id": "299621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfse/regina_shotaro_winarski"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Linda Sevigny",
+              "athlete_id": "299620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsc/linda_sevigny"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Regina Shotaro Winarski",
+              "athlete_id": "299621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfse/regina_shotaro_winarski"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacqueline Dunaway",
+              "athlete_id": "282159",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsg/jacqueline_dunaway"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Desiree Roberts",
+              "athlete_id": "274070",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsh/desiree_roberts"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Ipema",
+              "athlete_id": "299619",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfs8/megan_ipema"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olivia Schafer",
+              "athlete_id": "299618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfs6/olivia_schafer"
+            },
+            {
+              "place": 2,
+              "athlete": "Linda Sevigny",
+              "athlete_id": "299620",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsc/linda_sevigny"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olivia Schafer",
+              "athlete_id": "299618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfs6/olivia_schafer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Nicole Derderian",
+              "athlete_id": "82593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qful/nicole_derderian"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Derderian",
+              "athlete_id": "82593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qful/nicole_derderian"
+            },
+            {
+              "place": 2,
+              "athlete": "Destiny Smith",
+              "athlete_id": "299636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfum/destiny_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Meghan Howard",
+              "athlete_id": "274087",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfun/meghan_howard"
+            },
+            {
+              "place": 4,
+              "athlete": "Sarah Simon",
+              "athlete_id": "285376",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfuo/sarah_simon"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Samantha Schank",
+              "athlete_id": "244464",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfu0/samantha_schank"
+            },
+            {
+              "place": 2,
+              "athlete": "Lauren Evans",
+              "athlete_id": "141045",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftu/lauren_evans"
+            },
+            {
+              "place": 3,
+              "athlete": "Aubrey Volk",
+              "athlete_id": "299631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftt/aubrey_volk"
+            },
+            {
+              "place": 4,
+              "athlete": "Brienne Metcalf",
+              "athlete_id": "299633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftx/brienne_metcalf"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauren Evans",
+              "athlete_id": "141045",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftu/lauren_evans"
+            },
+            {
+              "place": 2,
+              "athlete": "Aubrey Volk",
+              "athlete_id": "299631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftt/aubrey_volk"
+            },
+            {
+              "place": 3,
+              "athlete": "Dianne Slocum",
+              "athlete_id": "299632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftw/dianne_slocum"
+            },
+            {
+              "place": 4,
+              "athlete": "Brienne Metcalf",
+              "athlete_id": "299633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftx/brienne_metcalf"
+            },
+            {
+              "place": 5,
+              "athlete": "Erika Tomac",
+              "athlete_id": "299634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfty/erika_tomac"
+            },
+            {
+              "place": 6,
+              "athlete": "Elizabeth Mashike",
+              "athlete_id": "299635",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftz/elizabeth_mashike"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Relph",
+              "athlete_id": "293746",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfu7/katie_relph"
+            },
+            {
+              "place": 2,
+              "athlete": "Cristy Poole",
+              "athlete_id": "299637",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfus/cristy_poole"
+            },
+            {
+              "place": 3,
+              "athlete": "Erika Tomac",
+              "athlete_id": "299634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfty/erika_tomac"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Relph",
+              "athlete_id": "293746",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfu7/katie_relph"
+            },
+            {
+              "place": 2,
+              "athlete": "Samara Wiltse",
+              "athlete_id": "122831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfuf/samara_wiltse"
+            },
+            {
+              "place": 3,
+              "athlete": "Brienne Metcalf",
+              "athlete_id": "299633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftx/brienne_metcalf"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carrie Wolfgang",
+              "athlete_id": "289715",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfue/carrie_wolfgang"
+            },
+            {
+              "place": 2,
+              "athlete": "Samara Wiltse",
+              "athlete_id": "122831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfuf/samara_wiltse"
+            },
+            {
+              "place": 3,
+              "athlete": "Dianne Slocum",
+              "athlete_id": "299632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftw/dianne_slocum"
+            },
+            {
+              "place": 4,
+              "athlete": "Rebecca Barnhill",
+              "athlete_id": "282179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfud/rebecca_barnhill"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dianne Slocum",
+              "athlete_id": "299632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftw/dianne_slocum"
+            },
+            {
+              "place": 2,
+              "athlete": "Rebecca Barnhill",
+              "athlete_id": "282179",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfud/rebecca_barnhill"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dianne Slocum",
+              "athlete_id": "299632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftw/dianne_slocum"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Spillane",
+              "athlete_id": "299638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfuz/kelly_spillane"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Derderian",
+              "athlete_id": "82593",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qful/nicole_derderian"
+            },
+            {
+              "place": 2,
+              "athlete": "Destiny Smith",
+              "athlete_id": "299636",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfum/destiny_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Meghan Howard",
+              "athlete_id": "274087",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfun/meghan_howard"
+            },
+            {
+              "place": 4,
+              "athlete": "Sarah Simon",
+              "athlete_id": "285376",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfuo/sarah_simon"
+            },
+            {
+              "place": 5,
+              "athlete": "Carrie Wolfgang",
+              "athlete_id": "289715",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfue/carrie_wolfgang"
+            },
+            {
+              "place": 6,
+              "athlete": "Samara Wiltse",
+              "athlete_id": "122831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfuf/samara_wiltse"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lilly Bentley",
+              "athlete_id": "221575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfu4/lilly_bentley"
+            },
+            {
+              "place": 2,
+              "athlete": "Samantha Schank",
+              "athlete_id": "244464",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfu0/samantha_schank"
+            },
+            {
+              "place": 3,
+              "athlete": "Emily Smith",
+              "athlete_id": "9348",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfu6/emily_smith"
+            },
+            {
+              "place": 4,
+              "athlete": "Katie Relph",
+              "athlete_id": "293746",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfu7/katie_relph"
+            },
+            {
+              "place": 5,
+              "athlete": "Aubrey Volk",
+              "athlete_id": "299631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftt/aubrey_volk"
+            },
+            {
+              "place": 6,
+              "athlete": "Brienne Metcalf",
+              "athlete_id": "299633",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftx/brienne_metcalf"
+            },
+            {
+              "place": 7,
+              "athlete": "Lauren Harden",
+              "athlete_id": "173099",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfua/lauren_harden"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lauren Evans",
+              "athlete_id": "141045",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftu/lauren_evans"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aubrey Volk",
+              "athlete_id": "299631",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftt/aubrey_volk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Dade Dimaggio",
+              "athlete_id": "238314",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftg/dade_dimaggio"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cristopher Martinez",
+              "athlete_id": "79083",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftc/cristopher_martinez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Jolly",
+              "athlete_id": "299622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsk/kelly_jolly"
+            },
+            {
+              "place": 2,
+              "athlete": "Craig Hess",
+              "athlete_id": "84703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsu/craig_hess"
+            },
+            {
+              "place": 3,
+              "athlete": "Mark Lucas",
+              "athlete_id": "299624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsn/mark_lucas"
+            },
+            {
+              "place": 4,
+              "athlete": "Julian Ridderheim",
+              "athlete_id": "299625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfso/julian_ridderheim"
+            },
+            {
+              "place": 5,
+              "athlete": "Daniel Smalla",
+              "athlete_id": "241785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsx/daniel_smalla"
+            },
+            {
+              "place": 6,
+              "athlete": "Stephon Brooks",
+              "athlete_id": "245660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsy/stephon_brooks"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Jolly",
+              "athlete_id": "299622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsk/kelly_jolly"
+            },
+            {
+              "place": 2,
+              "athlete": "Mark Lucas",
+              "athlete_id": "299624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsn/mark_lucas"
+            },
+            {
+              "place": 3,
+              "athlete": "Julian Ridderheim",
+              "athlete_id": "299625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfso/julian_ridderheim"
+            },
+            {
+              "place": 4,
+              "athlete": "Glen Gothro",
+              "athlete_id": "299626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsp/glen_gothro"
+            },
+            {
+              "place": 5,
+              "athlete": "James Nichols",
+              "athlete_id": "53771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsq/james_nichols"
+            },
+            {
+              "place": 6,
+              "athlete": "Douglas Austin",
+              "athlete_id": "299627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsr/douglas_austin"
+            },
+            {
+              "place": 7,
+              "athlete": "Austin Treece",
+              "athlete_id": "299623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsl/austin_treece"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Terrance Millen",
+              "athlete_id": "59588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qft0/terrance_millen"
+            },
+            {
+              "place": 2,
+              "athlete": "Glen Gothro",
+              "athlete_id": "299626",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsp/glen_gothro"
+            },
+            {
+              "place": 3,
+              "athlete": "Jeremy Hilty",
+              "athlete_id": "152936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qft8/jeremy_hilty"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Ripple",
+              "athlete_id": "299628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftf/michael_ripple"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Douglas Austin",
+              "athlete_id": "299627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsr/douglas_austin"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Nichols",
+              "athlete_id": "53771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsq/james_nichols"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeremy Hilty",
+              "athlete_id": "152936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qft8/jeremy_hilty"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chris Sevigny",
+              "athlete_id": "152940",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qft5/chris_sevigny"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cristopher Martinez",
+              "athlete_id": "79083",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftc/cristopher_martinez"
+            },
+            {
+              "place": 2,
+              "athlete": "Jeremy Hilty",
+              "athlete_id": "152936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qft8/jeremy_hilty"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dade Dimaggio",
+              "athlete_id": "238314",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftg/dade_dimaggio"
+            },
+            {
+              "place": 2,
+              "athlete": "Mark Lucas",
+              "athlete_id": "299624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsn/mark_lucas"
+            },
+            {
+              "place": 3,
+              "athlete": "James Nichols",
+              "athlete_id": "53771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsq/james_nichols"
+            },
+            {
+              "place": 4,
+              "athlete": "Stephon Brooks",
+              "athlete_id": "245660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsy/stephon_brooks"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Jolly",
+              "athlete_id": "299622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsk/kelly_jolly"
+            },
+            {
+              "place": 2,
+              "athlete": "Terrance Millen",
+              "athlete_id": "59588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qft0/terrance_millen"
+            },
+            {
+              "place": 3,
+              "athlete": "Craig Hess",
+              "athlete_id": "84703",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsu/craig_hess"
+            },
+            {
+              "place": 4,
+              "athlete": "Julian Ridderheim",
+              "athlete_id": "299625",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfso/julian_ridderheim"
+            },
+            {
+              "place": 5,
+              "athlete": "Daniel Smalla",
+              "athlete_id": "241785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsx/daniel_smalla"
+            },
+            {
+              "place": 6,
+              "athlete": "Douglas Austin",
+              "athlete_id": "299627",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsr/douglas_austin"
+            },
+            {
+              "place": 7,
+              "athlete": "Chris Sevigny",
+              "athlete_id": "152940",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qft5/chris_sevigny"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kelly Jolly",
+              "athlete_id": "299622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsk/kelly_jolly"
+            },
+            {
+              "place": 2,
+              "athlete": "Austin Treece",
+              "athlete_id": "299623",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfsl/austin_treece"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Bryan Stepke",
+              "athlete_id": "299609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr1/bryan_stepke"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryan Stepke",
+              "athlete_id": "299609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr1/bryan_stepke"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicholas Drew",
+              "athlete_id": "299613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfro/nicholas_drew"
+            },
+            {
+              "place": 3,
+              "athlete": "Anthony Schurr",
+              "athlete_id": "299616",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrt/anthony_schurr"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryan Stepke",
+              "athlete_id": "299609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr1/bryan_stepke"
+            },
+            {
+              "place": 2,
+              "athlete": "Allan Jamick",
+              "athlete_id": "299612",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrh/allan_jamick"
+            },
+            {
+              "place": 3,
+              "athlete": "Nicholas Drew",
+              "athlete_id": "299613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfro/nicholas_drew"
+            },
+            {
+              "place": 4,
+              "athlete": "Kadin Decker",
+              "athlete_id": "299614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrp/kadin_decker"
+            },
+            {
+              "place": 5,
+              "athlete": "Curtis Lunsford",
+              "athlete_id": "299615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrq/curtis_lunsford"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sean Mcdaniel",
+              "athlete_id": "176135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrz/sean_mcdaniel"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sean Mcdaniel",
+              "athlete_id": "176135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrz/sean_mcdaniel"
+            },
+            {
+              "place": 2,
+              "athlete": "Curtis Lunsford",
+              "athlete_id": "299615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrq/curtis_lunsford"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Curtis Lunsford",
+              "athlete_id": "299615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrq/curtis_lunsford"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bryan Stepke",
+              "athlete_id": "299609",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr1/bryan_stepke"
+            },
+            {
+              "place": 2,
+              "athlete": "Zarek Rudesill",
+              "athlete_id": "297384",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrl/zarek_rudesill"
+            },
+            {
+              "place": 3,
+              "athlete": "Ryan Sunnerville",
+              "athlete_id": "283881",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfr4/ryan_sunnerville"
+            },
+            {
+              "place": 4,
+              "athlete": "Leslie Payne",
+              "athlete_id": "132756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrx/leslie_payne"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicholas Drew",
+              "athlete_id": "299613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfro/nicholas_drew"
+            },
+            {
+              "place": 2,
+              "athlete": "Kadin Decker",
+              "athlete_id": "299614",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrp/kadin_decker"
+            },
+            {
+              "place": 3,
+              "athlete": "Sean Mcdaniel",
+              "athlete_id": "176135",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfrz/sean_mcdaniel"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vance Wilkins",
+              "athlete_id": "299617",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfry/vance_wilkins"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Miranda Lumarque",
+              "athlete_id": "299629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftl/miranda_lumarque"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Miranda Lumarque",
+              "athlete_id": "299629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftl/miranda_lumarque"
+            },
+            {
+              "place": 2,
+              "athlete": "Adela Negoita",
+              "athlete_id": "299630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftm/adela_negoita"
+            },
+            {
+              "place": 3,
+              "athlete": "Alyssa Moore",
+              "athlete_id": "282194",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftp/alyssa_moore"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Miranda Lumarque",
+              "athlete_id": "299629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftl/miranda_lumarque"
+            },
+            {
+              "place": 2,
+              "athlete": "Adela Negoita",
+              "athlete_id": "299630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftm/adela_negoita"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Miranda Lumarque",
+              "athlete_id": "299629",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftl/miranda_lumarque"
+            },
+            {
+              "place": 2,
+              "athlete": "Alyssa Moore",
+              "athlete_id": "282194",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftp/alyssa_moore"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adela Negoita",
+              "athlete_id": "299630",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qftm/adela_negoita"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Yasmina Ataya",
+              "athlete_id": "299641",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv2/yasmina_ataya"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yasmina Ataya",
+              "athlete_id": "299641",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv2/yasmina_ataya"
+            },
+            {
+              "place": 2,
+              "athlete": "Jordan Mason",
+              "athlete_id": "149958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv7/jordan_mason"
+            },
+            {
+              "place": 3,
+              "athlete": "Anna Janowak",
+              "athlete_id": "299642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv3/anna_janowak"
+            },
+            {
+              "place": 4,
+              "athlete": "Lisa Skidmore",
+              "athlete_id": "299640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv1/lisa_skidmore"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yasmina Ataya",
+              "athlete_id": "299641",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv2/yasmina_ataya"
+            },
+            {
+              "place": 2,
+              "athlete": "Anna Janowak",
+              "athlete_id": "299642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv3/anna_janowak"
+            },
+            {
+              "place": 3,
+              "athlete": "Melanie Pagel",
+              "athlete_id": "299639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv0/melanie_pagel"
+            },
+            {
+              "place": 4,
+              "athlete": "Jessica Briseno",
+              "athlete_id": "98579",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv5/jessica_briseno"
+            },
+            {
+              "place": 5,
+              "athlete": "Lisa Skidmore",
+              "athlete_id": "299640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv1/lisa_skidmore"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Mason",
+              "athlete_id": "149958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv7/jordan_mason"
+            },
+            {
+              "place": 2,
+              "athlete": "Lisa Skidmore",
+              "athlete_id": "299640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv1/lisa_skidmore"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Mcdonald",
+              "athlete_id": "274109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfva/taylor_mcdonald"
+            },
+            {
+              "place": 2,
+              "athlete": "Lisa Skidmore",
+              "athlete_id": "299640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv1/lisa_skidmore"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melanie Pagel",
+              "athlete_id": "299639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv0/melanie_pagel"
+            },
+            {
+              "place": 2,
+              "athlete": "Lisa Skidmore",
+              "athlete_id": "299640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv1/lisa_skidmore"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Yasmina Ataya",
+              "athlete_id": "299641",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv2/yasmina_ataya"
+            },
+            {
+              "place": 2,
+              "athlete": "Grace Memelli",
+              "athlete_id": "274104",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfvl/grace_memelli"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Mcdonald",
+              "athlete_id": "274109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfva/taylor_mcdonald"
+            },
+            {
+              "place": 2,
+              "athlete": "Lisa Skidmore",
+              "athlete_id": "299640",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv1/lisa_skidmore"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Mason",
+              "athlete_id": "149958",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv7/jordan_mason"
+            },
+            {
+              "place": 2,
+              "athlete": "Anna Janowak",
+              "athlete_id": "299642",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv3/anna_janowak"
+            },
+            {
+              "place": 3,
+              "athlete": "Melanie Pagel",
+              "athlete_id": "299639",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_western_michigan_championships/qfv0/melanie_pagel"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,726 @@
+{
+  "id": "2026/npc_optimum_classic_championships",
+  "name": "NPC Optimum Classic Championships",
+  "date": "2026-05-30",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Lorenzo Levy",
+              "athlete_id": "64092",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obg9/lorenzo_levy"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lorenzo Levy",
+              "athlete_id": "64092",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obg9/lorenzo_levy"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Mire",
+              "athlete_id": "145107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obg7/justin_mire"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Wood",
+              "athlete_id": "255185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obg5/brian_wood"
+            }
+          ]
+        },
+        {
+          "slug": "novice-heavyweight",
+          "name": "novice heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Mire",
+              "athlete_id": "145107",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obg7/justin_mire"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Wood",
+              "athlete_id": "255185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obg5/brian_wood"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Elizabeth Shelburn",
+              "athlete_id": "204739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obhd/elizabeth_shelburn"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizabeth Shelburn",
+              "athlete_id": "204739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obhd/elizabeth_shelburn"
+            },
+            {
+              "place": 2,
+              "athlete": "Soriah Henry",
+              "athlete_id": "283472",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh8/soriah_henry"
+            },
+            {
+              "place": 3,
+              "athlete": "Courtney Foster",
+              "athlete_id": "283473",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh9/courtney_foster"
+            },
+            {
+              "place": 4,
+              "athlete": "Jodie Marr",
+              "athlete_id": "175210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obhg/jodie_marr"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashlyn Hollis",
+              "athlete_id": "283470",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh5/ashlyn_hollis"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaylan Hayes",
+              "athlete_id": "283471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh6/kaylan_hayes"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashlyn Hollis",
+              "athlete_id": "283470",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh5/ashlyn_hollis"
+            },
+            {
+              "place": 3,
+              "athlete": "Soriah Henry",
+              "athlete_id": "283472",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh8/soriah_henry"
+            },
+            {
+              "place": 4,
+              "athlete": "Courtney Foster",
+              "athlete_id": "283473",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh9/courtney_foster"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Courtney Foster",
+              "athlete_id": "283473",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh9/courtney_foster"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jodie Marr",
+              "athlete_id": "175210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obhg/jodie_marr"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Soriah Henry",
+              "athlete_id": "283472",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh8/soriah_henry"
+            },
+            {
+              "place": 2,
+              "athlete": "Jodie Marr",
+              "athlete_id": "175210",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obhg/jodie_marr"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Elizabeth Shelburn",
+              "athlete_id": "204739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obhd/elizabeth_shelburn"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kaylan Hayes",
+              "athlete_id": "283471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh6/kaylan_hayes"
+            },
+            {
+              "place": 2,
+              "athlete": "Courtney Foster",
+              "athlete_id": "283473",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh9/courtney_foster"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashlyn Hollis",
+              "athlete_id": "283470",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh5/ashlyn_hollis"
+            }
+          ]
+        },
+        {
+          "slug": "shreveport-bossier",
+          "name": "shreveport bossier",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Courtney Foster",
+              "athlete_id": "283473",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh9/courtney_foster"
+            }
+          ]
+        },
+        {
+          "slug": "teenage",
+          "name": "teenage",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ashlyn Hollis",
+              "athlete_id": "283470",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh5/ashlyn_hollis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Wesley Gulick",
+              "athlete_id": "145785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgo/wesley_gulick"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wesley Gulick",
+              "athlete_id": "145785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgo/wesley_gulick"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrew Brown",
+              "athlete_id": "20380",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgp/andrew_brown"
+            },
+            {
+              "place": 3,
+              "athlete": "Mark Pittaluga",
+              "athlete_id": "283467",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgl/mark_pittaluga"
+            },
+            {
+              "place": 4,
+              "athlete": "Dylan Fife",
+              "athlete_id": "275128",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgr/dylan_fife"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mark Pittaluga",
+              "athlete_id": "283467",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgl/mark_pittaluga"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Garza",
+              "athlete_id": "201148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgm/matt_garza"
+            },
+            {
+              "place": 2,
+              "athlete": "Mark Pittaluga",
+              "athlete_id": "283467",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgl/mark_pittaluga"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Thomas",
+              "athlete_id": "94987",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgu/james_thomas"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Thomas",
+              "athlete_id": "94987",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgu/james_thomas"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Garza",
+              "athlete_id": "201148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgm/matt_garza"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Thomas",
+              "athlete_id": "94987",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgu/james_thomas"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Brown",
+              "athlete_id": "20380",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgp/andrew_brown"
+            },
+            {
+              "place": 2,
+              "athlete": "Mark Pittaluga",
+              "athlete_id": "283467",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgl/mark_pittaluga"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wesley Gulick",
+              "athlete_id": "145785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgo/wesley_gulick"
+            },
+            {
+              "place": 2,
+              "athlete": "Dylan Fife",
+              "athlete_id": "275128",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgr/dylan_fife"
+            }
+          ]
+        },
+        {
+          "slug": "shreveport-bossier",
+          "name": "shreveport bossier",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Garza",
+              "athlete_id": "201148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgm/matt_garza"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Andres Raffety",
+              "athlete_id": "128224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgj/andres_raffety"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hayes Domenick",
+              "athlete_id": "283465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgc/hayes_domenick"
+            },
+            {
+              "place": 2,
+              "athlete": "Beau Mayeux",
+              "athlete_id": "224825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obge/beau_mayeux"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Wyatt Johnson",
+              "athlete_id": "283466",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgi/wyatt_johnson"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hayes Domenick",
+              "athlete_id": "283465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgc/hayes_domenick"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Beau Mayeux",
+              "athlete_id": "224825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obge/beau_mayeux"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Wood",
+              "athlete_id": "255185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obg5/brian_wood"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hayes Domenick",
+              "athlete_id": "283465",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgc/hayes_domenick"
+            },
+            {
+              "place": 2,
+              "athlete": "Beau Mayeux",
+              "athlete_id": "224825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obge/beau_mayeux"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Wood",
+              "athlete_id": "255185",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obg5/brian_wood"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andres Raffety",
+              "athlete_id": "128224",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgj/andres_raffety"
+            },
+            {
+              "place": 2,
+              "athlete": "Wyatt Johnson",
+              "athlete_id": "283466",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obgi/wyatt_johnson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jennifer Espino",
+              "athlete_id": "283469",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh4/jennifer_espino"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarah Harold",
+              "athlete_id": "283468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh1/sarah_harold"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarah Harold",
+              "athlete_id": "283468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh1/sarah_harold"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jennifer Espino",
+              "athlete_id": "283469",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh4/jennifer_espino"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sarah Harold",
+              "athlete_id": "283468",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obh1/sarah_harold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shaen Johnson",
+              "athlete_id": "283474",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obho/shaen_johnson"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Herriott",
+              "athlete_id": "264791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obhr/megan_herriott"
+            },
+            {
+              "place": 3,
+              "athlete": "Destiney Stolzer",
+              "athlete_id": "283475",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obhp/destiney_stolzer"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Megan Herriott",
+              "athlete_id": "264791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obhr/megan_herriott"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shaen Johnson",
+              "athlete_id": "283474",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obho/shaen_johnson"
+            },
+            {
+              "place": 2,
+              "athlete": "Destiney Stolzer",
+              "athlete_id": "283475",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obhp/destiney_stolzer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Megan Herriott",
+              "athlete_id": "264791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_optimum_classic_championships/obhr/megan_herriott"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

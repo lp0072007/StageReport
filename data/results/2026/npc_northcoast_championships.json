@@ -1,0 +1,1630 @@
+{
+  "id": "2026/npc_northcoast_championships",
+  "name": "NPC Northcoast Championships",
+  "date": "2026-05-23",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Oronde Holt",
+              "athlete_id": "188588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vy/oronde_holt"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Oronde Holt",
+              "athlete_id": "188588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vy/oronde_holt"
+            },
+            {
+              "place": 2,
+              "athlete": "Rj Endly",
+              "athlete_id": "282762",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vq/rj_endly"
+            },
+            {
+              "place": 3,
+              "athlete": "Larry York",
+              "athlete_id": "282761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vc/larry_york"
+            },
+            {
+              "place": 4,
+              "athlete": "Darrell Jackson",
+              "athlete_id": "69540",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7w1/darrell_jackson"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Omar Dakdouk",
+              "athlete_id": "255744",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7ve/omar_dakdouk"
+            },
+            {
+              "place": 2,
+              "athlete": "William Carr",
+              "athlete_id": "133237",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vf/william_carr"
+            },
+            {
+              "place": 3,
+              "athlete": "Juan Gomez",
+              "athlete_id": "89337",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vg/juan_gomez"
+            },
+            {
+              "place": 4,
+              "athlete": "Nick Cimperman",
+              "athlete_id": "75077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vh/nick_cimperman"
+            },
+            {
+              "place": 5,
+              "athlete": "Jaylon Jackson",
+              "athlete_id": "245103",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vi/jaylon_jackson"
+            },
+            {
+              "place": 6,
+              "athlete": "Donald Davis",
+              "athlete_id": "229379",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vb/donald_davis"
+            },
+            {
+              "place": 7,
+              "athlete": "Michael Swincicki",
+              "athlete_id": "255743",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vk/michael_swincicki"
+            },
+            {
+              "place": 8,
+              "athlete": "Shawn Casella",
+              "athlete_id": "8588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vl/shawn_casella"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zach Ramnytz",
+              "athlete_id": "282763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vu/zach_ramnytz"
+            },
+            {
+              "place": 2,
+              "athlete": "Dalton Ransom",
+              "athlete_id": "187542",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vv/dalton_ransom"
+            },
+            {
+              "place": 3,
+              "athlete": "David Muenich",
+              "athlete_id": "55742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vo/david_muenich"
+            },
+            {
+              "place": 4,
+              "athlete": "Shane Obrien",
+              "athlete_id": "282764",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vx/shane_obrien"
+            }
+          ]
+        },
+        {
+          "slug": "welterweight",
+          "name": "welterweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tom Galvin",
+              "athlete_id": "185004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vn/tom_galvin"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rj Endly",
+              "athlete_id": "282762",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vq/rj_endly"
+            },
+            {
+              "place": 2,
+              "athlete": "Larry York",
+              "athlete_id": "282761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vc/larry_york"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Shahan",
+              "athlete_id": "43538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vd/christopher_shahan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Donald Davis",
+              "athlete_id": "229379",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vb/donald_davis"
+            },
+            {
+              "place": 2,
+              "athlete": "Larry York",
+              "athlete_id": "282761",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vc/larry_york"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Shahan",
+              "athlete_id": "43538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vd/christopher_shahan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shawn Casella",
+              "athlete_id": "8588",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vl/shawn_casella"
+            },
+            {
+              "place": 2,
+              "athlete": "Tom Galvin",
+              "athlete_id": "185004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vn/tom_galvin"
+            },
+            {
+              "place": 3,
+              "athlete": "David Muenich",
+              "athlete_id": "55742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vo/david_muenich"
+            },
+            {
+              "place": 4,
+              "athlete": "Christopher Shahan",
+              "athlete_id": "43538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vd/christopher_shahan"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rico Browning",
+              "athlete_id": "148152",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7w2/rico_browning"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Spence",
+              "athlete_id": "255756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7w3/jordan_spence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Anna Holt",
+              "athlete_id": "229394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o80d/anna_holt"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mckenzie Somerville",
+              "athlete_id": "282792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o808/mckenzie_somerville"
+            },
+            {
+              "place": 2,
+              "athlete": "Karlee Bruns",
+              "athlete_id": "282793",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o809/karlee_bruns"
+            },
+            {
+              "place": 3,
+              "athlete": "Brenda Lewis",
+              "athlete_id": "282794",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o80a/brenda_lewis"
+            },
+            {
+              "place": 4,
+              "athlete": "Angela Rudolph",
+              "athlete_id": "282790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o802/angela_rudolph"
+            },
+            {
+              "place": 5,
+              "athlete": "Kimberlee Cottrell",
+              "athlete_id": "282791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o803/kimberlee_cottrell"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angela Rudolph",
+              "athlete_id": "282790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o802/angela_rudolph"
+            },
+            {
+              "place": 2,
+              "athlete": "Kimberlee Cottrell",
+              "athlete_id": "282791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o803/kimberlee_cottrell"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephanie Bissell",
+              "athlete_id": "230494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o804/stephanie_bissell"
+            },
+            {
+              "place": 2,
+              "athlete": "Sara Hatch",
+              "athlete_id": "275823",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o805/sara_hatch"
+            },
+            {
+              "place": 3,
+              "athlete": "Angela Rudolph",
+              "athlete_id": "282790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o802/angela_rudolph"
+            },
+            {
+              "place": 4,
+              "athlete": "Kimberlee Cottrell",
+              "athlete_id": "282791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o803/kimberlee_cottrell"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brenda Lewis",
+              "athlete_id": "282794",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o80a/brenda_lewis"
+            },
+            {
+              "place": 2,
+              "athlete": "Kimberlee Cottrell",
+              "athlete_id": "282791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o803/kimberlee_cottrell"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Holt",
+              "athlete_id": "229394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o80d/anna_holt"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephanie Bissell",
+              "athlete_id": "230494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o804/stephanie_bissell"
+            },
+            {
+              "place": 3,
+              "athlete": "Angela Rudolph",
+              "athlete_id": "282790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o802/angela_rudolph"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brenda Lewis",
+              "athlete_id": "282794",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o80a/brenda_lewis"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mckenzie Somerville",
+              "athlete_id": "282792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o808/mckenzie_somerville"
+            },
+            {
+              "place": 2,
+              "athlete": "Karlee Bruns",
+              "athlete_id": "282793",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o809/karlee_bruns"
+            },
+            {
+              "place": 3,
+              "athlete": "Kimberlee Cottrell",
+              "athlete_id": "282791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o803/kimberlee_cottrell"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Katelynn Mejia",
+              "athlete_id": "214353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y7/katelynn_mejia"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Ulring",
+              "athlete_id": "282786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7z1/alyssa_ulring"
+            },
+            {
+              "place": 2,
+              "athlete": "Sydney Olivea",
+              "athlete_id": "282787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7z2/sydney_olivea"
+            },
+            {
+              "place": 3,
+              "athlete": "Cassie Woodlee",
+              "athlete_id": "282788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7z3/cassie_woodlee"
+            },
+            {
+              "place": 4,
+              "athlete": "Angela Perciak",
+              "athlete_id": "282785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yw/angela_perciak"
+            },
+            {
+              "place": 5,
+              "athlete": "Heidi Riter",
+              "athlete_id": "270430",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y3/heidi_riter"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Grunick",
+              "athlete_id": "251448",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yc/anna_grunick"
+            },
+            {
+              "place": 2,
+              "athlete": "Taylor Cox",
+              "athlete_id": "270432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yd/taylor_cox"
+            },
+            {
+              "place": 3,
+              "athlete": "Layne Henwood",
+              "athlete_id": "232765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7ye/layne_henwood"
+            },
+            {
+              "place": 4,
+              "athlete": "Faith Taylor",
+              "athlete_id": "112581",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yf/faith_taylor"
+            },
+            {
+              "place": 5,
+              "athlete": "Ava Perciak",
+              "athlete_id": "282783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yg/ava_perciak"
+            },
+            {
+              "place": 6,
+              "athlete": "Andrea Murphy",
+              "athlete_id": "282779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xz/andrea_murphy"
+            },
+            {
+              "place": 7,
+              "athlete": "Kari Tabler",
+              "athlete_id": "282780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y0/kari_tabler"
+            },
+            {
+              "place": 8,
+              "athlete": "Emma Osborn",
+              "athlete_id": "278863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yj/emma_osborn"
+            },
+            {
+              "place": 9,
+              "athlete": "Toni Hoopingarner",
+              "athlete_id": "142269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y1/toni_hoopingarner"
+            },
+            {
+              "place": 10,
+              "athlete": "Emma Castlevetere",
+              "athlete_id": "282784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yl/emma_castlevetere"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kourtney Kogut",
+              "athlete_id": "282781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y4/kourtney_kogut"
+            },
+            {
+              "place": 2,
+              "athlete": "Amanda Harshman",
+              "athlete_id": "101747",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y2/amanda_harshman"
+            },
+            {
+              "place": 3,
+              "athlete": "Tara Hammons",
+              "athlete_id": "282782",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y6/tara_hammons"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pawan Riviotta",
+              "athlete_id": "282778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xy/pawan_riviotta"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrea Murphy",
+              "athlete_id": "282779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xz/andrea_murphy"
+            },
+            {
+              "place": 3,
+              "athlete": "Kari Tabler",
+              "athlete_id": "282780",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y0/kari_tabler"
+            },
+            {
+              "place": 4,
+              "athlete": "Toni Hoopingarner",
+              "athlete_id": "142269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y1/toni_hoopingarner"
+            },
+            {
+              "place": 5,
+              "athlete": "Amanda Harshman",
+              "athlete_id": "101747",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y2/amanda_harshman"
+            },
+            {
+              "place": 6,
+              "athlete": "Heidi Riter",
+              "athlete_id": "270430",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y3/heidi_riter"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pawan Riviotta",
+              "athlete_id": "282778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xy/pawan_riviotta"
+            },
+            {
+              "place": 2,
+              "athlete": "Angela Perciak",
+              "athlete_id": "282785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yw/angela_perciak"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristina Casto",
+              "athlete_id": "257820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y8/kristina_casto"
+            },
+            {
+              "place": 4,
+              "athlete": "Angela Alberini",
+              "athlete_id": "222401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yy/angela_alberini"
+            },
+            {
+              "place": 5,
+              "athlete": "Kim Lipe",
+              "athlete_id": "170821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yz/kim_lipe"
+            },
+            {
+              "place": 6,
+              "athlete": "Heidi Riter",
+              "athlete_id": "270430",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y3/heidi_riter"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julie Streby",
+              "athlete_id": "218072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7ze/julie_streby"
+            },
+            {
+              "place": 2,
+              "athlete": "Sarah Niehart",
+              "athlete_id": "171295",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7z9/sarah_niehart"
+            },
+            {
+              "place": 3,
+              "athlete": "Angela Perciak",
+              "athlete_id": "282785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yw/angela_perciak"
+            },
+            {
+              "place": 4,
+              "athlete": "Tara Hammons",
+              "athlete_id": "282782",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y6/tara_hammons"
+            },
+            {
+              "place": 6,
+              "athlete": "Kim Lipe",
+              "athlete_id": "170821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yz/kim_lipe"
+            },
+            {
+              "place": 7,
+              "athlete": "Jeana Saddoris",
+              "athlete_id": "200137",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7zm/jeana_saddoris"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Pawan Riviotta",
+              "athlete_id": "282778",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xy/pawan_riviotta"
+            },
+            {
+              "place": 2,
+              "athlete": "Cassie Woodlee",
+              "athlete_id": "282788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7z3/cassie_woodlee"
+            },
+            {
+              "place": 3,
+              "athlete": "Julie Streby",
+              "athlete_id": "218072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7ze/julie_streby"
+            },
+            {
+              "place": 4,
+              "athlete": "Angela Alberini",
+              "athlete_id": "222401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yy/angela_alberini"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Ulring",
+              "athlete_id": "282786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7z1/alyssa_ulring"
+            },
+            {
+              "place": 2,
+              "athlete": "Kairalee Zito",
+              "athlete_id": "245141",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7z7/kairalee_zito"
+            },
+            {
+              "place": 3,
+              "athlete": "Sydney Olivea",
+              "athlete_id": "282787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7z2/sydney_olivea"
+            },
+            {
+              "place": 4,
+              "athlete": "Sarah Niehart",
+              "athlete_id": "171295",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7z9/sarah_niehart"
+            },
+            {
+              "place": 5,
+              "athlete": "Kim Lipe",
+              "athlete_id": "170821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yz/kim_lipe"
+            },
+            {
+              "place": 6,
+              "athlete": "Heidi Riter",
+              "athlete_id": "270430",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y3/heidi_riter"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Grunick",
+              "athlete_id": "251448",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yc/anna_grunick"
+            },
+            {
+              "place": 2,
+              "athlete": "Taylor Cox",
+              "athlete_id": "270432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yd/taylor_cox"
+            },
+            {
+              "place": 3,
+              "athlete": "Layne Henwood",
+              "athlete_id": "232765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7ye/layne_henwood"
+            },
+            {
+              "place": 4,
+              "athlete": "Faith Taylor",
+              "athlete_id": "112581",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yf/faith_taylor"
+            },
+            {
+              "place": 5,
+              "athlete": "Ava Perciak",
+              "athlete_id": "282783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yg/ava_perciak"
+            },
+            {
+              "place": 6,
+              "athlete": "Andrea Murphy",
+              "athlete_id": "282779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xz/andrea_murphy"
+            },
+            {
+              "place": 7,
+              "athlete": "Emma Osborn",
+              "athlete_id": "278863",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yj/emma_osborn"
+            },
+            {
+              "place": 8,
+              "athlete": "Toni Hoopingarner",
+              "athlete_id": "142269",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y1/toni_hoopingarner"
+            },
+            {
+              "place": 9,
+              "athlete": "Emma Castlevetere",
+              "athlete_id": "282784",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yl/emma_castlevetere"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katelynn Mejia",
+              "athlete_id": "214353",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y7/katelynn_mejia"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristina Casto",
+              "athlete_id": "257820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y8/kristina_casto"
+            },
+            {
+              "place": 3,
+              "athlete": "Kourtney Kogut",
+              "athlete_id": "282781",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y4/kourtney_kogut"
+            },
+            {
+              "place": 4,
+              "athlete": "Amanda Harshman",
+              "athlete_id": "101747",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y2/amanda_harshman"
+            },
+            {
+              "place": 5,
+              "athlete": "Tara Hammons",
+              "athlete_id": "282782",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7y6/tara_hammons"
+            }
+          ]
+        },
+        {
+          "slug": "collegiate",
+          "name": "collegiate",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Ulring",
+              "athlete_id": "282786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7z1/alyssa_ulring"
+            },
+            {
+              "place": 2,
+              "athlete": "Taylor Cox",
+              "athlete_id": "270432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yd/taylor_cox"
+            },
+            {
+              "place": 3,
+              "athlete": "Faith Taylor",
+              "athlete_id": "112581",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yf/faith_taylor"
+            },
+            {
+              "place": 4,
+              "athlete": "Ava Perciak",
+              "athlete_id": "282783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yg/ava_perciak"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Eric Shirilla",
+              "athlete_id": "282772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7x5/eric_shirilla"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Shirilla",
+              "athlete_id": "282772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7x5/eric_shirilla"
+            },
+            {
+              "place": 2,
+              "athlete": "Rj Endly",
+              "athlete_id": "282762",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vq/rj_endly"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniel Woodley",
+              "athlete_id": "282773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7x7/daniel_woodley"
+            },
+            {
+              "place": 4,
+              "athlete": "Justin Hothem",
+              "athlete_id": "204773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7x8/justin_hothem"
+            },
+            {
+              "place": 5,
+              "athlete": "Chase Mccomas",
+              "athlete_id": "282774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7x9/chase_mccomas"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zach Werner",
+              "athlete_id": "282766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7wb/zach_werner"
+            },
+            {
+              "place": 2,
+              "athlete": "Justin Hothem",
+              "athlete_id": "204773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7x8/justin_hothem"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Justin Hothem",
+              "athlete_id": "204773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7x8/justin_hothem"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Spence",
+              "athlete_id": "255756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7w3/jordan_spence"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Shirilla",
+              "athlete_id": "282772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7x5/eric_shirilla"
+            },
+            {
+              "place": 2,
+              "athlete": "Zach Werner",
+              "athlete_id": "282766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7wb/zach_werner"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniel Woodley",
+              "athlete_id": "282773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7x7/daniel_woodley"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alain Niyibizi",
+              "athlete_id": "229386",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xa/alain_niyibizi"
+            },
+            {
+              "place": 2,
+              "athlete": "Sepehr Hooshiari",
+              "athlete_id": "282769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7ws/sepehr_hooshiari"
+            },
+            {
+              "place": 3,
+              "athlete": "Rj Endly",
+              "athlete_id": "282762",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vq/rj_endly"
+            },
+            {
+              "place": 4,
+              "athlete": "Justin Hothem",
+              "athlete_id": "204773",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7x8/justin_hothem"
+            },
+            {
+              "place": 5,
+              "athlete": "Nicholas Ault",
+              "athlete_id": "282775",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xe/nicholas_ault"
+            },
+            {
+              "place": 6,
+              "athlete": "Chase Mccomas",
+              "athlete_id": "282774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7x9/chase_mccomas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Sepehr Hooshiari",
+              "athlete_id": "282769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7ws/sepehr_hooshiari"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sepehr Hooshiari",
+              "athlete_id": "282769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7ws/sepehr_hooshiari"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Ramsay",
+              "athlete_id": "282765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7w8/jacob_ramsay"
+            },
+            {
+              "place": 3,
+              "athlete": "Ian Jones",
+              "athlete_id": "282770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7wu/ian_jones"
+            },
+            {
+              "place": 4,
+              "athlete": "Rj Endly",
+              "athlete_id": "282762",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vq/rj_endly"
+            },
+            {
+              "place": 5,
+              "athlete": "Michael Sterner",
+              "athlete_id": "282767",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7wc/michael_sterner"
+            },
+            {
+              "place": 6,
+              "athlete": "Joseph Kossack",
+              "athlete_id": "282768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7we/joseph_kossack"
+            },
+            {
+              "place": 7,
+              "athlete": "Jordan Spence",
+              "athlete_id": "255756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7w3/jordan_spence"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zach Werner",
+              "athlete_id": "282766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7wb/zach_werner"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Donald Davis",
+              "athlete_id": "229379",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vb/donald_davis"
+            },
+            {
+              "place": 2,
+              "athlete": "David Huff",
+              "athlete_id": "146528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7w5/david_huff"
+            },
+            {
+              "place": 3,
+              "athlete": "Omar Maktabi",
+              "athlete_id": "12046",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7w6/omar_maktabi"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tom Galvin",
+              "athlete_id": "185004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vn/tom_galvin"
+            },
+            {
+              "place": 2,
+              "athlete": "Rico Browning",
+              "athlete_id": "148152",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7w2/rico_browning"
+            },
+            {
+              "place": 3,
+              "athlete": "David Muenich",
+              "athlete_id": "55742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vo/david_muenich"
+            },
+            {
+              "place": 4,
+              "athlete": "Craig Tomaszewski",
+              "athlete_id": "183534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7wk/craig_tomaszewski"
+            },
+            {
+              "place": 5,
+              "athlete": "Christopher Shahan",
+              "athlete_id": "43538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vd/christopher_shahan"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Zach Ramnytz",
+              "athlete_id": "282763",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vu/zach_ramnytz"
+            },
+            {
+              "place": 2,
+              "athlete": "Nick Cimperman",
+              "athlete_id": "75077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vh/nick_cimperman"
+            },
+            {
+              "place": 3,
+              "athlete": "Joseph Salvato",
+              "athlete_id": "220766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7wo/joseph_salvato"
+            },
+            {
+              "place": 4,
+              "athlete": "Dalton Ransom",
+              "athlete_id": "187542",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vv/dalton_ransom"
+            },
+            {
+              "place": 5,
+              "athlete": "Jonathon Montanez",
+              "athlete_id": "196615",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7wq/jonathon_montanez"
+            },
+            {
+              "place": 6,
+              "athlete": "Tom Galvin",
+              "athlete_id": "185004",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vn/tom_galvin"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Omar Dakdouk",
+              "athlete_id": "255744",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7ve/omar_dakdouk"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Ramsay",
+              "athlete_id": "282765",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7w8/jacob_ramsay"
+            },
+            {
+              "place": 3,
+              "athlete": "Donald Davis",
+              "athlete_id": "229379",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vb/donald_davis"
+            },
+            {
+              "place": 4,
+              "athlete": "David Huff",
+              "athlete_id": "146528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7w5/david_huff"
+            },
+            {
+              "place": 5,
+              "athlete": "Zach Werner",
+              "athlete_id": "282766",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7wb/zach_werner"
+            },
+            {
+              "place": 6,
+              "athlete": "Michael Sterner",
+              "athlete_id": "282767",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7wc/michael_sterner"
+            },
+            {
+              "place": 7,
+              "athlete": "David Muenich",
+              "athlete_id": "55742",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vo/david_muenich"
+            },
+            {
+              "place": 8,
+              "athlete": "Joseph Kossack",
+              "athlete_id": "282768",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7we/joseph_kossack"
+            },
+            {
+              "place": 9,
+              "athlete": "Jordan Spence",
+              "athlete_id": "255756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7w3/jordan_spence"
+            },
+            {
+              "place": 10,
+              "athlete": "Omar Maktabi",
+              "athlete_id": "12046",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7w6/omar_maktabi"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sepehr Hooshiari",
+              "athlete_id": "282769",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7ws/sepehr_hooshiari"
+            },
+            {
+              "place": 2,
+              "athlete": "Jaylon Jackson",
+              "athlete_id": "245103",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vi/jaylon_jackson"
+            },
+            {
+              "place": 3,
+              "athlete": "Ian Jones",
+              "athlete_id": "282770",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7wu/ian_jones"
+            },
+            {
+              "place": 4,
+              "athlete": "Thomas Spielman",
+              "athlete_id": "282771",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7x2/thomas_spielman"
+            },
+            {
+              "place": 5,
+              "athlete": "Rj Endly",
+              "athlete_id": "282762",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7vq/rj_endly"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Anna Holt",
+              "athlete_id": "229394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o80d/anna_holt"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jacki Middaugh",
+              "athlete_id": "230501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o80m/jacki_middaugh"
+            },
+            {
+              "place": 2,
+              "athlete": "Sara Hatch",
+              "athlete_id": "275823",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o805/sara_hatch"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anna Holt",
+              "athlete_id": "229394",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o80d/anna_holt"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacki Middaugh",
+              "athlete_id": "230501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o80m/jacki_middaugh"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karlee Bruns",
+              "athlete_id": "282793",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o809/karlee_bruns"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Angela Alberini",
+              "athlete_id": "222401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yy/angela_alberini"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emily Yurisic",
+              "athlete_id": "278870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7zy/emily_yurisic"
+            },
+            {
+              "place": 2,
+              "athlete": "Cathie Sterling",
+              "athlete_id": "282789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7zs/cathie_sterling"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michelle Murnane",
+              "athlete_id": "75055",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7zr/michelle_murnane"
+            },
+            {
+              "place": 2,
+              "athlete": "Cathie Sterling",
+              "athlete_id": "282789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7zs/cathie_sterling"
+            },
+            {
+              "place": 3,
+              "athlete": "Maria Childers",
+              "athlete_id": "146546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7zt/maria_childers"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angela Alberini",
+              "athlete_id": "222401",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7yy/angela_alberini"
+            },
+            {
+              "place": 2,
+              "athlete": "Michelle Murnane",
+              "athlete_id": "75055",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7zr/michelle_murnane"
+            },
+            {
+              "place": 3,
+              "athlete": "Savannah Austin",
+              "athlete_id": "156985",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7zw/savannah_austin"
+            },
+            {
+              "place": 4,
+              "athlete": "Maria Childers",
+              "athlete_id": "146546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7zt/maria_childers"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Cathie Sterling",
+              "athlete_id": "282789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7zs/cathie_sterling"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emily Yurisic",
+              "athlete_id": "278870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7zy/emily_yurisic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Madison Cline",
+              "athlete_id": "270419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xp/madison_cline"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Cline",
+              "athlete_id": "270419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xp/madison_cline"
+            },
+            {
+              "place": 2,
+              "athlete": "Elyza Morckel",
+              "athlete_id": "282776",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xq/elyza_morckel"
+            },
+            {
+              "place": 3,
+              "athlete": "Autumn Caldwell",
+              "athlete_id": "282777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xu/autumn_caldwell"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tamara Leonard",
+              "athlete_id": "126613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xn/tamara_leonard"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Bakkala",
+              "athlete_id": "240041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xo/megan_bakkala"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brianna Gedeon",
+              "athlete_id": "278848",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xs/brianna_gedeon"
+            },
+            {
+              "place": 2,
+              "athlete": "Tamara Leonard",
+              "athlete_id": "126613",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xn/tamara_leonard"
+            },
+            {
+              "place": 3,
+              "athlete": "Autumn Caldwell",
+              "athlete_id": "282777",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xu/autumn_caldwell"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madison Cline",
+              "athlete_id": "270419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xp/madison_cline"
+            },
+            {
+              "place": 2,
+              "athlete": "Elyza Morckel",
+              "athlete_id": "282776",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xq/elyza_morckel"
+            },
+            {
+              "place": 3,
+              "athlete": "Megan Bakkala",
+              "athlete_id": "240041",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_northcoast_championships/o7xo/megan_bakkala"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

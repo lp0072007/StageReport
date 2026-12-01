@@ -1,0 +1,70 @@
+{
+  "id": "2026/ifbb_texas_natural_pro",
+  "name": "IFBB Texas Natural Pro",
+  "date": "2026-10-03",
+  "year": 2026,
+  "org": "ifbb",
+  "federation": "IFBB Pro League",
+  "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_texas_natural_pro",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Martyna Derlat",
+              "athlete_id": "162779",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_texas_natural_pro/prlt/martyna_derlat"
+            },
+            {
+              "place": 2,
+              "athlete": "Suzette Mills",
+              "athlete_id": "257181",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_texas_natural_pro/prlu/suzette_mills"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashley Scott",
+              "athlete_id": "41735",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_texas_natural_pro/prlv/ashley_scott"
+            },
+            {
+              "place": 4,
+              "athlete": "Kim Cooks",
+              "athlete_id": "65546",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_texas_natural_pro/prlw/kim_cooks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alicia Young",
+              "athlete_id": "92632",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_texas_natural_pro/prlr/alicia_young"
+            },
+            {
+              "place": 2,
+              "athlete": "Ebony Alvarado",
+              "athlete_id": "250571",
+              "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_texas_natural_pro/prls/ebony_alvarado"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

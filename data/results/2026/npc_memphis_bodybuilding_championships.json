@@ -1,0 +1,2217 @@
+{
+  "id": "2026/npc_memphis_bodybuilding_championships",
+  "name": "NPC Memphis Bodybuilding Championships",
+  "date": "2026-05-09",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Andrew Welch",
+              "athlete_id": "64530",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dm/andrew_welch"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brennan King",
+              "athlete_id": "210129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dn/brennan_king"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Welch",
+              "athlete_id": "64530",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dm/andrew_welch"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Sides",
+              "athlete_id": "254661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d5/christopher_sides"
+            },
+            {
+              "place": 2,
+              "athlete": "Don Fadale",
+              "athlete_id": "95087",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d6/don_fadale"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Myles Vojnich",
+              "athlete_id": "182341",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dd/myles_vojnich"
+            },
+            {
+              "place": 2,
+              "athlete": "William Foreman",
+              "athlete_id": "265566",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d8/william_foreman"
+            },
+            {
+              "place": 3,
+              "athlete": "John-Mitchell Youngquist",
+              "athlete_id": "189548",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4df/johnmitchell_youngquist"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Sides",
+              "athlete_id": "254661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d5/christopher_sides"
+            },
+            {
+              "place": 2,
+              "athlete": "Don Fadale",
+              "athlete_id": "95087",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d6/don_fadale"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashton Horner",
+              "athlete_id": "254667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d7/ashton_horner"
+            },
+            {
+              "place": 4,
+              "athlete": "William Foreman",
+              "athlete_id": "265566",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d8/william_foreman"
+            },
+            {
+              "place": 5,
+              "athlete": "Ravon Levy Ll",
+              "athlete_id": "254677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d9/ravon_levy_ll"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Sides",
+              "athlete_id": "254661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d5/christopher_sides"
+            },
+            {
+              "place": 2,
+              "athlete": "Ravon Levy Ll",
+              "athlete_id": "254677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d9/ravon_levy_ll"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Don Fadale",
+              "athlete_id": "95087",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d6/don_fadale"
+            },
+            {
+              "place": 2,
+              "athlete": "Jerry Cook",
+              "athlete_id": "48558",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4di/jerry_cook"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jerry Cook",
+              "athlete_id": "48558",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4di/jerry_cook"
+            }
+          ]
+        },
+        {
+          "slug": "heroes",
+          "name": "heroes",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "William Foreman",
+              "athlete_id": "265566",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d8/william_foreman"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joey Friday",
+              "athlete_id": "281785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dl/joey_friday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ayanna Campbell",
+              "athlete_id": "281812",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4h9/ayanna_campbell"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ayanna Campbell",
+              "athlete_id": "281812",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4h9/ayanna_campbell"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Cobble",
+              "athlete_id": "232523",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hb/jessica_cobble"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ayanna Campbell",
+              "athlete_id": "281812",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4h9/ayanna_campbell"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jocelyn White",
+              "athlete_id": "110624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hj/jocelyn_white"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karina Bennie",
+              "athlete_id": "185618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hf/karina_bennie"
+            },
+            {
+              "place": 2,
+              "athlete": "Olivia Gonzales",
+              "athlete_id": "201338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hg/olivia_gonzales"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Triniti Holliday",
+              "athlete_id": "229432",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hk/triniti_holliday"
+            },
+            {
+              "place": 2,
+              "athlete": "Shauna Ford",
+              "athlete_id": "16370",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hl/shauna_ford"
+            },
+            {
+              "place": 3,
+              "athlete": "Rachel Morrison",
+              "athlete_id": "134245",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hm/rachel_morrison"
+            },
+            {
+              "place": 4,
+              "athlete": "Jocelyn White",
+              "athlete_id": "110624",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hj/jocelyn_white"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ayanna Campbell",
+              "athlete_id": "281812",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4h9/ayanna_campbell"
+            },
+            {
+              "place": 2,
+              "athlete": "Rachel Cummins",
+              "athlete_id": "209638",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hd/rachel_cummins"
+            },
+            {
+              "place": 3,
+              "athlete": "Jessica Cobble",
+              "athlete_id": "232523",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hb/jessica_cobble"
+            },
+            {
+              "place": 4,
+              "athlete": "Karina Bennie",
+              "athlete_id": "185618",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hf/karina_bennie"
+            },
+            {
+              "place": 5,
+              "athlete": "Olivia Gonzales",
+              "athlete_id": "201338",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hg/olivia_gonzales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Trillium Gobellan",
+              "athlete_id": "281830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4j7/trillium_gobellan"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sierra Rogers",
+              "athlete_id": "281823",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ih/sierra_rogers"
+            },
+            {
+              "place": 2,
+              "athlete": "Mariah Armstrong",
+              "athlete_id": "281824",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ii/mariah_armstrong"
+            },
+            {
+              "place": 3,
+              "athlete": "Charlotte Mahoney-Mosedale",
+              "athlete_id": "229450",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ij/charlotte_mahoneymosedale"
+            },
+            {
+              "place": 4,
+              "athlete": "Shana Horner",
+              "athlete_id": "281820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4id/shana_horner"
+            },
+            {
+              "place": 5,
+              "athlete": "Irish Saling",
+              "athlete_id": "281821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ie/irish_saling"
+            },
+            {
+              "place": 6,
+              "athlete": "Roza Prosser",
+              "athlete_id": "281825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4im/roza_prosser"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melanie Corum",
+              "athlete_id": "263599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4i7/melanie_corum"
+            },
+            {
+              "place": 2,
+              "athlete": "Asha Smith",
+              "athlete_id": "281813",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ho/asha_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Anja Ristic",
+              "athlete_id": "281818",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4i9/anja_ristic"
+            },
+            {
+              "place": 4,
+              "athlete": "Emily Henry",
+              "athlete_id": "155538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ia/emily_henry"
+            },
+            {
+              "place": 5,
+              "athlete": "Aura Romero",
+              "athlete_id": "281819",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ib/aura_romero"
+            },
+            {
+              "place": 6,
+              "athlete": "Gloria Celene Rodas",
+              "athlete_id": "272971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ic/gloria_celene_rodas"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trillium Gobellan",
+              "athlete_id": "281830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4j7/trillium_gobellan"
+            },
+            {
+              "place": 2,
+              "athlete": "Madison Ray",
+              "athlete_id": "244886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4jd/madison_ray"
+            },
+            {
+              "place": 3,
+              "athlete": "Kayla Johnson",
+              "athlete_id": "13382",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4j8/kayla_johnson"
+            },
+            {
+              "place": 4,
+              "athlete": "Brittney Gebers",
+              "athlete_id": "218846",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ip/brittney_gebers"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shana Horner",
+              "athlete_id": "281820",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4id/shana_horner"
+            },
+            {
+              "place": 2,
+              "athlete": "Irish Saling",
+              "athlete_id": "281821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ie/irish_saling"
+            },
+            {
+              "place": 3,
+              "athlete": "Sidney Watkins",
+              "athlete_id": "281822",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4if/sidney_watkins"
+            },
+            {
+              "place": 4,
+              "athlete": "Isabella Smith",
+              "athlete_id": "226725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ig/isabella_smith"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anja Ristic",
+              "athlete_id": "281818",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4i9/anja_ristic"
+            },
+            {
+              "place": 2,
+              "athlete": "Kate Kelfstrom",
+              "athlete_id": "281826",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4io/kate_kelfstrom"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-c",
+          "name": "true novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shana Cobbs",
+              "athlete_id": "281828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4iq/shana_cobbs"
+            },
+            {
+              "place": 2,
+              "athlete": "Genna Wigginson",
+              "athlete_id": "281829",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4j4/genna_wigginson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Holly Whitten",
+              "athlete_id": "197051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ix/holly_whitten"
+            },
+            {
+              "place": 2,
+              "athlete": "Kayla Johnson",
+              "athlete_id": "13382",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4j8/kayla_johnson"
+            },
+            {
+              "place": 3,
+              "athlete": "Brittney Gebers",
+              "athlete_id": "218846",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ip/brittney_gebers"
+            },
+            {
+              "place": 4,
+              "athlete": "Emily Henry",
+              "athlete_id": "155538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ia/emily_henry"
+            },
+            {
+              "place": 5,
+              "athlete": "Aura Romero",
+              "athlete_id": "281819",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ib/aura_romero"
+            },
+            {
+              "place": 6,
+              "athlete": "Roza Prosser",
+              "athlete_id": "281825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4im/roza_prosser"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Holly Whitten",
+              "athlete_id": "197051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ix/holly_whitten"
+            },
+            {
+              "place": 2,
+              "athlete": "Anja Ristic",
+              "athlete_id": "281818",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4i9/anja_ristic"
+            },
+            {
+              "place": 3,
+              "athlete": "Kelly Cole",
+              "athlete_id": "261690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4iz/kelly_cole"
+            },
+            {
+              "place": 4,
+              "athlete": "Shana Cobbs",
+              "athlete_id": "281828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4iq/shana_cobbs"
+            },
+            {
+              "place": 5,
+              "athlete": "Brittney Gebers",
+              "athlete_id": "218846",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ip/brittney_gebers"
+            },
+            {
+              "place": 6,
+              "athlete": "Jennifer Milburn",
+              "athlete_id": "101495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4j2/jennifer_milburn"
+            },
+            {
+              "place": 7,
+              "athlete": "Emily Henry",
+              "athlete_id": "155538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ia/emily_henry"
+            },
+            {
+              "place": 8,
+              "athlete": "Genna Wigginson",
+              "athlete_id": "281829",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4j4/genna_wigginson"
+            },
+            {
+              "place": 9,
+              "athlete": "Roza Prosser",
+              "athlete_id": "281825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4im/roza_prosser"
+            },
+            {
+              "place": 10,
+              "athlete": "Gloria Celene Rodas",
+              "athlete_id": "272971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ic/gloria_celene_rodas"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jennifer Milburn",
+              "athlete_id": "101495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4j2/jennifer_milburn"
+            },
+            {
+              "place": 2,
+              "athlete": "Gloria Celene Rodas",
+              "athlete_id": "272971",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ic/gloria_celene_rodas"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charlotte Mahoney-Mosedale",
+              "athlete_id": "229450",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ij/charlotte_mahoneymosedale"
+            },
+            {
+              "place": 2,
+              "athlete": "Kelly Cole",
+              "athlete_id": "261690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4iz/kelly_cole"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sierra Rogers",
+              "athlete_id": "281823",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ih/sierra_rogers"
+            },
+            {
+              "place": 2,
+              "athlete": "Mariah Armstrong",
+              "athlete_id": "281824",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ii/mariah_armstrong"
+            },
+            {
+              "place": 3,
+              "athlete": "Sidney Watkins",
+              "athlete_id": "281822",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4if/sidney_watkins"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Emily Henry",
+              "athlete_id": "155538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ia/emily_henry"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trillium Gobellan",
+              "athlete_id": "281830",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4j7/trillium_gobellan"
+            },
+            {
+              "place": 2,
+              "athlete": "Kayla Johnson",
+              "athlete_id": "13382",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4j8/kayla_johnson"
+            },
+            {
+              "place": 3,
+              "athlete": "Anja Ristic",
+              "athlete_id": "281818",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4i9/anja_ristic"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Holly Whitten",
+              "athlete_id": "197051",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ix/holly_whitten"
+            },
+            {
+              "place": 2,
+              "athlete": "Madison Ray",
+              "athlete_id": "244886",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4jd/madison_ray"
+            },
+            {
+              "place": 3,
+              "athlete": "Melanie Corum",
+              "athlete_id": "263599",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4i7/melanie_corum"
+            },
+            {
+              "place": 4,
+              "athlete": "Brittney Gebers",
+              "athlete_id": "218846",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ip/brittney_gebers"
+            },
+            {
+              "place": 5,
+              "athlete": "Shana Cobbs",
+              "athlete_id": "281828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4iq/shana_cobbs"
+            }
+          ]
+        },
+        {
+          "slug": "heroes",
+          "name": "heroes",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brittney Gebers",
+              "athlete_id": "218846",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ip/brittney_gebers"
+            },
+            {
+              "place": 2,
+              "athlete": "Shana Cobbs",
+              "athlete_id": "281828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4iq/shana_cobbs"
+            },
+            {
+              "place": 3,
+              "athlete": "Sidney Watkins",
+              "athlete_id": "281822",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4if/sidney_watkins"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isabella Smith",
+              "athlete_id": "226725",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ig/isabella_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Kate Kelfstrom",
+              "athlete_id": "281826",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4io/kate_kelfstrom"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Miles Pines",
+              "athlete_id": "225406",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ez/miles_pines"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tamarius Ford",
+              "athlete_id": "281805",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fm/tamarius_ford"
+            },
+            {
+              "place": 2,
+              "athlete": "Fabian Smith",
+              "athlete_id": "281807",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fo/fabian_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Brian Kelly Johnson",
+              "athlete_id": "281788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dq/brian_kelly_johnson"
+            },
+            {
+              "place": 4,
+              "athlete": "Kenneth Mcclinton",
+              "athlete_id": "70443",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fw/kenneth_mcclinton"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "John Paul Gagliano",
+              "athlete_id": "254678",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4g7/john_paul_gagliano"
+            },
+            {
+              "place": 2,
+              "athlete": "Kris Mcnatt",
+              "athlete_id": "281800",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4f6/kris_mcnatt"
+            },
+            {
+              "place": 3,
+              "athlete": "Antonio White",
+              "athlete_id": "18879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fg/antonio_white"
+            },
+            {
+              "place": 4,
+              "athlete": "Brandon Saling",
+              "athlete_id": "150529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4gb/brandon_saling"
+            }
+          ]
+        },
+        {
+          "slug": "novice-c",
+          "name": "novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Papadakis",
+              "athlete_id": "281798",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4eu/alex_papadakis"
+            },
+            {
+              "place": 2,
+              "athlete": "Preston Patterson",
+              "athlete_id": "281799",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ev/preston_patterson"
+            },
+            {
+              "place": 3,
+              "athlete": "Juan Rodarte",
+              "athlete_id": "225471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ew/juan_rodarte"
+            },
+            {
+              "place": 4,
+              "athlete": "Nazareth Pulido",
+              "athlete_id": "272934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ex/nazareth_pulido"
+            },
+            {
+              "place": 5,
+              "athlete": "John-Mitchell Youngquist",
+              "athlete_id": "189548",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4df/johnmitchell_youngquist"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tamarius Ford",
+              "athlete_id": "281805",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fm/tamarius_ford"
+            },
+            {
+              "place": 2,
+              "athlete": "Emanule Deberry",
+              "athlete_id": "281806",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fn/emanule_deberry"
+            },
+            {
+              "place": 3,
+              "athlete": "Fabian Smith",
+              "athlete_id": "281807",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fo/fabian_smith"
+            },
+            {
+              "place": 4,
+              "athlete": "Brian Kelly Johnson",
+              "athlete_id": "281788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dq/brian_kelly_johnson"
+            },
+            {
+              "place": 5,
+              "athlete": "Brandon A. Wilson",
+              "athlete_id": "15935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dr/brandon_a_wilson"
+            },
+            {
+              "place": 6,
+              "athlete": "Ian Buchanan",
+              "athlete_id": "32187",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fr/ian_buchanan"
+            },
+            {
+              "place": 7,
+              "athlete": "Keenan Shotwell",
+              "athlete_id": "281808",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fs/keenan_shotwell"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kris Mcnatt",
+              "athlete_id": "281800",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4f6/kris_mcnatt"
+            },
+            {
+              "place": 2,
+              "athlete": "Matt Hinnant",
+              "athlete_id": "281791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4du/matt_hinnant"
+            },
+            {
+              "place": 3,
+              "athlete": "Jeremiah Freeland",
+              "athlete_id": "281801",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4f8/jeremiah_freeland"
+            },
+            {
+              "place": 4,
+              "athlete": "Derrick Nesby",
+              "athlete_id": "281802",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4f9/derrick_nesby"
+            },
+            {
+              "place": 5,
+              "athlete": "Gary Friday",
+              "athlete_id": "281803",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fa/gary_friday"
+            },
+            {
+              "place": 6,
+              "athlete": "Jeremy Lehmann",
+              "athlete_id": "281804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fb/jeremy_lehmann"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-c",
+          "name": "true novice c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Patrick Curlee",
+              "athlete_id": "281810",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4gn/patrick_curlee"
+            },
+            {
+              "place": 2,
+              "athlete": "Alex Papadakis",
+              "athlete_id": "281798",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4eu/alex_papadakis"
+            },
+            {
+              "place": 3,
+              "athlete": "Preston Patterson",
+              "athlete_id": "281799",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ev/preston_patterson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jonn Grochowalski",
+              "athlete_id": "236628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4f0/jonn_grochowalski"
+            },
+            {
+              "place": 2,
+              "athlete": "Dewayne Moss",
+              "athlete_id": "172125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4f1/dewayne_moss"
+            },
+            {
+              "place": 3,
+              "athlete": "Nicholas Bell",
+              "athlete_id": "54536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fe/nicholas_bell"
+            },
+            {
+              "place": 4,
+              "athlete": "Kris Mcnatt",
+              "athlete_id": "281800",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4f6/kris_mcnatt"
+            },
+            {
+              "place": 5,
+              "athlete": "Antonio White",
+              "athlete_id": "18879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fg/antonio_white"
+            },
+            {
+              "place": 6,
+              "athlete": "Nicholas Graves",
+              "athlete_id": "69241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4f5/nicholas_graves"
+            },
+            {
+              "place": 7,
+              "athlete": "Matt Hinnant",
+              "athlete_id": "281791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4du/matt_hinnant"
+            },
+            {
+              "place": 8,
+              "athlete": "Chadwick White",
+              "athlete_id": "238398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ed/chadwick_white"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jonn Grochowalski",
+              "athlete_id": "236628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4f0/jonn_grochowalski"
+            },
+            {
+              "place": 2,
+              "athlete": "Dewayne Moss",
+              "athlete_id": "172125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4f1/dewayne_moss"
+            },
+            {
+              "place": 3,
+              "athlete": "Mike Lockley",
+              "athlete_id": "173346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4g0/mike_lockley"
+            },
+            {
+              "place": 4,
+              "athlete": "Alex Papadakis",
+              "athlete_id": "281798",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4eu/alex_papadakis"
+            },
+            {
+              "place": 5,
+              "athlete": "Antonio White",
+              "athlete_id": "18879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fg/antonio_white"
+            },
+            {
+              "place": 6,
+              "athlete": "Chaerish Brice",
+              "athlete_id": "261685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4g3/chaerish_brice"
+            },
+            {
+              "place": 7,
+              "athlete": "Gary Friday",
+              "athlete_id": "281803",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fa/gary_friday"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Frank Joyner",
+              "athlete_id": "157447",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fk/frank_joyner"
+            },
+            {
+              "place": 2,
+              "athlete": "Mike Lockley",
+              "athlete_id": "173346",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4g0/mike_lockley"
+            },
+            {
+              "place": 3,
+              "athlete": "Juan Rodarte",
+              "athlete_id": "225471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ew/juan_rodarte"
+            },
+            {
+              "place": 4,
+              "athlete": "Jeffrey Aronheim",
+              "athlete_id": "44901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ga/jeffrey_aronheim"
+            },
+            {
+              "place": 5,
+              "athlete": "Juan Frazier",
+              "athlete_id": "165598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4gg/juan_frazier"
+            },
+            {
+              "place": 6,
+              "athlete": "Jeff Warden",
+              "athlete_id": "229438",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4gh/jeff_warden"
+            },
+            {
+              "place": 7,
+              "athlete": "Will Stephens",
+              "athlete_id": "218831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4h2/will_stephens"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ian Buchanan",
+              "athlete_id": "32187",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fr/ian_buchanan"
+            },
+            {
+              "place": 2,
+              "athlete": "Juan Frazier",
+              "athlete_id": "165598",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4gg/juan_frazier"
+            },
+            {
+              "place": 3,
+              "athlete": "Jeff Warden",
+              "athlete_id": "229438",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4gh/jeff_warden"
+            }
+          ]
+        },
+        {
+          "slug": "masters-70",
+          "name": "masters 70+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ian Buchanan",
+              "athlete_id": "32187",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fr/ian_buchanan"
+            },
+            {
+              "place": 2,
+              "athlete": "Andy Kilhoffer",
+              "athlete_id": "166954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ge/andy_kilhoffer"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Miles Pines",
+              "athlete_id": "225406",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ez/miles_pines"
+            },
+            {
+              "place": 2,
+              "athlete": "Jonn Grochowalski",
+              "athlete_id": "236628",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4f0/jonn_grochowalski"
+            },
+            {
+              "place": 3,
+              "athlete": "Dewayne Moss",
+              "athlete_id": "172125",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4f1/dewayne_moss"
+            },
+            {
+              "place": 4,
+              "athlete": "Brian Kelly Johnson",
+              "athlete_id": "281788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dq/brian_kelly_johnson"
+            },
+            {
+              "place": 5,
+              "athlete": "Brandon A. Wilson",
+              "athlete_id": "15935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dr/brandon_a_wilson"
+            },
+            {
+              "place": 6,
+              "athlete": "Andrew Welch",
+              "athlete_id": "64530",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dm/andrew_welch"
+            },
+            {
+              "place": 7,
+              "athlete": "Nicholas Graves",
+              "athlete_id": "69241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4f5/nicholas_graves"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Frank Joyner",
+              "athlete_id": "157447",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fk/frank_joyner"
+            },
+            {
+              "place": 2,
+              "athlete": "Matt Hinnant",
+              "athlete_id": "281791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4du/matt_hinnant"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicholas Bell",
+              "athlete_id": "54536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fe/nicholas_bell"
+            },
+            {
+              "place": 2,
+              "athlete": "Nazareth Pulido",
+              "athlete_id": "272934",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ex/nazareth_pulido"
+            }
+          ]
+        },
+        {
+          "slug": "class-d",
+          "name": "class d",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Quintin Thompson",
+              "athlete_id": "197035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4g5/quintin_thompson"
+            },
+            {
+              "place": 2,
+              "athlete": "Hubert Hurst Ii",
+              "athlete_id": "281809",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4g6/hubert_hurst_ii"
+            },
+            {
+              "place": 3,
+              "athlete": "John Paul Gagliano",
+              "athlete_id": "254678",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4g7/john_paul_gagliano"
+            },
+            {
+              "place": 4,
+              "athlete": "Jordan Carter",
+              "athlete_id": "130061",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4g8/jordan_carter"
+            },
+            {
+              "place": 5,
+              "athlete": "Antonio White",
+              "athlete_id": "18879",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fg/antonio_white"
+            },
+            {
+              "place": 6,
+              "athlete": "Jeffrey Aronheim",
+              "athlete_id": "44901",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ga/jeffrey_aronheim"
+            },
+            {
+              "place": 7,
+              "athlete": "Brandon Saling",
+              "athlete_id": "150529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4gb/brandon_saling"
+            },
+            {
+              "place": 8,
+              "athlete": "Gary Friday",
+              "athlete_id": "281803",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fa/gary_friday"
+            }
+          ]
+        },
+        {
+          "slug": "class-e",
+          "name": "class e",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alex Papadakis",
+              "athlete_id": "281798",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4eu/alex_papadakis"
+            }
+          ]
+        },
+        {
+          "slug": "class-f",
+          "name": "class f",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Preston Patterson",
+              "athlete_id": "281799",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ev/preston_patterson"
+            }
+          ]
+        },
+        {
+          "slug": "heroes",
+          "name": "heroes",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Miles Pines",
+              "athlete_id": "225406",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ez/miles_pines"
+            },
+            {
+              "place": 2,
+              "athlete": "Preston Patterson",
+              "athlete_id": "281799",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ev/preston_patterson"
+            },
+            {
+              "place": 3,
+              "athlete": "Juan Rodarte",
+              "athlete_id": "225471",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ew/juan_rodarte"
+            },
+            {
+              "place": 4,
+              "athlete": "Kenneth Mcclinton",
+              "athlete_id": "70443",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fw/kenneth_mcclinton"
+            },
+            {
+              "place": 5,
+              "athlete": "Jeremy Lehmann",
+              "athlete_id": "281804",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4fb/jeremy_lehmann"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Kelly Johnson",
+              "athlete_id": "281788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dq/brian_kelly_johnson"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jj Vaden",
+              "athlete_id": "281794",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4e7/jj_vaden"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eulizes Roblero",
+              "athlete_id": "281786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4do/eulizes_roblero"
+            },
+            {
+              "place": 2,
+              "athlete": "Derias Jackson",
+              "athlete_id": "281796",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ee/derias_jackson"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jj Vaden",
+              "athlete_id": "281794",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4e7/jj_vaden"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashton Horner",
+              "athlete_id": "254667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d7/ashton_horner"
+            },
+            {
+              "place": 3,
+              "athlete": "Jev Windham",
+              "athlete_id": "281795",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4e9/jev_windham"
+            },
+            {
+              "place": 4,
+              "athlete": "John-Mitchell Youngquist",
+              "athlete_id": "189548",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4df/johnmitchell_youngquist"
+            },
+            {
+              "place": 5,
+              "athlete": "Brennan King",
+              "athlete_id": "210129",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dn/brennan_king"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eulizes Roblero",
+              "athlete_id": "281786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4do/eulizes_roblero"
+            },
+            {
+              "place": 2,
+              "athlete": "Jackson Howard",
+              "athlete_id": "281787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dp/jackson_howard"
+            },
+            {
+              "place": 3,
+              "athlete": "Brian Kelly Johnson",
+              "athlete_id": "281788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dq/brian_kelly_johnson"
+            },
+            {
+              "place": 4,
+              "athlete": "Brandon A. Wilson",
+              "athlete_id": "15935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dr/brandon_a_wilson"
+            },
+            {
+              "place": 5,
+              "athlete": "Hayden Jackson",
+              "athlete_id": "281789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ds/hayden_jackson"
+            },
+            {
+              "place": 6,
+              "athlete": "Leo Pitre",
+              "athlete_id": "281790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dt/leo_pitre"
+            },
+            {
+              "place": 7,
+              "athlete": "Matt Hinnant",
+              "athlete_id": "281791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4du/matt_hinnant"
+            },
+            {
+              "place": 8,
+              "athlete": "Brad Holifield",
+              "athlete_id": "281792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dv/brad_holifield"
+            },
+            {
+              "place": 9,
+              "athlete": "Joey Friday",
+              "athlete_id": "281785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dl/joey_friday"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Steven Martin",
+              "athlete_id": "281793",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4e3/steven_martin"
+            },
+            {
+              "place": 2,
+              "athlete": "Paul Jay Deford",
+              "athlete_id": "281797",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4eh/paul_jay_deford"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matt Hinnant",
+              "athlete_id": "281791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4du/matt_hinnant"
+            },
+            {
+              "place": 2,
+              "athlete": "Chadwick White",
+              "athlete_id": "238398",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ed/chadwick_white"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paul Jay Deford",
+              "athlete_id": "281797",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4eh/paul_jay_deford"
+            },
+            {
+              "place": 2,
+              "athlete": "Brad Holifield",
+              "athlete_id": "281792",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dv/brad_holifield"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "James Barnes",
+              "athlete_id": "139783",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4et/james_barnes"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gavin Woods",
+              "athlete_id": "227652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dx/gavin_woods"
+            },
+            {
+              "place": 2,
+              "athlete": "Brian Kelly Johnson",
+              "athlete_id": "281788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dq/brian_kelly_johnson"
+            },
+            {
+              "place": 3,
+              "athlete": "Brandon A. Wilson",
+              "athlete_id": "15935",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dr/brandon_a_wilson"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eulizes Roblero",
+              "athlete_id": "281786",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4do/eulizes_roblero"
+            },
+            {
+              "place": 2,
+              "athlete": "Jackson Howard",
+              "athlete_id": "281787",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dp/jackson_howard"
+            },
+            {
+              "place": 3,
+              "athlete": "Steven Martin",
+              "athlete_id": "281793",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4e3/steven_martin"
+            },
+            {
+              "place": 4,
+              "athlete": "Hayden Jackson",
+              "athlete_id": "281789",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ds/hayden_jackson"
+            },
+            {
+              "place": 5,
+              "athlete": "Matt Hinnant",
+              "athlete_id": "281791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4du/matt_hinnant"
+            },
+            {
+              "place": 6,
+              "athlete": "Joey Friday",
+              "athlete_id": "281785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dl/joey_friday"
+            }
+          ]
+        },
+        {
+          "slug": "class-c",
+          "name": "class c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jj Vaden",
+              "athlete_id": "281794",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4e7/jj_vaden"
+            },
+            {
+              "place": 2,
+              "athlete": "Ashton Horner",
+              "athlete_id": "254667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4d7/ashton_horner"
+            },
+            {
+              "place": 3,
+              "athlete": "Paul Jay Deford",
+              "athlete_id": "281797",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4eh/paul_jay_deford"
+            }
+          ]
+        },
+        {
+          "slug": "heroes",
+          "name": "heroes",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Derias Jackson",
+              "athlete_id": "281796",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ee/derias_jackson"
+            },
+            {
+              "place": 2,
+              "athlete": "Jev Windham",
+              "athlete_id": "281795",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4e9/jev_windham"
+            },
+            {
+              "place": 3,
+              "athlete": "Matt Hinnant",
+              "athlete_id": "281791",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4du/matt_hinnant"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Gavin Woods",
+              "athlete_id": "227652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dx/gavin_woods"
+            },
+            {
+              "place": 2,
+              "athlete": "Brian Kelly Johnson",
+              "athlete_id": "281788",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dq/brian_kelly_johnson"
+            },
+            {
+              "place": 3,
+              "athlete": "Leo Pitre",
+              "athlete_id": "281790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dt/leo_pitre"
+            },
+            {
+              "place": 4,
+              "athlete": "Joey Friday",
+              "athlete_id": "281785",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4dl/joey_friday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Vanessa Diaz",
+              "athlete_id": "131323",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4h5/vanessa_diaz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Victoria Endicott",
+              "athlete_id": "281811",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4h6/victoria_endicott"
+            },
+            {
+              "place": 2,
+              "athlete": "Vanessa Diaz",
+              "athlete_id": "131323",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4h5/vanessa_diaz"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Victoria Endicott",
+              "athlete_id": "281811",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4h6/victoria_endicott"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Katie Beard",
+              "athlete_id": "183774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hs/katie_beard"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Beard",
+              "athlete_id": "183774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hs/katie_beard"
+            },
+            {
+              "place": 2,
+              "athlete": "Asha Smith",
+              "athlete_id": "281813",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ho/asha_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Tristin Saravia",
+              "athlete_id": "281817",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hu/tristin_saravia"
+            },
+            {
+              "place": 4,
+              "athlete": "Marissa Newman",
+              "athlete_id": "281814",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hp/marissa_newman"
+            },
+            {
+              "place": 5,
+              "athlete": "Armindy House",
+              "athlete_id": "281815",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hq/armindy_house"
+            },
+            {
+              "place": 6,
+              "athlete": "Kiersten Washington",
+              "athlete_id": "272961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hx/kiersten_washington"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Asha Smith",
+              "athlete_id": "281813",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ho/asha_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Marissa Newman",
+              "athlete_id": "281814",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hp/marissa_newman"
+            },
+            {
+              "place": 3,
+              "athlete": "Armindy House",
+              "athlete_id": "281815",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hq/armindy_house"
+            },
+            {
+              "place": 4,
+              "athlete": "Annshawn Henderson",
+              "athlete_id": "281816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hr/annshawn_henderson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tristin Saravia",
+              "athlete_id": "281817",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hu/tristin_saravia"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Annshawn Henderson",
+              "athlete_id": "281816",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hr/annshawn_henderson"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Katie Beard",
+              "athlete_id": "183774",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hs/katie_beard"
+            },
+            {
+              "place": 2,
+              "athlete": "Tristin Saravia",
+              "athlete_id": "281817",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hu/tristin_saravia"
+            },
+            {
+              "place": 3,
+              "athlete": "Marissa Newman",
+              "athlete_id": "281814",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hp/marissa_newman"
+            },
+            {
+              "place": 4,
+              "athlete": "Armindy House",
+              "athlete_id": "281815",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hq/armindy_house"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Asha Smith",
+              "athlete_id": "281813",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ho/asha_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Kiersten Washington",
+              "athlete_id": "272961",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hx/kiersten_washington"
+            }
+          ]
+        },
+        {
+          "slug": "heroes",
+          "name": "heroes",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marissa Newman",
+              "athlete_id": "281814",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4hp/marissa_newman"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Ayda Sharkey",
+              "athlete_id": "252825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4k1/ayda_sharkey"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ayda Sharkey",
+              "athlete_id": "252825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4k1/ayda_sharkey"
+            },
+            {
+              "place": 2,
+              "athlete": "Makinzie Romrell",
+              "athlete_id": "155536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4jw/makinzie_romrell"
+            },
+            {
+              "place": 3,
+              "athlete": "Elizabeth Rymer",
+              "athlete_id": "281831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4jx/elizabeth_rymer"
+            },
+            {
+              "place": 4,
+              "athlete": "Allyson Myers",
+              "athlete_id": "199035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4k4/allyson_myers"
+            },
+            {
+              "place": 5,
+              "athlete": "Lyndsey Upchurch",
+              "athlete_id": "281833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4k0/lyndsey_upchurch"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Makinzie Romrell",
+              "athlete_id": "155536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4jw/makinzie_romrell"
+            },
+            {
+              "place": 2,
+              "athlete": "Elizabeth Rymer",
+              "athlete_id": "281831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4jx/elizabeth_rymer"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashley Parks",
+              "athlete_id": "281832",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4jy/ashley_parks"
+            },
+            {
+              "place": 4,
+              "athlete": "Carly Hamlett",
+              "athlete_id": "154040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4jz/carly_hamlett"
+            },
+            {
+              "place": 5,
+              "athlete": "Lyndsey Upchurch",
+              "athlete_id": "281833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4k0/lyndsey_upchurch"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lacey Smith",
+              "athlete_id": "148413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4k2/lacey_smith"
+            },
+            {
+              "place": 2,
+              "athlete": "Elizabeth Rymer",
+              "athlete_id": "281831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4jx/elizabeth_rymer"
+            },
+            {
+              "place": 3,
+              "athlete": "Allyson Myers",
+              "athlete_id": "199035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4k4/allyson_myers"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lyndsey Upchurch",
+              "athlete_id": "281833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4k0/lyndsey_upchurch"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Aikorkem Matthews",
+              "athlete_id": "244891",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4ka/aikorkem_matthews"
+            },
+            {
+              "place": 2,
+              "athlete": "Makinzie Romrell",
+              "athlete_id": "155536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4jw/makinzie_romrell"
+            },
+            {
+              "place": 3,
+              "athlete": "Elizabeth Rymer",
+              "athlete_id": "281831",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4jx/elizabeth_rymer"
+            },
+            {
+              "place": 4,
+              "athlete": "Lyndsey Upchurch",
+              "athlete_id": "281833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4k0/lyndsey_upchurch"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ayda Sharkey",
+              "athlete_id": "252825",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4k1/ayda_sharkey"
+            },
+            {
+              "place": 2,
+              "athlete": "Lacey Smith",
+              "athlete_id": "148413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4k2/lacey_smith"
+            },
+            {
+              "place": 3,
+              "athlete": "Ashley Parks",
+              "athlete_id": "281832",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4jy/ashley_parks"
+            },
+            {
+              "place": 4,
+              "athlete": "Allyson Myers",
+              "athlete_id": "199035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4k4/allyson_myers"
+            }
+          ]
+        },
+        {
+          "slug": "heroes",
+          "name": "heroes",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lyndsey Upchurch",
+              "athlete_id": "281833",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_memphis_bodybuilding_championships/o4k0/lyndsey_upchurch"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

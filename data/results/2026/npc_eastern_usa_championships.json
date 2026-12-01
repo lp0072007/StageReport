@@ -1,0 +1,2260 @@
+{
+  "id": "2026/npc_eastern_usa_championships",
+  "name": "NPC Eastern USA Championships",
+  "date": "2026-11-14",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Shaquille Jones",
+              "athlete_id": "297926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb7/shaquille_jones"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jonathan Verace",
+              "athlete_id": "299660",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcc/jonathan_verace"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shaquille Jones",
+              "athlete_id": "297926",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb7/shaquille_jones"
+            },
+            {
+              "place": 2,
+              "athlete": "Marlin Dancey",
+              "athlete_id": "226053",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb0/marlin_dancey"
+            },
+            {
+              "place": 3,
+              "athlete": "Sean Connally",
+              "athlete_id": "221921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb9/sean_connally"
+            },
+            {
+              "place": 4,
+              "athlete": "Chip Fillers",
+              "athlete_id": "299651",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb1/chip_fillers"
+            },
+            {
+              "place": 5,
+              "athlete": "Anthony Perfetti",
+              "athlete_id": "211072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbb/anthony_perfetti"
+            },
+            {
+              "place": 6,
+              "athlete": "Kenya Allen",
+              "athlete_id": "299654",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbc/kenya_allen"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rhys Hughes",
+              "athlete_id": "299655",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbd/rhys_hughes"
+            },
+            {
+              "place": 2,
+              "athlete": "Douglas Riginio",
+              "athlete_id": "39126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbe/douglas_riginio"
+            },
+            {
+              "place": 3,
+              "athlete": "Giancarlo Cangro",
+              "athlete_id": "299656",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbf/giancarlo_cangro"
+            },
+            {
+              "place": 4,
+              "athlete": "Leandro Deabreu",
+              "athlete_id": "66669",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbg/leandro_deabreu"
+            },
+            {
+              "place": 5,
+              "athlete": "Noel Agosto",
+              "athlete_id": "246062",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbh/noel_agosto"
+            },
+            {
+              "place": 6,
+              "athlete": "Israel Medina",
+              "athlete_id": "164206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbi/israel_medina"
+            },
+            {
+              "place": 7,
+              "athlete": "Lawrence Glover Iii",
+              "athlete_id": "299657",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbj/lawrence_glover_iii"
+            },
+            {
+              "place": 8,
+              "athlete": "Johnny Nunes Machado",
+              "athlete_id": "297281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbk/johnny_nunes_machado"
+            },
+            {
+              "place": 9,
+              "athlete": "Will Reedy",
+              "athlete_id": "299658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbl/will_reedy"
+            },
+            {
+              "place": 10,
+              "athlete": "Thomas Green",
+              "athlete_id": "224077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb2/thomas_green"
+            },
+            {
+              "place": 11,
+              "athlete": "Charles Danowsky",
+              "athlete_id": "299652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb3/charles_danowsky"
+            },
+            {
+              "place": 12,
+              "athlete": "Glen Lenihan",
+              "athlete_id": "297921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbo/glen_lenihan"
+            },
+            {
+              "place": 13,
+              "athlete": "Kevin Nafash",
+              "athlete_id": "43621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbp/kevin_nafash"
+            },
+            {
+              "place": 14,
+              "athlete": "Pawel Pajko",
+              "athlete_id": "129109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb5/pawel_pajko"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leandro Ferreira",
+              "athlete_id": "264670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgau/leandro_ferreira"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Lacroix",
+              "athlete_id": "297922",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgav/michael_lacroix"
+            },
+            {
+              "place": 3,
+              "athlete": "Doug Lanzo",
+              "athlete_id": "297925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgaw/doug_lanzo"
+            },
+            {
+              "place": 4,
+              "athlete": "Thomas Wasik",
+              "athlete_id": "273941",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgaq/thomas_wasik"
+            },
+            {
+              "place": 5,
+              "athlete": "Santosh Dawesar",
+              "athlete_id": "299650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgas/santosh_dawesar"
+            },
+            {
+              "place": 6,
+              "athlete": "Cesar Valentin",
+              "athlete_id": "143676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgaz/cesar_valentin"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rhys Hughes",
+              "athlete_id": "299655",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbd/rhys_hughes"
+            },
+            {
+              "place": 2,
+              "athlete": "Sean Connally",
+              "athlete_id": "221921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb9/sean_connally"
+            },
+            {
+              "place": 3,
+              "athlete": "Chip Fillers",
+              "athlete_id": "299651",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb1/chip_fillers"
+            },
+            {
+              "place": 4,
+              "athlete": "Israel Medina",
+              "athlete_id": "164206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbi/israel_medina"
+            },
+            {
+              "place": 5,
+              "athlete": "Lawrence Glover Iii",
+              "athlete_id": "299657",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbj/lawrence_glover_iii"
+            },
+            {
+              "place": 6,
+              "athlete": "Will Reedy",
+              "athlete_id": "299658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbl/will_reedy"
+            },
+            {
+              "place": 7,
+              "athlete": "Doug Lanzo",
+              "athlete_id": "297925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgaw/doug_lanzo"
+            },
+            {
+              "place": 8,
+              "athlete": "Thomas Green",
+              "athlete_id": "224077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb2/thomas_green"
+            },
+            {
+              "place": 9,
+              "athlete": "Kevin Nafash",
+              "athlete_id": "43621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbp/kevin_nafash"
+            },
+            {
+              "place": 10,
+              "athlete": "Robert Patetta",
+              "athlete_id": "299653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb6/robert_patetta"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rhys Hughes",
+              "athlete_id": "299655",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbd/rhys_hughes"
+            },
+            {
+              "place": 2,
+              "athlete": "Chip Fillers",
+              "athlete_id": "299651",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb1/chip_fillers"
+            },
+            {
+              "place": 3,
+              "athlete": "Will Reedy",
+              "athlete_id": "299658",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbl/will_reedy"
+            },
+            {
+              "place": 4,
+              "athlete": "Robert Patetta",
+              "athlete_id": "299653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb6/robert_patetta"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Douglas Riginio",
+              "athlete_id": "39126",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbe/douglas_riginio"
+            },
+            {
+              "place": 2,
+              "athlete": "Doug Lanzo",
+              "athlete_id": "297925",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgaw/doug_lanzo"
+            },
+            {
+              "place": 3,
+              "athlete": "Glen Lenihan",
+              "athlete_id": "297921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbo/glen_lenihan"
+            },
+            {
+              "place": 4,
+              "athlete": "Anthony Perfetti",
+              "athlete_id": "211072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbb/anthony_perfetti"
+            },
+            {
+              "place": 5,
+              "athlete": "Pawel Pajko",
+              "athlete_id": "129109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb5/pawel_pajko"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marlin Dancey",
+              "athlete_id": "226053",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb0/marlin_dancey"
+            },
+            {
+              "place": 2,
+              "athlete": "Chip Fillers",
+              "athlete_id": "299651",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb1/chip_fillers"
+            },
+            {
+              "place": 3,
+              "athlete": "Thomas Green",
+              "athlete_id": "224077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb2/thomas_green"
+            },
+            {
+              "place": 4,
+              "athlete": "Charles Danowsky",
+              "athlete_id": "299652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb3/charles_danowsky"
+            },
+            {
+              "place": 5,
+              "athlete": "Thomas Wasik",
+              "athlete_id": "273941",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgaq/thomas_wasik"
+            },
+            {
+              "place": 6,
+              "athlete": "Pawel Pajko",
+              "athlete_id": "129109",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb5/pawel_pajko"
+            },
+            {
+              "place": 7,
+              "athlete": "Robert Patetta",
+              "athlete_id": "299653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb6/robert_patetta"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tony Cedeno",
+              "athlete_id": "299649",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgap/tony_cedeno"
+            },
+            {
+              "place": 2,
+              "athlete": "Thomas Wasik",
+              "athlete_id": "273941",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgaq/thomas_wasik"
+            },
+            {
+              "place": 3,
+              "athlete": "Raymond Petrilo",
+              "athlete_id": "299648",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgao/raymond_petrilo"
+            },
+            {
+              "place": 4,
+              "athlete": "Santosh Dawesar",
+              "athlete_id": "299650",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgas/santosh_dawesar"
+            },
+            {
+              "place": 5,
+              "athlete": "Craig Torres",
+              "athlete_id": "522",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgat/craig_torres"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Raymond Petrilo",
+              "athlete_id": "299648",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgao/raymond_petrilo"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Thomas Serrano",
+              "athlete_id": "299659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcb/thomas_serrano"
+            }
+          ]
+        },
+        {
+          "slug": "lightweight",
+          "name": "lightweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Robert Patetta",
+              "athlete_id": "299653",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb6/robert_patetta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Melissa Webb",
+              "athlete_id": "153732",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggw/melissa_webb"
+            },
+            {
+              "place": 2,
+              "athlete": "Rachael Arbeit",
+              "athlete_id": "210481",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggx/rachael_arbeit"
+            },
+            {
+              "place": 3,
+              "athlete": "Mariana Peralta",
+              "athlete_id": "299685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggu/mariana_peralta"
+            },
+            {
+              "place": 4,
+              "athlete": "Rebecca Schlereth",
+              "athlete_id": "297945",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggz/rebecca_schlereth"
+            },
+            {
+              "place": 5,
+              "athlete": "Paityn Delong",
+              "athlete_id": "299684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggr/paityn_delong"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rebecca Schlereth",
+              "athlete_id": "297945",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggz/rebecca_schlereth"
+            },
+            {
+              "place": 2,
+              "athlete": "Paityn Delong",
+              "athlete_id": "299684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggr/paityn_delong"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paityn Delong",
+              "athlete_id": "299684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggr/paityn_delong"
+            },
+            {
+              "place": 2,
+              "athlete": "Rebecca Ratchford",
+              "athlete_id": "299683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggp/rebecca_ratchford"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mariana Peralta",
+              "athlete_id": "299685",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggu/mariana_peralta"
+            },
+            {
+              "place": 2,
+              "athlete": "Cara Jones",
+              "athlete_id": "44218",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggv/cara_jones"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karen Tessman",
+              "athlete_id": null,
+              "url": "javascript:;"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rebecca Ratchford",
+              "athlete_id": "299683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggp/rebecca_ratchford"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rebecca Ratchford",
+              "athlete_id": "299683",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggp/rebecca_ratchford"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paityn Delong",
+              "athlete_id": "299684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggr/paityn_delong"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Hazel Nunez",
+              "athlete_id": "275040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghp/hazel_nunez"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hazel Nunez",
+              "athlete_id": "275040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghp/hazel_nunez"
+            },
+            {
+              "place": 2,
+              "athlete": "Giuliana Cilibrasi",
+              "athlete_id": "297957",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgif/giuliana_cilibrasi"
+            },
+            {
+              "place": 3,
+              "athlete": "Ajeldin Huit",
+              "athlete_id": "299690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qght/ajeldin_huit"
+            },
+            {
+              "place": 4,
+              "athlete": "Hannah Pumarejo",
+              "athlete_id": "290035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghx/hannah_pumarejo"
+            },
+            {
+              "place": 5,
+              "athlete": "Tracy Waters",
+              "athlete_id": "299688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghj/tracy_waters"
+            },
+            {
+              "place": 6,
+              "athlete": "Selena Hudak",
+              "athlete_id": "299692",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghz/selena_hudak"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isabella Jarufe",
+              "athlete_id": "299695",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgi7/isabella_jarufe"
+            },
+            {
+              "place": 2,
+              "athlete": "Maria Zannopoulos",
+              "athlete_id": "299696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgi8/maria_zannopoulos"
+            },
+            {
+              "place": 3,
+              "athlete": "Gianna Pulaski",
+              "athlete_id": "266272",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgip/gianna_pulaski"
+            },
+            {
+              "place": 4,
+              "athlete": "Braelyn Bailey",
+              "athlete_id": "243369",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgiq/braelyn_bailey"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jill Ann Babnew",
+              "athlete_id": "299693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgi0/jill_ann_babnew"
+            },
+            {
+              "place": 2,
+              "athlete": "Isabella Jarufe",
+              "athlete_id": "299695",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgi7/isabella_jarufe"
+            },
+            {
+              "place": 3,
+              "athlete": "Maria Zannopoulos",
+              "athlete_id": "299696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgi8/maria_zannopoulos"
+            },
+            {
+              "place": 4,
+              "athlete": "Ajeldin Huit",
+              "athlete_id": "299690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qght/ajeldin_huit"
+            },
+            {
+              "place": 5,
+              "athlete": "Kristina Cheprakova",
+              "athlete_id": "299691",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghw/kristina_cheprakova"
+            },
+            {
+              "place": 6,
+              "athlete": "Arleta D'angelo",
+              "athlete_id": "299689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghl/arleta_dangelo"
+            },
+            {
+              "place": 7,
+              "athlete": "Tracy Waters",
+              "athlete_id": "299688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghj/tracy_waters"
+            },
+            {
+              "place": 8,
+              "athlete": "Selena Hudak",
+              "athlete_id": "299692",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghz/selena_hudak"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jill Ann Babnew",
+              "athlete_id": "299693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgi0/jill_ann_babnew"
+            },
+            {
+              "place": 2,
+              "athlete": "Katie Heeder",
+              "athlete_id": "299694",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgi1/katie_heeder"
+            },
+            {
+              "place": 3,
+              "athlete": "Jessica Hyne",
+              "athlete_id": "148621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghr/jessica_hyne"
+            },
+            {
+              "place": 4,
+              "athlete": "Arleta D'angelo",
+              "athlete_id": "299689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghl/arleta_dangelo"
+            },
+            {
+              "place": 5,
+              "athlete": "Hannah Pumarejo",
+              "athlete_id": "290035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghx/hannah_pumarejo"
+            },
+            {
+              "place": 6,
+              "athlete": "Tracy Waters",
+              "athlete_id": "299688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghj/tracy_waters"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lindsay Ramundo",
+              "athlete_id": "263198",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghk/lindsay_ramundo"
+            },
+            {
+              "place": 2,
+              "athlete": "Arleta D'angelo",
+              "athlete_id": "299689",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghl/arleta_dangelo"
+            },
+            {
+              "place": 3,
+              "athlete": "Ida Hamdan",
+              "athlete_id": "203841",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghh/ida_hamdan"
+            },
+            {
+              "place": 4,
+              "athlete": "Claudia Monello",
+              "athlete_id": "297954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghn/claudia_monello"
+            },
+            {
+              "place": 5,
+              "athlete": "Tracy Waters",
+              "athlete_id": "299688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghj/tracy_waters"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ida Hamdan",
+              "athlete_id": "203841",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghh/ida_hamdan"
+            },
+            {
+              "place": 2,
+              "athlete": "Dorene Daher",
+              "athlete_id": "153734",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghi/dorene_daher"
+            },
+            {
+              "place": 3,
+              "athlete": "Tracy Waters",
+              "athlete_id": "299688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghj/tracy_waters"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hazel Nunez",
+              "athlete_id": "275040",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghp/hazel_nunez"
+            },
+            {
+              "place": 2,
+              "athlete": "Lindsay Ramundo",
+              "athlete_id": "263198",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghk/lindsay_ramundo"
+            },
+            {
+              "place": 3,
+              "athlete": "Jessica Hyne",
+              "athlete_id": "148621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghr/jessica_hyne"
+            },
+            {
+              "place": 4,
+              "athlete": "Nicolette Dibiase",
+              "athlete_id": "290037",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghs/nicolette_dibiase"
+            },
+            {
+              "place": 5,
+              "athlete": "Ajeldin Huit",
+              "athlete_id": "299690",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qght/ajeldin_huit"
+            },
+            {
+              "place": 6,
+              "athlete": "Ida Hamdan",
+              "athlete_id": "203841",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghh/ida_hamdan"
+            },
+            {
+              "place": 7,
+              "athlete": "Claudia Monello",
+              "athlete_id": "297954",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghn/claudia_monello"
+            },
+            {
+              "place": 8,
+              "athlete": "Kristina Cheprakova",
+              "athlete_id": "299691",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghw/kristina_cheprakova"
+            },
+            {
+              "place": 9,
+              "athlete": "Hannah Pumarejo",
+              "athlete_id": "290035",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghx/hannah_pumarejo"
+            },
+            {
+              "place": 10,
+              "athlete": "Tracy Waters",
+              "athlete_id": "299688",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghj/tracy_waters"
+            },
+            {
+              "place": 11,
+              "athlete": "Selena Hudak",
+              "athlete_id": "299692",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghz/selena_hudak"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jill Ann Babnew",
+              "athlete_id": "299693",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgi0/jill_ann_babnew"
+            },
+            {
+              "place": 2,
+              "athlete": "Katie Heeder",
+              "athlete_id": "299694",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgi1/katie_heeder"
+            },
+            {
+              "place": 3,
+              "athlete": "Isabella Jarufe",
+              "athlete_id": "299695",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgi7/isabella_jarufe"
+            },
+            {
+              "place": 4,
+              "athlete": "Maria Zannopoulos",
+              "athlete_id": "299696",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgi8/maria_zannopoulos"
+            },
+            {
+              "place": 5,
+              "athlete": "Jagisha Saini",
+              "athlete_id": "243372",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgio/jagisha_saini"
+            },
+            {
+              "place": 6,
+              "athlete": "Gianna Pulaski",
+              "athlete_id": "266272",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgip/gianna_pulaski"
+            },
+            {
+              "place": 7,
+              "athlete": "Braelyn Bailey",
+              "athlete_id": "243369",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgiq/braelyn_bailey"
+            },
+            {
+              "place": 8,
+              "athlete": "Amanda Dolan",
+              "athlete_id": "234704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgir/amanda_dolan"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Giuliana Cilibrasi",
+              "athlete_id": "297957",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgif/giuliana_cilibrasi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jeremy Hearne",
+              "athlete_id": "214663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgen/jeremy_hearne"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelo Messina",
+              "athlete_id": "299673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgep/angelo_messina"
+            },
+            {
+              "place": 2,
+              "athlete": "Lance Stills",
+              "athlete_id": "299672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgel/lance_stills"
+            },
+            {
+              "place": 3,
+              "athlete": "Krishna Potluri",
+              "athlete_id": "297936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgec/krishna_potluri"
+            },
+            {
+              "place": 4,
+              "athlete": "Jason Blunt",
+              "athlete_id": "299667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd8/jason_blunt"
+            },
+            {
+              "place": 5,
+              "athlete": "Murat Pekmezci",
+              "athlete_id": "273975",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgf8/murat_pekmezci"
+            },
+            {
+              "place": 6,
+              "athlete": "Diego de Silva",
+              "athlete_id": "108503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qges/diego_de_silva"
+            },
+            {
+              "place": 7,
+              "athlete": "Toni Vital",
+              "athlete_id": "299675",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfa/toni_vital"
+            },
+            {
+              "place": 8,
+              "athlete": "Ahmad Zubair Sultani",
+              "athlete_id": "234746",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgf0/ahmad_zubair_sultani"
+            },
+            {
+              "place": 9,
+              "athlete": "Shon Brown Jr",
+              "athlete_id": "299674",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qget/shon_brown_jr"
+            },
+            {
+              "place": 10,
+              "athlete": "Michael Selpe",
+              "athlete_id": "299670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgeg/michael_selpe"
+            },
+            {
+              "place": 11,
+              "athlete": "Christopher Crippen",
+              "athlete_id": "284967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgeb/christopher_crippen"
+            },
+            {
+              "place": 12,
+              "athlete": "Owais Lotfe",
+              "athlete_id": "299676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgff/owais_lotfe"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelo Messina",
+              "athlete_id": "299673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgep/angelo_messina"
+            },
+            {
+              "place": 2,
+              "athlete": "Lance Stills",
+              "athlete_id": "299672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgel/lance_stills"
+            },
+            {
+              "place": 3,
+              "athlete": "Jason Blunt",
+              "athlete_id": "299667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd8/jason_blunt"
+            },
+            {
+              "place": 4,
+              "athlete": "Andre De Resende",
+              "athlete_id": "299669",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgdw/andre_de_resende"
+            },
+            {
+              "place": 5,
+              "athlete": "Ahmad Zubair Sultani",
+              "athlete_id": "234746",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgf0/ahmad_zubair_sultani"
+            },
+            {
+              "place": 6,
+              "athlete": "Andre Davis",
+              "athlete_id": "118695",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgf1/andre_davis"
+            },
+            {
+              "place": 7,
+              "athlete": "Michael Selpe",
+              "athlete_id": "299670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgeg/michael_selpe"
+            },
+            {
+              "place": 8,
+              "athlete": "Damian Weber",
+              "athlete_id": "114162",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgf3/damian_weber"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Castor Evans",
+              "athlete_id": "299671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgek/castor_evans"
+            },
+            {
+              "place": 2,
+              "athlete": "Lance Stills",
+              "athlete_id": "299672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgel/lance_stills"
+            },
+            {
+              "place": 3,
+              "athlete": "Luis Diaz",
+              "athlete_id": "26704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcf/luis_diaz"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Krishna Potluri",
+              "athlete_id": "297936",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgec/krishna_potluri"
+            },
+            {
+              "place": 2,
+              "athlete": "Jamaal Elder",
+              "athlete_id": "299661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgce/jamaal_elder"
+            },
+            {
+              "place": 3,
+              "athlete": "Brian Enderle",
+              "athlete_id": "295170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qge9/brian_enderle"
+            },
+            {
+              "place": 4,
+              "athlete": "Luis Diaz",
+              "athlete_id": "26704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcf/luis_diaz"
+            },
+            {
+              "place": 5,
+              "athlete": "Michael Selpe",
+              "athlete_id": "299670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgeg/michael_selpe"
+            },
+            {
+              "place": 6,
+              "athlete": "Damian Richardson",
+              "athlete_id": "16538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgeh/damian_richardson"
+            },
+            {
+              "place": 7,
+              "athlete": "Josh Khachadourian",
+              "athlete_id": "269241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcg/josh_khachadourian"
+            },
+            {
+              "place": 8,
+              "athlete": "Tamding Tsering",
+              "athlete_id": "164212",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgej/tamding_tsering"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Enderle",
+              "athlete_id": "295170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qge9/brian_enderle"
+            },
+            {
+              "place": 2,
+              "athlete": "Josh Khachadourian",
+              "athlete_id": "269241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcg/josh_khachadourian"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Crippen",
+              "athlete_id": "284967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgeb/christopher_crippen"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Castor Evans",
+              "athlete_id": "299671",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgek/castor_evans"
+            },
+            {
+              "place": 2,
+              "athlete": "Jason Blunt",
+              "athlete_id": "299667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd8/jason_blunt"
+            },
+            {
+              "place": 3,
+              "athlete": "Murat Pekmezci",
+              "athlete_id": "273975",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgf8/murat_pekmezci"
+            },
+            {
+              "place": 4,
+              "athlete": "Brian Enderle",
+              "athlete_id": "295170",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qge9/brian_enderle"
+            },
+            {
+              "place": 5,
+              "athlete": "Ahmad Zubair Sultani",
+              "athlete_id": "234746",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgf0/ahmad_zubair_sultani"
+            },
+            {
+              "place": 6,
+              "athlete": "Michael Selpe",
+              "athlete_id": "299670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgeg/michael_selpe"
+            },
+            {
+              "place": 7,
+              "athlete": "Owais Lotfe",
+              "athlete_id": "299676",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgff/owais_lotfe"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jeremy Hearne",
+              "athlete_id": "214663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgen/jeremy_hearne"
+            },
+            {
+              "place": 2,
+              "athlete": "Dillon Salva",
+              "athlete_id": "247510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgeo/dillon_salva"
+            },
+            {
+              "place": 3,
+              "athlete": "Angelo Messina",
+              "athlete_id": "299673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgep/angelo_messina"
+            },
+            {
+              "place": 4,
+              "athlete": "Lance Stills",
+              "athlete_id": "299672",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgel/lance_stills"
+            },
+            {
+              "place": 5,
+              "athlete": "Luis Diaz",
+              "athlete_id": "26704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcf/luis_diaz"
+            },
+            {
+              "place": 6,
+              "athlete": "Diego de Silva",
+              "athlete_id": "108503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qges/diego_de_silva"
+            },
+            {
+              "place": 7,
+              "athlete": "Shon Brown Jr",
+              "athlete_id": "299674",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qget/shon_brown_jr"
+            },
+            {
+              "place": 8,
+              "athlete": "Damian Richardson",
+              "athlete_id": "16538",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgeh/damian_richardson"
+            },
+            {
+              "place": 9,
+              "athlete": "Christopher Crippen",
+              "athlete_id": "284967",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgeb/christopher_crippen"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Angelo Messina",
+              "athlete_id": "299673",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgep/angelo_messina"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Leandro Deabreu",
+              "athlete_id": "66669",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbg/leandro_deabreu"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthew Lidonnici",
+              "athlete_id": "148980",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd5/matthew_lidonnici"
+            },
+            {
+              "place": 2,
+              "athlete": "Nelson Garcia",
+              "athlete_id": "167301",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd6/nelson_garcia"
+            },
+            {
+              "place": 3,
+              "athlete": "Israel Medina",
+              "athlete_id": "164206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbi/israel_medina"
+            },
+            {
+              "place": 4,
+              "athlete": "Jason Blunt",
+              "athlete_id": "299667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd8/jason_blunt"
+            },
+            {
+              "place": 5,
+              "athlete": "Leandro Ferreira",
+              "athlete_id": "264670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgau/leandro_ferreira"
+            },
+            {
+              "place": 6,
+              "athlete": "Flavio Leite",
+              "athlete_id": "233408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcy/flavio_leite"
+            },
+            {
+              "place": 7,
+              "athlete": "Charlie Torres",
+              "athlete_id": "297928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd0/charlie_torres"
+            },
+            {
+              "place": 8,
+              "athlete": "Kevin Nafash",
+              "athlete_id": "43621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbp/kevin_nafash"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lucas Tyler",
+              "athlete_id": "299663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcm/lucas_tyler"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Escolastico",
+              "athlete_id": "299664",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcn/christopher_escolastico"
+            },
+            {
+              "place": 3,
+              "athlete": "Jake Di Loreto",
+              "athlete_id": "239155",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgco/jake_di_loreto"
+            },
+            {
+              "place": 4,
+              "athlete": "Mina Milek",
+              "athlete_id": "73684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcp/mina_milek"
+            },
+            {
+              "place": 5,
+              "athlete": "Andre De Resende",
+              "athlete_id": "299669",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgdw/andre_de_resende"
+            },
+            {
+              "place": 6,
+              "athlete": "Cristian Torres",
+              "athlete_id": "221514",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgdx/cristian_torres"
+            },
+            {
+              "place": 7,
+              "athlete": "Vincent Granito",
+              "athlete_id": "299662",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgci/vincent_granito"
+            },
+            {
+              "place": 8,
+              "athlete": "Nicholas Ferrara",
+              "athlete_id": "281661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgdz/nicholas_ferrara"
+            },
+            {
+              "place": 9,
+              "athlete": "William Capo",
+              "athlete_id": "273959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgck/william_capo"
+            },
+            {
+              "place": 10,
+              "athlete": "Shea Mcdowell",
+              "athlete_id": "299665",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcw/shea_mcdowell"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lucas Tyler",
+              "athlete_id": "299663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcm/lucas_tyler"
+            },
+            {
+              "place": 2,
+              "athlete": "Jason Blunt",
+              "athlete_id": "299667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd8/jason_blunt"
+            },
+            {
+              "place": 3,
+              "athlete": "Andre De Resende",
+              "athlete_id": "299669",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgdw/andre_de_resende"
+            },
+            {
+              "place": 4,
+              "athlete": "Cristian Torres",
+              "athlete_id": "221514",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgdx/cristian_torres"
+            },
+            {
+              "place": 5,
+              "athlete": "Vincent Granito",
+              "athlete_id": "299662",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgci/vincent_granito"
+            },
+            {
+              "place": 6,
+              "athlete": "Nicholas Ferrara",
+              "athlete_id": "281661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgdz/nicholas_ferrara"
+            },
+            {
+              "place": 7,
+              "athlete": "William Taylor",
+              "athlete_id": "53412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd2/william_taylor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Johnny Nunes Machado",
+              "athlete_id": "297281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbk/johnny_nunes_machado"
+            },
+            {
+              "place": 2,
+              "athlete": "Flavio Leite",
+              "athlete_id": "233408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcy/flavio_leite"
+            },
+            {
+              "place": 3,
+              "athlete": "Glen Lenihan",
+              "athlete_id": "297921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbo/glen_lenihan"
+            },
+            {
+              "place": 4,
+              "athlete": "Charlie Torres",
+              "athlete_id": "297928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd0/charlie_torres"
+            },
+            {
+              "place": 5,
+              "athlete": "Anthony Perfetti",
+              "athlete_id": "211072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbb/anthony_perfetti"
+            },
+            {
+              "place": 6,
+              "athlete": "William Taylor",
+              "athlete_id": "53412",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd2/william_taylor"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Thomas Green",
+              "athlete_id": "224077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb2/thomas_green"
+            },
+            {
+              "place": 2,
+              "athlete": "Jamaal Elder",
+              "athlete_id": "299661",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgce/jamaal_elder"
+            },
+            {
+              "place": 3,
+              "athlete": "Luis Diaz",
+              "athlete_id": "26704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcf/luis_diaz"
+            },
+            {
+              "place": 4,
+              "athlete": "Josh Khachadourian",
+              "athlete_id": "269241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcg/josh_khachadourian"
+            },
+            {
+              "place": 5,
+              "athlete": "John Flaherty",
+              "athlete_id": "118594",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgch/john_flaherty"
+            },
+            {
+              "place": 6,
+              "athlete": "Vincent Granito",
+              "athlete_id": "299662",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgci/vincent_granito"
+            },
+            {
+              "place": 7,
+              "athlete": "Eric Campbell",
+              "athlete_id": "278203",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcj/eric_campbell"
+            },
+            {
+              "place": 8,
+              "athlete": "William Capo",
+              "athlete_id": "273959",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgck/william_capo"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Adelman",
+              "athlete_id": "171652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgdp/andrew_adelman"
+            },
+            {
+              "place": 2,
+              "athlete": "Josh Khachadourian",
+              "athlete_id": "269241",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcg/josh_khachadourian"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andrew Adelman",
+              "athlete_id": "171652",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgdp/andrew_adelman"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ryan Begnoche",
+              "athlete_id": "153668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgdd/ryan_begnoche"
+            },
+            {
+              "place": 2,
+              "athlete": "Brandon Mortati",
+              "athlete_id": "167293",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgde/brandon_mortati"
+            },
+            {
+              "place": 3,
+              "athlete": "Matthew Lidonnici",
+              "athlete_id": "148980",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd5/matthew_lidonnici"
+            },
+            {
+              "place": 4,
+              "athlete": "Noel Agosto",
+              "athlete_id": "246062",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbh/noel_agosto"
+            },
+            {
+              "place": 5,
+              "athlete": "Nelson Garcia",
+              "athlete_id": "167301",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd6/nelson_garcia"
+            },
+            {
+              "place": 6,
+              "athlete": "Israel Medina",
+              "athlete_id": "164206",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbi/israel_medina"
+            },
+            {
+              "place": 7,
+              "athlete": "Jason Blunt",
+              "athlete_id": "299667",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd8/jason_blunt"
+            },
+            {
+              "place": 8,
+              "athlete": "Leandro Ferreira",
+              "athlete_id": "264670",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgau/leandro_ferreira"
+            },
+            {
+              "place": 9,
+              "athlete": "Flavio Leite",
+              "athlete_id": "233408",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcy/flavio_leite"
+            },
+            {
+              "place": 10,
+              "athlete": "Kevin Nafash",
+              "athlete_id": "43621",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbp/kevin_nafash"
+            },
+            {
+              "place": 11,
+              "athlete": "Walter Ramos",
+              "athlete_id": "299668",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgdn/walter_ramos"
+            },
+            {
+              "place": 12,
+              "athlete": "Eric Campbell",
+              "athlete_id": "278203",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcj/eric_campbell"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Leandro Deabreu",
+              "athlete_id": "66669",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbg/leandro_deabreu"
+            },
+            {
+              "place": 2,
+              "athlete": "Lucas Tyler",
+              "athlete_id": "299663",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcm/lucas_tyler"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Escolastico",
+              "athlete_id": "299664",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcn/christopher_escolastico"
+            },
+            {
+              "place": 4,
+              "athlete": "Jake Di Loreto",
+              "athlete_id": "239155",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgco/jake_di_loreto"
+            },
+            {
+              "place": 5,
+              "athlete": "Mina Milek",
+              "athlete_id": "73684",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcp/mina_milek"
+            },
+            {
+              "place": 6,
+              "athlete": "Oscar Tavarez",
+              "athlete_id": "247828",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcq/oscar_tavarez"
+            },
+            {
+              "place": 7,
+              "athlete": "Thomas Green",
+              "athlete_id": "224077",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgb2/thomas_green"
+            },
+            {
+              "place": 8,
+              "athlete": "Johnny Nunes Machado",
+              "athlete_id": "297281",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbk/johnny_nunes_machado"
+            },
+            {
+              "place": 9,
+              "athlete": "Vincent Granito",
+              "athlete_id": "299662",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgci/vincent_granito"
+            },
+            {
+              "place": 10,
+              "athlete": "Glen Lenihan",
+              "athlete_id": "297921",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbo/glen_lenihan"
+            },
+            {
+              "place": 11,
+              "athlete": "Anthony Perfetti",
+              "athlete_id": "211072",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgbb/anthony_perfetti"
+            },
+            {
+              "place": 12,
+              "athlete": "Shea Mcdowell",
+              "athlete_id": "299665",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcw/shea_mcdowell"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Thomas Serrano",
+              "athlete_id": "299659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgcb/thomas_serrano"
+            },
+            {
+              "place": 2,
+              "athlete": "Shea Ramos",
+              "athlete_id": "299666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgd4/shea_ramos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erica Sclafani",
+              "athlete_id": "299677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfo/erica_sclafani"
+            },
+            {
+              "place": 2,
+              "athlete": "Whitney Potts",
+              "athlete_id": "295186",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfp/whitney_potts"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erica Sclafani",
+              "athlete_id": "299677",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfo/erica_sclafani"
+            },
+            {
+              "place": 2,
+              "athlete": "Whitney Potts",
+              "athlete_id": "295186",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfp/whitney_potts"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Linda Lopes",
+              "athlete_id": "271928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgh4/linda_lopes"
+            },
+            {
+              "place": 2,
+              "athlete": "Helen Mogro",
+              "athlete_id": "266790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgh5/helen_mogro"
+            },
+            {
+              "place": 3,
+              "athlete": "Melissa Webb",
+              "athlete_id": "153732",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggw/melissa_webb"
+            },
+            {
+              "place": 4,
+              "athlete": "Stephanie Garcia Campagna",
+              "athlete_id": "299686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgh7/stephanie_garcia_campagna"
+            },
+            {
+              "place": 5,
+              "athlete": "Rebecca Schlereth",
+              "athlete_id": "297945",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggz/rebecca_schlereth"
+            },
+            {
+              "place": 6,
+              "athlete": "Eloisa Ferreira",
+              "athlete_id": "264659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgh9/eloisa_ferreira"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Linda Lopes",
+              "athlete_id": "271928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgh4/linda_lopes"
+            },
+            {
+              "place": 2,
+              "athlete": "Stephanie Garcia Campagna",
+              "athlete_id": "299686",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgh7/stephanie_garcia_campagna"
+            },
+            {
+              "place": 3,
+              "athlete": "Grace Asuzu",
+              "athlete_id": "299687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghf/grace_asuzu"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Grace Asuzu",
+              "athlete_id": "299687",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qghf/grace_asuzu"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Linda Lopes",
+              "athlete_id": "271928",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgh4/linda_lopes"
+            },
+            {
+              "place": 2,
+              "athlete": "Helen Mogro",
+              "athlete_id": "266790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgh5/helen_mogro"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eloisa Ferreira",
+              "athlete_id": "264659",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgh9/eloisa_ferreira"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Domonique Thorne",
+              "athlete_id": "297952",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgg8/domonique_thorne"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Domonique Thorne",
+              "athlete_id": "297952",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgg8/domonique_thorne"
+            },
+            {
+              "place": 2,
+              "athlete": "Izadora Braga",
+              "athlete_id": "290044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgg9/izadora_braga"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaylee Derose",
+              "athlete_id": "188938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgga/kaylee_derose"
+            },
+            {
+              "place": 4,
+              "athlete": "Luisa Hinterstein",
+              "athlete_id": "299679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfx/luisa_hinterstein"
+            },
+            {
+              "place": 5,
+              "athlete": "Nicole Milne",
+              "athlete_id": "299680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfy/nicole_milne"
+            },
+            {
+              "place": 6,
+              "athlete": "Mackenzie Crozier",
+              "athlete_id": "299681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfz/mackenzie_crozier"
+            },
+            {
+              "place": 7,
+              "athlete": "Stephanie Martin",
+              "athlete_id": "23260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgg0/stephanie_martin"
+            },
+            {
+              "place": 8,
+              "athlete": "Natalie Bishop",
+              "athlete_id": "299682",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgg1/natalie_bishop"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luisa Hinterstein",
+              "athlete_id": "299679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfx/luisa_hinterstein"
+            },
+            {
+              "place": 2,
+              "athlete": "Nicole Milne",
+              "athlete_id": "299680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfy/nicole_milne"
+            },
+            {
+              "place": 3,
+              "athlete": "Mackenzie Crozier",
+              "athlete_id": "299681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfz/mackenzie_crozier"
+            },
+            {
+              "place": 4,
+              "athlete": "Stephanie Martin",
+              "athlete_id": "23260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgg0/stephanie_martin"
+            },
+            {
+              "place": 5,
+              "athlete": "Natalie Bishop",
+              "athlete_id": "299682",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgg1/natalie_bishop"
+            },
+            {
+              "place": 6,
+              "athlete": "Katalin Gyurian",
+              "athlete_id": "299678",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgft/katalin_gyurian"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adriene Nolan",
+              "athlete_id": "283966",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfs/adriene_nolan"
+            },
+            {
+              "place": 2,
+              "athlete": "Katalin Gyurian",
+              "athlete_id": "299678",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgft/katalin_gyurian"
+            },
+            {
+              "place": 3,
+              "athlete": "Jaclyn Worthington",
+              "athlete_id": "90342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfw/jaclyn_worthington"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Adriene Nolan",
+              "athlete_id": "283966",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfs/adriene_nolan"
+            },
+            {
+              "place": 2,
+              "athlete": "Katalin Gyurian",
+              "athlete_id": "299678",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgft/katalin_gyurian"
+            }
+          ]
+        },
+        {
+          "slug": "class-a",
+          "name": "class a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Luisa Hinterstein",
+              "athlete_id": "299679",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfx/luisa_hinterstein"
+            },
+            {
+              "place": 2,
+              "athlete": "Mackenzie Crozier",
+              "athlete_id": "299681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfz/mackenzie_crozier"
+            },
+            {
+              "place": 3,
+              "athlete": "Adriene Nolan",
+              "athlete_id": "283966",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfs/adriene_nolan"
+            },
+            {
+              "place": 4,
+              "athlete": "Stephanie Martin",
+              "athlete_id": "23260",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgg0/stephanie_martin"
+            },
+            {
+              "place": 5,
+              "athlete": "Katalin Gyurian",
+              "athlete_id": "299678",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgft/katalin_gyurian"
+            }
+          ]
+        },
+        {
+          "slug": "class-b",
+          "name": "class b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Domonique Thorne",
+              "athlete_id": "297952",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgg8/domonique_thorne"
+            },
+            {
+              "place": 2,
+              "athlete": "Izadora Braga",
+              "athlete_id": "290044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgg9/izadora_braga"
+            },
+            {
+              "place": 3,
+              "athlete": "Kaylee Derose",
+              "athlete_id": "188938",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgga/kaylee_derose"
+            },
+            {
+              "place": 4,
+              "athlete": "Samantha Pasciolla",
+              "athlete_id": "297953",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggb/samantha_pasciolla"
+            },
+            {
+              "place": 5,
+              "athlete": "Nicole Milne",
+              "athlete_id": "299680",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfy/nicole_milne"
+            },
+            {
+              "place": 6,
+              "athlete": "Meesha Carter",
+              "athlete_id": "108912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qggd/meesha_carter"
+            },
+            {
+              "place": 7,
+              "athlete": "Jaclyn Worthington",
+              "athlete_id": "90342",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfw/jaclyn_worthington"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Izadora Braga",
+              "athlete_id": "290044",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgg9/izadora_braga"
+            },
+            {
+              "place": 2,
+              "athlete": "Mackenzie Crozier",
+              "athlete_id": "299681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_eastern_usa_championships/qgfz/mackenzie_crozier"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

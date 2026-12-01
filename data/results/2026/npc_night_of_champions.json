@@ -1,0 +1,2475 @@
+{
+  "id": "2026/npc_night_of_champions",
+  "name": "NPC Night of Champions",
+  "date": "2026-10-10",
+  "year": 2026,
+  "org": "npc",
+  "federation": "NPC",
+  "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions",
+  "source": "npcnewsonline.com",
+  "divisions": [
+    {
+      "name": "Men's Bodybuilding",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Timothy Dick",
+              "athlete_id": "244666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn4/timothy_dick"
+            }
+          ]
+        },
+        {
+          "slug": "super-heavyweight",
+          "name": "super heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trevor Phillips",
+              "athlete_id": "233877",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwno/trevor_phillips"
+            },
+            {
+              "place": 2,
+              "athlete": "Jacob Briles",
+              "athlete_id": "42080",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnp/jacob_briles"
+            },
+            {
+              "place": 3,
+              "athlete": "Matt Coles",
+              "athlete_id": "295486",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnq/matt_coles"
+            },
+            {
+              "place": 4,
+              "athlete": "Kane Newton",
+              "athlete_id": "279870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnn/kane_newton"
+            },
+            {
+              "place": 5,
+              "athlete": "Kevin Spackman",
+              "athlete_id": "295487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwns/kevin_spackman"
+            }
+          ]
+        },
+        {
+          "slug": "heavyweight",
+          "name": "heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Timothy Dick",
+              "athlete_id": "244666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn4/timothy_dick"
+            },
+            {
+              "place": 2,
+              "athlete": "Armando Mendieta",
+              "athlete_id": "294704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwne/armando_mendieta"
+            },
+            {
+              "place": 3,
+              "athlete": "Jake Deshner",
+              "athlete_id": "91331",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnf/jake_deshner"
+            }
+          ]
+        },
+        {
+          "slug": "light-heavyweight",
+          "name": "light heavyweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tim Chialastri",
+              "athlete_id": "279869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnh/tim_chialastri"
+            },
+            {
+              "place": 2,
+              "athlete": "Trent Myers",
+              "athlete_id": "269589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwni/trent_myers"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniel Totten",
+              "athlete_id": "294710",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnj/daniel_totten"
+            },
+            {
+              "place": 4,
+              "athlete": "Isaac Paredes",
+              "athlete_id": "272997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnk/isaac_paredes"
+            },
+            {
+              "place": 5,
+              "athlete": "Zak Kintz",
+              "athlete_id": "174419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn5/zak_kintz"
+            }
+          ]
+        },
+        {
+          "slug": "middleweight",
+          "name": "middleweight",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carter Patrick",
+              "athlete_id": "295485",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwna/carter_patrick"
+            },
+            {
+              "place": 2,
+              "athlete": "Eric Rivera",
+              "athlete_id": "286050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn6/eric_rivera"
+            },
+            {
+              "place": 3,
+              "athlete": "Travis Crammer",
+              "athlete_id": "295483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn7/travis_crammer"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Timothy Dick",
+              "athlete_id": "244666",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn4/timothy_dick"
+            },
+            {
+              "place": 2,
+              "athlete": "Zak Kintz",
+              "athlete_id": "174419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn5/zak_kintz"
+            },
+            {
+              "place": 3,
+              "athlete": "Eric Rivera",
+              "athlete_id": "286050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn6/eric_rivera"
+            },
+            {
+              "place": 4,
+              "athlete": "Travis Crammer",
+              "athlete_id": "295483",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn7/travis_crammer"
+            },
+            {
+              "place": 5,
+              "athlete": "Richard Henneman",
+              "athlete_id": "295484",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn8/richard_henneman"
+            },
+            {
+              "place": 6,
+              "athlete": "Jordan Mcgaw",
+              "athlete_id": "279875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn9/jordan_mcgaw"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Armando Mendieta",
+              "athlete_id": "294704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwne/armando_mendieta"
+            },
+            {
+              "place": 2,
+              "athlete": "Jake Deshner",
+              "athlete_id": "91331",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnf/jake_deshner"
+            },
+            {
+              "place": 3,
+              "athlete": "Zak Kintz",
+              "athlete_id": "174419",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn5/zak_kintz"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Richard Henneman",
+              "athlete_id": "295484",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn8/richard_henneman"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kane Newton",
+              "athlete_id": "279870",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnn/kane_newton"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jordan Mcgaw",
+              "athlete_id": "279875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn9/jordan_mcgaw"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figure",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Tulia Heikenfeld",
+              "athlete_id": "295509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqo/tulia_heikenfeld"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Celeste Glover",
+              "athlete_id": "295510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqp/celeste_glover"
+            },
+            {
+              "place": 2,
+              "athlete": "Erin Goulet",
+              "athlete_id": "226853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqz/erin_goulet"
+            },
+            {
+              "place": 3,
+              "athlete": "Kiara Thompson",
+              "athlete_id": "295512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqw/kiara_thompson"
+            },
+            {
+              "place": 4,
+              "athlete": "Ellie Bailey",
+              "athlete_id": "295511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqs/ellie_bailey"
+            },
+            {
+              "place": 5,
+              "athlete": "Misty Forsythe",
+              "athlete_id": "295508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqn/misty_forsythe"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tulia Heikenfeld",
+              "athlete_id": "295509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqo/tulia_heikenfeld"
+            },
+            {
+              "place": 2,
+              "athlete": "Celeste Glover",
+              "athlete_id": "295510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqp/celeste_glover"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristina Dixson",
+              "athlete_id": "295507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqh/kristina_dixson"
+            },
+            {
+              "place": 4,
+              "athlete": "Kiara Thompson",
+              "athlete_id": "295512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqw/kiara_thompson"
+            },
+            {
+              "place": 5,
+              "athlete": "Ellie Bailey",
+              "athlete_id": "295511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqs/ellie_bailey"
+            },
+            {
+              "place": 6,
+              "athlete": "Misty Forsythe",
+              "athlete_id": "295508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqn/misty_forsythe"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erin Goulet",
+              "athlete_id": "226853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqz/erin_goulet"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristina Dixson",
+              "athlete_id": "295507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqh/kristina_dixson"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erin Goulet",
+              "athlete_id": "226853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqz/erin_goulet"
+            },
+            {
+              "place": 2,
+              "athlete": "Candace Diams",
+              "athlete_id": "26906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrc/candace_diams"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jaymi Gray",
+              "athlete_id": "225517",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqd/jaymi_gray"
+            },
+            {
+              "place": 2,
+              "athlete": "Misty Forsythe",
+              "athlete_id": "295508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqn/misty_forsythe"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rudeen Larsen",
+              "athlete_id": "113534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwr8/rudeen_larsen"
+            },
+            {
+              "place": 2,
+              "athlete": "Juanita Smouse",
+              "athlete_id": "164634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwra/juanita_smouse"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rudeen Larsen",
+              "athlete_id": "113534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwr8/rudeen_larsen"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rudeen Larsen",
+              "athlete_id": "113534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwr8/rudeen_larsen"
+            }
+          ]
+        },
+        {
+          "slug": "a",
+          "name": "a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erin Goulet",
+              "athlete_id": "226853",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqz/erin_goulet"
+            },
+            {
+              "place": 2,
+              "athlete": "Kiara Thompson",
+              "athlete_id": "295512",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqw/kiara_thompson"
+            },
+            {
+              "place": 3,
+              "athlete": "Rudeen Larsen",
+              "athlete_id": "113534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwr8/rudeen_larsen"
+            },
+            {
+              "place": 4,
+              "athlete": "Misty Forsythe",
+              "athlete_id": "295508",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqn/misty_forsythe"
+            },
+            {
+              "place": 5,
+              "athlete": "Juanita Smouse",
+              "athlete_id": "164634",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwra/juanita_smouse"
+            }
+          ]
+        },
+        {
+          "slug": "b",
+          "name": "b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tulia Heikenfeld",
+              "athlete_id": "295509",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqo/tulia_heikenfeld"
+            },
+            {
+              "place": 2,
+              "athlete": "Celeste Glover",
+              "athlete_id": "295510",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqp/celeste_glover"
+            },
+            {
+              "place": 3,
+              "athlete": "Kristina Dixson",
+              "athlete_id": "295507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqh/kristina_dixson"
+            },
+            {
+              "place": 4,
+              "athlete": "Jaymi Gray",
+              "athlete_id": "225517",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqd/jaymi_gray"
+            },
+            {
+              "place": 5,
+              "athlete": "Ellie Bailey",
+              "athlete_id": "295511",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqs/ellie_bailey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Kimber Buehler",
+              "athlete_id": "99016",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwsc/kimber_buehler"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hope Sabanal",
+              "athlete_id": "278944",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws4/hope_sabanal"
+            },
+            {
+              "place": 2,
+              "athlete": "Grace Conner",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 3,
+              "athlete": "Kayley Tanner",
+              "athlete_id": "294090",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws6/kayley_tanner"
+            },
+            {
+              "place": 4,
+              "athlete": "Amanda Johnson",
+              "athlete_id": "39443",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws7/amanda_johnson"
+            },
+            {
+              "place": 5,
+              "athlete": "Charlee Beason",
+              "athlete_id": "295518",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws1/charlee_beason"
+            },
+            {
+              "place": 6,
+              "athlete": "Linsey Nelson",
+              "athlete_id": "239307",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws9/linsey_nelson"
+            },
+            {
+              "place": 7,
+              "athlete": "Carmen Ramos",
+              "athlete_id": "295519",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws2/carmen_ramos"
+            },
+            {
+              "place": 8,
+              "athlete": "Courtnee Van Guilder",
+              "athlete_id": "295520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws3/courtnee_van_guilder"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isabella Russell",
+              "athlete_id": "251364",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrh/isabella_russell"
+            },
+            {
+              "place": 2,
+              "athlete": "Lynda Hanko",
+              "athlete_id": "218503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwri/lynda_hanko"
+            },
+            {
+              "place": 3,
+              "athlete": "Mariah Taylor",
+              "athlete_id": "295513",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrj/mariah_taylor"
+            },
+            {
+              "place": 4,
+              "athlete": "Victoria Dunn",
+              "athlete_id": "295514",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrk/victoria_dunn"
+            },
+            {
+              "place": 5,
+              "athlete": "Taylor Deal",
+              "athlete_id": "159756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrl/taylor_deal"
+            },
+            {
+              "place": 6,
+              "athlete": "Candace Diams",
+              "athlete_id": "26906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrc/candace_diams"
+            },
+            {
+              "place": 7,
+              "athlete": "Camellia Merrill",
+              "athlete_id": "269622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrn/camellia_merrill"
+            },
+            {
+              "place": 8,
+              "athlete": "Amy LeDoux",
+              "athlete_id": "143340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwro/amy_ledoux"
+            },
+            {
+              "place": 9,
+              "athlete": "Jenice Brown",
+              "athlete_id": "295515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrp/jenice_brown"
+            },
+            {
+              "place": 10,
+              "athlete": "Lindsey Scott",
+              "athlete_id": "169314",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrq/lindsey_scott"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christine Stratton",
+              "athlete_id": "295516",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwry/christine_stratton"
+            },
+            {
+              "place": 2,
+              "athlete": "Mariah Taylor",
+              "athlete_id": "295513",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrj/mariah_taylor"
+            },
+            {
+              "place": 3,
+              "athlete": "Grace Conner",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Charlee Beason",
+              "athlete_id": "295518",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws1/charlee_beason"
+            },
+            {
+              "place": 5,
+              "athlete": "Carmen Ramos",
+              "athlete_id": "295519",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws2/carmen_ramos"
+            },
+            {
+              "place": 6,
+              "athlete": "Courtnee Van Guilder",
+              "athlete_id": "295520",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws3/courtnee_van_guilder"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Deal",
+              "athlete_id": "159756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrl/taylor_deal"
+            },
+            {
+              "place": 2,
+              "athlete": "Victoria Dunn",
+              "athlete_id": "295514",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrk/victoria_dunn"
+            },
+            {
+              "place": 3,
+              "athlete": "Jenice Brown",
+              "athlete_id": "295515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrp/jenice_brown"
+            },
+            {
+              "place": 4,
+              "athlete": "Lindsey Scott",
+              "athlete_id": "169314",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrq/lindsey_scott"
+            },
+            {
+              "place": 5,
+              "athlete": "Marie Hischier",
+              "athlete_id": "295522",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwso/marie_hischier"
+            },
+            {
+              "place": 6,
+              "athlete": "Frances Chard",
+              "athlete_id": "295523",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwsp/frances_chard"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olya Pickering",
+              "athlete_id": "26003",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrr/olya_pickering"
+            },
+            {
+              "place": 2,
+              "athlete": "Lynda Hanko",
+              "athlete_id": "218503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwri/lynda_hanko"
+            },
+            {
+              "place": 3,
+              "athlete": "Grace Conner",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 4,
+              "athlete": "Jennifer Payton",
+              "athlete_id": "295525",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwt9/jennifer_payton"
+            },
+            {
+              "place": 5,
+              "athlete": "Hope Peel",
+              "athlete_id": "220836",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwt5/hope_peel"
+            },
+            {
+              "place": 6,
+              "athlete": "Frances Chard",
+              "athlete_id": "295523",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwsp/frances_chard"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olya Pickering",
+              "athlete_id": "26003",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrr/olya_pickering"
+            },
+            {
+              "place": 2,
+              "athlete": "Jessica Fox",
+              "athlete_id": "284772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrs/jessica_fox"
+            },
+            {
+              "place": 3,
+              "athlete": "Dorcey Mccoy",
+              "athlete_id": "266739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrt/dorcey_mccoy"
+            },
+            {
+              "place": 4,
+              "athlete": "Candace Diams",
+              "athlete_id": "26906",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrc/candace_diams"
+            },
+            {
+              "place": 5,
+              "athlete": "Amy LeDoux",
+              "athlete_id": "143340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwro/amy_ledoux"
+            },
+            {
+              "place": 6,
+              "athlete": "Shauntae Joner",
+              "athlete_id": "277790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrw/shauntae_joner"
+            },
+            {
+              "place": 7,
+              "athlete": "Sally Holl",
+              "athlete_id": "226860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrx/sally_holl"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jessica Fox",
+              "athlete_id": "284772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrs/jessica_fox"
+            },
+            {
+              "place": 2,
+              "athlete": "Dorcey Mccoy",
+              "athlete_id": "266739",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrt/dorcey_mccoy"
+            },
+            {
+              "place": 3,
+              "athlete": "Jenice Brown",
+              "athlete_id": "295515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrp/jenice_brown"
+            },
+            {
+              "place": 4,
+              "athlete": "Linsey Nelson",
+              "athlete_id": "239307",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws9/linsey_nelson"
+            },
+            {
+              "place": 5,
+              "athlete": "Sally Holl",
+              "athlete_id": "226860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrx/sally_holl"
+            },
+            {
+              "place": 6,
+              "athlete": "Tanya Frost",
+              "athlete_id": "295524",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwsr/tanya_frost"
+            },
+            {
+              "place": 7,
+              "athlete": "Maranda Daniels",
+              "athlete_id": "26912",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwsy/maranda_daniels"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jenice Brown",
+              "athlete_id": "295515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrp/jenice_brown"
+            },
+            {
+              "place": 2,
+              "athlete": "Tanya Frost",
+              "athlete_id": "295524",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwsr/tanya_frost"
+            }
+          ]
+        },
+        {
+          "slug": "masters-55",
+          "name": "masters 55+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tanya Frost",
+              "athlete_id": "295524",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwsr/tanya_frost"
+            },
+            {
+              "place": 2,
+              "athlete": "Marie Hischier",
+              "athlete_id": "295522",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwso/marie_hischier"
+            },
+            {
+              "place": 3,
+              "athlete": "Trina Tinder",
+              "athlete_id": "284601",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwte/trina_tinder"
+            }
+          ]
+        },
+        {
+          "slug": "masters-60",
+          "name": "masters 60+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trina Tinder",
+              "athlete_id": "284601",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwte/trina_tinder"
+            }
+          ]
+        },
+        {
+          "slug": "a",
+          "name": "a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kimber Buehler",
+              "athlete_id": "99016",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwsc/kimber_buehler"
+            },
+            {
+              "place": 2,
+              "athlete": "Viktoriya Minnes",
+              "athlete_id": "295521",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwsd/viktoriya_minnes"
+            },
+            {
+              "place": 3,
+              "athlete": "Christine Stratton",
+              "athlete_id": "295516",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwry/christine_stratton"
+            },
+            {
+              "place": 4,
+              "athlete": "Grace Conner",
+              "athlete_id": null,
+              "url": "javascript:;"
+            },
+            {
+              "place": 5,
+              "athlete": "Hope Sabanal",
+              "athlete_id": "278944",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws4/hope_sabanal"
+            },
+            {
+              "place": 6,
+              "athlete": "Amanda Johnson",
+              "athlete_id": "39443",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws7/amanda_johnson"
+            },
+            {
+              "place": 7,
+              "athlete": "Charlee Beason",
+              "athlete_id": "295518",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws1/charlee_beason"
+            },
+            {
+              "place": 8,
+              "athlete": "Sally Holl",
+              "athlete_id": "226860",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrx/sally_holl"
+            }
+          ]
+        },
+        {
+          "slug": "b",
+          "name": "b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olya Pickering",
+              "athlete_id": "26003",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrr/olya_pickering"
+            },
+            {
+              "place": 2,
+              "athlete": "Taylor Wolanski",
+              "athlete_id": "189875",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtg/taylor_wolanski"
+            },
+            {
+              "place": 3,
+              "athlete": "Jessica Fox",
+              "athlete_id": "284772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrs/jessica_fox"
+            },
+            {
+              "place": 4,
+              "athlete": "Kayley Tanner",
+              "athlete_id": "294090",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws6/kayley_tanner"
+            },
+            {
+              "place": 5,
+              "athlete": "Shauntae Joner",
+              "athlete_id": "277790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrw/shauntae_joner"
+            },
+            {
+              "place": 6,
+              "athlete": "Camellia Merrill",
+              "athlete_id": "269622",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrn/camellia_merrill"
+            },
+            {
+              "place": 7,
+              "athlete": "Carmen Ramos",
+              "athlete_id": "295519",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws2/carmen_ramos"
+            },
+            {
+              "place": 8,
+              "athlete": "Linsey Nelson",
+              "athlete_id": "239307",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pws9/linsey_nelson"
+            }
+          ]
+        },
+        {
+          "slug": "c",
+          "name": "c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isabella Russell",
+              "athlete_id": "251364",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrh/isabella_russell"
+            },
+            {
+              "place": 2,
+              "athlete": "Lynda Hanko",
+              "athlete_id": "218503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwri/lynda_hanko"
+            },
+            {
+              "place": 3,
+              "athlete": "Victoria Dunn",
+              "athlete_id": "295514",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrk/victoria_dunn"
+            },
+            {
+              "place": 4,
+              "athlete": "Amy LeDoux",
+              "athlete_id": "143340",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwro/amy_ledoux"
+            },
+            {
+              "place": 5,
+              "athlete": "Jenice Brown",
+              "athlete_id": "295515",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrp/jenice_brown"
+            },
+            {
+              "place": 6,
+              "athlete": "Taylor Deal",
+              "athlete_id": "159756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrl/taylor_deal"
+            },
+            {
+              "place": 7,
+              "athlete": "Hope Peel",
+              "athlete_id": "220836",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwt5/hope_peel"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Shauntae Joner",
+              "athlete_id": "277790",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwrw/shauntae_joner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Asad Emi",
+              "athlete_id": "266756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpc/asad_emi"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Asad Emi",
+              "athlete_id": "266756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpc/asad_emi"
+            },
+            {
+              "place": 2,
+              "athlete": "Anders Torgersen",
+              "athlete_id": "295498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp7/anders_torgersen"
+            },
+            {
+              "place": 3,
+              "athlete": "Alvaro Alvarado",
+              "athlete_id": "269604",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpe/alvaro_alvarado"
+            },
+            {
+              "place": 4,
+              "athlete": "Anthony Potts",
+              "athlete_id": "295492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwo6/anthony_potts"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Teagen Schierman",
+              "athlete_id": "293148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpl/teagen_schierman"
+            },
+            {
+              "place": 2,
+              "athlete": "Jason Kruse",
+              "athlete_id": "295502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpq/jason_kruse"
+            },
+            {
+              "place": 3,
+              "athlete": "David Alstadter",
+              "athlete_id": "269606",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpn/david_alstadter"
+            },
+            {
+              "place": 4,
+              "athlete": "Jesse Field",
+              "athlete_id": "295503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwps/jesse_field"
+            },
+            {
+              "place": 5,
+              "athlete": "Charles Lacey",
+              "athlete_id": "295504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpt/charles_lacey"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anders Torgersen",
+              "athlete_id": "295498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp7/anders_torgersen"
+            },
+            {
+              "place": 2,
+              "athlete": "Arnold Ramos",
+              "athlete_id": "295499",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp8/arnold_ramos"
+            },
+            {
+              "place": 3,
+              "athlete": "Stas Oganov",
+              "athlete_id": "295490",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnz/stas_oganov"
+            },
+            {
+              "place": 4,
+              "athlete": "Anthony Potts",
+              "athlete_id": "295492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwo6/anthony_potts"
+            },
+            {
+              "place": 5,
+              "athlete": "Jesse Koll",
+              "athlete_id": "295500",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpb/jesse_koll"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jason Kruse",
+              "athlete_id": "295502",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpq/jason_kruse"
+            },
+            {
+              "place": 2,
+              "athlete": "Rodger Turner",
+              "athlete_id": "295496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwor/rodger_turner"
+            },
+            {
+              "place": 3,
+              "athlete": "Jesse Field",
+              "athlete_id": "295503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwps/jesse_field"
+            },
+            {
+              "place": 4,
+              "athlete": "Charles Lacey",
+              "athlete_id": "295504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpt/charles_lacey"
+            },
+            {
+              "place": 5,
+              "athlete": "Alex Dreier",
+              "athlete_id": "295505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpu/alex_dreier"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alvaro Alvarado",
+              "athlete_id": "269604",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpe/alvaro_alvarado"
+            },
+            {
+              "place": 2,
+              "athlete": "Anthony Potts",
+              "athlete_id": "295492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwo6/anthony_potts"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alvaro Alvarado",
+              "athlete_id": "269604",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpe/alvaro_alvarado"
+            },
+            {
+              "place": 2,
+              "athlete": "Charles Lacey",
+              "athlete_id": "295504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpt/charles_lacey"
+            },
+            {
+              "place": 3,
+              "athlete": "Alex Dreier",
+              "athlete_id": "295505",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpu/alex_dreier"
+            }
+          ]
+        },
+        {
+          "slug": "masters-50",
+          "name": "masters 50+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jason Sonju",
+              "athlete_id": "269600",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpo/jason_sonju"
+            },
+            {
+              "place": 2,
+              "athlete": "Clyde Athey-Veyna",
+              "athlete_id": "269610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwq6/clyde_atheyveyna"
+            }
+          ]
+        },
+        {
+          "slug": "a",
+          "name": "a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Asad Emi",
+              "athlete_id": "266756",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpc/asad_emi"
+            },
+            {
+              "place": 2,
+              "athlete": "Denver Lemus",
+              "athlete_id": "295506",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwq4/denver_lemus"
+            },
+            {
+              "place": 3,
+              "athlete": "Anders Torgersen",
+              "athlete_id": "295498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp7/anders_torgersen"
+            },
+            {
+              "place": 4,
+              "athlete": "Clyde Athey-Veyna",
+              "athlete_id": "269610",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwq6/clyde_atheyveyna"
+            },
+            {
+              "place": 5,
+              "athlete": "Jesse Field",
+              "athlete_id": "295503",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwps/jesse_field"
+            }
+          ]
+        },
+        {
+          "slug": "b",
+          "name": "b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chad Thiem",
+              "athlete_id": "295501",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpk/chad_thiem"
+            },
+            {
+              "place": 2,
+              "athlete": "Teagen Schierman",
+              "athlete_id": "293148",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpl/teagen_schierman"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Griffin",
+              "athlete_id": "3039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp5/tyler_griffin"
+            },
+            {
+              "place": 4,
+              "athlete": "David Alstadter",
+              "athlete_id": "269606",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpn/david_alstadter"
+            },
+            {
+              "place": 5,
+              "athlete": "Jason Sonju",
+              "athlete_id": "269600",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpo/jason_sonju"
+            },
+            {
+              "place": 6,
+              "athlete": "Kevin Spackman",
+              "athlete_id": "295487",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwns/kevin_spackman"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Charles Lacey",
+              "athlete_id": "295504",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwpt/charles_lacey"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Anders Torgersen",
+              "athlete_id": "295498",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp7/anders_torgersen"
+            },
+            {
+              "place": 2,
+              "athlete": "Arnold Ramos",
+              "athlete_id": "295499",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp8/arnold_ramos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men's Classic Physique",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Jake Glasman",
+              "athlete_id": "79603",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp2/jake_glasman"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Trent Myers",
+              "athlete_id": "269589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwni/trent_myers"
+            },
+            {
+              "place": 2,
+              "athlete": "Christopher Bruce",
+              "athlete_id": "295488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnw/christopher_bruce"
+            },
+            {
+              "place": 3,
+              "athlete": "Eric Rivera",
+              "athlete_id": "286050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn6/eric_rivera"
+            },
+            {
+              "place": 4,
+              "athlete": "Junior Villaro",
+              "athlete_id": "295489",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwny/junior_villaro"
+            },
+            {
+              "place": 5,
+              "athlete": "Austin Turpin",
+              "athlete_id": "295491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwo0/austin_turpin"
+            },
+            {
+              "place": 6,
+              "athlete": "Anthony Potts",
+              "athlete_id": "295492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwo6/anthony_potts"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Blake Haynes",
+              "athlete_id": "295495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwom/blake_haynes"
+            },
+            {
+              "place": 2,
+              "athlete": "Andrew Domas",
+              "athlete_id": "251327",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwop/andrew_domas"
+            },
+            {
+              "place": 3,
+              "athlete": "Rodger Turner",
+              "athlete_id": "295496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwor/rodger_turner"
+            },
+            {
+              "place": 4,
+              "athlete": "Nathan Gardner",
+              "athlete_id": "295494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwoh/nathan_gardner"
+            },
+            {
+              "place": 5,
+              "athlete": "Randy Reynolds",
+              "athlete_id": "279876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwoj/randy_reynolds"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christopher Bruce",
+              "athlete_id": "295488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnw/christopher_bruce"
+            },
+            {
+              "place": 2,
+              "athlete": "Eric Rivera",
+              "athlete_id": "286050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn6/eric_rivera"
+            },
+            {
+              "place": 3,
+              "athlete": "Junior Villaro",
+              "athlete_id": "295489",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwny/junior_villaro"
+            },
+            {
+              "place": 4,
+              "athlete": "Stas Oganov",
+              "athlete_id": "295490",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnz/stas_oganov"
+            },
+            {
+              "place": 5,
+              "athlete": "Austin Turpin",
+              "athlete_id": "295491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwo0/austin_turpin"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Blake Haynes",
+              "athlete_id": "295495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwom/blake_haynes"
+            },
+            {
+              "place": 2,
+              "athlete": "Rodger Turner",
+              "athlete_id": "295496",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwor/rodger_turner"
+            },
+            {
+              "place": 3,
+              "athlete": "Nathan Gardner",
+              "athlete_id": "295494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwoh/nathan_gardner"
+            },
+            {
+              "place": 4,
+              "athlete": "Anthony Potts",
+              "athlete_id": "295492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwo6/anthony_potts"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Eric Rivera",
+              "athlete_id": "286050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn6/eric_rivera"
+            }
+          ]
+        },
+        {
+          "slug": "masters-40",
+          "name": "masters 40+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tim Chialastri",
+              "athlete_id": "279869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnh/tim_chialastri"
+            },
+            {
+              "place": 2,
+              "athlete": "Jake Deshner",
+              "athlete_id": "91331",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnf/jake_deshner"
+            },
+            {
+              "place": 3,
+              "athlete": "Nathan Gardner",
+              "athlete_id": "295494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwoh/nathan_gardner"
+            },
+            {
+              "place": 4,
+              "athlete": "Anthony Potts",
+              "athlete_id": "295492",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwo6/anthony_potts"
+            },
+            {
+              "place": 5,
+              "athlete": "Randy Reynolds",
+              "athlete_id": "279876",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwoj/randy_reynolds"
+            }
+          ]
+        },
+        {
+          "slug": "a",
+          "name": "a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Milo Daykin",
+              "athlete_id": "295493",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwo8/milo_daykin"
+            },
+            {
+              "place": 2,
+              "athlete": "Carter Patrick",
+              "athlete_id": "295485",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwna/carter_patrick"
+            },
+            {
+              "place": 3,
+              "athlete": "Christopher Bruce",
+              "athlete_id": "295488",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnw/christopher_bruce"
+            },
+            {
+              "place": 4,
+              "athlete": "Trent Myers",
+              "athlete_id": "269589",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwni/trent_myers"
+            },
+            {
+              "place": 5,
+              "athlete": "Eric Rivera",
+              "athlete_id": "286050",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwn6/eric_rivera"
+            },
+            {
+              "place": 6,
+              "athlete": "Isaac Paredes",
+              "athlete_id": "272997",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnk/isaac_paredes"
+            },
+            {
+              "place": 7,
+              "athlete": "Austin Turpin",
+              "athlete_id": "295491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwo0/austin_turpin"
+            }
+          ]
+        },
+        {
+          "slug": "b",
+          "name": "b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jake Glasman",
+              "athlete_id": "79603",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp2/jake_glasman"
+            },
+            {
+              "place": 2,
+              "athlete": "Malachi Davismcclaron",
+              "athlete_id": "295497",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp3/malachi_davismcclaron"
+            },
+            {
+              "place": 3,
+              "athlete": "Tyler Waychoff",
+              "athlete_id": "278913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp0/tyler_waychoff"
+            },
+            {
+              "place": 4,
+              "athlete": "Tyler Griffin",
+              "athlete_id": "3039",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp5/tyler_griffin"
+            },
+            {
+              "place": 5,
+              "athlete": "Jalen Young",
+              "athlete_id": "226267",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp6/jalen_young"
+            }
+          ]
+        },
+        {
+          "slug": "c",
+          "name": "c",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tim Chialastri",
+              "athlete_id": "279869",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnh/tim_chialastri"
+            },
+            {
+              "place": 2,
+              "athlete": "Jake Deshner",
+              "athlete_id": "91331",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnf/jake_deshner"
+            },
+            {
+              "place": 3,
+              "athlete": "Blake Haynes",
+              "athlete_id": "295495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwom/blake_haynes"
+            },
+            {
+              "place": 4,
+              "athlete": "Nathan Gardner",
+              "athlete_id": "295494",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwoh/nathan_gardner"
+            },
+            {
+              "place": 5,
+              "athlete": "Daniel Totten",
+              "athlete_id": "294710",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwnj/daniel_totten"
+            },
+            {
+              "place": 6,
+              "athlete": "Andrew Domas",
+              "athlete_id": "251327",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwop/andrew_domas"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Austin Turpin",
+              "athlete_id": "295491",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwo0/austin_turpin"
+            }
+          ]
+        },
+        {
+          "slug": "junior",
+          "name": "junior",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Blake Haynes",
+              "athlete_id": "295495",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwom/blake_haynes"
+            },
+            {
+              "place": 2,
+              "athlete": "Tyler Waychoff",
+              "athlete_id": "278913",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwp0/tyler_waychoff"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Debra Benes",
+              "athlete_id": "244681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqb/debra_benes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Crystal Skinner",
+              "athlete_id": "197165",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqc/crystal_skinner"
+            },
+            {
+              "place": 2,
+              "athlete": "Kristina Dixson",
+              "athlete_id": "295507",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqh/kristina_dixson"
+            },
+            {
+              "place": 3,
+              "athlete": "Jaymi Gray",
+              "athlete_id": "225517",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqd/jaymi_gray"
+            },
+            {
+              "place": 4,
+              "athlete": "Jeana Moats",
+              "athlete_id": "273821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqe/jeana_moats"
+            },
+            {
+              "place": 5,
+              "athlete": "Debra Benes",
+              "athlete_id": "244681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqb/debra_benes"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Crystal Skinner",
+              "athlete_id": "197165",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqc/crystal_skinner"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Crystal Skinner",
+              "athlete_id": "197165",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqc/crystal_skinner"
+            },
+            {
+              "place": 2,
+              "athlete": "Jaymi Gray",
+              "athlete_id": "225517",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqd/jaymi_gray"
+            },
+            {
+              "place": 3,
+              "athlete": "Jeana Moats",
+              "athlete_id": "273821",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqe/jeana_moats"
+            },
+            {
+              "place": 4,
+              "athlete": "Debra Benes",
+              "athlete_id": "244681",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwqb/debra_benes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Women's Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Garcilazo",
+              "athlete_id": "202575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtu/alyssa_garcilazo"
+            },
+            {
+              "place": 2,
+              "athlete": "Jyn Mcbratney",
+              "athlete_id": "293155",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtv/jyn_mcbratney"
+            },
+            {
+              "place": 3,
+              "athlete": "Grace Aguilera",
+              "athlete_id": "295527",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtr/grace_aguilera"
+            },
+            {
+              "place": 4,
+              "athlete": "Danielle White",
+              "athlete_id": "9375",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtx/danielle_white"
+            },
+            {
+              "place": 5,
+              "athlete": "Jesika Bradford",
+              "athlete_id": "295526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtp/jesika_bradford"
+            },
+            {
+              "place": 6,
+              "athlete": "Mary Queiroz",
+              "athlete_id": "251349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtt/mary_queiroz"
+            },
+            {
+              "place": 7,
+              "athlete": "Megan Marshall",
+              "athlete_id": "34413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwts/megan_marshall"
+            }
+          ]
+        },
+        {
+          "slug": "novice",
+          "name": "novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jesika Bradford",
+              "athlete_id": "295526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtp/jesika_bradford"
+            },
+            {
+              "place": 2,
+              "athlete": "Grace Aguilera",
+              "athlete_id": "295527",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtr/grace_aguilera"
+            },
+            {
+              "place": 3,
+              "athlete": "Megan Marshall",
+              "athlete_id": "34413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwts/megan_marshall"
+            },
+            {
+              "place": 4,
+              "athlete": "Mary Queiroz",
+              "athlete_id": "251349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtt/mary_queiroz"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice",
+          "name": "true novice",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jesika Bradford",
+              "athlete_id": "295526",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtp/jesika_bradford"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Garcilazo",
+              "athlete_id": "202575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtu/alyssa_garcilazo"
+            },
+            {
+              "place": 2,
+              "athlete": "Jyn Mcbratney",
+              "athlete_id": "293155",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtv/jyn_mcbratney"
+            },
+            {
+              "place": 3,
+              "athlete": "Danielle White",
+              "athlete_id": "9375",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtx/danielle_white"
+            },
+            {
+              "place": 4,
+              "athlete": "Megan Marshall",
+              "athlete_id": "34413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwts/megan_marshall"
+            },
+            {
+              "place": 5,
+              "athlete": "Mary Queiroz",
+              "athlete_id": "251349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtt/mary_queiroz"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mary Queiroz",
+              "athlete_id": "251349",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtt/mary_queiroz"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alyssa Garcilazo",
+              "athlete_id": "202575",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwtu/alyssa_garcilazo"
+            },
+            {
+              "place": 2,
+              "athlete": "Megan Marshall",
+              "athlete_id": "34413",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwts/megan_marshall"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fit Model",
+      "classes": [
+        {
+          "slug": "overall-winner",
+          "name": "overall winner",
+          "placings": [
+            {
+              "place": null,
+              "athlete": "Olivia Roach",
+              "athlete_id": "295528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwu9/olivia_roach"
+            }
+          ]
+        },
+        {
+          "slug": "novice-a",
+          "name": "novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Chelsee Severson",
+              "athlete_id": "293164",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwvg/chelsee_severson"
+            },
+            {
+              "place": 2,
+              "athlete": "Vanessa Groff",
+              "athlete_id": "295534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuu/vanessa_groff"
+            },
+            {
+              "place": 3,
+              "athlete": "Naz Friedges",
+              "athlete_id": "295535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuw/naz_friedges"
+            },
+            {
+              "place": 4,
+              "athlete": "Jaclyn Nelson",
+              "athlete_id": "295530",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwub/jaclyn_nelson"
+            },
+            {
+              "place": 5,
+              "athlete": "Sagrario Bernal",
+              "athlete_id": "295537",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwvf/sagrario_bernal"
+            },
+            {
+              "place": 6,
+              "athlete": "Samantha Guglielmo",
+              "athlete_id": "295536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuz/samantha_guglielmo"
+            },
+            {
+              "place": 7,
+              "athlete": "Christie Scoles",
+              "athlete_id": "283192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwup/christie_scoles"
+            }
+          ]
+        },
+        {
+          "slug": "novice-b",
+          "name": "novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Haley Schow",
+              "athlete_id": "251359",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuf/haley_schow"
+            },
+            {
+              "place": 2,
+              "athlete": "Imani Capiti",
+              "athlete_id": "295529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwua/imani_capiti"
+            },
+            {
+              "place": 3,
+              "athlete": "Jacklyn Balfourd",
+              "athlete_id": "284607",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuh/jacklyn_balfourd"
+            },
+            {
+              "place": 4,
+              "athlete": "Kellsey Torres",
+              "athlete_id": "172866",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwui/kellsey_torres"
+            },
+            {
+              "place": 5,
+              "athlete": "Sharre Anderson",
+              "athlete_id": "244704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuj/sharre_anderson"
+            },
+            {
+              "place": 6,
+              "athlete": "Melynnda Thiessen",
+              "athlete_id": "295531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuc/melynnda_thiessen"
+            },
+            {
+              "place": 7,
+              "athlete": "Andrea Bargmeyer",
+              "athlete_id": "295533",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwue/andrea_bargmeyer"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-a",
+          "name": "true novice a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Taylor Longhorn",
+              "athlete_id": "259772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwvb/taylor_longhorn"
+            },
+            {
+              "place": 2,
+              "athlete": "Vanessa Groff",
+              "athlete_id": "295534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuu/vanessa_groff"
+            },
+            {
+              "place": 3,
+              "athlete": "Naz Friedges",
+              "athlete_id": "295535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuw/naz_friedges"
+            },
+            {
+              "place": 4,
+              "athlete": "Samantha Guglielmo",
+              "athlete_id": "295536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuz/samantha_guglielmo"
+            },
+            {
+              "place": 5,
+              "athlete": "Sagrario Bernal",
+              "athlete_id": "295537",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwvf/sagrario_bernal"
+            }
+          ]
+        },
+        {
+          "slug": "true-novice-b",
+          "name": "true novice b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olivia Roach",
+              "athlete_id": "295528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwu9/olivia_roach"
+            },
+            {
+              "place": 2,
+              "athlete": "Imani Capiti",
+              "athlete_id": "295529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwua/imani_capiti"
+            },
+            {
+              "place": 3,
+              "athlete": "Jaclyn Nelson",
+              "athlete_id": "295530",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwub/jaclyn_nelson"
+            },
+            {
+              "place": 4,
+              "athlete": "Melynnda Thiessen",
+              "athlete_id": "295531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuc/melynnda_thiessen"
+            },
+            {
+              "place": 5,
+              "athlete": "Marlena Benson-Kelsey",
+              "athlete_id": "295532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwud/marlena_bensonkelsey"
+            },
+            {
+              "place": 6,
+              "athlete": "Andrea Bargmeyer",
+              "athlete_id": "295533",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwue/andrea_bargmeyer"
+            }
+          ]
+        },
+        {
+          "slug": "masters-35",
+          "name": "masters 35+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Haley Schow",
+              "athlete_id": "251359",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuf/haley_schow"
+            },
+            {
+              "place": 2,
+              "athlete": "Julie Howell",
+              "athlete_id": "132892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwum/julie_howell"
+            },
+            {
+              "place": 3,
+              "athlete": "Gina Kim",
+              "athlete_id": "185311",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwut/gina_kim"
+            },
+            {
+              "place": 4,
+              "athlete": "Vanessa Groff",
+              "athlete_id": "295534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuu/vanessa_groff"
+            },
+            {
+              "place": 5,
+              "athlete": "Sharre Anderson",
+              "athlete_id": "244704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuj/sharre_anderson"
+            },
+            {
+              "place": 6,
+              "athlete": "Naz Friedges",
+              "athlete_id": "295535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuw/naz_friedges"
+            },
+            {
+              "place": 7,
+              "athlete": "Jaclyn Nelson",
+              "athlete_id": "295530",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwub/jaclyn_nelson"
+            },
+            {
+              "place": 8,
+              "athlete": "Marlena Benson-Kelsey",
+              "athlete_id": "295532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwud/marlena_bensonkelsey"
+            },
+            {
+              "place": 9,
+              "athlete": "Samantha Guglielmo",
+              "athlete_id": "295536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuz/samantha_guglielmo"
+            },
+            {
+              "place": 10,
+              "athlete": "Christie Scoles",
+              "athlete_id": "283192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwup/christie_scoles"
+            }
+          ]
+        },
+        {
+          "slug": "masters-45",
+          "name": "masters 45+",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julie Howell",
+              "athlete_id": "132892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwum/julie_howell"
+            },
+            {
+              "place": 2,
+              "athlete": "Marlena Benson-Kelsey",
+              "athlete_id": "295532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwud/marlena_bensonkelsey"
+            },
+            {
+              "place": 3,
+              "athlete": "Melynnda Thiessen",
+              "athlete_id": "295531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuc/melynnda_thiessen"
+            },
+            {
+              "place": 4,
+              "athlete": "Christie Scoles",
+              "athlete_id": "283192",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwup/christie_scoles"
+            },
+            {
+              "place": 5,
+              "athlete": "Andrea Bargmeyer",
+              "athlete_id": "295533",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwue/andrea_bargmeyer"
+            }
+          ]
+        },
+        {
+          "slug": "a",
+          "name": "a",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Olivia Roach",
+              "athlete_id": "295528",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwu9/olivia_roach"
+            },
+            {
+              "place": 2,
+              "athlete": "Julie Howell",
+              "athlete_id": "132892",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwum/julie_howell"
+            },
+            {
+              "place": 3,
+              "athlete": "Chelsee Severson",
+              "athlete_id": "293164",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwvg/chelsee_severson"
+            },
+            {
+              "place": 4,
+              "athlete": "Taylor Longhorn",
+              "athlete_id": "259772",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwvb/taylor_longhorn"
+            },
+            {
+              "place": 5,
+              "athlete": "Jessica Valencia",
+              "athlete_id": "5259",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwvr/jessica_valencia"
+            },
+            {
+              "place": 6,
+              "athlete": "Vanessa Groff",
+              "athlete_id": "295534",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuu/vanessa_groff"
+            },
+            {
+              "place": 7,
+              "athlete": "Naz Friedges",
+              "athlete_id": "295535",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuw/naz_friedges"
+            },
+            {
+              "place": 8,
+              "athlete": "Jaclyn Nelson",
+              "athlete_id": "295530",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwub/jaclyn_nelson"
+            },
+            {
+              "place": 9,
+              "athlete": "Samantha Guglielmo",
+              "athlete_id": "295536",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuz/samantha_guglielmo"
+            },
+            {
+              "place": 10,
+              "athlete": "Sagrario Bernal",
+              "athlete_id": "295537",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwvf/sagrario_bernal"
+            }
+          ]
+        },
+        {
+          "slug": "b",
+          "name": "b",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Haley Schow",
+              "athlete_id": "251359",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuf/haley_schow"
+            },
+            {
+              "place": 2,
+              "athlete": "Imani Capiti",
+              "athlete_id": "295529",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwua/imani_capiti"
+            },
+            {
+              "place": 3,
+              "athlete": "Gina Kim",
+              "athlete_id": "185311",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwut/gina_kim"
+            },
+            {
+              "place": 4,
+              "athlete": "Kellsey Torres",
+              "athlete_id": "172866",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwui/kellsey_torres"
+            },
+            {
+              "place": 5,
+              "athlete": "Jacklyn Balfourd",
+              "athlete_id": "284607",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuh/jacklyn_balfourd"
+            },
+            {
+              "place": 6,
+              "athlete": "Sharre Anderson",
+              "athlete_id": "244704",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuj/sharre_anderson"
+            },
+            {
+              "place": 7,
+              "athlete": "Melynnda Thiessen",
+              "athlete_id": "295531",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwuc/melynnda_thiessen"
+            },
+            {
+              "place": 8,
+              "athlete": "Marlena Benson-Kelsey",
+              "athlete_id": "295532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwud/marlena_bensonkelsey"
+            }
+          ]
+        },
+        {
+          "slug": "hero",
+          "name": "hero",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kellsey Torres",
+              "athlete_id": "172866",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwui/kellsey_torres"
+            },
+            {
+              "place": 2,
+              "athlete": "Marlena Benson-Kelsey",
+              "athlete_id": "295532",
+              "url": "https://contests.npcnewsonline.com/contests/2026/npc_night_of_champions/pwud/marlena_bensonkelsey"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
