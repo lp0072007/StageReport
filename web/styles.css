@@ -131,6 +131,17 @@ td.p1 { color: var(--gold); } td.p2 { color: var(--silver); } td.p3 { color: var
 td a { color: var(--text); text-decoration: none; font-weight: 600; }
 td a:hover { color: var(--gold); }
 
+/* Athlete page */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 16px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; display: flex; flex-direction: column; gap: 4px; }
+.stat b { font-family: var(--display); font-weight: 700; font-size: 44px; line-height: 1; }
+.stat span { color: var(--muted); font-size: 14px; text-transform: uppercase; letter-spacing: 0.5px; }
+.athletes { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+.athlete-link { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; color: var(--text); text-decoration: none; }
+.athlete-link:hover { border-color: var(--gold); color: var(--text); }
+.athlete-link strong { font-size: 16px; }
+.athlete-link span { color: var(--muted); font-size: 14px; }
+
 /* Footer */
 .site-footer { border-top: 1px solid var(--line); }
 .site-footer .wrap { padding-block: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 14px; }

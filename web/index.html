@@ -24,7 +24,7 @@
     <label class="search">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
       <span class="sr-only">Search shows or athletes</span>
-      <input id="q" type="search" placeholder="Search shows, countries or winners" autocomplete="off">
+      <input id="q" type="search" placeholder="Search shows, countries or athletes" autocomplete="off">
     </label>
   </div>
 </header>
@@ -54,6 +54,14 @@
 </section>
 
 <main class="wrap">
+  <section class="section" id="athletes" aria-labelledby="ath-title" hidden>
+    <div class="section-head">
+      <h2 class="display" id="ath-title">Athletes</h2>
+      <span class="muted" id="ath-count"></span>
+    </div>
+    <div class="athletes" id="ath-grid"></div>
+  </section>
+
   <section class="section" id="upcoming" aria-labelledby="up-title">
     <div class="section-head">
       <h2 class="display" id="up-title">Upcoming competitions</h2>

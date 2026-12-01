@@ -1,4 +1,4 @@
-import { getJSON, esc, safeUrl, fmtDate, place, parseDate } from "./common.js";
+import { getJSON, esc, safeUrl, fmtDate, place, parseDate, athleteKey, athleteUrl } from "./common.js";
 
 const $ = (id) => document.getElementById(id);
 // "open" -> "Open", "class a" -> "Class A"; leaves "bis 175 cm" readable.
@@ -21,8 +21,9 @@ function winnerOf(div) {
 }
 
 function athleteLink(p, cls = "") {
-  return p.url
-    ? `<a class="${cls}" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">${esc(p.athlete)}</a>`
+  const key = athleteKey(state.contest.org, p.athlete_id, p.athlete);
+  return key
+    ? `<a class="${cls}" href="${athleteUrl(key)}">${esc(p.athlete)}</a>`
     : `<span class="${cls}">${esc(p.athlete)}</span>`;
 }
 

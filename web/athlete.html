@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Athlete – Stage Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#f5b301" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/></svg>
+      <span>Stage Report</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#upcoming">Upcoming</a>
+      <a href="./#results">Results</a>
+    </nav>
+  </div>
+</header>
+
+<section class="contest-head">
+  <div class="wrap" style="padding-bottom:32px">
+    <a class="back" href="./" onclick="if (history.length > 1) { history.back(); return false; }">← Back</a>
+    <div class="section-head">
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <span class="badge badge-soft">Athlete</span>
+        <h1 class="display" id="name">Loading…</h1>
+        <p class="hero-meta" id="meta"></p>
+      </div>
+      <a class="btn" id="profile" href="#" target="_blank" rel="noopener" hidden>Profile on npcnewsonline ↗</a>
+    </div>
+  </div>
+</section>
+
+<main class="wrap" id="main">
+  <section class="stats" id="stats" aria-label="Career summary"></section>
+  <p class="muted" id="name-note" hidden style="margin:0">
+    This athlete's federation lists names only, so results are matched by name. Different athletes with the same name may be combined.
+  </p>
+  <section class="section" aria-labelledby="hist-title">
+    <h2 class="display" id="hist-title" style="font-size:36px">Competition history</h2>
+    <div class="table-box">
+      <table>
+        <thead><tr><th scope="col">Date</th><th scope="col">Show</th><th scope="col">Division</th><th scope="col">Place</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Stage Report — competition calendar &amp; results</span>
+    <span>Placings as published by each federation</span>
+  </div>
+</footer>
+<script type="module" src="athlete.js"></script>
+</body>
+</html>

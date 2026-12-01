@@ -13,6 +13,7 @@ import logging
 import sys
 from pathlib import Path
 
+from . import athletes
 from .http import Blocked, PoliteClient
 from .models import ContestResult, contest_from_dict, to_dict
 from .sources import dbfv, gnbf, ifbbpro_schedule, nac, npcnews_results, wnbf_de
@@ -199,6 +200,7 @@ def cmd_results(args, client: PoliteClient) -> int:
         except Exception as e:  # a site being down shouldn't stop the other sources
             log.warning("results %s failed: %s", source, e)
     rebuild_indexes(args.data)
+    athletes.build(args.data)
     return 0
 
 

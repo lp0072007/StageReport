@@ -74,3 +74,32 @@ export const trophy = `<svg width="20" height="20" viewBox="0 0 24 24" fill="non
 export function contestUrl(id) {
   return `contest.html?id=${encodeURIComponent(id)}`;
 }
+
+// ---- Athletes: must match scraper/stagereport_scraper/athletes.py and util.slugify ----
+const NPC_ORGS = new Set(["ifbb", "npc", "npcw", "cpa"]);
+const UMLAUTS = { "ä": "ae", "ö": "oe", "ü": "ue", "Ä": "ae", "Ö": "oe", "Ü": "ue", "ß": "ss" };
+
+export function slugify(text, sep = "-") {
+  const t = String(text).replace(/[äöüÄÖÜß]/g, (c) => UMLAUTS[c])
+    .normalize("NFKD").replace(/[^\x00-\x7f]/g, "").toLowerCase();
+  return t.replace(/[^a-z0-9]+/g, sep).replace(new RegExp(`^${sep}+|${sep}+$`, "g"), "");
+}
+
+export function athleteKey(org, athleteId, name) {
+  if (athleteId && NPC_ORGS.has(org)) return `npc-${athleteId}`;
+  const slug = slugify(name);
+  return slug ? `n-${slug}` : null;
+}
+
+export function athleteShard(key) {  // 32-bit FNV-1a mod 512
+  let h = 0x811c9dc5;
+  for (let i = 0; i < key.length; i++) {
+    h ^= key.charCodeAt(i);
+    h = Math.imul(h, 0x01000193) >>> 0;
+  }
+  return h % 512;
+}
+
+export function athleteUrl(key) {
+  return `athlete.html?k=${encodeURIComponent(key)}`;
+}

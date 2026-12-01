@@ -1,4 +1,4 @@
-import { getJSON, loadResultsIndex, esc, safeUrl, parseDate, fmtDate, place, trophy, contestUrl, filterOptions, matchesFilter } from "./common.js";
+import { getJSON, loadResultsIndex, esc, safeUrl, parseDate, fmtDate, place, trophy, contestUrl, filterOptions, matchesFilter, slugify, athleteUrl } from "./common.js";
 
 const UP_PAGE = 8;
 const RES_PAGE = 9;
@@ -119,6 +119,28 @@ function renderResults() {
   $("res-more").hidden = list.length <= state.resShown;
 }
 
+// ---------- Athlete search ----------
+let athleteList = null; // [[key, name, shows, wins, words[]]], loaded on first search
+let athleteListLoading = null;
+async function renderAthletes() {
+  const q = state.q;
+  const words = slugify(q, " ").split(" ").filter(Boolean);
+  if (q.trim().length < 3 || !words.length) { $("athletes").hidden = true; return; }
+  if (!athleteList) {
+    athleteListLoading ||= getJSON("athletes/search.json").then((raw) => {
+      athleteList = (raw || []).map((a) => [...a, slugify(a[1], " ").split(" ")]);
+    });
+    await athleteListLoading;
+    if (q !== state.q) return; // user kept typing; a newer call renders
+  }
+  const hits = athleteList.filter((a) => words.every((w) => a[4].some((n) => n.startsWith(w))));
+  $("athletes").hidden = !hits.length;
+  $("ath-count").textContent = hits.length > 12 ? `showing 12 of ${hits.length}` : "";
+  $("ath-grid").innerHTML = hits.slice(0, 12).map(([key, name, shows, wins]) => `
+    <a class="athlete-link" href="${athleteUrl(key)}"><strong>${esc(name)}</strong>
+    <span>${shows} show${shows === 1 ? "" : "s"}${wins ? ` · ${wins} win${wins === 1 ? "" : "s"}` : ""}</span></a>`).join("");
+}
+
 // ---------- Events ----------
 $("filters").addEventListener("click", (ev) => {
   const b = ev.target.closest("[data-up]");
@@ -136,7 +158,7 @@ $("up-more").addEventListener("click", () => { state.upShown += UP_PAGE; renderU
 $("res-more").addEventListener("click", () => { state.resShown += RES_PAGE; renderResults(); });
 $("q").addEventListener("input", (ev) => {
   state.q = ev.target.value; state.upShown = UP_PAGE; state.resShown = RES_PAGE;
-  renderUpcoming(); renderResults();
+  renderUpcoming(); renderResults(); renderAthletes();
 });
 
 // ---------- Load ----------
