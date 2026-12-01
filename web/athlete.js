@@ -1,4 +1,15 @@
-import { getJSON, esc, safeUrl, fmtDate, contestUrl, athleteShard } from "./common.js";
+import { getJSON, esc, safeUrl, fmtDate, contestUrl, athleteShard, isFavorite, toggleFavorite, updateFavCount, starIcon } from "./common.js";
+
+updateFavCount();
+
+function renderFavButton(name) {
+  const on = isFavorite(key);
+  const b = $("fav-btn");
+  b.hidden = false;
+  b.setAttribute("aria-pressed", String(on));
+  b.innerHTML = `${starIcon(on)}<span style="margin-left:8px">${on ? "In favorites" : "Add to favorites"}</span>`;
+  b.onclick = () => { toggleFavorite(key, name); renderFavButton(name); };
+}
 
 const $ = (id) => document.getElementById(id);
 const key = new URLSearchParams(location.search).get("k") || "";
@@ -31,6 +42,7 @@ function ordinal(n) {
   const shows = new Set(a.r.map((r) => r[0])).size;
   $("meta").textContent = [`${shows} show${shows === 1 ? "" : "s"}`, feds.join(", ")].filter(Boolean).join(" · ");
   if (a.u) { $("profile").href = safeUrl(a.u); $("profile").hidden = false; }
+  renderFavButton(a.n);
   $("name-note").hidden = !key.startsWith("n-");
 
   const placed = a.r.map((r) => r[3]).filter((p) => p != null);

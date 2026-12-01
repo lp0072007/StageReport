@@ -1,4 +1,4 @@
-import { getJSON, loadResultsIndex, esc, safeUrl, parseDate, fmtDate, place, trophy, contestUrl, filterOptions, matchesFilter, slugify, athleteUrl } from "./common.js";
+import { getJSON, loadResultsIndex, esc, safeUrl, parseDate, fmtDate, place, trophy, contestUrl, filterOptions, matchesFilter, slugify, athleteUrl, updateFavCount } from "./common.js";
 
 const UP_PAGE = 8;
 const RES_PAGE = 9;
@@ -162,6 +162,7 @@ $("q").addEventListener("input", (ev) => {
 });
 
 // ---------- Load ----------
+updateFavCount();
 (async () => {
   const [up, results] = await Promise.all([getJSON("upcoming.json"), loadResultsIndex()]);
   const today = new Date(); today.setHours(0, 0, 0, 0);

@@ -103,3 +103,41 @@ export function athleteShard(key) {  // 32-bit FNV-1a mod 512
 export function athleteUrl(key) {
   return `athlete.html?k=${encodeURIComponent(key)}`;
 }
+
+// ---- Favorites: stored in this browser only (localStorage), as [{k: key, n: name}] ----
+const FAV_KEY = "stagereport:favorites";
+
+export function getFavorites() {
+  try {
+    const v = JSON.parse(localStorage.getItem(FAV_KEY) || "[]");
+    return Array.isArray(v) ? v.filter((f) => f && typeof f.k === "string") : [];
+  } catch { return []; }
+}
+
+function saveFavorites(list) {
+  try { localStorage.setItem(FAV_KEY, JSON.stringify(list)); } catch { /* private mode / storage blocked */ }
+  updateFavCount();
+}
+
+export function isFavorite(key) {
+  return getFavorites().some((f) => f.k === key);
+}
+
+export function toggleFavorite(key, name) {
+  const list = getFavorites();
+  const next = list.some((f) => f.k === key) ? list.filter((f) => f.k !== key) : [...list, { k: key, n: name }];
+  saveFavorites(next);
+  return next.some((f) => f.k === key);
+}
+
+export function removeFavorite(key) {
+  saveFavorites(getFavorites().filter((f) => f.k !== key));
+}
+
+// Shows "Favorites (3)" in the header nav on every page.
+export function updateFavCount() {
+  const el = document.getElementById("fav-count");
+  if (el) { const n = getFavorites().length; el.textContent = n ? ` (${n})` : ""; }
+}
+
+export const starIcon = (filled) => `<svg width="20" height="20" viewBox="0 0 24 24" fill="${filled ? "#f5b301" : "none"}" stroke="#f5b301" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9L12 3z"/></svg>`;

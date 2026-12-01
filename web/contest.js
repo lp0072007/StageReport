@@ -1,4 +1,6 @@
-import { getJSON, esc, safeUrl, fmtDate, place, parseDate, athleteKey, athleteUrl } from "./common.js";
+import { getJSON, esc, safeUrl, fmtDate, place, parseDate, athleteKey, athleteUrl, updateFavCount } from "./common.js";
+
+updateFavCount();
 
 const $ = (id) => document.getElementById(id);
 // "open" -> "Open", "class a" -> "Class A"; leaves "bis 175 cm" readable.
