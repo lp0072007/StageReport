@@ -26,6 +26,7 @@ class Placing:
     athlete: str
     athlete_id: str | None  # source's athlete id, stable across contests
     url: str | None
+    club: str | None = None  # gym / team / home town, when the source lists it
 
 
 @dataclass
@@ -64,6 +65,8 @@ class ContestResult:
     url: str
     source: str
     divisions: list[Division] = field(default_factory=list)
+    location: str | None = None   # city or venue
+    country: str | None = None
 
     def summary(self) -> dict:
         return {
@@ -72,10 +75,26 @@ class ContestResult:
             "date": self.date,
             "org": self.org,
             "federation": self.federation,
+            "location": self.location,
+            "country": self.country,
             "url": self.url,
             "athletes": sum(len(c.placings) for d in self.divisions for c in d.classes),
-            "winners": [{"division": d.name, "athlete": d.winner()} for d in self.divisions if d.winner()],
+            "winners": self.winners(),
         }
+
+    def winners(self) -> list[dict]:
+        """Division winners first; then, for divisions split into classes with no overall, each class winner."""
+        main, per_class = [], []
+        for d in self.divisions:
+            w = d.winner()
+            if w:
+                main.append({"division": d.name, "athlete": w})
+                continue
+            for c in d.classes:
+                first = next((p.athlete for p in c.placings if p.place == 1), None)
+                if first:
+                    per_class.append({"division": f"{d.name} · {c.name}", "athlete": first})
+        return main + per_class
 
 
 def to_dict(obj) -> dict:

@@ -51,7 +51,22 @@ export function fmtDate(iso, opts = { day: "numeric", month: "short", year: "num
 }
 
 export function place(e) {
-  return [e.city, e.country].filter(Boolean).join(", ") || "Location TBC";
+  const where = e.city || e.location || e.venue;
+  return [where, e.country].filter(Boolean).join(", ") || "Location TBC";
+}
+
+// Filter chips shared by both lists: "All", "Germany", then each federation.
+export function filterOptions(items) {
+  const feds = [...new Set(items.map((i) => i.federation).filter(Boolean))].sort();
+  const opts = [{ key: "all", label: "All" }];
+  if (items.some((i) => i.country === "Germany")) opts.push({ key: "country:Germany", label: "Germany" });
+  return opts.concat(feds.map((f) => ({ key: `fed:${f}`, label: f })));
+}
+
+export function matchesFilter(item, key) {
+  if (key === "all") return true;
+  if (key.startsWith("country:")) return item.country === key.slice(8);
+  return item.federation === key.slice(4);
 }
 
 export const trophy = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f5b301" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg>`;

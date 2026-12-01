@@ -49,8 +49,13 @@ def test_winner_prefers_open_over_masters():
         ContestClass("open", "open", [Placing(1, "Open Champ", None, None)]),
     ])
     assert d.winner() == "Open Champ"
-    assert Division("X", [ContestClass("class-a", "a", [Placing(1, "A", None, None)]),
-                          ContestClass("class-b", "b", [Placing(1, "B", None, None)])]).winner() is None
+    split = Division("X", [ContestClass("class-a", "a", [Placing(1, "A", None, None)]),
+                           ContestClass("class-b", "b", [Placing(1, "B", None, None)])])
+    assert split.winner() is None
+    from stagereport_scraper.models import ContestResult
+    c = ContestResult("2026/x", "X", None, 2026, "npc", "NPC", "u", "s", divisions=[split, d])
+    assert c.winners() == [{"division": "Men's Physique", "athlete": "Open Champ"},
+                           {"division": "X · a", "athlete": "A"}, {"division": "X · b", "athlete": "B"}]
 
 
 def test_parse_contest_list_skips_org_pages():

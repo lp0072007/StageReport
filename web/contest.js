@@ -1,7 +1,8 @@
 import { getJSON, esc, safeUrl, fmtDate, place, parseDate } from "./common.js";
 
 const $ = (id) => document.getElementById(id);
-const cap = (s) => String(s).replace(/\b\w/g, (ch) => ch.toUpperCase());
+// "open" -> "Open", "class a" -> "Class A"; leaves "bis 175 cm" readable.
+const cap = (s) => String(s).replace(/^\p{Ll}/u, (ch) => ch.toUpperCase()).replace(/\s([a-z])$/, (m, ch) => " " + ch.toUpperCase());
 const id = new URLSearchParams(location.search).get("id") || "";
 const state = { contest: null, div: 0, cls: 0 };
 
@@ -47,20 +48,26 @@ function render() {
       <span class="muted" style="font-size:14px">${esc(div.name)} · ${esc(cap(cls.name))}</span>
     </div>`).join("") : "";
 
+  const hasClub = cls.placings.some((p) => p.club);
+  $("club-col").hidden = !hasClub;
   $("rows").innerHTML = cls.placings.map((p) => `
-    <tr><td class="place ${p.place && p.place <= 3 ? "p" + p.place : ""}">${p.place ?? "–"}</td><td>${athleteLink(p)}</td></tr>`).join("");
+    <tr><td class="place ${p.place && p.place <= 3 ? "p" + p.place : ""}">${p.place ?? "–"}</td><td>${athleteLink(p)}</td>${hasClub ? `<td class="muted">${esc(p.club || "")}</td>` : ""}</tr>`).join("");
 }
 
 function renderSide(c, upcoming) {
   const athletes = c.divisions.reduce((n, d) => n + d.classes.reduce((m, k) => m + k.placings.length, 0), 0);
   $("info").insertAdjacentHTML("beforeend", [
-    ["Federation", c.federation], ["Date", fmtDate(c.date)], ["Divisions", c.divisions.length], ["Placings", athletes],
+    ["Federation", c.federation], ["Date", fmtDate(c.date)], ["Location", place(c)], ["Divisions", c.divisions.length], ["Placings", athletes],
   ].map(([k, v]) => `<div class="kv"><span>${esc(k)}</span><span>${esc(v)}</span></div>`).join(""));
 
-  $("winners").insertAdjacentHTML("beforeend", c.divisions.map((d) => {
+  // Overall/open winner per division; for divisions split into classes without one, each class winner.
+  const rows = c.divisions.flatMap((d) => {
     const w = winnerOf(d);
-    return w ? `<div class="kv"><span>${esc(d.name)}</span><span>${esc(w)}</span></div>` : "";
-  }).join(""));
+    if (w) return [[d.name, w]];
+    return d.classes.map((k) => [`${d.name} · ${cap(k.name)}`, k.placings.find((p) => p.place === 1)?.athlete]).filter((r) => r[1]);
+  });
+  $("winners").insertAdjacentHTML("beforeend", rows.map(([k, v]) =>
+    `<div class="kv"><span>${esc(k)}</span><span>${esc(v)}</span></div>`).join(""));
 
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const next = (upcoming?.events || []).find((e) => parseDate(e.start_date) >= today);
@@ -96,7 +103,7 @@ $("classes").addEventListener("click", (ev) => {
 });
 
 (async () => {
-  const ok = /^\d{4}\/[a-z0-9_]+$/.test(id);
+  const ok = /^\d{4}\/[a-z0-9_-]+$/.test(id);
   const [c, upcoming] = await Promise.all([ok ? getJSON(`results/${id}.json`) : null, getJSON("upcoming.json")]);
   if (!c || !c.divisions?.length) {
     $("title").textContent = "Competition not found";
@@ -108,8 +115,14 @@ $("classes").addEventListener("click", (ev) => {
   state.cls = mainClassIndex(c.divisions[0]);
   document.title = `${c.name} results – Stage Report`;
   $("title").textContent = c.name;
-  $("meta").textContent = `${fmtDate(c.date, { weekday: "short", day: "numeric", month: "short", year: "numeric" })} · ${c.federation}`;
+  $("meta").textContent = [fmtDate(c.date, { weekday: "short", day: "numeric", month: "short", year: "numeric" }),
+    c.location || c.country ? place(c) : null, c.federation].filter(Boolean).join(" · ");
   $("source").href = safeUrl(c.url);
+  if (/\.pdf$/i.test(c.url)) $("source").textContent = "Official results (PDF)";
+  if (c.source) {
+    $("source-foot").textContent = c.source;
+    $("source-foot").href = safeUrl(new URL(c.url).origin);
+  }
   render();
   renderSide(c, upcoming);
 })();

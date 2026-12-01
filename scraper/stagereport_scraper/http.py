@@ -20,6 +20,9 @@ class PoliteClient:
     def __init__(self, min_delay: float = DEFAULT_DELAY, timeout: float = 30.0):
         self.session = requests.Session()
         self.session.headers["User-Agent"] = USER_AGENT
+        # We wait >=10 s between requests anyway; some small sites drop idle keep-alive
+        # connections, which then fails as "SSL: UNEXPECTED_EOF". A fresh connection each time avoids that.
+        self.session.headers["Connection"] = "close"
         self.min_delay = min_delay
         self.timeout = timeout
         self._robots: dict[str, urllib.robotparser.RobotFileParser] = {}

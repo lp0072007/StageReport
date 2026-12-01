@@ -1,8 +1,14 @@
-import { getJSON, loadResultsIndex, esc, safeUrl, parseDate, fmtDate, place, trophy, contestUrl } from "./common.js";
+import { getJSON, loadResultsIndex, esc, safeUrl, parseDate, fmtDate, place, trophy, contestUrl, filterOptions, matchesFilter } from "./common.js";
 
 const UP_PAGE = 8;
 const RES_PAGE = 9;
-const state = { q: "", cat: "All", fed: "All", upShown: UP_PAGE, resShown: RES_PAGE, events: [], results: [] };
+const state = { q: "", upFilter: "all", resFilter: "all", upShown: UP_PAGE, resShown: RES_PAGE, events: [], results: [] };
+
+function chips(items, active, attr) {
+  const opts = filterOptions(items);
+  return opts.length > 2 ? opts.map((o) =>
+    `<button type="button" class="chip" aria-pressed="${o.key === active}" ${attr}="${esc(o.key)}">${esc(o.label)}</button>`).join("") : "";
+}
 
 const $ = (id) => document.getElementById(id);
 const norm = (s) => String(s || "").toLowerCase();
@@ -57,23 +63,21 @@ function shortCat(c) {
 }
 
 function renderFilters() {
-  const cats = ["All", ...new Set(state.events.map((e) => shortCat(e.category)))];
-  $("filters").innerHTML = cats.map((c) =>
-    `<button type="button" class="chip" aria-pressed="${c === state.cat}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+  $("filters").innerHTML = chips(state.events, state.upFilter, "data-up");
 }
 
 function renderUpcoming() {
   const q = norm(state.q);
   const list = state.events.filter((e) =>
-    (state.cat === "All" || shortCat(e.category) === state.cat) &&
+    matchesFilter(e, state.upFilter) &&
     (!q || norm(`${e.name} ${e.city} ${e.country} ${e.venue}`).includes(q)));
   const shown = list.slice(0, state.upShown);
   $("up-list").innerHTML = shown.length ? shown.map((e) => {
     const d = parseDate(e.start_date);
     return `<div class="event">
       <div class="event-date"><small>${d ? esc(d.toLocaleDateString("en-GB", { month: "short" }).toUpperCase()) : ""}</small><b>${d ? d.getDate() : "?"}</b></div>
-      <div class="event-info"><strong>${esc(e.name)}</strong><span>${esc(place(e))} · ${esc(e.federation)}</span></div>
-      <span class="badge badge-soft">${esc(shortCat(e.category))}</span>
+      <div class="event-info"><strong>${esc(e.name)}</strong><span>${esc(place(e))} · ${esc(shortCat(e.category))}</span></div>
+      <span class="badge badge-soft">${esc(e.federation)}</span>
       <a class="btn" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Details<span class="sr-only"> for ${esc(e.name)}</span></a>
     </div>`;
   }).join("") : `<div class="empty">No upcoming competitions match.</div>`;
@@ -82,21 +86,19 @@ function renderUpcoming() {
 
 // ---------- Results ----------
 function renderFedFilters() {
-  const feds = ["All", ...new Set(state.results.map((r) => r.federation))];
-  $("fed-filters").innerHTML = feds.length > 2 ? feds.map((f) =>
-    `<button type="button" class="chip" aria-pressed="${f === state.fed}" data-fed="${esc(f)}">${esc(f)}</button>`).join("") : "";
+  $("fed-filters").innerHTML = chips(state.results, state.resFilter, "data-res");
 }
 
 function renderResults() {
   const q = norm(state.q);
   const list = state.results.filter((r) =>
-    (state.fed === "All" || r.federation === state.fed) &&
-    (!q || norm(`${r.name} ${r.winners.map((w) => w.athlete).join(" ")}`).includes(q)));
+    matchesFilter(r, state.resFilter) &&
+    (!q || norm(`${r.name} ${r.location} ${r.country} ${r.winners.map((w) => w.athlete).join(" ")}`).includes(q)));
   const shown = list.slice(0, state.resShown);
   $("res-grid").innerHTML = shown.length ? shown.map((r) => `
     <a class="card" href="${contestUrl(r.id)}">
       <div>
-        <div class="muted" style="font-size:14px">${esc(fmtDate(r.date))} · ${esc(r.federation)} · ${r.athletes} athletes</div>
+        <div class="muted" style="font-size:14px">${[fmtDate(r.date), r.location, r.federation, `${r.athletes} athletes`].filter(Boolean).map(esc).join(" · ")}</div>
         <h3>${esc(r.name)}</h3>
       </div>
       <ul class="winners">
@@ -109,15 +111,15 @@ function renderResults() {
 
 // ---------- Events ----------
 $("filters").addEventListener("click", (ev) => {
-  const b = ev.target.closest("[data-cat]");
+  const b = ev.target.closest("[data-up]");
   if (!b) return;
-  state.cat = b.dataset.cat; state.upShown = UP_PAGE;
+  state.upFilter = b.dataset.up; state.upShown = UP_PAGE;
   renderFilters(); renderUpcoming();
 });
 $("fed-filters").addEventListener("click", (ev) => {
-  const b = ev.target.closest("[data-fed]");
+  const b = ev.target.closest("[data-res]");
   if (!b) return;
-  state.fed = b.dataset.fed; state.resShown = RES_PAGE;
+  state.resFilter = b.dataset.res; state.resShown = RES_PAGE;
   renderFedFilters(); renderResults();
 });
 $("up-more").addEventListener("click", () => { state.upShown += UP_PAGE; renderUpcoming(); });
