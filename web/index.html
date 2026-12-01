@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stage Report – Bodybuilding competitions & results</title>
+<meta name="description" content="Upcoming bodybuilding competitions, past results, winners and full placings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#f5b301" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/></svg>
+      <span>Stage Report</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#upcoming">Upcoming</a>
+      <a href="#results">Results</a>
+    </nav>
+    <label class="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <span class="sr-only">Search shows or athletes</span>
+      <input id="q" type="search" placeholder="Search shows, countries or winners" autocomplete="off">
+    </label>
+  </div>
+</header>
+
+<section class="hero" id="hero" aria-labelledby="next-title" hidden>
+  <div class="wrap">
+    <div class="hero-main">
+      <span class="badge">Next competition</span>
+      <h1 class="display" id="next-title"></h1>
+      <p class="hero-meta" id="next-meta"></p>
+      <div class="row" id="next-tags"></div>
+      <div class="row" style="margin-top:8px">
+        <a class="btn btn-gold" id="next-link" href="#" target="_blank" rel="noopener">Event page</a>
+        <a class="btn" id="next-ics" href="#" download="event.ics">Add to calendar</a>
+      </div>
+    </div>
+    <div class="countdown-card">
+      <div class="label">Starts in</div>
+      <div class="countdown" id="countdown" aria-live="off">
+        <div><b data-u="d">–</b><span>days</span></div>
+        <div><b data-u="h">–</b><span>hours</span></div>
+        <div><b data-u="m">–</b><span>min</span></div>
+        <div><b data-u="s">–</b><span>sec</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="section" id="upcoming" aria-labelledby="up-title">
+    <div class="section-head">
+      <h2 class="display" id="up-title">Upcoming competitions</h2>
+      <div class="row" role="group" aria-label="Filter by category" id="filters"></div>
+    </div>
+    <div class="list" id="up-list"><div class="empty">Loading…</div></div>
+    <button class="btn more" id="up-more" type="button" hidden>Show more</button>
+  </section>
+
+  <section class="section" id="results" aria-labelledby="res-title">
+    <div class="section-head">
+      <h2 class="display" id="res-title">Latest results</h2>
+      <div class="row" role="group" aria-label="Filter by federation" id="fed-filters"></div>
+    </div>
+    <div class="grid" id="res-grid"><div class="empty">Loading…</div></div>
+    <button class="btn more" id="res-more" type="button" hidden>Show more</button>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Stage Report — competition calendar &amp; results</span>
+    <span>Data: <a href="https://www.ifbbpro.com/schedule/" rel="noopener">ifbbpro.com</a> · <a href="https://contests.npcnewsonline.com/" rel="noopener">npcnewsonline.com</a> · <span id="updated"></span></span>
+  </div>
+</footer>
+<script type="module" src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+import { getJSON, loadResultsIndex, esc, safeUrl, parseDate, fmtDate, place, trophy, contestUrl } from "./common.js";
+
+const UP_PAGE = 8;
+const RES_PAGE = 9;
+const state = { q: "", cat: "All", fed: "All", upShown: UP_PAGE, resShown: RES_PAGE, events: [], results: [] };
+
+const $ = (id) => document.getElementById(id);
+const norm = (s) => String(s || "").toLowerCase();
+
+// ---------- Hero: next competition + countdown ----------
+function renderHero(e) {
+  if (!e) return;
+  $("hero").hidden = false;
+  $("next-title").textContent = e.name;
+  const range = e.end_date && e.end_date !== e.start_date
+    ? `${fmtDate(e.start_date, { day: "numeric", month: "short" })} – ${fmtDate(e.end_date)}`
+    : fmtDate(e.start_date, { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+  $("next-meta").textContent = [range, e.venue && e.venue !== e.city ? e.venue : null, place(e)].filter(Boolean).join(" · ");
+  $("next-tags").innerHTML = [e.federation, e.category].filter(Boolean).map((t) => `<span class="tag">${esc(t)}</span>`).join("");
+  $("next-link").href = safeUrl(e.url);
+  $("next-ics").href = icsHref(e);
+
+  const target = parseDate(e.start_date);
+  const cells = Object.fromEntries([...document.querySelectorAll("#countdown b")].map((b) => [b.dataset.u, b]));
+  const tick = () => {
+    let s = Math.max(0, Math.floor((target - new Date()) / 1000));
+    const d = Math.floor(s / 86400); s -= d * 86400;
+    const h = Math.floor(s / 3600); s -= h * 3600;
+    const m = Math.floor(s / 60); s -= m * 60;
+    cells.d.textContent = d;
+    cells.h.textContent = String(h).padStart(2, "0");
+    cells.m.textContent = String(m).padStart(2, "0");
+    cells.s.textContent = String(s).padStart(2, "0");
+  };
+  tick();
+  setInterval(tick, 1000);
+}
+
+function icsHref(e) {
+  const d = (iso) => iso.replaceAll("-", "");
+  const end = parseDate(e.end_date || e.start_date);
+  end.setDate(end.getDate() + 1);
+  const endIso = `${end.getFullYear()}${String(end.getMonth() + 1).padStart(2, "0")}${String(end.getDate()).padStart(2, "0")}`;
+  const ics = [
+    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//StageReport//EN", "BEGIN:VEVENT",
+    `UID:${e.id}@stagereport`, `DTSTART;VALUE=DATE:${d(e.start_date)}`, `DTEND;VALUE=DATE:${endIso}`,
+    `SUMMARY:${e.name.replace(/[,;\\]/g, " ")}`, `LOCATION:${place(e).replace(/[,;\\]/g, " ")}`, `URL:${e.url}`,
+    "END:VEVENT", "END:VCALENDAR",
+  ].join("\r\n");
+  return "data:text/calendar;charset=utf-8," + encodeURIComponent(ics);
+}
+
+// ---------- Upcoming ----------
+function shortCat(c) {
+  if (!c) return "Other";
+  return c.replace(/^IFBB Pro League\s*/i, "").trim() || c;
+}
+
+function renderFilters() {
+  const cats = ["All", ...new Set(state.events.map((e) => shortCat(e.category)))];
+  $("filters").innerHTML = cats.map((c) =>
+    `<button type="button" class="chip" aria-pressed="${c === state.cat}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+}
+
+function renderUpcoming() {
+  const q = norm(state.q);
+  const list = state.events.filter((e) =>
+    (state.cat === "All" || shortCat(e.category) === state.cat) &&
+    (!q || norm(`${e.name} ${e.city} ${e.country} ${e.venue}`).includes(q)));
+  const shown = list.slice(0, state.upShown);
+  $("up-list").innerHTML = shown.length ? shown.map((e) => {
+    const d = parseDate(e.start_date);
+    return `<div class="event">
+      <div class="event-date"><small>${d ? esc(d.toLocaleDateString("en-GB", { month: "short" }).toUpperCase()) : ""}</small><b>${d ? d.getDate() : "?"}</b></div>
+      <div class="event-info"><strong>${esc(e.name)}</strong><span>${esc(place(e))} · ${esc(e.federation)}</span></div>
+      <span class="badge badge-soft">${esc(shortCat(e.category))}</span>
+      <a class="btn" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">Details<span class="sr-only"> for ${esc(e.name)}</span></a>
+    </div>`;
+  }).join("") : `<div class="empty">No upcoming competitions match.</div>`;
+  $("up-more").hidden = list.length <= state.upShown;
+}
+
+// ---------- Results ----------
+function renderFedFilters() {
+  const feds = ["All", ...new Set(state.results.map((r) => r.federation))];
+  $("fed-filters").innerHTML = feds.length > 2 ? feds.map((f) =>
+    `<button type="button" class="chip" aria-pressed="${f === state.fed}" data-fed="${esc(f)}">${esc(f)}</button>`).join("") : "";
+}
+
+function renderResults() {
+  const q = norm(state.q);
+  const list = state.results.filter((r) =>
+    (state.fed === "All" || r.federation === state.fed) &&
+    (!q || norm(`${r.name} ${r.winners.map((w) => w.athlete).join(" ")}`).includes(q)));
+  const shown = list.slice(0, state.resShown);
+  $("res-grid").innerHTML = shown.length ? shown.map((r) => `
+    <a class="card" href="${contestUrl(r.id)}">
+      <div>
+        <div class="muted" style="font-size:14px">${esc(fmtDate(r.date))} · ${esc(r.federation)} · ${r.athletes} athletes</div>
+        <h3>${esc(r.name)}</h3>
+      </div>
+      <ul class="winners">
+        ${r.winners.slice(0, 4).map((w) => `<li>${trophy}<span class="div">${esc(w.division)}</span><span class="who">${esc(w.athlete)}</span></li>`).join("")}
+      </ul>
+      <span class="go">Full placings →</span>
+    </a>`).join("") : `<div class="empty">No results match.</div>`;
+  $("res-more").hidden = list.length <= state.resShown;
+}
+
+// ---------- Events ----------
+$("filters").addEventListener("click", (ev) => {
+  const b = ev.target.closest("[data-cat]");
+  if (!b) return;
+  state.cat = b.dataset.cat; state.upShown = UP_PAGE;
+  renderFilters(); renderUpcoming();
+});
+$("fed-filters").addEventListener("click", (ev) => {
+  const b = ev.target.closest("[data-fed]");
+  if (!b) return;
+  state.fed = b.dataset.fed; state.resShown = RES_PAGE;
+  renderFedFilters(); renderResults();
+});
+$("up-more").addEventListener("click", () => { state.upShown += UP_PAGE; renderUpcoming(); });
+$("res-more").addEventListener("click", () => { state.resShown += RES_PAGE; renderResults(); });
+$("q").addEventListener("input", (ev) => {
+  state.q = ev.target.value; state.upShown = UP_PAGE; state.resShown = RES_PAGE;
+  renderUpcoming(); renderResults();
+});
+
+// ---------- Load ----------
+(async () => {
+  const [up, results] = await Promise.all([getJSON("upcoming.json"), loadResultsIndex()]);
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  state.events = (up?.events || []).filter((e) => parseDate(e.end_date || e.start_date) >= today);
+  state.results = results;
+  if (up?.updated) $("updated").textContent = `updated ${fmtDate(up.updated)}`;
+  renderHero(state.events[0]);
+  renderFilters(); renderUpcoming();
+  renderFedFilters(); renderResults();
+})();

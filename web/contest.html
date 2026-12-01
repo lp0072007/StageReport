@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Results – Stage Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#f5b301" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/></svg>
+      <span>Stage Report</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#upcoming">Upcoming</a>
+      <a href="./#results" aria-current="page">Results</a>
+    </nav>
+  </div>
+</header>
+
+<section class="contest-head">
+  <div class="wrap">
+    <a class="back" href="./#results">← Back to all results</a>
+    <div class="section-head">
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <span class="badge badge-soft">Final results</span>
+        <h1 class="display" id="title">Loading…</h1>
+        <p class="hero-meta" id="meta"></p>
+      </div>
+      <a class="btn" id="source" href="#" target="_blank" rel="noopener">Official results page</a>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Divisions" id="tabs"></div>
+  </div>
+</section>
+
+<main class="wrap" id="main">
+  <section class="podium" aria-label="Podium" id="podium"></section>
+  <div class="layout">
+    <section class="section" aria-labelledby="pl-title">
+      <div class="section-head">
+        <h2 class="display" id="pl-title" style="font-size:36px">Full placings</h2>
+        <div class="row" role="group" aria-label="Class" id="classes"></div>
+      </div>
+      <div class="table-box">
+        <table>
+          <thead><tr><th scope="col">Place</th><th scope="col">Athlete</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+    <aside>
+      <div class="box" id="info"><h3>Event info</h3></div>
+      <div class="box" id="winners"><h3>Division winners</h3></div>
+      <div class="box" id="next" hidden><h3>Next up</h3></div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Stage Report — competition calendar &amp; results</span>
+    <span>Results data: <a href="https://contests.npcnewsonline.com/" rel="noopener">npcnewsonline.com</a></span>
+  </div>
+</footer>
+<script type="module" src="contest.js"></script>
+</body>
+</html>

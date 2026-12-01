@@ -6,6 +6,7 @@ Bodybuilding competition calendar and results: upcoming shows, past shows, winne
 
 | Folder | What |
 | --- | --- |
+| `web/` | The website: plain HTML/CSS/JS, no build step; reads `data/` |
 | `scraper/` | Python scraper that collects schedules and results |
 | `data/` | JSON output; the website reads this |
 | `.github/workflows/scrape.yml` | Runs the scraper every Monday and commits new data |
@@ -21,7 +22,15 @@ Planned: IFBB Elite Pro, WNBF and European federations, one module each in `scra
 
 The scraper is polite on purpose: it follows each site's `robots.txt`, waits at least 10 s between requests to the same site, and only fetches contests it hasn't saved yet.
 
-## Run it locally
+## View the website locally
+
+```sh
+python -m http.server 8000   # from the repo root
+```
+
+Then open http://localhost:8000/web/
+
+## Run the scraper locally
 
 ```sh
 cd scraper
