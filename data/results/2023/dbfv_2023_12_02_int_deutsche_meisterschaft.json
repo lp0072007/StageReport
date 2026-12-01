@@ -1,0 +1,1559 @@
+{
+  "id": "2023/dbfv_2023_12_02_int_deutsche_meisterschaft",
+  "name": "Int. Deutsche Meisterschaft",
+  "date": "2023-12-02",
+  "year": 2023,
+  "org": "dbfv",
+  "federation": "DBFV",
+  "url": "https://www.dbfv.de/wp-content/uploads/Ergebnisse-IDM-23.pdf",
+  "source": "dbfv.de",
+  "divisions": [
+    {
+      "name": "Männer Physique",
+      "classes": [
+        {
+          "slug": "bis_175_cm",
+          "name": "bis 175 cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Florian Simunovic",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Larry"
+            },
+            {
+              "place": 2,
+              "athlete": "Hamid Mardanyar",
+              "athlete_id": null,
+              "url": null,
+              "club": "Great Body"
+            },
+            {
+              "place": 3,
+              "athlete": "Alaa Manala Ali",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Supplement"
+            },
+            {
+              "place": 4,
+              "athlete": "Ihsan Nezami",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 5,
+              "athlete": "Gurwinder Singh",
+              "athlete_id": null,
+              "url": null,
+              "club": "Body Coach Berlin"
+            },
+            {
+              "place": 6,
+              "athlete": "Anwar Huwaidi",
+              "athlete_id": null,
+              "url": null,
+              "club": "Nova Gym + Team Heimerdinger"
+            },
+            {
+              "place": 7,
+              "athlete": "Daniel Otremba",
+              "athlete_id": null,
+              "url": null,
+              "club": "Olymp Fitness Center"
+            },
+            {
+              "place": 8,
+              "athlete": "Daniel Wittelsberger",
+              "athlete_id": null,
+              "url": null,
+              "club": "Powerhouse Gym Lahnstein"
+            },
+            {
+              "place": 9,
+              "athlete": "Kevin Netz",
+              "athlete_id": null,
+              "url": null,
+              "club": "BWBF-Leistungszentrum,"
+            },
+            {
+              "place": 10,
+              "athlete": "Andrei Gabor",
+              "athlete_id": null,
+              "url": null,
+              "club": "IFBB Luxemburg"
+            },
+            {
+              "place": 11,
+              "athlete": "Zlatko Kasnar",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Dingolfing"
+            },
+            {
+              "place": 12,
+              "athlete": "Maximilian Bachmair",
+              "athlete_id": null,
+              "url": null,
+              "club": "Club Aktiv Arnold Holzkirchen"
+            }
+          ]
+        },
+        {
+          "slug": "bis_180_cm",
+          "name": "bis 180 cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ehsan Mahjoobnia",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fit One Hamburg"
+            },
+            {
+              "place": 2,
+              "athlete": "Abdellah Benhachoum",
+              "athlete_id": null,
+              "url": null,
+              "club": "Top Fit Sportscamp"
+            },
+            {
+              "place": 3,
+              "athlete": "Davinelle Fields",
+              "athlete_id": null,
+              "url": null,
+              "club": "5K Athletes"
+            },
+            {
+              "place": 4,
+              "athlete": "Robin Dürselen",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 5,
+              "athlete": "Ahmad Al Abdelaziz",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 6,
+              "athlete": "Zabiullah Rezai",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 7,
+              "athlete": "David Pyka",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Holzer"
+            },
+            {
+              "place": 8,
+              "athlete": "Szabolcs Dudas",
+              "athlete_id": null,
+              "url": null,
+              "club": "Nova Gym + Team Heimerdinger"
+            },
+            {
+              "place": 9,
+              "athlete": "Marc-Anthony Scheuer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Sportschule Gudensberg"
+            },
+            {
+              "place": 10,
+              "athlete": "Hannes Alkofer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Regensburg"
+            }
+          ]
+        },
+        {
+          "slug": "ueber_180_cm",
+          "name": "über 180 cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mohammed Asiala",
+              "athlete_id": null,
+              "url": null,
+              "club": "Nova Gym + Team Heimerdinger"
+            },
+            {
+              "place": 2,
+              "athlete": "Patric Müller",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitness M-ONE, Buchen"
+            },
+            {
+              "place": 3,
+              "athlete": "Nico Schächtl",
+              "athlete_id": null,
+              "url": null,
+              "club": "Gym 26 Dachau"
+            },
+            {
+              "place": 4,
+              "athlete": "Julian Graf",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bodyteam Engel"
+            },
+            {
+              "place": 5,
+              "athlete": "Christian Lenz",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 6,
+              "athlete": "Noah Rieck",
+              "athlete_id": null,
+              "url": null,
+              "club": "Physiogym"
+            },
+            {
+              "place": 7,
+              "athlete": "Jerome Theunissen",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            }
+          ]
+        },
+        {
+          "slug": "overall",
+          "name": "Overall",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Florian Simunovic",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Larry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Muscular Männer Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dominik Wimmer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Powerhouse, Ludwigsburg"
+            },
+            {
+              "place": 2,
+              "athlete": "Dmitrij Stepanov",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 3,
+              "athlete": "Stefan Lubach",
+              "athlete_id": null,
+              "url": null,
+              "club": "Nutrition Lounge Hamburg"
+            },
+            {
+              "place": 4,
+              "athlete": "Vahid Kargar",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 5,
+              "athlete": "Felix Zaiger",
+              "athlete_id": null,
+              "url": null,
+              "club": "Andys Gym, Pliezhausen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fitness Figur",
+      "classes": [
+        {
+          "slug": "bis_165_cm",
+          "name": "bis 165 cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Göbel",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            },
+            {
+              "place": 2,
+              "athlete": "Nancy Wenzkowsky",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            },
+            {
+              "place": 3,
+              "athlete": "Jessica Fink",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Improve Fitness"
+            },
+            {
+              "place": 4,
+              "athlete": "Lisa-Marie Zeller",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB Sportnahrung"
+            },
+            {
+              "place": 5,
+              "athlete": "Veronika Lepiarczyk",
+              "athlete_id": null,
+              "url": null,
+              "club": "IFBB Luxemburg"
+            },
+            {
+              "place": 6,
+              "athlete": "Lisa Gründig",
+              "athlete_id": null,
+              "url": null,
+              "club": "Smash-Fitness-Club, Schorndorf"
+            },
+            {
+              "place": 7,
+              "athlete": "Chiara Bitz",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bodyfit Altshausen"
+            },
+            {
+              "place": 8,
+              "athlete": "Tabea Winkler",
+              "athlete_id": null,
+              "url": null,
+              "club": "MAC Coaching Nürnberg"
+            }
+          ]
+        },
+        {
+          "slug": "ueber_165_cm",
+          "name": "über 165 cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julia Merten",
+              "athlete_id": null,
+              "url": null,
+              "club": "JM Academy"
+            },
+            {
+              "place": 2,
+              "athlete": "Hannah Christov",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Larry"
+            },
+            {
+              "place": 3,
+              "athlete": "Corinna Pulverich",
+              "athlete_id": null,
+              "url": null,
+              "club": "MAC Coaching Nürnberg"
+            },
+            {
+              "place": 4,
+              "athlete": "Vera Klauer",
+              "athlete_id": null,
+              "url": null,
+              "club": "IFBB Luxemburg"
+            },
+            {
+              "place": 5,
+              "athlete": "Leslie Burkhardt",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB Sportnahrung"
+            },
+            {
+              "place": 6,
+              "athlete": "Katharina Johnson",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            },
+            {
+              "place": 7,
+              "athlete": "Lena Fröhlich",
+              "athlete_id": null,
+              "url": null,
+              "club": "M-One, Buchen"
+            },
+            {
+              "place": 8,
+              "athlete": "Carolin Winsel",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            },
+            {
+              "place": 9,
+              "athlete": "Alena Bockting",
+              "athlete_id": null,
+              "url": null,
+              "club": "Powerhouse Gym Lahnstein"
+            },
+            {
+              "place": 10,
+              "athlete": "Jessica Blum",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitgaint Großkarolinenfeld"
+            },
+            {
+              "place": 11,
+              "athlete": "Elisabeth Wiegand",
+              "athlete_id": null,
+              "url": null,
+              "club": "Nova Gym + Team Heimerdinger"
+            },
+            {
+              "place": 12,
+              "athlete": "Laura Tessler",
+              "athlete_id": null,
+              "url": null,
+              "club": "Nutrition Lounge Hamburg"
+            },
+            {
+              "place": 13,
+              "athlete": "Katharina Weber",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            }
+          ]
+        },
+        {
+          "slug": "overall",
+          "name": "Overall",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hannah Göbel",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Frauen Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Karina Penelope Ackermann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitness Farm Steiger GmbH"
+            },
+            {
+              "place": 2,
+              "athlete": "Melanie Hey",
+              "athlete_id": null,
+              "url": null,
+              "club": "Hall of Cross Sports"
+            },
+            {
+              "place": 3,
+              "athlete": "Conny Schonert",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            },
+            {
+              "place": 4,
+              "athlete": "Nancy Stange",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            },
+            {
+              "place": 5,
+              "athlete": "Janine Wichmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Panorama"
+            },
+            {
+              "place": 6,
+              "athlete": "Maria-Theresia Mallik",
+              "athlete_id": null,
+              "url": null,
+              "club": "Maxx-Sports-Stuttgart"
+            },
+            {
+              "place": 7,
+              "athlete": "Odette Schirmer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Regensburg"
+            },
+            {
+              "place": 8,
+              "athlete": "Susanne Pilzecker",
+              "athlete_id": null,
+              "url": null,
+              "club": "Olymp Fitness Düsseldorf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Classic Bodybuilding",
+      "classes": [
+        {
+          "slug": "bis_178_cm",
+          "name": "bis 178 cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christian Hansetz",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            },
+            {
+              "place": 2,
+              "athlete": "Precious Wagbafor",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fit/One"
+            },
+            {
+              "place": 3,
+              "athlete": "Marton Bereczky",
+              "athlete_id": null,
+              "url": null,
+              "club": "Walhalla Gym Nittendorf"
+            },
+            {
+              "place": 4,
+              "athlete": "Ereb Kilit",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            },
+            {
+              "place": 5,
+              "athlete": "Christian Hartmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitclub 13"
+            },
+            {
+              "place": 6,
+              "athlete": "Patrick Kikillus",
+              "athlete_id": null,
+              "url": null,
+              "club": "CDC Drost Coaching"
+            },
+            {
+              "place": 7,
+              "athlete": "Marc Phillip Bucher",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Holzer concept 3plus"
+            },
+            {
+              "place": 8,
+              "athlete": "Marc Filter",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bodygym Schlema"
+            }
+          ]
+        },
+        {
+          "slug": "ueber_178_cm",
+          "name": "über 178 cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tobias Lohse",
+              "athlete_id": null,
+              "url": null,
+              "club": "Nutrition Lounge Hamburg"
+            },
+            {
+              "place": 2,
+              "athlete": "Theodoros Ieronymos",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 3,
+              "athlete": "Matthias Nieß",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle House Gym"
+            },
+            {
+              "place": 4,
+              "athlete": "Aleexander Safanov",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Massemilian"
+            },
+            {
+              "place": 5,
+              "athlete": "Marcel Lüttgens",
+              "athlete_id": null,
+              "url": null,
+              "club": "Elberfelder Kraftfabrik"
+            },
+            {
+              "place": 6,
+              "athlete": "Marcus Eckstein",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Dingolfing"
+            },
+            {
+              "place": 7,
+              "athlete": "Stefan Massalsky",
+              "athlete_id": null,
+              "url": null,
+              "club": "City GYM"
+            },
+            {
+              "place": 8,
+              "athlete": "Christopher Kurz",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Bendorf"
+            },
+            {
+              "place": 9,
+              "athlete": "Maximilian Ruhstorfer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            }
+          ]
+        },
+        {
+          "slug": "overall",
+          "name": "Overall",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tobias Lohse",
+              "athlete_id": null,
+              "url": null,
+              "club": "Nutrition Lounge Hamburg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Paare",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carolin Winsel & Matthias Nieß",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle House Gym"
+            },
+            {
+              "place": 2,
+              "athlete": "Katharina Weber & Christian",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            },
+            {
+              "place": 3,
+              "athlete": "Lisa & Manuel Gründig",
+              "athlete_id": null,
+              "url": null,
+              "club": "Smash-Fitness-Club, Schorndorf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Classic Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Frederik Brünjes",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 2,
+              "athlete": "Paul Ziegler",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle House Gym"
+            },
+            {
+              "place": 3,
+              "athlete": "Paul Kohn",
+              "athlete_id": null,
+              "url": null,
+              "club": "Sportstudio Heros"
+            },
+            {
+              "place": 4,
+              "athlete": "Berkay Gültekin",
+              "athlete_id": null,
+              "url": null,
+              "club": "CDC Drost Coaching"
+            },
+            {
+              "place": 5,
+              "athlete": "Henrik Weber",
+              "athlete_id": null,
+              "url": null,
+              "club": "IFBB Luxemburg"
+            },
+            {
+              "place": 6,
+              "athlete": "Alexander Esden-Tempski",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitness Studio Linzert"
+            },
+            {
+              "place": 7,
+              "athlete": "Julian Nauß",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 8,
+              "athlete": "Alexander Klopfer",
+              "athlete_id": null,
+              "url": null,
+              "club": "IFBB Schweiz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini Fitness",
+      "classes": [
+        {
+          "slug": "bis_163_cm",
+          "name": "bis 163 cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Verena Schindler",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Jermaine"
+            },
+            {
+              "place": 2,
+              "athlete": "Erika McDoe",
+              "athlete_id": null,
+              "url": null,
+              "club": "Body Fit Wörth"
+            },
+            {
+              "place": 3,
+              "athlete": "Lisa Ladner",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Fit Wish"
+            },
+            {
+              "place": 4,
+              "athlete": "Nicole Widenbek",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitness M-ONE, Buchen"
+            },
+            {
+              "place": 5,
+              "athlete": "Alona Petrenko",
+              "athlete_id": null,
+              "url": null,
+              "club": "Olympic Hamburg"
+            },
+            {
+              "place": 6,
+              "athlete": "Winona Jana Mittwoch",
+              "athlete_id": null,
+              "url": null,
+              "club": "Nutrition Lounge Hamburg"
+            },
+            {
+              "place": 7,
+              "athlete": "Aileen Zehnpfennig",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bodyteam Engel/IFBB Luxemburg"
+            },
+            {
+              "place": 8,
+              "athlete": "Kristina Lukasczyk",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bodyteam Engel"
+            },
+            {
+              "place": 9,
+              "athlete": "Olena Riabikova",
+              "athlete_id": null,
+              "url": null,
+              "club": "Spieker Fitness"
+            },
+            {
+              "place": 10,
+              "athlete": "Julia von Oefele",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Improve Fitness"
+            },
+            {
+              "place": 11,
+              "athlete": "Nicky Honingh",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bodybuilding e.V. Walldorf"
+            },
+            {
+              "place": 12,
+              "athlete": "Susanna Göckener",
+              "athlete_id": null,
+              "url": null,
+              "club": "Stronger than Yesterday"
+            },
+            {
+              "place": 13,
+              "athlete": "Jana Rechenbach",
+              "athlete_id": null,
+              "url": null,
+              "club": "Gym 26 Dachau"
+            },
+            {
+              "place": 14,
+              "athlete": "Florencia Requena",
+              "athlete_id": null,
+              "url": null,
+              "club": "IFBB Luxemburg"
+            }
+          ]
+        },
+        {
+          "slug": "bis_169_cm",
+          "name": "bis 169 cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madeleine Gasper",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB Sportnahrung"
+            },
+            {
+              "place": 2,
+              "athlete": "Marie Louise Massante",
+              "athlete_id": null,
+              "url": null,
+              "club": "Athletic Club Bochum"
+            },
+            {
+              "place": 3,
+              "athlete": "Joelina Wilberg",
+              "athlete_id": null,
+              "url": null,
+              "club": "Athletic Club Bochum"
+            },
+            {
+              "place": 4,
+              "athlete": "Oliwia Silska",
+              "athlete_id": null,
+              "url": null,
+              "club": "Body Fit"
+            },
+            {
+              "place": 5,
+              "athlete": "Anna-Lena Gutsmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Improve Fitness"
+            },
+            {
+              "place": 6,
+              "athlete": "Edina Stefers",
+              "athlete_id": null,
+              "url": null,
+              "club": "JM Academy"
+            },
+            {
+              "place": 7,
+              "athlete": "Adela Urbankova",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Fit Wish"
+            },
+            {
+              "place": 8,
+              "athlete": "Emöke Maksim",
+              "athlete_id": null,
+              "url": null,
+              "club": "Smash-Fitness-Club, Schorndorf"
+            },
+            {
+              "place": 9,
+              "athlete": "Theresa Brunner",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            },
+            {
+              "place": 10,
+              "athlete": "Linda Klugseder",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Holzer"
+            },
+            {
+              "place": 11,
+              "athlete": "Lisa Murach",
+              "athlete_id": null,
+              "url": null,
+              "club": "Powerhouse Maifeld"
+            },
+            {
+              "place": 12,
+              "athlete": "Jessica Koschak",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Krosmdorf"
+            },
+            {
+              "place": 13,
+              "athlete": "Shanti Glinski",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bodyteam Engel"
+            },
+            {
+              "place": 14,
+              "athlete": "Emily Adams",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Improve Fitness"
+            },
+            {
+              "place": 15,
+              "athlete": "Naja Brem",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Fit Wish"
+            },
+            {
+              "place": 16,
+              "athlete": "Nina Babiuch",
+              "athlete_id": null,
+              "url": null,
+              "club": "Powerhouse Maifeld"
+            },
+            {
+              "place": 17,
+              "athlete": "Diana Schwarz",
+              "athlete_id": null,
+              "url": null,
+              "club": "Smash-Fitness-Club, Schorndorf"
+            },
+            {
+              "place": 18,
+              "athlete": "Jelena Kornej",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            }
+          ]
+        },
+        {
+          "slug": "ueber_169_cm",
+          "name": "über 169 cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carla Riedel-Seifert",
+              "athlete_id": null,
+              "url": null,
+              "club": "Powerhouse Maifeld"
+            },
+            {
+              "place": 2,
+              "athlete": "Sabine Müller",
+              "athlete_id": null,
+              "url": null,
+              "club": "Athletic Club Bochum"
+            },
+            {
+              "place": 3,
+              "athlete": "Paulina Kunze",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Fit Wish"
+            },
+            {
+              "place": 4,
+              "athlete": "Walerija Grassmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Smash-Fitness-Club, Schorndorf"
+            },
+            {
+              "place": 5,
+              "athlete": "Franziska Brucker",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Fit Wish"
+            },
+            {
+              "place": 6,
+              "athlete": "Hannah Deutermann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Powerhouse Maifeld"
+            },
+            {
+              "place": 7,
+              "athlete": "Marleen Roggelin",
+              "athlete_id": null,
+              "url": null,
+              "club": "Powerhouse Maifeld"
+            },
+            {
+              "place": 8,
+              "athlete": "Silvana Schmitt",
+              "athlete_id": null,
+              "url": null,
+              "club": "IFBB Luxemburg"
+            },
+            {
+              "place": 9,
+              "athlete": "Leonie Hagmeyer- Reyinger",
+              "athlete_id": null,
+              "url": null,
+              "club": "Stronger than Yesterday"
+            },
+            {
+              "place": 10,
+              "athlete": "Jana Filchner",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB Sportnahrung"
+            },
+            {
+              "place": 11,
+              "athlete": "Mariem Aloui",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            },
+            {
+              "place": 12,
+              "athlete": "Caroline Ebach",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            },
+            {
+              "place": 13,
+              "athlete": "Nina Röber",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bodybuilding Company"
+            }
+          ]
+        },
+        {
+          "slug": "overall",
+          "name": "Overall",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Madeleine Gasper",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB Sportnahrung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Frauen Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lena Kain",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Holzer concept 3plus"
+            },
+            {
+              "place": 2,
+              "athlete": "Jasmin Kaiser",
+              "athlete_id": null,
+              "url": null,
+              "club": "The Loft"
+            },
+            {
+              "place": 3,
+              "athlete": "Leonie Bauer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitgiant Großkarolinenfeld"
+            },
+            {
+              "place": 4,
+              "athlete": "Latisha Teeteh",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            },
+            {
+              "place": 5,
+              "athlete": "Laura Brockmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "JM Academy"
+            },
+            {
+              "place": 6,
+              "athlete": "Vanessa Beck",
+              "athlete_id": null,
+              "url": null,
+              "club": "Nova Gym + Team Heimerdinger"
+            },
+            {
+              "place": 7,
+              "athlete": "Lisa Marie Ulbrich",
+              "athlete_id": null,
+              "url": null,
+              "club": "Athletic Club Bochum"
+            },
+            {
+              "place": 8,
+              "athlete": "Santana Junk",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bodyteam Engel/IFBB Luxemburg"
+            },
+            {
+              "place": 9,
+              "athlete": "Luca-Marie Schlieper",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            },
+            {
+              "place": 10,
+              "athlete": "Olga Korobanko",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            },
+            {
+              "place": 11,
+              "athlete": "Aenne Derzbach",
+              "athlete_id": null,
+              "url": null,
+              "club": "The Loft"
+            },
+            {
+              "place": 12,
+              "athlete": "Jimenez, Leyda",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            },
+            {
+              "place": 13,
+              "athlete": "Tanja Dolinek",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Fit Wish"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Männer Bodybuilding",
+      "classes": [
+        {
+          "slug": "bis_70_kg",
+          "name": "bis 70 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Abbas Pashang",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 2,
+              "athlete": "Robin Klein",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Bendorf"
+            },
+            {
+              "place": 3,
+              "athlete": "Ismail Ibrahim",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Habmann"
+            },
+            {
+              "place": 4,
+              "athlete": "Alexander Wolfgang",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bodygym Schlema"
+            }
+          ]
+        },
+        {
+          "slug": "bis_80_kg",
+          "name": "bis 80 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sascha Leistikow",
+              "athlete_id": null,
+              "url": null,
+              "club": "IFBB Luxemburg"
+            },
+            {
+              "place": 2,
+              "athlete": "Ahmed Mohamed",
+              "athlete_id": null,
+              "url": null,
+              "club": "Nova Gym + Team Heimerdinger"
+            },
+            {
+              "place": 3,
+              "athlete": "Fabian Spingys",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 4,
+              "athlete": "Yohannis Rodriguez",
+              "athlete_id": null,
+              "url": null,
+              "club": "Smash-Fitness-Club, Schorndorf"
+            },
+            {
+              "place": 5,
+              "athlete": "Valentin Dimitrov",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            },
+            {
+              "place": 6,
+              "athlete": "Manuel Meyer",
+              "athlete_id": null,
+              "url": null,
+              "club": "IFBB Luxemburg"
+            },
+            {
+              "place": 7,
+              "athlete": "William Fazio",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 8,
+              "athlete": "Philipp Marcel Bergen",
+              "athlete_id": null,
+              "url": null,
+              "club": "Great Body"
+            },
+            {
+              "place": 9,
+              "athlete": "Mirko Wohlgemuth",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bodygym Schlema"
+            },
+            {
+              "place": 10,
+              "athlete": "Pascal Chaloun",
+              "athlete_id": null,
+              "url": null,
+              "club": "Powerhouse Maifeld"
+            }
+          ]
+        },
+        {
+          "slug": "bis_90_kg",
+          "name": "bis 90 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Mazin Alsobh",
+              "athlete_id": null,
+              "url": null,
+              "club": "Powerhouse, Ludwigsburg"
+            },
+            {
+              "place": 2,
+              "athlete": "Omid Fayzeyan",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnesswerkstatt Münnerstadt"
+            },
+            {
+              "place": 3,
+              "athlete": "Mohammad Ghobar Naziri",
+              "athlete_id": null,
+              "url": null,
+              "club": "Ottwald Gym"
+            },
+            {
+              "place": 4,
+              "athlete": "Nicolas Freitag",
+              "athlete_id": null,
+              "url": null,
+              "club": "Body Fit Wörth"
+            },
+            {
+              "place": 5,
+              "athlete": "Dominik Tremel",
+              "athlete_id": null,
+              "url": null,
+              "club": "Gym 26 Dachau"
+            },
+            {
+              "place": 6,
+              "athlete": "Keanu Hoge",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitness Factory Hattingen"
+            },
+            {
+              "place": 7,
+              "athlete": "Issam Said",
+              "athlete_id": null,
+              "url": null,
+              "club": "Elberfelder Kraftfabrik"
+            },
+            {
+              "place": 8,
+              "athlete": "Dominic Baron",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            },
+            {
+              "place": 9,
+              "athlete": "Francis-Dravie John",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            },
+            {
+              "place": 10,
+              "athlete": "Jochen Weisert",
+              "athlete_id": null,
+              "url": null,
+              "club": "Lifestyle Fitness, Mühlacker"
+            },
+            {
+              "place": 11,
+              "athlete": "Stefan Ignatov",
+              "athlete_id": null,
+              "url": null,
+              "club": "Powerhouse Maifeld"
+            }
+          ]
+        },
+        {
+          "slug": "bis_100_kg",
+          "name": "bis 100 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ali Daher",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Team Hagen"
+            },
+            {
+              "place": 2,
+              "athlete": "Alex Heitzler",
+              "athlete_id": null,
+              "url": null,
+              "club": "Gym 52, Freiburg"
+            },
+            {
+              "place": 3,
+              "athlete": "Dominik Heinrichs",
+              "athlete_id": null,
+              "url": null,
+              "club": "Hall of Cross Sports"
+            },
+            {
+              "place": 4,
+              "athlete": "Martin Döring",
+              "athlete_id": null,
+              "url": null,
+              "club": "Sportschule Gudensberg"
+            },
+            {
+              "place": 5,
+              "athlete": "Thomas Luge",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitness M-ONE, Buchen"
+            },
+            {
+              "place": 6,
+              "athlete": "Jannick Weisschnur",
+              "athlete_id": null,
+              "url": null,
+              "club": "Olympic Hamburg"
+            },
+            {
+              "place": 7,
+              "athlete": "Eric Langer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Clever Fit Regensburg"
+            },
+            {
+              "place": 8,
+              "athlete": "Marcel Lange",
+              "athlete_id": null,
+              "url": null,
+              "club": "Elberfelder Kraftfabrik"
+            },
+            {
+              "place": 9,
+              "athlete": "Daniel Mildner",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bodygym Schlema"
+            }
+          ]
+        },
+        {
+          "slug": "ueber_100_kg",
+          "name": "über 100 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Markus Hausmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            },
+            {
+              "place": 2,
+              "athlete": "Ilario Rongioletti",
+              "athlete_id": null,
+              "url": null,
+              "club": "IFBB Luxemburg"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniel Schermer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fit/One"
+            },
+            {
+              "place": 4,
+              "athlete": "Björn Neumann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Holzer concept 3plus"
+            }
+          ]
+        },
+        {
+          "slug": "overall",
+          "name": "Overall",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Markus Hausmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnessoase Kromsdorf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "location": "Wiesloch",
+  "country": "Germany",
+  "external": false
+}

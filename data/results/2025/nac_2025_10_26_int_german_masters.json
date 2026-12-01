@@ -1,0 +1,53 @@
+{
+  "id": "2025/nac_2025_10_26_int_german_masters",
+  "name": "Int. German Masters",
+  "date": "2025-10-26",
+  "year": 2025,
+  "org": "nac",
+  "federation": "NAC",
+  "url": "https://www.nac-germany.de/meisterschaften/details/Int-German-Masters.html",
+  "source": "nac-germany.de",
+  "divisions": [
+    {
+      "name": "Masters",
+      "classes": [
+        {
+          "slug": "45",
+          "name": "45 +",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Irina Kremer",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        },
+        {
+          "slug": "40",
+          "name": "40 +",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Benjamin Schaible",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Alin Ion Vid",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "location": "Freiberg am Neckar",
+  "country": "Germany",
+  "external": false
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2025/nac_2025_06_07_weltmeisterschaft",
+  "name": "Weltmeisterschaft",
+  "date": "2025-06-07",
+  "year": 2025,
+  "org": "nac",
+  "federation": "NAC",
+  "url": "https://www.nac-germany.de/meisterschaften/details/Weltmeisterschaft.html",
+  "source": "nac-germany.de",
+  "divisions": [
+    {
+      "name": "Bikini Shape Master",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 11,
+              "athlete": "Erna Sig Gunnarsdottir Norway",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "location": "Norway",
+  "country": "Germany",
+  "external": false
+}

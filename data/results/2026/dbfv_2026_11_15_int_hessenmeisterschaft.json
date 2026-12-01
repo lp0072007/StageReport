@@ -1,0 +1,899 @@
+{
+  "id": "2026/dbfv_2026_11_15_int_hessenmeisterschaft",
+  "name": "Int. Hessenmeisterschaft",
+  "date": "2026-11-15",
+  "year": 2026,
+  "org": "dbfv",
+  "federation": "DBFV",
+  "url": "https://www.dbfv.de/wp-content/uploads/Ergebnisliste-Int.-Hessenmeisterschaft-15.11.2026.pdf",
+  "source": "dbfv.de",
+  "divisions": [
+    {
+      "name": "Men's Physique",
+      "classes": [
+        {
+          "slug": "bis_175cm",
+          "name": "bis 175cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Hobib Nalwal",
+              "athlete_id": null,
+              "url": null,
+              "club": "Einzellizenz hbbkv"
+            },
+            {
+              "place": 2,
+              "athlete": "Arash Hakimi",
+              "athlete_id": null,
+              "url": null,
+              "club": "Sportjugend Frankfurt"
+            },
+            {
+              "place": 3,
+              "athlete": "Nikolaj Maurer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            },
+            {
+              "place": 4,
+              "athlete": "Sikorski Artur",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitness Farm Steiger Bayern"
+            },
+            {
+              "place": 5,
+              "athlete": "Juan José Santos",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            }
+          ]
+        },
+        {
+          "slug": "bis_180cm",
+          "name": "bis 180cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ahmad Fahim bek",
+              "athlete_id": null,
+              "url": null,
+              "club": "Body-Team Gießen"
+            },
+            {
+              "place": 2,
+              "athlete": "Christoph Laubenthal",
+              "athlete_id": null,
+              "url": null,
+              "club": "Stronger than yesterday"
+            }
+          ]
+        },
+        {
+          "slug": "ueber_180cm",
+          "name": "über 180cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kamal Naser",
+              "athlete_id": null,
+              "url": null,
+              "club": "Sportjugend Frankfurt"
+            },
+            {
+              "place": 2,
+              "athlete": "Daniel Wilhelm",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Jermaine"
+            },
+            {
+              "place": 3,
+              "athlete": "Jörg Ewert",
+              "athlete_id": null,
+              "url": null,
+              "club": "Great Body Gütersloh (NRW)"
+            },
+            {
+              "place": 4,
+              "athlete": "Hagen Gall",
+              "athlete_id": null,
+              "url": null,
+              "club": "Empobb Coaching GmbH"
+            }
+          ]
+        },
+        {
+          "slug": "overall",
+          "name": "Overall",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kamal Naser",
+              "athlete_id": null,
+              "url": null,
+              "club": "Sportjugend Frankfurt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Muscular Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Brian Holtkoetter",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB-Sportnahrung"
+            },
+            {
+              "place": 2,
+              "athlete": "Damien Kühn",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB-Sportnahrung"
+            },
+            {
+              "place": 3,
+              "athlete": "Juan José Santos",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Masters Mens Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nikolaj Maurer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            },
+            {
+              "place": 2,
+              "athlete": "Sikorski Artur",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitness Farm Steiger Bayern"
+            },
+            {
+              "place": 3,
+              "athlete": "Jörg Ewert",
+              "athlete_id": null,
+              "url": null,
+              "club": "Great Body Gütersloh (NRW)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Classic Bodybuilding Masters",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stefan Haida",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            },
+            {
+              "place": 2,
+              "athlete": "Christian Rebmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Classic-Bodybuilding",
+      "classes": [
+        {
+          "slug": "bis_178cm",
+          "name": "bis 178cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lee-Alexander von Schoeler",
+              "athlete_id": null,
+              "url": null,
+              "club": "Thüringen TEAM CZIURLOK OST"
+            },
+            {
+              "place": 2,
+              "athlete": "Niklas Brinkmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Stronger than yesterday"
+            },
+            {
+              "place": 3,
+              "athlete": "Hobib Nalwal",
+              "athlete_id": null,
+              "url": null,
+              "club": "Einzellizenz hbbkv"
+            }
+          ]
+        },
+        {
+          "slug": "ueber_178cm",
+          "name": "über 178cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthias Nieß",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            },
+            {
+              "place": 2,
+              "athlete": "Hendrik Back",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            },
+            {
+              "place": 3,
+              "athlete": "Christian Rebmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            }
+          ]
+        },
+        {
+          "slug": "overall",
+          "name": "Overall",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Matthias Nieß",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Classic Physique",
+      "classes": [
+        {
+          "slug": "bis_178cm",
+          "name": "bis 178cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christian Hartmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Empobb Coaching GmbH"
+            }
+          ]
+        },
+        {
+          "slug": "ueber_178cm",
+          "name": "über 178cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Felix Fohr",
+              "athlete_id": null,
+              "url": null,
+              "club": "Atlas Sport Betzdorf"
+            },
+            {
+              "place": 2,
+              "athlete": "Mohsen Heidarian",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            }
+          ]
+        },
+        {
+          "slug": "overall",
+          "name": "Overall",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Christian Hartmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Empobb Coaching GmbH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Masters Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexej Schneidwe",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            },
+            {
+              "place": 2,
+              "athlete": "Marco Wahl",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Reutzel",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            },
+            {
+              "place": 4,
+              "athlete": "Francis Dravie John",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnesswerkstatt Münnerstadt"
+            },
+            {
+              "place": 5,
+              "athlete": "Heiko Palm",
+              "athlete_id": null,
+              "url": null,
+              "club": "Powerhouse Gym Lahnstein"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Männer",
+      "classes": [
+        {
+          "slug": "i",
+          "name": "I",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tim Bieling",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitness Oase Kromsdorf UG"
+            },
+            {
+              "place": 2,
+              "athlete": "Christoph Laubenthal",
+              "athlete_id": null,
+              "url": null,
+              "club": "Stronger than yesterday"
+            }
+          ]
+        },
+        {
+          "slug": "ii",
+          "name": "II",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sebastian Reitmeier",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Massemilian"
+            },
+            {
+              "place": 2,
+              "athlete": "Dawid Kaminski",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitzone"
+            },
+            {
+              "place": 3,
+              "athlete": "Simon Bruch",
+              "athlete_id": null,
+              "url": null,
+              "club": "Classic Gym Dortmund"
+            },
+            {
+              "place": 4,
+              "athlete": "Michael Reutzel",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            },
+            {
+              "place": 5,
+              "athlete": "Niklas Brinkmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Stronger than yesterday"
+            },
+            {
+              "place": 6,
+              "athlete": "Pascal Görner",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB-Sportnahrung"
+            }
+          ]
+        },
+        {
+          "slug": "iii",
+          "name": "III",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Alexej Schneidwe",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            },
+            {
+              "place": 2,
+              "athlete": "Felix Fohr",
+              "athlete_id": null,
+              "url": null,
+              "club": "Atlas Sport Betzdorf"
+            },
+            {
+              "place": 3,
+              "athlete": "Damien Kühn",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB-Sportnahrung"
+            },
+            {
+              "place": 4,
+              "athlete": "Fayzeyan Omid",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnesswerkstatt Münnerstadt"
+            },
+            {
+              "place": 5,
+              "athlete": "Felix Rohm",
+              "athlete_id": null,
+              "url": null,
+              "club": "Guidos Gym"
+            },
+            {
+              "place": 6,
+              "athlete": "Heiko Palm",
+              "athlete_id": null,
+              "url": null,
+              "club": "Powerhouse Gym Lahnstein"
+            }
+          ]
+        },
+        {
+          "slug": "iv",
+          "name": "IV",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "David Indrunas",
+              "athlete_id": null,
+              "url": null,
+              "club": "Sportschule Gudensberg"
+            },
+            {
+              "place": 2,
+              "athlete": "Marco Wahl",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            },
+            {
+              "place": 3,
+              "athlete": "Thomas Bauermeister",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            },
+            {
+              "place": 4,
+              "athlete": "Mohsen Heidarian",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            },
+            {
+              "place": 5,
+              "athlete": "Francis Dravie John",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitnesswerkstatt Münnerstadt"
+            }
+          ]
+        },
+        {
+          "slug": "v",
+          "name": "V",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Tobias Nelius",
+              "athlete_id": null,
+              "url": null,
+              "club": "Sportstudio Sülzen"
+            },
+            {
+              "place": 2,
+              "athlete": "Marius Stürtz",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            },
+            {
+              "place": 3,
+              "athlete": "Felix Großhennig",
+              "athlete_id": null,
+              "url": null,
+              "club": "Empobb Coaching GmbH"
+            },
+            {
+              "place": 4,
+              "athlete": "Leonard Conrath",
+              "athlete_id": null,
+              "url": null,
+              "club": "Sportnahrung Engel"
+            },
+            {
+              "place": 5,
+              "athlete": "Emanuel Manu",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB-Sportnahrung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Masters Frauen Figur",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carolin Winsel",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Frauen Figur",
+      "classes": [
+        {
+          "slug": "bis_165cm",
+          "name": "bis 165cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isabelle le Moult",
+              "athlete_id": null,
+              "url": null,
+              "club": "Empobb Coaching GmbH"
+            },
+            {
+              "place": 2,
+              "athlete": "Celine Doenges",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            }
+          ]
+        },
+        {
+          "slug": "ueber_165cm",
+          "name": "über 165cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lia Wille",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            },
+            {
+              "place": 2,
+              "athlete": "Carolin Winsel",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            },
+            {
+              "place": 3,
+              "athlete": "Karin Kautz",
+              "athlete_id": null,
+              "url": null,
+              "club": "Empobb Coaching GmbH"
+            },
+            {
+              "place": 4,
+              "athlete": "Katja Fichtner-Pflaum",
+              "athlete_id": null,
+              "url": null,
+              "club": "Kettler Studio - Baden-Württemberg"
+            },
+            {
+              "place": 5,
+              "athlete": "Julia Maria Klinger",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Massemilian"
+            }
+          ]
+        },
+        {
+          "slug": "overall",
+          "name": "Overall",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Isabelle le Moult",
+              "athlete_id": null,
+              "url": null,
+              "club": "Empobb Coaching GmbH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Frauen Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julia Maria Klinger",
+              "athlete_id": null,
+              "url": null,
+              "club": "Team Massemilian"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Larissa Bröhmer",
+              "athlete_id": null,
+              "url": null,
+              "club": "JM Academy, NRW"
+            },
+            {
+              "place": 2,
+              "athlete": "Lara Böhm",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB-Sportnahrung"
+            },
+            {
+              "place": 3,
+              "athlete": "Ilayda Sarikaya",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            },
+            {
+              "place": 4,
+              "athlete": "Celine Doenges",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Paare",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Carolin Winsel /Matthias Nieß",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini Masters",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stephanie Dechent",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            },
+            {
+              "place": 2,
+              "athlete": "Sandra Hartmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitclub 13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini",
+      "classes": [
+        {
+          "slug": "bis_163cm",
+          "name": "bis 163cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Dilgert",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            },
+            {
+              "place": 2,
+              "athlete": "Gina Pariti^",
+              "athlete_id": null,
+              "url": null,
+              "club": "Empobb Coaching GmbH"
+            },
+            {
+              "place": 3,
+              "athlete": "Lara Böhm",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB-Sportnahrung"
+            },
+            {
+              "place": 4,
+              "athlete": "Stephanie Dechent",
+              "athlete_id": null,
+              "url": null,
+              "club": "Outback Gym Mainz"
+            }
+          ]
+        },
+        {
+          "slug": "bis_169cm",
+          "name": "bis 169cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Julina Ernst",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB-Sportnahrung"
+            },
+            {
+              "place": 2,
+              "athlete": "Sophia Schmitz",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            },
+            {
+              "place": 3,
+              "athlete": "Ilayda Sarikaya",
+              "athlete_id": null,
+              "url": null,
+              "club": "MuscleHouse Gym"
+            }
+          ]
+        },
+        {
+          "slug": "ueber_169cm",
+          "name": "über 169cm",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marina Nietschke",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB-Sportnahrung"
+            },
+            {
+              "place": 2,
+              "athlete": "Jennifer Tahiraj",
+              "athlete_id": null,
+              "url": null,
+              "club": "BB-Sportnahrung"
+            },
+            {
+              "place": 3,
+              "athlete": "Anna Albracht",
+              "athlete_id": null,
+              "url": null,
+              "club": "Xtrasport Paderborn (NRW)"
+            },
+            {
+              "place": 4,
+              "athlete": "Sandra Hartmann",
+              "athlete_id": null,
+              "url": null,
+              "club": "Fitclub 13"
+            }
+          ]
+        },
+        {
+          "slug": "overall",
+          "name": "Overall",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Laura Dilgert",
+              "athlete_id": null,
+              "url": null,
+              "club": "Muscle Base Gym"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "location": "Butzbach",
+  "country": "Germany",
+  "external": false
+}

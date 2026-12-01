@@ -1,0 +1,972 @@
+{
+  "id": "2025/nac_2025_11_08_int_deutsche_meisterschaft_herbst_2025",
+  "name": "Int. Deutsche Meisterschaft - Herbst 2025",
+  "date": "2025-11-08",
+  "year": 2025,
+  "org": "nac",
+  "federation": "NAC",
+  "url": "https://www.nac-germany.de/meisterschaften/details/Int-Deutsche-Meisterschaft-Herbst-2025.html",
+  "source": "nac-germany.de",
+  "divisions": [
+    {
+      "name": "Body Master",
+      "classes": [
+        {
+          "slug": "i_over_60",
+          "name": "I (over 60)",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Udo Haase",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Manfred Schilke",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Peter Müller",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Holger Stern",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 5,
+              "athlete": "Theo Rodheudt",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        },
+        {
+          "slug": "ii_over_50",
+          "name": "II (over 50)",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sascha Herog",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Mario Schumacher",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Ramon Megyeri",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Roberto Callea",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 5,
+              "athlete": "Alexander Gehlen",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Ralph Becker-Heins",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Jens Dörrie",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        },
+        {
+          "slug": "iii_over_40",
+          "name": "III (over 40)",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Michael Matecki",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Matthias Hojczyk",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Peter Mihalik",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Guiseppe Milazzo",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 5,
+              "athlete": "Mario Meszaros",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Benjamin Buchfink",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Frauen Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Nicole Israel",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Michelle Bouarroudj",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Klaudia Danilov",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Anneke Gerdemann",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Body",
+      "classes": [
+        {
+          "slug": "ii",
+          "name": "II",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marco Fasano",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Jean Baumann",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Mahmoud Kullab",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Christian Stühler",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 5,
+              "athlete": "Rico Kunschmann",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Maximilian Wormuth",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Oliver Fischer",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Daniel Felten",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Nour Sfrane",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        },
+        {
+          "slug": "i",
+          "name": "I",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Manuel Höfling",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Marcel Buddenberg",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Nicklas Kapke",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Tobias Friedrich",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 5,
+              "athlete": "Martin Müller",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Maximilian Beck",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Michael Bielke",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Jonas Maiwald",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "David Trentmann",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Junioren",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Fabian Schroth",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Nico Gerstenlauer",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Finn Mebius",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Figur",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sandra Schmidt",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Julia Hansen",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Brenda Mary Doherty",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Manuela Ahr",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 5,
+              "athlete": "Olga Bogoevski",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Sophia Schön",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Doreen Grunzel",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Andrea Hallen",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Katja Sampel",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Corinna Märtig",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Classic Physique Masters",
+      "classes": [
+        {
+          "slug": "over_40",
+          "name": "(over 40)",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Manuel Steinert",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Stephan Appenzeller",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Zabihollah Ebrahimi",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Classic Physique",
+      "classes": [
+        {
+          "slug": "ii",
+          "name": "II",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Lucas Waßmansdorff",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Igor Reider",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Phil Niewiadomski",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Ricardo Hartung",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 5,
+              "athlete": "Sascha Masselli",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Marvin Madl",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Alexander Trautinger",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Konstantin Brand",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        },
+        {
+          "slug": "i",
+          "name": "I",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Joris Rosenkranz",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Mike Drescher",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Simon Goedecke",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Bernd Michel",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 5,
+              "athlete": "Martin Henning",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Michael Kormann",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Sören Brunet",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Kevin Heckhoff",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Ben Laabs",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Bohdan Zapisiak",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Tobias Ilk",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Louis Hapke",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Lars Staedtke",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Marc Niedermeyer",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Richie Junge",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Alireza Arghandepour",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Dennis Zeretzki",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Roman Aziz",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Rüdiger Brandenburg",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Alessio Capuzzo",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Habib Rahimi",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Daniel Sturm",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini Wellness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Josephine Thiele",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Lisa Kapke",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Weronika Capuzzo",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Jamie-Lee Dachs",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 5,
+              "athlete": "Sophie Klaus",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Deryja Sofia Scudlo",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Pia Bernhardt",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini Shape Master",
+      "classes": [
+        {
+          "slug": "over_35",
+          "name": "(over 35)",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Paulina Sanders",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Sarah Diez",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Karolin Busche",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Didi Keller",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 5,
+              "athlete": "Stephanie Igel",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Gülay Resta",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Jennifer Pechardscheck",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bikini Shape",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Annabelle Widenbek",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Nina Rober",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Malou Kühne",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Vera Drießen",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Men´s Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Ahmid Al Adbelaziz",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Marc Wnuk-Lipinski",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Emre Cevikoglu",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "David Pree",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 5,
+              "athlete": "Tokhi Sanaullah",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Christopher Klos",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Alireza Rasuli",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Johnny Stinshoff",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Tim Koslowski",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Adine Abdulsabor",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Leon Krei",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": null,
+              "athlete": "Frogh Hatim",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "location": "Berlin Reinickendorf",
+  "country": "Germany",
+  "external": false
+}

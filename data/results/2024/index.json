@@ -1,0 +1,156 @@
+{
+  "year": 2024,
+  "contests": [
+    {
+      "id": "2024/dbfv_2024_11_30_int_deutsche_meisterschaft",
+      "name": "Int. Deutsche Meisterschaft",
+      "date": "2024-11-30",
+      "org": "dbfv",
+      "federation": "DBFV",
+      "location": "Wiesloch",
+      "country": "Germany",
+      "external": false,
+      "url": "https://www.dbfv.de/wp-content/uploads/Ergebnisse-IDM-2024.pdf",
+      "athletes": 180,
+      "winners": [
+        {
+          "division": "Männer Physique",
+          "athlete": "Alex Asontia"
+        },
+        {
+          "division": "Muscular Männer Physique",
+          "athlete": "Asiala Mohammad"
+        },
+        {
+          "division": "Fitness Figur",
+          "athlete": "Lynn Strasser"
+        },
+        {
+          "division": "Frauen Physique",
+          "athlete": "Nicole Goers"
+        },
+        {
+          "division": "Classic Bodybuilding",
+          "athlete": "Jan Jünemann"
+        },
+        {
+          "division": "Classic Physique",
+          "athlete": "Paul Ziegler"
+        },
+        {
+          "division": "Männer Bodybuilding",
+          "athlete": "Sinan Kiyak"
+        },
+        {
+          "division": "Fit Model",
+          "athlete": "Jullia Gess"
+        },
+        {
+          "division": "Frauen Wellness",
+          "athlete": "Patricia Romeo-Mayer"
+        },
+        {
+          "division": "Bikini Fitness",
+          "athlete": "Julia Hüttinger"
+        }
+      ]
+    },
+    {
+      "id": "2024/gnbf_2024_10_13_20_gnbf_deutschen_meisterschaft_2024",
+      "name": "20. GNBF Deutschen Meisterschaft 2024",
+      "date": "2024-10-13",
+      "org": "gnbf",
+      "federation": "GNBF",
+      "location": "Germersheim",
+      "country": "Germany",
+      "external": true,
+      "url": "https://gnbf.net/ergebnisse-der-20-gnbf-deutschen-meisterschaft-2024/",
+      "athletes": 0,
+      "winners": []
+    },
+    {
+      "id": "2024/dbfv_2024_05_25_deutsche_meisterschaft",
+      "name": "Deutsche Meisterschaft",
+      "date": "2024-05-25",
+      "org": "dbfv",
+      "federation": "DBFV",
+      "location": "Wiesloch",
+      "country": "Germany",
+      "external": false,
+      "url": "https://www.dbfv.de/wp-content/uploads/25.05.2024-Ergebnisse-DM.pdf",
+      "athletes": 163,
+      "winners": [
+        {
+          "division": "Männer Physique",
+          "athlete": "Tobi Krömmer"
+        },
+        {
+          "division": "Muscular Männer Physique",
+          "athlete": "Stefano Lau"
+        },
+        {
+          "division": "Fitness Figur",
+          "athlete": "Aline Seeger"
+        },
+        {
+          "division": "Frauen Physique",
+          "athlete": "Stefanie Geisler"
+        },
+        {
+          "division": "Classic Bodybuilding",
+          "athlete": "Pierre Helvig"
+        },
+        {
+          "division": "Classic Physique",
+          "athlete": "Benjamin in der Beek"
+        },
+        {
+          "division": "Paare",
+          "athlete": "Stephanie Burkhard und Michael"
+        },
+        {
+          "division": "Männer Bodybuilding",
+          "athlete": "Kevin Lux"
+        },
+        {
+          "division": "Frauen Wellness",
+          "athlete": "Janin Götz"
+        },
+        {
+          "division": "Fit Pairs",
+          "athlete": "Laura und Kevin Basner"
+        },
+        {
+          "division": "Bikini Fitness",
+          "athlete": "Valeria Berezhna"
+        }
+      ]
+    },
+    {
+      "id": "2024/gnbf_2024_05_05_8th_gnbf_int_german_championships_2024",
+      "name": "8th GNBF Int. German Championships 2024",
+      "date": "2024-05-05",
+      "org": "gnbf",
+      "federation": "GNBF",
+      "location": "Walsrode",
+      "country": "Germany",
+      "external": true,
+      "url": "https://gnbf.net/vorlaeufige-ergebnisse-der-8th-gnbf-int-german-championships-2024/",
+      "athletes": 0,
+      "winners": []
+    },
+    {
+      "id": "2024/gnbf_2024_04_14_4th_gnbf_int_newcomer_championships_2024",
+      "name": "4th GNBF Int. Newcomer Championships 2024",
+      "date": "2024-04-14",
+      "org": "gnbf",
+      "federation": "GNBF",
+      "location": "Fallingbostel",
+      "country": "Germany",
+      "external": true,
+      "url": "https://gnbf.net/vorlaeufige-ergebnisse-der-4th-gnbf-int-newcomer-championships-2024/",
+      "athletes": 0,
+      "winners": []
+    }
+  ]
+}

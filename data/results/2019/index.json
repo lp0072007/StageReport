@@ -1,0 +1,139 @@
+{
+  "year": 2019,
+  "contests": [
+    {
+      "id": "2019/dbfv_2019_11_30_int_deutsche_meisterschaft",
+      "name": "Int. Deutsche Meisterschaft",
+      "date": "2019-11-30",
+      "org": "dbfv",
+      "federation": "DBFV",
+      "location": "Bochum",
+      "country": "Germany",
+      "external": false,
+      "url": "https://www.dbfv.de/wp-content/uploads/Ergebnisliste-Int.-DM-2019.pdf",
+      "athletes": 239,
+      "winners": [
+        {
+          "division": "Bikini Fitness",
+          "athlete": "Mara Carro"
+        },
+        {
+          "division": "Wellness Fitness",
+          "athlete": "Jeanne Kassel"
+        },
+        {
+          "division": "Frauen Fitness Figur",
+          "athlete": "Sanita Bahadori"
+        },
+        {
+          "division": "Frauen Physique",
+          "athlete": "Nicole Nürnberger"
+        },
+        {
+          "division": "Classic Bodybuilding",
+          "athlete": "Dominik Gora"
+        },
+        {
+          "division": "Classic Physique",
+          "athlete": "Marcus Lamparth"
+        },
+        {
+          "division": "Alessa Ruschweyh / Benjamin / Olymp Fitness Center Düsseldorf /",
+          "athlete": "Jewko"
+        },
+        {
+          "division": "Männer Physique",
+          "athlete": "Daniel Pongratz"
+        },
+        {
+          "division": "Muscular Männer Physique",
+          "athlete": "Ahmed Ismail"
+        },
+        {
+          "division": "Männer Bodybuilding",
+          "athlete": "Jamal Mala"
+        }
+      ]
+    },
+    {
+      "id": "2019/gnbf_2019_10_14_16_gnbf_deutsche_meisterschaft_2019",
+      "name": "16. GNBF Deutsche Meisterschaft 2019",
+      "date": "2019-10-14",
+      "org": "gnbf",
+      "federation": "GNBF",
+      "location": null,
+      "country": "Germany",
+      "external": true,
+      "url": "https://gnbf.net/16-gnbf-deutsche-meisterschaft-2019/",
+      "athletes": 0,
+      "winners": []
+    },
+    {
+      "id": "2019/gnbf_2019_07_31_5_gnbf_internationale_deutsche_meisterschaft_2019",
+      "name": "5. GNBF Internationale Deutsche Meisterschaft 2019",
+      "date": "2019-07-31",
+      "org": "gnbf",
+      "federation": "GNBF",
+      "location": null,
+      "country": "Germany",
+      "external": true,
+      "url": "https://gnbf.net/5-gnbf-internationale-deutsche-meisterschaft-2019/",
+      "athletes": 0,
+      "winners": []
+    },
+    {
+      "id": "2019/dbfv_2019_05_11_60_deutsche_meisterschaft",
+      "name": "60. Deutsche Meisterschaft",
+      "date": "2019-05-11",
+      "org": "dbfv",
+      "federation": "DBFV",
+      "location": "Wiesloch",
+      "country": "Germany",
+      "external": false,
+      "url": "https://www.dbfv.de/wp-content/uploads/Ergebnisliste-DM2019.pdf",
+      "athletes": 234,
+      "winners": [
+        {
+          "division": "Bikini Fitness",
+          "athlete": "Antonia Hanke"
+        },
+        {
+          "division": "Wellness Fitness",
+          "athlete": "Lisa Meiswinkel"
+        },
+        {
+          "division": "Frauen Fitness Figur",
+          "athlete": "Lena Ramsteiner"
+        },
+        {
+          "division": "Frauen Phyisque",
+          "athlete": "Lena Ersahin"
+        },
+        {
+          "division": "Classic Bodybuilding",
+          "athlete": "Stephan Moderer"
+        },
+        {
+          "division": "Classic Physique",
+          "athlete": "Frederick Weisbrot"
+        },
+        {
+          "division": "Paare",
+          "athlete": "Lena Etessam"
+        },
+        {
+          "division": "Männer Physique",
+          "athlete": "Patrick Bergmiller"
+        },
+        {
+          "division": "Muscular Männer Physique",
+          "athlete": "Roberto Di Cicco"
+        },
+        {
+          "division": "Männer Bodybuilding",
+          "athlete": "Max Körfgen"
+        }
+      ]
+    }
+  ]
+}

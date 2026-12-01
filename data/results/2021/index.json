@@ -1,0 +1,102 @@
+{
+  "year": 2021,
+  "contests": [
+    {
+      "id": "2021/dbfv_2021_11_27_internationale_deutsche_meisterschaft",
+      "name": "Internationale Deutsche Meisterschaft",
+      "date": "2021-11-27",
+      "org": "dbfv",
+      "federation": "DBFV",
+      "location": "Wiesloch",
+      "country": "Germany",
+      "external": false,
+      "url": "https://www.dbfv.de/wp-content/uploads/Ergebnisliste-Int.-Deutsche-Meisterschaft-2021.pdf",
+      "athletes": 220,
+      "winners": [
+        {
+          "division": "Bikini Fitness",
+          "athlete": "Lynn Strasser"
+        },
+        {
+          "division": "Frauen Wellness",
+          "athlete": "Franziska Weil"
+        },
+        {
+          "division": "Frauen Fitness Figur",
+          "athlete": "Leonie Friedel"
+        },
+        {
+          "division": "Frauen Physique",
+          "athlete": "Saule Oest"
+        },
+        {
+          "division": "Classic Bodybuilding",
+          "athlete": "Lucian Struss"
+        },
+        {
+          "division": "Classic Physique",
+          "athlete": "Matthias Sievert"
+        },
+        {
+          "division": "Paare",
+          "athlete": "Sarah Kronert"
+        },
+        {
+          "division": "Männer Pyhsique",
+          "athlete": "Guran Yousif"
+        },
+        {
+          "division": "Männer Physique",
+          "athlete": "Guran Yousif"
+        },
+        {
+          "division": "Muscular Männer Physique",
+          "athlete": "Alexey Borsuk"
+        },
+        {
+          "division": "Männer Bodybuilding",
+          "athlete": "Sergej Moser"
+        }
+      ]
+    },
+    {
+      "id": "2021/gnbf_2021_10_09_6_gnbf_internationale_deutsche_meisterschaft_2021",
+      "name": "6. GNBF Internationale Deutsche Meisterschaft 2021",
+      "date": "2021-10-09",
+      "org": "gnbf",
+      "federation": "GNBF",
+      "location": null,
+      "country": "Germany",
+      "external": true,
+      "url": "https://gnbf.net/6-gnbf-internationale-deutsche-meisterschaft-2021/",
+      "athletes": 0,
+      "winners": []
+    },
+    {
+      "id": "2021/gnbf_2021_10_09_1_gnbf_internationale_newcomer_meisterschaft_2021",
+      "name": "1. GNBF Internationale Newcomer-Meisterschaft 2021",
+      "date": "2021-10-09",
+      "org": "gnbf",
+      "federation": "GNBF",
+      "location": null,
+      "country": "Germany",
+      "external": true,
+      "url": "https://gnbf.net/1-gnbf-internationale-newcomer-meisterschaft-2021/",
+      "athletes": 0,
+      "winners": []
+    },
+    {
+      "id": "2021/gnbf_2021_08_24_17_gnbf_deutsche_meisterschaft_2021",
+      "name": "17. GNBF Deutsche Meisterschaft 2021",
+      "date": "2021-08-24",
+      "org": "gnbf",
+      "federation": "GNBF",
+      "location": null,
+      "country": "Germany",
+      "external": true,
+      "url": "https://gnbf.net/17-gnbf-deutsche-meisterschaft-2021/",
+      "athletes": 0,
+      "winners": []
+    }
+  ]
+}

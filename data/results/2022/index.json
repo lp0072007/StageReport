@@ -1,0 +1,188 @@
+{
+  "year": 2022,
+  "contests": [
+    {
+      "id": "2022/dbfv_2022_12_03_int_deutsche_meisterschaft",
+      "name": "Int. Deutsche Meisterschaft",
+      "date": "2022-12-03",
+      "org": "dbfv",
+      "federation": "DBFV",
+      "location": "Wiesloch",
+      "country": "Germany",
+      "external": false,
+      "url": "https://www.dbfv.de/wp-content/uploads/Ergebnisliste-Int.Dt_.-Meisterschaft-03.12.2022-Wiesloch.pdf",
+      "athletes": 210,
+      "winners": [
+        {
+          "division": "Männer Physik",
+          "athlete": "Jan Koppold"
+        },
+        {
+          "division": "Muscular Männer Physique",
+          "athlete": "Yahya Al Elewi"
+        },
+        {
+          "division": "Fitness Figur",
+          "athlete": "Annika Drescher"
+        },
+        {
+          "division": "Frauen Physique",
+          "athlete": "Melanie Hey"
+        },
+        {
+          "division": "Classic Bodybuilding",
+          "athlete": "Wansh Malhotra"
+        },
+        {
+          "division": "Classic Physique",
+          "athlete": "Jaroslaw Olszewski"
+        },
+        {
+          "division": "Bikini Fitness",
+          "athlete": "Michelle Reis"
+        },
+        {
+          "division": "Frauen Wellness",
+          "athlete": "Tamara Kessler"
+        },
+        {
+          "division": "Fit Pairs",
+          "athlete": "Tanja Kollbauer, Tobias"
+        },
+        {
+          "division": "Männer Bodybulding",
+          "athlete": "Dominik Heinrichs"
+        },
+        {
+          "division": "Männer Physique · bis 175 cm",
+          "athlete": "Jan Koppold"
+        },
+        {
+          "division": "Männer Physique · bis 180 cm",
+          "athlete": "Liridon Bekaj"
+        },
+        {
+          "division": "Männer Physique · über 180 cm",
+          "athlete": "Eduard Niedens"
+        },
+        {
+          "division": "Männer Bodybuilding · bis 70 kg",
+          "athlete": "Claudio Russo"
+        },
+        {
+          "division": "Männer Bodybuilding · bis 80 kg",
+          "athlete": "Christopher Fonteyn"
+        },
+        {
+          "division": "Männer Bodybuilding · bis 90 kg",
+          "athlete": "Stefan Harms"
+        },
+        {
+          "division": "Männer Bodybuilding · bis 100 kg",
+          "athlete": "Dominik Heinrichs"
+        },
+        {
+          "division": "Männer Bodybuilding · über 100 kg",
+          "athlete": "Miguel Cruz"
+        }
+      ]
+    },
+    {
+      "id": "2022/gnbf_2022_10_27_18_gnbf_deutschen_meisterschaft_2022",
+      "name": "18. GNBF Deutschen Meisterschaft 2022",
+      "date": "2022-10-27",
+      "org": "gnbf",
+      "federation": "GNBF",
+      "location": null,
+      "country": "Germany",
+      "external": true,
+      "url": "https://gnbf.net/ergebnisse-18-gnbf-dm-2022/",
+      "athletes": 0,
+      "winners": []
+    },
+    {
+      "id": "2022/dbfv_2022_05_21_deutsche_meisterschaft_2022",
+      "name": "Deutsche Meisterschaft 2022",
+      "date": "2022-05-21",
+      "org": "dbfv",
+      "federation": "DBFV",
+      "location": "Wiesloch",
+      "country": "Germany",
+      "external": false,
+      "url": "https://www.dbfv.de/wp-content/uploads/Ergebnisliste-Deutsche-Meisterschaft-2022-Wiesloch-2.pdf",
+      "athletes": 176,
+      "winners": [
+        {
+          "division": "Bikini Fitness",
+          "athlete": "Lisa Maus"
+        },
+        {
+          "division": "Frauen Wellness",
+          "athlete": "Franziska Lohberger"
+        },
+        {
+          "division": "Fitness Figur",
+          "athlete": "Carina Brill"
+        },
+        {
+          "division": "Frauen Physique",
+          "athlete": "Alexandra Krabbat"
+        },
+        {
+          "division": "Classic Bb",
+          "athlete": "Daniel Bohn"
+        },
+        {
+          "division": "Classic Physique",
+          "athlete": "Johann Pfaffenrot"
+        },
+        {
+          "division": "Paare",
+          "athlete": "Nadine Adam/Sebastian Bellin"
+        },
+        {
+          "division": "Männer Physique",
+          "athlete": "Michael Keuchler-Palm"
+        },
+        {
+          "division": "Muscular Männer Physique",
+          "athlete": "Björn Bruder"
+        },
+        {
+          "division": "Fit Pairs",
+          "athlete": "Laura Finke/Volker Haubrichs"
+        },
+        {
+          "division": "Männer",
+          "athlete": "Rico Lehmann"
+        }
+      ]
+    },
+    {
+      "id": "2022/gnbf_2022_05_09_7_gnbf_international_german_championships_2022",
+      "name": "7. GNBF International German Championships 2022",
+      "date": "2022-05-09",
+      "org": "gnbf",
+      "federation": "GNBF",
+      "location": null,
+      "country": "Germany",
+      "external": true,
+      "url": "https://gnbf.net/7-gnbf-international-german-championships-2022/",
+      "athletes": 0,
+      "winners": []
+    },
+    {
+      "id": "2022/gnbf_2022_04_12_2_gnbf_internationale_german_newcomer_championships_2022",
+      "name": "2. GNBF Internationale German Newcomer Championships 2022",
+      "date": "2022-04-12",
+      "org": "gnbf",
+      "federation": "GNBF",
+      "location": null,
+      "country": "Germany",
+      "external": true,
+      "url": "https://gnbf.net/2-gnbf-internationale-german-newcomer-championships-2022/",
+      "athletes": 0,
+      "winners": []
+    }
+  ]
+}

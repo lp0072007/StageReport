@@ -1,0 +1,683 @@
+{
+  "id": "2005/dbfv_2005_05_07_46_deutsche_meisterschaft_2005",
+  "name": "46. Deutsche Meisterschaft 2005",
+  "date": "2005-05-07",
+  "year": 2005,
+  "org": "dbfv",
+  "federation": "DBFV",
+  "url": "https://www.dbfv.de/wp-content/uploads/ErgebnislisteDM2005.pdf",
+  "source": "dbfv.de",
+  "divisions": [
+    {
+      "name": "Frauen-Fitness-Leistung",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Monika Jühlen",
+              "athlete_id": null,
+              "url": null,
+              "club": "Darmstadt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Frauen-Fitness-Figur",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Annett",
+              "athlete_id": null,
+              "url": null,
+              "club": "Rabenstein Berlin"
+            },
+            {
+              "place": 2,
+              "athlete": "Carmen Wenzel",
+              "athlete_id": null,
+              "url": null,
+              "club": "Giessen"
+            },
+            {
+              "place": 3,
+              "athlete": "Natascha Nositzka",
+              "athlete_id": null,
+              "url": null,
+              "club": "München"
+            },
+            {
+              "place": 4,
+              "athlete": "Angela Beyer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Penzberg"
+            },
+            {
+              "place": 5,
+              "athlete": "Elisabeth Schmid",
+              "athlete_id": null,
+              "url": null,
+              "club": "Ampfing"
+            },
+            {
+              "place": 6,
+              "athlete": "Edith Gonzalez",
+              "athlete_id": null,
+              "url": null,
+              "club": "Rothenburg"
+            },
+            {
+              "place": 7,
+              "athlete": "Kerstin Schembecker",
+              "athlete_id": null,
+              "url": null,
+              "club": "Telgte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Frauen",
+      "classes": [
+        {
+          "slug": "bis_52_kg",
+          "name": "bis 52 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Sabine Clot",
+              "athlete_id": null,
+              "url": null,
+              "club": "Mainz"
+            },
+            {
+              "place": 2,
+              "athlete": "Tina Schüßler",
+              "athlete_id": null,
+              "url": null,
+              "club": "Weilheim"
+            },
+            {
+              "place": 3,
+              "athlete": "Madalena Oliveira",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bad Münster"
+            },
+            {
+              "place": 4,
+              "athlete": "Kathrin Kahlert",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bad Münster"
+            },
+            {
+              "place": 5,
+              "athlete": "Steffi Hammerschmidt",
+              "athlete_id": null,
+              "url": null,
+              "club": "Tegernheim"
+            }
+          ]
+        },
+        {
+          "slug": "bis_57_kg",
+          "name": "bis 57 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Erika Rödl",
+              "athlete_id": null,
+              "url": null,
+              "club": "Tegernheim"
+            },
+            {
+              "place": 2,
+              "athlete": "Tanja Kozuch",
+              "athlete_id": null,
+              "url": null,
+              "club": "Berlin"
+            }
+          ]
+        },
+        {
+          "slug": "ueber_57_kg",
+          "name": "über 57 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Kerstin Wöller",
+              "athlete_id": null,
+              "url": null,
+              "club": "Nahe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Junioren",
+      "classes": [
+        {
+          "slug": "bis_70_kg",
+          "name": "bis 70 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Marcel Wagner",
+              "athlete_id": null,
+              "url": null,
+              "club": "Gladbeck"
+            },
+            {
+              "place": 2,
+              "athlete": "Tom Donath",
+              "athlete_id": null,
+              "url": null,
+              "club": "Kromsdorf"
+            }
+          ]
+        },
+        {
+          "slug": "bis_80_kg",
+          "name": "bis 80 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Arthur Lee Robinson",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bielefeld"
+            },
+            {
+              "place": 2,
+              "athlete": "Tobias Rößle",
+              "athlete_id": null,
+              "url": null,
+              "club": "Augsburg"
+            },
+            {
+              "place": 3,
+              "athlete": "Eugen Bauer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Löhne"
+            },
+            {
+              "place": 4,
+              "athlete": "Michael Jubelius",
+              "athlete_id": null,
+              "url": null,
+              "club": "Oberhausen"
+            },
+            {
+              "place": 5,
+              "athlete": "Johannes Zolynski",
+              "athlete_id": null,
+              "url": null,
+              "club": "Mannheim"
+            }
+          ]
+        },
+        {
+          "slug": "ueber_80_kg",
+          "name": "über 80 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Johannes Amora",
+              "athlete_id": null,
+              "url": null,
+              "club": "Dortmund"
+            },
+            {
+              "place": 2,
+              "athlete": "Patrick Amsel",
+              "athlete_id": null,
+              "url": null,
+              "club": "Giessen"
+            },
+            {
+              "place": 3,
+              "athlete": "Dominik Jaixen",
+              "athlete_id": null,
+              "url": null,
+              "club": "Oberhausen"
+            },
+            {
+              "place": 4,
+              "athlete": "Mark Kirchheimer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Schorndorf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Männer-Body-Fitness",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Andreas Plate",
+              "athlete_id": null,
+              "url": null,
+              "club": "Dortmund"
+            },
+            {
+              "place": 2,
+              "athlete": "Karl Urbach",
+              "athlete_id": null,
+              "url": null,
+              "club": "Darmstadt"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniel",
+              "athlete_id": null,
+              "url": null,
+              "club": "Wuttke Giessen"
+            },
+            {
+              "place": 4,
+              "athlete": "Manfred Krebs",
+              "athlete_id": null,
+              "url": null,
+              "club": "Dachau"
+            },
+            {
+              "place": 5,
+              "athlete": "Andreas Tack",
+              "athlete_id": null,
+              "url": null,
+              "club": "Darmstadt"
+            },
+            {
+              "place": 6,
+              "athlete": "Achim",
+              "athlete_id": null,
+              "url": null,
+              "club": "Hahn Neuwied"
+            },
+            {
+              "place": 7,
+              "athlete": "Ronny",
+              "athlete_id": null,
+              "url": null,
+              "club": "Höppner Lübeck"
+            },
+            {
+              "place": 8,
+              "athlete": "Martin Büchele",
+              "athlete_id": null,
+              "url": null,
+              "club": "Traunreut"
+            },
+            {
+              "place": 9,
+              "athlete": "Eckhard Büschel",
+              "athlete_id": null,
+              "url": null,
+              "club": "Schorndorf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Männer",
+      "classes": [
+        {
+          "slug": "bis_70_kg",
+          "name": "bis 70 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Stefan Fischer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Düsseldorf"
+            },
+            {
+              "place": 2,
+              "athlete": "Michael Kohler",
+              "athlete_id": null,
+              "url": null,
+              "club": "Albstadt"
+            },
+            {
+              "place": 3,
+              "athlete": "Marco Chiodi",
+              "athlete_id": null,
+              "url": null,
+              "club": "Augsburg"
+            },
+            {
+              "place": 4,
+              "athlete": "Walter",
+              "athlete_id": null,
+              "url": null,
+              "club": "Wagner Untermeitingen"
+            },
+            {
+              "place": 5,
+              "athlete": "Frank",
+              "athlete_id": null,
+              "url": null,
+              "club": "Mehlberg München"
+            },
+            {
+              "place": 6,
+              "athlete": "Christopher Kunzfeld",
+              "athlete_id": null,
+              "url": null,
+              "club": "Kelsterbach"
+            }
+          ]
+        },
+        {
+          "slug": "bis_80_kg",
+          "name": "bis 80 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Rainer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Kreider Mannheim"
+            },
+            {
+              "place": 2,
+              "athlete": "Alexander Thomessen",
+              "athlete_id": null,
+              "url": null,
+              "club": "Mainz"
+            },
+            {
+              "place": 3,
+              "athlete": "Daniel Priewisch",
+              "athlete_id": null,
+              "url": null,
+              "club": "Frankfurt/M"
+            },
+            {
+              "place": 4,
+              "athlete": "Jörg Hischer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Giessen"
+            },
+            {
+              "place": 5,
+              "athlete": "Rocky Ladwig",
+              "athlete_id": null,
+              "url": null,
+              "club": "Berlin"
+            },
+            {
+              "place": 6,
+              "athlete": "Andreas Welk",
+              "athlete_id": null,
+              "url": null,
+              "club": "Lüdinghausen"
+            },
+            {
+              "place": 7,
+              "athlete": "Ralf Jarmuth",
+              "athlete_id": null,
+              "url": null,
+              "club": "Gladbeck"
+            },
+            {
+              "place": 8,
+              "athlete": "Andre Ek",
+              "athlete_id": null,
+              "url": null,
+              "club": "Kromsdorf"
+            },
+            {
+              "place": 9,
+              "athlete": "Peter Fischer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Memmingen"
+            },
+            {
+              "place": 10,
+              "athlete": "Edgar",
+              "athlete_id": null,
+              "url": null,
+              "club": "Wolf Weilheim"
+            },
+            {
+              "place": 11,
+              "athlete": "Carsten Röder",
+              "athlete_id": null,
+              "url": null,
+              "club": "Bad Münster"
+            },
+            {
+              "place": 11,
+              "athlete": "Oliver",
+              "athlete_id": null,
+              "url": null,
+              "club": "John Senftenberg"
+            }
+          ]
+        },
+        {
+          "slug": "bis_90_kg",
+          "name": "bis 90 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Peter Hobmair",
+              "athlete_id": null,
+              "url": null,
+              "club": "Augsburg"
+            },
+            {
+              "place": 2,
+              "athlete": "Gunnar Paasche",
+              "athlete_id": null,
+              "url": null,
+              "club": "Mainz"
+            },
+            {
+              "place": 3,
+              "athlete": "Markus Kaminski",
+              "athlete_id": null,
+              "url": null,
+              "club": "Enkenbach"
+            },
+            {
+              "place": 4,
+              "athlete": "Bernhard Kunze",
+              "athlete_id": null,
+              "url": null,
+              "club": "Dortmund"
+            },
+            {
+              "place": 5,
+              "athlete": "Markus Veil",
+              "athlete_id": null,
+              "url": null,
+              "club": "Ludwigsburg"
+            },
+            {
+              "place": 6,
+              "athlete": "Torsten Bunte",
+              "athlete_id": null,
+              "url": null,
+              "club": "Willich"
+            },
+            {
+              "place": 7,
+              "athlete": "Stefan",
+              "athlete_id": null,
+              "url": null,
+              "club": "Hammerschmiedt Kelsterbach"
+            },
+            {
+              "place": 8,
+              "athlete": "Björn Hübner",
+              "athlete_id": null,
+              "url": null,
+              "club": "Berlin"
+            },
+            {
+              "place": 9,
+              "athlete": "Armin",
+              "athlete_id": null,
+              "url": null,
+              "club": "Zafarani Giessen"
+            },
+            {
+              "place": 10,
+              "athlete": "Andre",
+              "athlete_id": null,
+              "url": null,
+              "club": "Nikschat Tegernheim"
+            },
+            {
+              "place": 11,
+              "athlete": "Marco",
+              "athlete_id": null,
+              "url": null,
+              "club": "Detlef Nahe"
+            },
+            {
+              "place": 11,
+              "athlete": "Holger",
+              "athlete_id": null,
+              "url": null,
+              "club": "Schwemmer Schwarzenfeld"
+            },
+            {
+              "place": 11,
+              "athlete": "Philipp Lemke",
+              "athlete_id": null,
+              "url": null,
+              "club": "Berlin"
+            },
+            {
+              "place": 11,
+              "athlete": "Joerg",
+              "athlete_id": null,
+              "url": null,
+              "club": "Schoenhofen Dortmund"
+            },
+            {
+              "place": 11,
+              "athlete": "Gordon Piechulek",
+              "athlete_id": null,
+              "url": null,
+              "club": "Berlin"
+            }
+          ]
+        },
+        {
+          "slug": "ueber_90_kg",
+          "name": "über 90 kg",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Dennis Wolf",
+              "athlete_id": null,
+              "url": null,
+              "club": "Dortmund"
+            },
+            {
+              "place": 2,
+              "athlete": "Alexander Arnold",
+              "athlete_id": null,
+              "url": null,
+              "club": "München"
+            },
+            {
+              "place": 3,
+              "athlete": "Markus Becht",
+              "athlete_id": null,
+              "url": null,
+              "club": "Darmstadt"
+            },
+            {
+              "place": 4,
+              "athlete": "Sam Harris",
+              "athlete_id": null,
+              "url": null,
+              "club": "Giessen"
+            },
+            {
+              "place": 5,
+              "athlete": "Reinhard Maier",
+              "athlete_id": null,
+              "url": null,
+              "club": "Ludwigsburg"
+            },
+            {
+              "place": 6,
+              "athlete": "Thomas Holzer",
+              "athlete_id": null,
+              "url": null,
+              "club": "Penzberg"
+            },
+            {
+              "place": 7,
+              "athlete": "Gennaro De Riggi",
+              "athlete_id": null,
+              "url": null,
+              "club": "München"
+            },
+            {
+              "place": 8,
+              "athlete": "Bernd",
+              "athlete_id": null,
+              "url": null,
+              "club": "Peter Frankfurt/M"
+            },
+            {
+              "place": 9,
+              "athlete": "Klaus",
+              "athlete_id": null,
+              "url": null,
+              "club": "Feneberg Ulm"
+            },
+            {
+              "place": 10,
+              "athlete": "Ralph",
+              "athlete_id": null,
+              "url": null,
+              "club": "Becker-Heins Hamburg"
+            },
+            {
+              "place": 11,
+              "athlete": "Uwe",
+              "athlete_id": null,
+              "url": null,
+              "club": "Will Mainz-Mombach"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "location": "Germering",
+  "country": "Germany",
+  "external": false
+}

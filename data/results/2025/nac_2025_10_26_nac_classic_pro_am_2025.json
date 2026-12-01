@@ -1,0 +1,153 @@
+{
+  "id": "2025/nac_2025_10_26_nac_classic_pro_am_2025",
+  "name": "NAC Classic PRO AM 2025",
+  "date": "2025-10-26",
+  "year": 2025,
+  "org": "nac",
+  "federation": "NAC",
+  "url": "https://www.nac-germany.de/meisterschaften/details/NAC-Classic-PROAM-2025.html",
+  "source": "nac-germany.de",
+  "divisions": [
+    {
+      "name": "NAC CLASSIC PRO AM",
+      "classes": [
+        {
+          "slug": "2025",
+          "name": "2025",
+          "placings": [
+            {
+              "place": 26,
+              "athlete": "10.2025 Freiberg am Neckar",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Classic Physique",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Bernd Michel",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Mike Drescher",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Joris Rosenkranz",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Simon Goedecke",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 5,
+              "athlete": "Patrick Müller",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 6,
+              "athlete": "Marvin Dittrich",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 7,
+              "athlete": "Alireza Rasuli",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bodybuilding",
+      "classes": [
+        {
+          "slug": "open",
+          "name": "Open",
+          "placings": [
+            {
+              "place": 1,
+              "athlete": "Jan Frobl",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 2,
+              "athlete": "Manuel Höfling",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 3,
+              "athlete": "Michael Matecki",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 4,
+              "athlete": "Adrian Robitsch",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 5,
+              "athlete": "Simon Gebik",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 6,
+              "athlete": "Fabian Schroth",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            },
+            {
+              "place": 7,
+              "athlete": "Rafael Bryl",
+              "athlete_id": null,
+              "url": null,
+              "club": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "location": "Freiberg am Neckar",
+  "country": "Germany",
+  "external": false
+}

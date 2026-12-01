@@ -1,0 +1,81 @@
+{
+  "year": 2018,
+  "contests": [
+    {
+      "id": "2018/gnbf_2018_10_22_15_gnbf_deutsche_meisterschaft_2018",
+      "name": "15. GNBF Deutsche Meisterschaft 2018",
+      "date": "2018-10-22",
+      "org": "gnbf",
+      "federation": "GNBF",
+      "location": null,
+      "country": "Germany",
+      "external": true,
+      "url": "https://gnbf.net/15-gnbf-deutsche-meisterschaft-2018/",
+      "athletes": 0,
+      "winners": []
+    },
+    {
+      "id": "2018/gnbf_2018_05_13_4_gnbf_int_deutsche_meisterschaft_2018",
+      "name": "4. GNBF Int. Deutsche Meisterschaft 2018",
+      "date": "2018-05-13",
+      "org": "gnbf",
+      "federation": "GNBF",
+      "location": null,
+      "country": "Germany",
+      "external": true,
+      "url": "https://gnbf.net/4-gnbf-int-deutsche-meisterschaft-2018/",
+      "athletes": 0,
+      "winners": []
+    },
+    {
+      "id": "2018/dbfv_2018_05_12_deutsche_bodybuilding_und_fitnessmeisterschaft",
+      "name": "Deutsche Bodybuilding- und Fitnessmeisterschaft",
+      "date": "2018-05-12",
+      "org": "dbfv",
+      "federation": "DBFV",
+      "location": "Wiesloch",
+      "country": "Germany",
+      "external": false,
+      "url": "https://www.dbfv.de/wp-content/uploads/Ergebnisliste-DM-2018.pdf",
+      "athletes": 210,
+      "winners": [
+        {
+          "division": "Bikini Fitness",
+          "athlete": "Aldijana Karaduz-Sejdovic"
+        },
+        {
+          "division": "Wellness Fitness",
+          "athlete": "Maike Neubert"
+        },
+        {
+          "division": "Frauen Fitness Figur",
+          "athlete": "Sabine Simitsopoulos"
+        },
+        {
+          "division": "Frauen Phyisque",
+          "athlete": "Carla Marquardt"
+        },
+        {
+          "division": "Classic Bodybuilding",
+          "athlete": "Benjamin Jewko"
+        },
+        {
+          "division": "Paare",
+          "athlete": "Nils Treml"
+        },
+        {
+          "division": "Männer Physique",
+          "athlete": "Fabian Feber"
+        },
+        {
+          "division": "Muscular Männer Physique",
+          "athlete": "Pamuke Kisala"
+        },
+        {
+          "division": "Männer Bodybuilding",
+          "athlete": "Alexander Westermeier"
+        }
+      ]
+    }
+  ]
+}
