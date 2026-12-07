@@ -2,6 +2,172 @@
   "year": 2026,
   "contests": [
     {
+      "id": "2026/npc_worldwide_caribbean_grand_prix_bahamas_natural_pro_qualifier",
+      "name": "NPC Worldwide Caribbean Grand Prix Bahamas Natural Pro Qualifier",
+      "date": "2026-12-05",
+      "org": "npcw",
+      "federation": "NPC Worldwide",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_caribbean_grand_prix_bahamas_natural_pro_qualifier",
+      "athletes": 126,
+      "winners": [
+        {
+          "division": "Men's Bodybuilding",
+          "athlete": "Alex Kim"
+        },
+        {
+          "division": "Figure",
+          "athlete": "Anna Killaly"
+        },
+        {
+          "division": "Bikini",
+          "athlete": "Gianna Cuttitta"
+        },
+        {
+          "division": "Men's Physique",
+          "athlete": "Christopher Matthews"
+        },
+        {
+          "division": "Men's Classic Physique",
+          "athlete": "Michael Perez"
+        },
+        {
+          "division": "Women's Physique",
+          "athlete": "Diamond Decker"
+        },
+        {
+          "division": "Women's Wellness",
+          "athlete": "Rosalie Doak"
+        },
+        {
+          "division": "Fit Model",
+          "athlete": "Breanna Cahoon"
+        }
+      ]
+    },
+    {
+      "id": "2026/ifbb_battle_of_the_bay_pro",
+      "name": "IFBB Battle of the Bay Pro",
+      "date": "2026-12-05",
+      "org": "ifbb",
+      "federation": "IFBB Pro League",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_battle_of_the_bay_pro",
+      "athletes": 33,
+      "winners": [
+        {
+          "division": "Bikini",
+          "athlete": "Iulia Maria Baba"
+        }
+      ]
+    },
+    {
+      "id": "2026/ifbb_african_pro",
+      "name": "IFBB African Pro",
+      "date": "2026-12-05",
+      "org": "ifbb",
+      "federation": "IFBB Pro League",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_african_pro",
+      "athletes": 13,
+      "winners": [
+        {
+          "division": "Bikini",
+          "athlete": "Luca Katai"
+        },
+        {
+          "division": "Men's Wheelchair",
+          "athlete": "Cosmo Trikes"
+        }
+      ]
+    },
+    {
+      "id": "2026/npc_worldwide_bigman_weekend",
+      "name": "NPC Worldwide Bigman Weekend",
+      "date": "2026-11-29",
+      "org": "npcw",
+      "federation": "NPC Worldwide",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_bigman_weekend",
+      "athletes": 306,
+      "winners": [
+        {
+          "division": "Men's Bodybuilding",
+          "athlete": "Admilson Gomes"
+        },
+        {
+          "division": "Figure",
+          "athlete": "Isabel Marquez Sanchez"
+        },
+        {
+          "division": "Bikini",
+          "athlete": "Eleanor Lee"
+        },
+        {
+          "division": "Men's Physique",
+          "athlete": "Jan Wegmann"
+        },
+        {
+          "division": "Men's Classic Physique",
+          "athlete": "Stanislav Tarailo"
+        },
+        {
+          "division": "Women's Bodybuilding",
+          "athlete": "Claudia Scaglione"
+        },
+        {
+          "division": "Fitness",
+          "athlete": "Pilar Mendoza"
+        },
+        {
+          "division": "Women's Wellness",
+          "athlete": "Geanina Heascu"
+        },
+        {
+          "division": "Fit Model",
+          "athlete": "Fleur Florin"
+        },
+        {
+          "division": "Women's Physique · novice",
+          "athlete": "Sandra Gausemeier"
+        },
+        {
+          "division": "Women's Physique · class a",
+          "athlete": "Elisa Molinaro"
+        }
+      ]
+    },
+    {
+      "id": "2026/ifbb_huanji_hangzhou_china_pro",
+      "name": "IFBB Huanji Hangzhou China Pro",
+      "date": "2026-11-29",
+      "org": "ifbb",
+      "federation": "IFBB Pro League",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_huanji_hangzhou_china_pro",
+      "athletes": 37,
+      "winners": [
+        {
+          "division": "Men's Physique",
+          "athlete": "Carlos Asiedu Ocran"
+        },
+        {
+          "division": "Men's Classic Physique",
+          "athlete": "Gao Jian"
+        }
+      ]
+    },
+    {
       "id": "2026/ifbb_huanji_hangzhou_china_natural_pro",
       "name": "IFBB Huanji Hangzhou China Natural Pro",
       "date": "2026-11-29",
@@ -50,6 +216,56 @@
         {
           "division": "Bikini",
           "athlete": "Ivi Escandar"
+        }
+      ]
+    },
+    {
+      "id": "2026/npc_triumph",
+      "name": "NPC Triumph",
+      "date": "2026-11-28",
+      "org": "npc",
+      "federation": "NPC",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/npc_triumph",
+      "athletes": 209,
+      "winners": [
+        {
+          "division": "Men's Bodybuilding",
+          "athlete": "Cash Hudson"
+        },
+        {
+          "division": "Figure",
+          "athlete": "Talia Vitafelice"
+        },
+        {
+          "division": "Bikini",
+          "athlete": "Hailey Hester"
+        },
+        {
+          "division": "Men's Physique",
+          "athlete": "Shaquille Coleman"
+        },
+        {
+          "division": "Men's Classic Physique",
+          "athlete": "Vsevolod Kuleshov"
+        },
+        {
+          "division": "Fitness",
+          "athlete": "Kate Oleary"
+        },
+        {
+          "division": "Women's Physique",
+          "athlete": "Barbara Moses"
+        },
+        {
+          "division": "Women's Wellness",
+          "athlete": "Taneisha Sweetenburg"
+        },
+        {
+          "division": "Fit Model",
+          "athlete": "Lauren Mcdonald"
         }
       ]
     },
@@ -305,6 +521,56 @@
       ]
     },
     {
+      "id": "2026/ifbb_mr_big_evolution_masters_pro",
+      "name": "IFBB Mr Big Evolution Masters Pro",
+      "date": "2026-11-22",
+      "org": "ifbb",
+      "federation": "IFBB Pro League",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_mr_big_evolution_masters_pro",
+      "athletes": 53,
+      "winners": [
+        {
+          "division": "Men's Bodybuilding",
+          "athlete": "Daniel Pinillo Terrero"
+        },
+        {
+          "division": "Figure",
+          "athlete": "Jessica Laghetto"
+        },
+        {
+          "division": "Bikini",
+          "athlete": "Kateryna Spievakova"
+        },
+        {
+          "division": "Men's Physique",
+          "athlete": "Giuseppe Riserbato"
+        },
+        {
+          "division": "Men's Classic Physique",
+          "athlete": "Simone Bestagno"
+        },
+        {
+          "division": "212",
+          "athlete": "Daniel Pinillo Terrero"
+        },
+        {
+          "division": "Women's Bodybuilding",
+          "athlete": "Anna Terzo"
+        },
+        {
+          "division": "Women's Physique",
+          "athlete": "Violeta Ostrbenk"
+        },
+        {
+          "division": "Women's Wellness",
+          "athlete": "Aras Shiwan"
+        }
+      ]
+    },
+    {
       "id": "2026/ifbb_atlantic_coast_pro",
       "name": "IFBB Atlantic Coast Pro",
       "date": "2026-11-22",
@@ -521,6 +787,90 @@
       ]
     },
     {
+      "id": "2026/npc_worldwide_apollon_nutrition_europe_naturals_regional",
+      "name": "NPC Worldwide Apollon Nutrition Europe Naturals Regional",
+      "date": "2026-11-21",
+      "org": "npcw",
+      "federation": "NPC Worldwide",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_apollon_nutrition_europe_naturals_regional",
+      "athletes": 78,
+      "winners": [
+        {
+          "division": "Men's Bodybuilding",
+          "athlete": "Marcelo Rocha"
+        },
+        {
+          "division": "Figure",
+          "athlete": "Andrea Goncalves"
+        },
+        {
+          "division": "Bikini",
+          "athlete": "Rita Goncalves"
+        },
+        {
+          "division": "Men's Physique",
+          "athlete": "Matthias Bernardo"
+        },
+        {
+          "division": "Men's Classic Physique",
+          "athlete": "Roberto Sebastiao"
+        },
+        {
+          "division": "Women's Wellness",
+          "athlete": "Eulalia Gomes"
+        }
+      ]
+    },
+    {
+      "id": "2026/npc_worldwide_apollon_nutrition_europe_naturals_pro_qualifier",
+      "name": "NPC Worldwide Apollon Nutrition Europe Naturals Pro Qualifier",
+      "date": "2026-11-21",
+      "org": "npcw",
+      "federation": "NPC Worldwide",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_apollon_nutrition_europe_naturals_pro_qualifier",
+      "athletes": 143,
+      "winners": [
+        {
+          "division": "Men's Bodybuilding",
+          "athlete": "Alessandro Farinelli"
+        },
+        {
+          "division": "Bikini",
+          "athlete": "Maya Udalova"
+        },
+        {
+          "division": "Men's Physique",
+          "athlete": "Michael Omoruyi"
+        },
+        {
+          "division": "Men's Classic Physique",
+          "athlete": "Zeno Balbo"
+        },
+        {
+          "division": "Women's Wellness",
+          "athlete": "Eszter Nagy"
+        },
+        {
+          "division": "Fit Model",
+          "athlete": "Cristiana Rocha"
+        },
+        {
+          "division": "Figure · masters 40+",
+          "athlete": "Andrea Goncalves"
+        },
+        {
+          "division": "Figure · class a",
+          "athlete": "Paulina Mulsch"
+        }
+      ]
+    },
+    {
       "id": "2026/npc_southern_muscle_strength_expo",
       "name": "NPC Southern Muscle Strength Expo",
       "date": "2026-11-21",
@@ -587,6 +937,52 @@
         {
           "division": "Fit Model · junior",
           "athlete": "Megan Giffin"
+        }
+      ]
+    },
+    {
+      "id": "2026/npc_shawn_ray_hawaiian_classic",
+      "name": "NPC Shawn Ray Hawaiian Classic",
+      "date": "2026-11-21",
+      "org": "npc",
+      "federation": "NPC",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/npc_shawn_ray_hawaiian_classic",
+      "athletes": 354,
+      "winners": [
+        {
+          "division": "Men's Bodybuilding",
+          "athlete": "Jake Danneffel"
+        },
+        {
+          "division": "Figure",
+          "athlete": "Caitlin Cowell"
+        },
+        {
+          "division": "Bikini",
+          "athlete": "Tina Mai"
+        },
+        {
+          "division": "Men's Physique",
+          "athlete": "Ty Rogers"
+        },
+        {
+          "division": "Men's Classic Physique",
+          "athlete": "Richard Osier"
+        },
+        {
+          "division": "Women's Physique",
+          "athlete": "Shannon Sheltra"
+        },
+        {
+          "division": "Women's Wellness",
+          "athlete": "Jada Plummer"
+        },
+        {
+          "division": "Fit Model",
+          "athlete": "Sayaka Ryuzaki"
         }
       ]
     },
@@ -907,6 +1303,52 @@
         {
           "division": "Fit Model",
           "athlete": "Erica Royer"
+        }
+      ]
+    },
+    {
+      "id": "2026/npc_long_island_championships",
+      "name": "NPC Long Island Championships",
+      "date": "2026-11-21",
+      "org": "npc",
+      "federation": "NPC",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/npc_long_island_championships",
+      "athletes": 363,
+      "winners": [
+        {
+          "division": "Men's Bodybuilding",
+          "athlete": "Jb Jean Baptiste"
+        },
+        {
+          "division": "Figure",
+          "athlete": "Jenny Schlough"
+        },
+        {
+          "division": "Bikini",
+          "athlete": "Hazel Nunez"
+        },
+        {
+          "division": "Men's Physique",
+          "athlete": "Anthony Lindsay"
+        },
+        {
+          "division": "Men's Classic Physique",
+          "athlete": "Salvatore Guastella"
+        },
+        {
+          "division": "Women's Physique",
+          "athlete": "Amy Golden"
+        },
+        {
+          "division": "Women's Wellness",
+          "athlete": "Tatiana Pereira De Souza"
+        },
+        {
+          "division": "Fit Model",
+          "athlete": "Nicole Milne"
         }
       ]
     },
@@ -1313,6 +1755,90 @@
       ]
     },
     {
+      "id": "2026/ifbb_apollon_nutrition_europe_naturals_pro_show",
+      "name": "IFBB Apollon Nutrition Europe Naturals Pro Show",
+      "date": "2026-11-21",
+      "org": "ifbb",
+      "federation": "IFBB Pro League",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/ifbb_apollon_nutrition_europe_naturals_pro_show",
+      "athletes": 8,
+      "winners": [
+        {
+          "division": "Men's Bodybuilding",
+          "athlete": "Patrick Obinna Obijuru Jnr"
+        },
+        {
+          "division": "Bikini",
+          "athlete": "Maja Dahmke"
+        },
+        {
+          "division": "Men's Physique",
+          "athlete": "Joshua Atease"
+        },
+        {
+          "division": "Women's Wellness",
+          "athlete": "Laura Forsyth"
+        }
+      ]
+    },
+    {
+      "id": "2026/cpa_presidents_cup_naturals",
+      "name": "CPA President's Cup Naturals",
+      "date": "2026-11-21",
+      "org": "cpa",
+      "federation": "CPA",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/cpa_presidents_cup_naturals",
+      "athletes": 176,
+      "winners": [
+        {
+          "division": "Men's Bodybuilding",
+          "athlete": "Kristos Vagenas"
+        },
+        {
+          "division": "Figure",
+          "athlete": "Marina Mcmillan"
+        },
+        {
+          "division": "Bikini",
+          "athlete": "Holly Moore"
+        },
+        {
+          "division": "Men's Physique",
+          "athlete": "Frank Okocha"
+        },
+        {
+          "division": "Men's Classic Physique",
+          "athlete": "Dave Liu"
+        },
+        {
+          "division": "Women's Wellness",
+          "athlete": "Sandrine Tremblay"
+        },
+        {
+          "division": "Fit Model",
+          "athlete": "Debra Halton"
+        },
+        {
+          "division": "Women's Physique · novice",
+          "athlete": "Eleanor Dobbins"
+        },
+        {
+          "division": "Women's Physique · masters 40+",
+          "athlete": "Eleanor Dobbins"
+        },
+        {
+          "division": "Women's Physique · class b",
+          "athlete": "Eleanor Dobbins"
+        }
+      ]
+    },
+    {
       "id": "2026/ifbb_spanish_grand_prix_pro",
       "name": "IFBB Spanish Grand Prix Pro",
       "date": "2026-11-20",
@@ -1347,6 +1873,44 @@
         {
           "division": "Fit Model",
           "athlete": "Liza Ferenczi"
+        }
+      ]
+    },
+    {
+      "id": "2026/npc_worldwide_mar_del_plata_muscleshow",
+      "name": "NPC Worldwide Mar del Plata Muscleshow",
+      "date": "2026-11-15",
+      "org": "npcw",
+      "federation": "NPC Worldwide",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_mar_del_plata_muscleshow",
+      "athletes": 133,
+      "winners": [
+        {
+          "division": "Men's Bodybuilding",
+          "athlete": "Kevin Saenz Valiente"
+        },
+        {
+          "division": "Bikini",
+          "athlete": "Mariel Di Croce"
+        },
+        {
+          "division": "Men's Physique",
+          "athlete": "Ulises Solari"
+        },
+        {
+          "division": "Men's Classic Physique",
+          "athlete": "Joaquin Gomez"
+        },
+        {
+          "division": "Women's Wellness",
+          "athlete": "Iara Lopez"
+        },
+        {
+          "division": "Fit Model",
+          "athlete": "Maria Laura Vazquez"
         }
       ]
     },
@@ -6113,6 +6677,98 @@
         {
           "division": "Fit Model",
           "athlete": "Teodora Gajic"
+        }
+      ]
+    },
+    {
+      "id": "2026/npc_worldwide_global_classic_regional_malaysia",
+      "name": "NPC Worldwide Global Classic Regional Malaysia",
+      "date": "2026-10-18",
+      "org": "npcw",
+      "federation": "NPC Worldwide",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_global_classic_regional_malaysia",
+      "athletes": 219,
+      "winners": [
+        {
+          "division": "Men's Bodybuilding",
+          "athlete": "I Wayan Supianto"
+        },
+        {
+          "division": "Figure",
+          "athlete": "Sindi Arina"
+        },
+        {
+          "division": "Bikini",
+          "athlete": "Xingya Zhao"
+        },
+        {
+          "division": "Men's Physique",
+          "athlete": "Megat Haziq Hilman Megat Suhaimi"
+        },
+        {
+          "division": "Men's Classic Physique",
+          "athlete": "Darwin Sigiro"
+        },
+        {
+          "division": "Women's Physique",
+          "athlete": "Glenda Girard"
+        },
+        {
+          "division": "Women's Wellness",
+          "athlete": "Sheena Hung"
+        },
+        {
+          "division": "Fit Model",
+          "athlete": "Joanne Joo Shing Khoo"
+        }
+      ]
+    },
+    {
+      "id": "2026/npc_worldwide_global_classic_malaysia_pro_qualifier",
+      "name": "NPC Worldwide Global Classic Malaysia Pro Qualifier",
+      "date": "2026-10-18",
+      "org": "npcw",
+      "federation": "NPC Worldwide",
+      "location": null,
+      "country": null,
+      "external": false,
+      "url": "https://contests.npcnewsonline.com/contests/2026/npc_worldwide_global_classic_malaysia_pro_qualifier",
+      "athletes": 171,
+      "winners": [
+        {
+          "division": "Men's Bodybuilding",
+          "athlete": "Drahun Henadzi"
+        },
+        {
+          "division": "Figure",
+          "athlete": "Ivy Yap"
+        },
+        {
+          "division": "Bikini",
+          "athlete": "Chin Wai Yuen"
+        },
+        {
+          "division": "Men's Physique",
+          "athlete": "Megat Haziq Hilman Megat Suhaimi"
+        },
+        {
+          "division": "Men's Classic Physique",
+          "athlete": "Majid Mosharrafi"
+        },
+        {
+          "division": "Women's Physique",
+          "athlete": "Elaheh Ziroohi"
+        },
+        {
+          "division": "Women's Wellness",
+          "athlete": "Ka Yu Chan"
+        },
+        {
+          "division": "Fit Model",
+          "athlete": "Kaizhen Lin"
         }
       ]
     },
